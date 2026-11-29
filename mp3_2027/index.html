@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>mp3_2027</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7fb;--card:#fff;--fg:#14161c;--mut:#667085;--line:#e4e7ee;--acc:#2563eb;--acc2:#1d4ed8;--accfg:#fff;--soft:#eef2ff;--say:#fff6dc;--sayfg:#3d3424;--voi:#fff1e6;--voifg:#9a3f10;--hint:#f2f4f7;--hintfg:#5b6675;--skip:#2563eb;--focus:#ea580c;--r:16px;--ctl:#b9c0cd;--ctlbg:#f1f3f8}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1117;--card:#171b23;--fg:#e8eaf0;--mut:#98a2b3;--line:#2a303c;--acc:#3b82f6;--acc2:#60a5fa;--soft:#1e2a44;--say:#2e2816;--sayfg:#f5e7bf;--voi:#33200f;--voifg:#ffb784;--hint:#1f242e;--hintfg:#a9b4c4;--ctl:#4a5468;--ctlbg:#10141b}}
+html[data-theme=light],html[data-theme=light-big]{color-scheme:light;--bg:#f6f7fb;--card:#fff;--fg:#14161c;--mut:#667085;--line:#e4e7ee;--soft:#eef2ff;--say:#fff6dc;--sayfg:#3d3424;--voi:#fff1e6;--voifg:#9a3f10;--hint:#f2f4f7;--hintfg:#5b6675;--ctl:#b9c0cd;--ctlbg:#f1f3f8}
+html[data-theme=dark],html[data-theme=dark-big]{color-scheme:dark;--bg:#0e1117;--card:#171b23;--fg:#e8eaf0;--mut:#98a2b3;--line:#2a303c;--soft:#1e2a44;--say:#2e2816;--sayfg:#f5e7bf;--voi:#33200f;--voifg:#ffb784;--hint:#1f242e;--hintfg:#a9b4c4;--ctl:#4a5468;--ctlbg:#10141b}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--fg);-webkit-tap-highlight-color:transparent}
+.dialog{max-width:640px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;padding:0 12px calc(96px + env(safe-area-inset-bottom))}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px 0 8px;display:flex;align-items:center;gap:10px}
+.top .ttl{flex:1;min-width:0}
+h1{margin:0;font-size:20px;font-weight:750;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.total{margin:0;color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button{font:inherit;color:inherit;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer;transition:background .15s,transform .05s}
+button:active{transform:scale(.97)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 45%,transparent);outline-offset:2px}
+.icon{width:44px;padding:0;font-size:18px}
+#btnListMenu{font-weight:600}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:10px;display:flex;flex-direction:column;gap:10px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.flag{min-width:56px;font-weight:700;letter-spacing:.04em}
+button[data-selected="1"],.flag[aria-pressed=true]{background:var(--soft);border-color:var(--acc);color:var(--acc2)}
+.seg{color:var(--mut);font-size:13px;margin-right:2px}
+input[type=number]{width:84px;padding:10px;border:1px solid var(--line);border-radius:12px;font:inherit;min-height:44px;background:var(--card);color:var(--fg);text-align:center}
+.muted{color:var(--mut);font-size:14px}
+.current{margin:10px 0 4px;padding:12px 14px;border-radius:var(--r);background:var(--soft);color:var(--fg);font-size:15px;border-left:4px solid var(--acc)}
+.progress{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 0}
+.progress>i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px;flex:1;overflow-y:auto;min-height:0;align-content:start;scroll-padding:12px}
+li{padding:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);cursor:pointer;user-select:none;position:relative}
+li:hover{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))}
+li[data-active="1"]{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+li[data-active="1"]:not(:has(.say)){background:var(--soft)}
+li[data-saved="1"]::after{content:"● saved";position:absolute;top:8px;right:10px;font-size:11px;color:var(--acc2);font-weight:600}
+li[data-mark=skip]{border-left:5px solid var(--skip)}
+li[data-mark=focus]{border-left:5px solid var(--focus)}
+.line.say,.line.voiced,.line.hint{margin:0;border-radius:10px;padding:6px 10px;line-height:1.4}
+.line.say{font-weight:700;font-size:17px;background:var(--say);color:var(--sayfg)}
+.line.voiced{margin-top:6px;font-weight:700;background:var(--voi);color:var(--voifg)}
+.line.hint{margin-top:6px;font-size:14px;background:var(--hint);color:var(--hintfg)}
+.line.on{outline:2px solid var(--acc);outline-offset:1px}
+.kind{display:none}
+.tr{margin-top:6px;font-size:14px;line-height:1.4}
+.tr-en{color:#3b6fd8}.tr-uk{color:#c2631f}
+.card-audio{position:absolute;width:1px;height:1px;opacity:.01;pointer-events:none}
+.pos-wrap,.ico-wrap{position:relative}
+.pos-menu{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:100%;width:max-content;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:4px;display:none;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.pos-wrap.is-open .pos-menu,.ico-wrap.is-open .pos-menu{display:block}
+.pos-menu button{width:100%;text-align:left;white-space:nowrap;border:0;border-radius:8px;min-height:40px;background:transparent}
+.pos-menu button:hover{background:var(--soft)}
+.pos-menu button[aria-checked=true]{background:var(--soft);color:var(--acc2);font-weight:600}
+/* bottom action bar */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.dock .in{max-width:640px;margin:0 auto;display:flex;gap:10px}
+#btnPlayFromN{flex:1;min-height:56px;border:0;border-radius:16px;background:var(--acc);color:var(--accfg);font-size:18px;font-weight:700;box-shadow:0 6px 18px color-mix(in srgb,var(--acc) 35%,transparent)}
+#btnPlayFromN:hover{background:var(--acc2)}
+#btnGoN{min-height:56px;border-radius:16px;font-weight:600}
+/* lesson picker */
+#dlgListMenu{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;inset:0;border:0;border-radius:0;padding:16px 16px calc(12px + env(safe-area-inset-bottom));background:var(--card);color:var(--fg)}
+#dlgListMenu::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(2px)}
+#dlgListMenu form{display:flex;flex-direction:column;height:100%;min-height:0}
+#btnListClose{position:absolute;top:10px;right:10px;width:44px;padding:0;font-size:22px;border-radius:50%}
+#listMenuTagRow{margin:44px 0 10px}
+#inFilter{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:var(--bg);color:var(--fg)}
+#lessonList{flex:1;min-height:0}
+#lessonList li{width:100%}
+#lessonList li[data-selected="1"]{background:var(--soft);border-color:var(--acc)}
+#markChips{display:none;margin:44px 0 10px}
+#dlgListMenu[data-view=mark] #listMenuTagRow,#dlgListMenu[data-view=mark] #inFilter,#dlgListMenu[data-view=mark] #lessonList{display:none}
+#dlgListMenu[data-view=mark] #markChips{display:flex}
+#markList{display:none;flex:1;min-height:0}
+#dlgListMenu[data-view=mark] #markList{display:grid}
+#markList li{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;padding:4px 8px 4px 10px}
+#markList li::before{content:none}
+#markList li[data-known="1"]{background:var(--soft);border-color:var(--acc)}
+#markList .wd{flex:1;min-width:0;line-height:1.25}
+#markList .wd b,#markList .wd small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#markList .wd small{font-size:13px;color:var(--mut)}
+#markTr{margin-left:auto}
+#markList[data-no-tr="1"] .wd small{display:none}
+#markList .mk{flex:none;width:28px;text-align:center;font-size:20px;color:var(--acc2)}
+#settingsView{display:none;flex:1;min-height:0;overflow:auto;margin-top:44px;flex-direction:column;gap:18px}
+#dlgListMenu[data-view=settings] :is(#listMenuTagRow,#inFilter,#lessonList,#listStatus){display:none}
+#dlgListMenu[data-view=settings] #settingsView{display:flex}
+.set-sec h4{margin:0 0 8px;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+#settingsView .set-sec:has(> [hidden]){display:none}
+#settingsView .ico-wrap > button{display:none}
+#settingsView .pos-menu{position:static;display:flex;flex-wrap:wrap;gap:6px;width:auto;min-width:0;border:0;padding:0;box-shadow:none;background:none}
+#settingsView .pos-menu button{width:auto;flex:1 1 auto;border:1px solid var(--line);border-radius:10px;padding:6px 14px;text-align:center}
+#settingsView .pos-menu button[aria-checked=true]{border-color:var(--acc)}
+#lessonList li[data-selected="1"]::after{content:"✓";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--acc2);font-weight:700}
+#lessonList li[data-loading="1"]::after{content:"…";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--acc2);font-weight:700}
+#lessonList li{position:relative;padding-right:32px}
+#btnToStart{flex:none;width:44px;padding:0;font-size:16px}
+#btnRestart{display:none!important}
+#modeBar{flex:none;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+#modeBar button{height:44px;min-height:44px;padding:0;display:flex;align-items:center;justify-content:center}
+#modeBar button:disabled{opacity:.4;cursor:default}
+#modeBar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<style id="compact">
+.dialog{padding:0 8px calc(60px + env(safe-area-inset-bottom))}
+.top{padding:4px 0;gap:6px;min-height:40px}
+.top .ttl{display:flex;align-items:baseline;gap:8px;overflow:hidden}
+h1{font-size:16px;flex:none}
+.total{font-size:12px}
+button{min-height:40px;padding:6px 10px;border-radius:10px}
+.icon{width:40px}
+.panel{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:4px 6px;border-radius:12px;position:relative}
+.panel .row{gap:4px;flex-wrap:nowrap}
+.seg{font-size:12px}
+.flag{min-width:40px;padding:4px 8px;font-size:13px}
+input[type=number]{width:60px;min-height:36px;padding:4px}
+.progress{position:absolute;left:6px;right:6px;bottom:2px;height:3px;margin:0}
+.current{margin:4px 0 2px;padding:4px 8px;font-size:13px;border-left-width:3px;border-radius:8px}
+ul{gap:3px;margin-top:4px;counter-reset:st}
+li{padding:5px 8px 5px 34px;border-radius:10px;counter-increment:st}
+li::before{content:counter(st);position:absolute;left:6px;top:7px;font-size:10px;color:var(--mut);width:22px;text-align:right}
+li[data-saved="1"]::after{content:"●";top:4px;right:6px}
+li[data-active="1"]{box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 25%,transparent)}
+li[data-mark=skip],li[data-mark=focus]{border-left-width:4px}
+.line.say,.line.voiced,.line.hint{padding:1px 6px;border-radius:6px;line-height:1.3}
+.line.say{font-size:15px}
+.line.voiced,.line.hint,.tr{margin-top:1px}
+.line.hint,.tr{font-size:13px}
+.dock{padding:4px 8px calc(4px + env(safe-area-inset-bottom))}
+.dock .in{gap:6px}
+#btnPlayFromN,#btnGoN{min-height:44px;border-radius:12px}
+#btnPlayFromN{font-size:16px}
+#lessonList{gap:4px}#lessonList li{padding:8px 10px}#lessonList li::before{content:none}
+</style>
+<style id="bottom">
+.dialog{height:auto;padding:4px 6px 0}
+ul#cardList{overflow:visible;margin:0;padding-bottom:calc(130px + env(safe-area-inset-bottom))}
+.dock{background:var(--bg);padding:3px 6px calc(4px + env(safe-area-inset-bottom))}
+.dock .in{flex-direction:column;gap:3px}
+.info{display:flex;align-items:baseline;gap:6px;min-width:0;white-space:nowrap;overflow:hidden;font-size:12px}
+.info h1{color:var(--acc2);font-size:12px;font-weight:700;flex:none}
+.info .current{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;margin:0;padding:0;background:none;border:0;font-size:12px;color:var(--fg)}
+.info .total{flex:none;font-size:11px}
+.progress{position:static;height:3px;margin:0}
+.bar{display:flex;gap:4px;align-items:center}
+.bar .sp{flex:1}
+.bar .flag{min-width:40px}
+#btnListMenu{width:44px;padding:0;font-size:18px}
+#btnPause{flex:none;width:44px;min-width:44px;padding:0;white-space:nowrap}
+#btnPlayFromN{white-space:nowrap;padding:0 4px}
+#posOf{flex:none;white-space:nowrap}
+@media (max-width:374px){.bar{gap:2px}.bar .flag{min-width:36px;padding:4px 2px}.icon{width:36px}#btnListMenu{width:38px}#btnPause{width:40px;min-width:40px}#btnPlayFromN{font-size:13px}}
+#btnGoN{min-height:40px}
+#btnPlayFromN{flex:1;min-height:40px;font-size:15px;box-shadow:none}
+.pos-menu{top:auto;bottom:calc(100% + 6px)}
+#themeMenu{left:auto;right:0;width:auto}
+#btnRestart{min-height:40px;font-weight:600;white-space:nowrap}
+.bar:has(#btnRestart:not([hidden])) :is(#btnGoN,#posOf){display:none}
+</style>
+<style id="fullwidth">
+.dialog{max-width:none;padding:2px 0 0}
+.dock .in{max-width:none}
+ul#cardList{gap:2px}
+ul#cardList li{touch-action:manipulation}
+li{padding:3px 4px 3px 4px;border-radius:6px;border-left-width:1px;border-right-width:1px}
+li::before{position:absolute;left:auto;right:3px;top:1px;width:auto;font-size:9px;opacity:.7;z-index:1}
+li[data-saved="1"]::after{right:auto;left:1px;top:-2px;font-size:9px}
+.line.say,.line.voiced,.line.hint{padding:1px 12px 1px 4px;border-radius:4px;letter-spacing:-.012em}
+.line.say,.line.voiced{font-size:14px}
+.line.hint,.tr{font-size:13px;padding-right:12px}
+</style>
+<style id="big">
+/* large-font themes: light-big / dark-big (colors come from light / dark) */
+html[data-theme$="-big"] ul#cardList{gap:4px;padding-bottom:calc(280px + env(safe-area-inset-bottom))}
+html[data-theme$="-big"] li{padding:5px 6px}
+html[data-theme$="-big"] li::before{font-size:12px}
+html[data-theme$="-big"] li[data-saved="1"]::after{font-size:12px}
+html[data-theme$="-big"] .line.say,html[data-theme$="-big"] .line.voiced{font-size:21px;line-height:1.35}
+html[data-theme$="-big"] .line.hint,html[data-theme$="-big"] .tr{font-size:18px;line-height:1.35}
+html[data-theme$="-big"] .info,html[data-theme$="-big"] .info h1,html[data-theme$="-big"] .info .current{font-size:16px}
+html[data-theme$="-big"] .info .total,html[data-theme$="-big"] .muted{font-size:15px}
+html[data-theme$="-big"] .progress{height:4px}
+html[data-theme$="-big"] .dock .in{gap:5px}
+html[data-theme$="-big"] .bar{gap:6px;flex-wrap:wrap}
+html[data-theme$="-big"] button{min-height:48px;font-size:18px}
+html[data-theme$="-big"] .bar .flag{min-width:52px;font-size:17px}
+html[data-theme$="-big"] .icon,html[data-theme$="-big"] #btnListMenu{width:48px;font-size:20px}
+html[data-theme$="-big"] input[type=number]{width:76px;min-height:48px;font-size:18px}
+html[data-theme$="-big"] #btnGoN,html[data-theme$="-big"] #btnRestart{min-height:52px}
+html[data-theme$="-big"] #btnRestart{font-size:16px;padding:6px 8px}
+html[data-theme$="-big"] #btnPlayFromN{min-height:52px;font-size:18px;padding:6px 10px;white-space:nowrap}
+html[data-theme$="-big"] .pos-menu button{min-height:48px;font-size:18px}
+html[data-theme$="-big"] #modeBar button{height:52px;min-height:52px}
+html[data-theme$="-big"] #markList .wd b{font-size:20px}
+html[data-theme$="-big"] #markList .wd small{font-size:17px}
+html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-size:18px}
+</style>
+<style id="mp3">
+.tm{position:absolute;left:4px;top:1px;font-size:9px;opacity:.7;color:var(--mut)}
+ul#cardList li,#lessonList li{padding-left:34px}
+.ins{font-weight:800;color:var(--acc2);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px;cursor:pointer}
+.ins[data-known="1"]{font-weight:inherit;color:inherit;text-decoration:none;opacity:.6}
+li[data-skip="1"]{opacity:.45}
+#settingsView .set-sec{display:flex;flex-direction:column;gap:10px}
+.tog{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:6px 12px;font-size:15px;text-align:left}
+.tog .ck{visibility:hidden;color:var(--acc2);font-weight:800}
+.tog[data-selected="1"] .ck{visibility:visible}
+.sl{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center;font-size:15px}
+.sl input[type=range]{grid-column:1/3;width:100%;min-height:36px;accent-color:var(--acc)}
+.sl output{font-variant-numeric:tabular-nums;font-weight:700;color:var(--acc2)}
+#lessonList{display:grid}
+#lessonList li{width:100%}
+</style>
+</head>
+<body>
+<div class="dialog">
+  <audio id="sessionKeeper" class="card-audio" loop playsinline webkit-playsinline preload="auto" src="../voicetrain/audio/session_keeper.wav"></audio>
+  <ul id="cardList"></ul>
+</div>
+<nav class="dock"><div class="in">
+  <div class="info">
+    <h1 id="elMediaLog">mp3_2027</h1>
+    <span id="elChannel" class="total"></span>
+    <span id="currentCard" class="current">Натисніть ▶ Play або оберіть речення.</span>
+    <span id="elTotal" class="total"></span>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="progBar"></i></div>
+  <div class="bar">
+    <button id="btnListMenu" type="button" aria-label="Menu">☰</button>
+    <button id="btnToStart" type="button" title="На початок (1)" aria-label="На початок (1)">⏮</button>
+    <div class="pos-wrap" id="posWrap" hidden>
+      <input id="inPos" type="number" min="1" step="1" value="1" autocomplete="off" inputmode="numeric" aria-label="Sentence N" />
+    </div>
+    <span class="muted" id="posOf" hidden></span>
+    <button id="btnPlayFromN" type="button">▶ 1</button>
+  </div>
+</div></nav>
+<dialog id="dlgListMenu">
+  <form method="dialog">
+    <button id="btnListClose" value="cancel" type="submit" aria-label="Close">×</button>
+    <div id="markChips" class="row">
+      <button type="button" id="markAll" data-selected="1">All</button>
+      <button type="button" id="markKnown" data-selected="0">✓</button>
+      <button type="button" id="markTr" data-selected="1" aria-pressed="true" title="Show translation" aria-label="Show translation">UK</button>
+    </div>
+    <input id="inFilter" placeholder="Пошук речення…" autocomplete="off" />
+    <p class="muted" id="listStatus" style="margin:10px 0 0;"></p>
+    <ul id="lessonList"></ul>
+    <ul id="markList"></ul>
+    <div id="settingsView">
+      <section class="set-sec" id="setPlay">
+        <h4>Слова зі вставками</h4>
+        <button id="btnSkipKnown" class="tog" type="button" data-selected="0" aria-pressed="false"><span class="ck">✓</span><span>Тільки нові: грати лише речення з невідомими словами</span></button>
+        <button id="btnRepeatSv" class="tog" type="button" data-selected="1" aria-pressed="true"><span class="ck">✓</span><span>Повтор шведського слова</span></button>
+      </section>
+      <section class="set-sec" id="setLang">
+        <h4>Переклад</h4>
+        <div class="ico-wrap" id="langWrap">
+          <button type="button" id="btnTransLang" class="flag" aria-haspopup="menu" aria-expanded="false" aria-label="Мова перекладу">укр.</button>
+          <div class="pos-menu" id="langMenu" role="menu">
+            <button type="button" role="menuitemradio" data-lang="uk">укр.</button>
+            <button type="button" role="menuitemradio" data-lang="off">немає (лише оригінал)</button>
+          </div>
+        </div>
+      </section>
+      <section class="set-sec" id="setPauses">
+        <h4>Паузи</h4>
+        <label class="sl"><span>Пауза 1 · перед шведським словом</span><output id="pause1v"></output><input type="range" id="pause1" min="0" max="3" step="0.1" /></label>
+        <label class="sl"><span>Пауза 2 · перед перекладом</span><output id="pause2v"></output><input type="range" id="pause2" min="0" max="3" step="0.1" /></label>
+        <label class="sl"><span>Пауза 3 · перед наступним реченням</span><output id="pause3v"></output><input type="range" id="pause3" min="0" max="3" step="0.1" /></label>
+      </section>
+      <section class="set-sec" id="setTheme">
+        <h4>Тема</h4>
+        <div class="ico-wrap" id="themeWrap">
+          <button id="btnTheme" class="icon" type="button" aria-label="Theme" aria-haspopup="menu" aria-expanded="false">◐</button>
+          <div class="pos-menu" id="themeMenu" role="menu">
+            <button type="button" role="menuitemradio" data-theme-pick="light">Світла</button>
+            <button type="button" role="menuitemradio" data-theme-pick="dark">Темна</button>
+            <button type="button" role="menuitemradio" data-theme-pick="light-big">Світла, крупний шрифт</button>
+            <button type="button" role="menuitemradio" data-theme-pick="dark-big">Темна, крупний шрифт</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <nav id="modeBar" aria-label="Modes">
+      <button type="button" id="btnModeListen" data-selected="1" aria-current="true" title="Listen" aria-label="Listen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></button>
+      <button type="button" id="btnModeMark" data-selected="0" title="Mark words I know" aria-label="Mark words I know"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6.5h9M11 12.5h9M11 18.5h9"/></svg></button>
+      <button type="button" id="btnModeSettings" data-selected="0" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.700 1.700 0 0 0 .3 1.800l.1.1a2 2 0 1 1-2.800 2.800l-.1-.1a1.700 1.700 0 0 0-1.800-.3 1.700 1.700 0 0 0-1 1.500V21a2 2 0 1 1-4 0v-.1a1.700 1.700 0 0 0-1.100-1.500 1.700 1.700 0 0 0-1.800.3l-.1.1a2 2 0 1 1-2.800-2.800l.1-.1a1.700 1.700 0 0 0 .3-1.800 1.700 1.700 0 0 0-1.500-1H3a2 2 0 1 1 0-4h.1a1.700 1.700 0 0 0 1.500-1.100 1.700 1.700 0 0 0-.3-1.800l-.1-.1a2 2 0 1 1 2.800-2.800l.1.1a1.700 1.700 0 0 0 1.800.3H9a1.700 1.700 0 0 0 1-1.500V3a2 2 0 1 1 4 0v.1a1.700 1.700 0 0 0 1 1.500 1.700 1.700 0 0 0 1.800-.3l.1-.1a2 2 0 1 1 2.800 2.800l-.1.1a1.700 1.700 0 0 0-.3 1.800V9a1.700 1.700 0 0 0 1.500 1H21a2 2 0 1 1 0 4h-.1a1.700 1.700 0 0 0-1.500 1z"/></svg></button>
+    </nav>
+  </form>
+</dialog>
+<script src="../yout_pl2/yu2_global_var.js"></script>
+<script src="../voicetrain/beta/glue_batches.js?v=2026.11.14-8"></script>
+<script src="mp3_queue.js?v=2026.11.29-1"></script>
+<script>
+'use strict';
+
+const VERSION = '2026.11.29-1';
+const IS_LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
+const VIDEO_ID = '8VuKrXu49pc';
+const BASE = `${VIDEO_ID}/`;
+const LS = 'mp3_2027:';
+const LS_IDX_KEY = `${LS}idx`;
+const LS_SKIP_KEY = `${LS}onlyNew`;
+const LS_REPEAT_KEY = `${LS}repeatSv`;
+const LS_LANG_KEY = `${LS}lang`;
+const LS_PAUSE_KEY = (k) => `${LS}${k}`;
+// Same known-words list as the voicetrain player.
+const KNOWN_DB = '../db_youtube2/ui_state/known_words';
+const LS_KNOWN_KEY = 'voicetrain_knownWords';
+const LS_MARK_TR_KEY = 'voicetrain_markShowTranslation';
+const PREFETCH_SENTENCES = 4;
+const BUFFER_CACHE_MAX = 60;
+const { wordKey } = window.Mp3Queue;
+const Q = window.Mp3Queue;
+
+const state = {
+  audioCtx: null,
+  marks: null,
+  onlyNew: false,
+  repeatSv: true,
+  translations: 'uk',
+  pauses: { ...Q.PAUSE_DEFAULTS },
+  playing: false,
+  stopRequested: false,
+  activeSources: [],
+  jumpTo: -1,
+  pos: 0,
+  playingIndex: 0,
+  currentIndex: -1,
+  buffers: new Map(),
+};
+let knownWords = {};
+let knownOps = {};
+let knownOnly = false;
+let knownChain = Promise.resolve();
+
+const $ = (id) => document.getElementById(id);
+const elCurrent = $('currentCard');
+const elCardList = $('cardList');
+const elLessonList = $('lessonList');
+const elMarkList = $('markList');
+const elListStatus = $('listStatus');
+const elFilter = $('inFilter');
+const inPos = $('inPos');
+const btnPlayFromN = $('btnPlayFromN');
+const btnSkipKnown = $('btnSkipKnown');
+const btnRepeatSv = $('btnRepeatSv');
+const btnTransLang = $('btnTransLang');
+const langMenu = $('langMenu');
+const langWrap = $('langWrap');
+const dlgList = $('dlgListMenu');
+const sessionKeeper = $('sessionKeeper');
+const btnModeListen = $('btnModeListen');
+const btnModeMark = $('btnModeMark');
+const btnModeSettings = $('btnModeSettings');
+const LANG_LABEL = { uk: 'укр.', off: '—' };
+
+function sentences() { return state.marks ? state.marks.sentences : []; }
+function opts() {
+  return { known: knownWords, translations: state.translations, repeatSv: state.repeatSv, onlyNew: state.onlyNew };
+}
+function esc(text) {
+  return String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function lsGet(key) {
+  try { return localStorage.getItem(key); } catch { return null; }
+}
+function lsSet(key, value) {
+  try { localStorage.setItem(key, value); } catch { /* storage is only a convenience of this device */ }
+}
+function clampIndex(index) {
+  const n = sentences().length;
+  const num = Number(index);
+  if (!n || !Number.isFinite(num) || num < 0) return -1;
+  return Math.min(Math.trunc(num), n - 1);
+}
+
+// ---- Firebase (same client and paths as voicetrain) ----
+function ensureGv() {
+  if (window.gv && window.gv.URL_DS) return window.gv;
+  if (typeof GlobalVars !== 'function') return null;
+  window.gv = new GlobalVars();
+  return window.gv;
+}
+async function ensureSignedIn() {
+  const gv = ensureGv();
+  if (!gv) throw new Error('GlobalVars is not available');
+  if (gv.URL_DS.idToken) return gv;
+  await gv.SignIn_User();
+  return gv;
+}
+function requestByPath(addurl, method, body) {
+  return new Promise((resolve, reject) => {
+    const gv = ensureGv();
+    if (!gv) { reject(new Error('GlobalVars is not available')); return; }
+    const req = gv.URL_DS.GetObjForRequest();
+    req.addUrl = addurl;
+    req.ametod = method;
+    req.vobj = body;
+    req.CallBackFunction = (data) => resolve(data);
+    req.ErrorCallback = (err) => reject(err || new Error('DB request failed'));
+    gv.URL_DS.requestData_By_URL_Path(req);
+  });
+}
+
+// ---- known words ----
+function readLocalKnown() {
+  try {
+    const parsed = JSON.parse(lsGet(LS_KNOWN_KEY) || '{}');
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+function writeLocalKnown() { lsSet(LS_KNOWN_KEY, JSON.stringify(knownWords)); }
+function applyKnownOps(doc) {
+  const next = { ...(doc || {}) };
+  for (const [key, value] of Object.entries(knownOps)) {
+    if (value) next[key] = value;
+    else delete next[key];
+  }
+  return next;
+}
+// Always merges with the stored list, so marks from another device are not lost.
+function syncKnown() {
+  knownChain = knownChain
+    .then(async () => {
+      await ensureSignedIn();
+      const stored = await requestByPath(KNOWN_DB, 'GET', null);
+      const sent = { ...knownOps };
+      const merged = applyKnownOps(stored);
+      if (Object.keys(sent).length) await requestByPath(KNOWN_DB, 'PUT', merged);
+      for (const [key, value] of Object.entries(sent)) {
+        if (knownOps[key] === value) delete knownOps[key];
+      }
+      knownWords = applyKnownOps(merged);
+      writeLocalKnown();
+      refreshKnownUi();
+    })
+    .catch((err) => {
+      console.error('Known words sync failed', err);
+      if (dlgList.dataset.view === 'mark') paintMarkStatus('Not saved. Will retry on the next tap.');
+    });
+  return knownChain;
+}
+function toggleKnown(key) {
+  const value = knownWords[key] ? null : new Date().toISOString();
+  if (value) knownWords[key] = value;
+  else delete knownWords[key];
+  knownOps[key] = value;
+  writeLocalKnown();
+  refreshKnownUi();
+  syncKnown();
+}
+
+// ---- sentence lists (page and menu share one renderer) ----
+function sentenceHtml(sentence) {
+  const parts = Q.highlightParts(sentence.text, sentence.inserts).map((part) => {
+    if (!part.lemma) return esc(part.text);
+    const key = wordKey(part.lemma);
+    return `<span class="ins" data-key="${esc(key)}" data-known="${knownWords[key] ? '1' : '0'}">${esc(part.text)}</span>`;
+  }).join('');
+  const hints = state.translations === 'off' ? '' : (sentence.inserts || [])
+    .map((ins) => `<p class="line hint">${esc(ins.lemma)} — ${esc(ins.uk)}</p>`).join('');
+  return `<span class="tm">${Q.formatTime(sentence.start)}</span><p class="line say">${parts}</p>${hints}`;
+}
+function renderList(ul, filter, onPick) {
+  ul.innerHTML = '';
+  const needle = (filter || '').trim().toLowerCase();
+  const frag = document.createDocumentFragment();
+  sentences().forEach((sentence, index) => {
+    if (needle && !sentence.text.toLowerCase().includes(needle)
+      && !(sentence.inserts || []).some((ins) => ins.lemma.toLowerCase().includes(needle) || (ins.uk || '').toLowerCase().includes(needle))) return;
+    const li = document.createElement('li');
+    li.dataset.index = String(index);
+    li.innerHTML = sentenceHtml(sentence);
+    li.dataset.skip = Q.isIncluded(sentence, opts()) ? '0' : '1';
+    li.addEventListener('click', (event) => {
+      const word = event.target.closest('.ins');
+      if (word) { toggleKnown(word.dataset.key); return; }
+      onPick(index);
+    });
+    if (ul === elCardList) li.addEventListener('dblclick', () => jumpTo(index));
+    frag.appendChild(li);
+  });
+  ul.appendChild(frag);
+}
+function renderCardList() {
+  renderList(elCardList, '', (index) => { if (!state.playing) setPos(index); });
+  markActive();
+}
+function renderMenuList() {
+  renderList(elLessonList, elFilter.value, (index) => {
+    dlgList.close();
+    if (state.playing) jumpTo(index);
+    else { setPos(index); playFromIndex(index); }
+  });
+  const shown = elLessonList.children.length;
+  const included = Q.includedIndexes(state.marks, opts()).length;
+  elListStatus.textContent = `${shown} / ${sentences().length} речень · ${included} грає`;
+}
+// Known words changed: repaint the words and the dimmed sentences without rebuilding the lists.
+function refreshKnownUi() {
+  for (const ul of [elCardList, elLessonList]) {
+    ul.querySelectorAll('.ins').forEach((el) => { el.dataset.known = knownWords[el.dataset.key] ? '1' : '0'; });
+    ul.querySelectorAll('li').forEach((li) => {
+      li.dataset.skip = Q.isIncluded(sentences()[Number(li.dataset.index)], opts()) ? '0' : '1';
+    });
+  }
+  if (dlgList.dataset.view === 'mark') renderMarkList();
+  showTotal();
+}
+function markActive() {
+  for (const li of elCardList.querySelectorAll('li')) {
+    li.dataset.active = li.dataset.index === String(state.currentIndex) ? '1' : '0';
+    li.dataset.saved = li.dataset.index === String(state.pos) ? '1' : '0';
+  }
+}
+function scrollToCard(index) {
+  const li = elCardList.querySelector(`li[data-index="${index}"]`);
+  if (li) li.scrollIntoView({ block: 'center', behavior: 'smooth' });
+}
+function showTotal() {
+  const el = $('elTotal');
+  if (!state.marks) return;
+  el.textContent = `${Q.includedIndexes(state.marks, opts()).length}/${sentences().length} реч.`;
+}
+
+// ---- position ----
+function renderPlayLabel() {
+  const total = sentences().length;
+  btnPlayFromN.textContent = state.playing
+    ? `Pause ${state.playingIndex + 1}/${total}`
+    : `▶ ${state.pos + 1}/${total}`;
+}
+function setPos(index) {
+  const i = clampIndex(index);
+  if (i < 0) return;
+  state.pos = i;
+  inPos.value = String(i + 1);
+  lsSet(LS_IDX_KEY, String(i));
+  markActive();
+  renderPlayLabel();
+  elCurrent.textContent = `#${i + 1} ${sentences()[i].text}`;
+  scrollToCard(i);
+}
+
+// ---- audio ----
+async function ensureAudioContext() {
+  if (!state.audioCtx) state.audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  if (navigator.audioSession) {
+    try { navigator.audioSession.type = 'playback'; } catch { /* ignore */ }
+  }
+  if (state.audioCtx.state === 'suspended') await state.audioCtx.resume();
+  return state.audioCtx;
+}
+async function startSilentKeeper() {
+  if (!sessionKeeper) return;
+  sessionKeeper.muted = false;
+  sessionKeeper.volume = 0.01;
+  try { await sessionKeeper.play(); } catch { return; }
+  bindMediaHandlers();
+}
+function unlockAudio() {
+  if (!state.audioCtx) state.audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  const resume = state.audioCtx.state === 'suspended' ? state.audioCtx.resume() : Promise.resolve();
+  return Promise.all([resume, startSilentKeeper()]);
+}
+function bindMediaHandlers() {
+  if (!('mediaSession' in navigator)) return;
+  navigator.mediaSession.metadata = new MediaMetadata({ title: state.marks ? state.marks.title : 'mp3_2027', artist: 'mp3_2027' });
+  navigator.mediaSession.playbackState = sessionKeeper && !sessionKeeper.paused ? 'playing' : 'paused';
+  for (const action of ['play', 'pause']) {
+    try {
+      navigator.mediaSession.setActionHandler(action, () => {
+        if (action === 'pause' && state.playing) pausePlayback();
+        else if (action === 'play' && !state.playing) playFromIndex(state.pos);
+      });
+    } catch { /* unsupported */ }
+  }
+}
+
+// Decoded buffers are kept in a small cache; the 26-minute file is never decoded whole, only slices.
+function cached(key, make) {
+  if (!state.buffers.has(key)) {
+    const job = make();
+    job.catch(() => state.buffers.delete(key));
+    state.buffers.set(key, job);
+    while (state.buffers.size > BUFFER_CACHE_MAX) state.buffers.delete(state.buffers.keys().next().value);
+  }
+  return state.buffers.get(key);
+}
+function stepBuffer(step) {
+  const url = `${BASE}${step.file}`;
+  if (step.kind === 'orig') {
+    const [from, to] = step.bytes;
+    return cached(`${url}#${from}-${to}`, async () => {
+      const res = await fetch(url, { headers: { Range: `bytes=${from}-${to - 1}` } });
+      if (res.status !== 206) throw new Error(`Range ${url}: HTTP ${res.status}`);
+      return state.audioCtx.decodeAudioData(await res.arrayBuffer());
+    });
+  }
+  return cached(url, async () => {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`);
+    return state.audioCtx.decodeAudioData(await res.arrayBuffer());
+  });
+}
+function prefetchAfter(index) {
+  let found = 0;
+  for (let i = index + 1; i < sentences().length && found < PREFETCH_SENTENCES; i += 1) {
+    const steps = Q.sentenceSteps(state.marks, sentences()[i], opts());
+    if (!steps.length) continue;
+    found += 1;
+    for (const step of steps) {
+      if (step.kind === 'pause' || step.empty) continue;
+      stepBuffer(step).catch(() => {});
+    }
+  }
+}
+function playBuffer(buffer) {
+  return new Promise((resolve) => {
+    const src = state.audioCtx.createBufferSource();
+    src.buffer = buffer;
+    src.connect(state.audioCtx.destination);
+    state.activeSources.push(src);
+    src.onended = () => {
+      state.activeSources = state.activeSources.filter((s) => s !== src);
+      resolve();
+    };
+    src.start();
+  });
+}
+function stopSources() {
+  for (const src of state.activeSources) {
+    try { src.stop(); } catch { /* already stopped */ }
+  }
+  state.activeSources = [];
+}
+const interrupted = () => state.stopRequested || state.jumpTo >= 0;
+// The pause value is read again on every tick, so a slider moved during the pause works at once.
+async function waitPause(key) {
+  const started = performance.now();
+  while (!interrupted() && performance.now() - started < state.pauses[key] * 1000) {
+    await new Promise((resolve) => setTimeout(resolve, 50));
+  }
+}
+function paintStep(step, index) {
+  elCardList.querySelectorAll('.line.on').forEach((el) => el.classList.remove('on'));
+  if (step.kind === 'orig') {
+    elCurrent.textContent = `#${index + 1} ${step.text}`;
+    elCardList.querySelector(`li[data-index="${index}"] .line.say`)?.classList.add('on');
+  } else if (step.kind === 'sv') {
+    elCurrent.textContent = `#${index + 1} ${step.text}`;
+  } else if (step.kind === 'uk') {
+    elCurrent.textContent = `#${index + 1} ${step.lemma} — ${step.text}`;
+  }
+}
+async function playSentence(index) {
+  const steps = Q.sentenceSteps(state.marks, sentences()[index], opts());
+  if (!steps.length) return false;
+  state.currentIndex = index;
+  state.playingIndex = index;
+  state.pos = index;
+  lsSet(LS_IDX_KEY, String(index));
+  inPos.value = String(index + 1);
+  markActive();
+  scrollToCard(index);
+  renderPlayLabel();
+  prefetchAfter(index);
+  for (const step of steps) {
+    if (interrupted()) break;
+    if (step.pause) await waitPause(step.pause);
+    if (interrupted() || step.kind === 'pause' || step.empty) continue;
+    const buffer = await stepBuffer(step);
+    if (interrupted()) break;
+    paintStep(step, index);
+    await playBuffer(buffer);
+  }
+  return true;
+}
+function jumpTo(index) {
+  const i = clampIndex(index);
+  if (i < 0) return;
+  if (!state.playing) { setPos(i); return; }
+  state.jumpTo = i;
+  stopSources();
+}
+function pausePlayback() {
+  const resumeAt = state.jumpTo >= 0 ? state.jumpTo : state.currentIndex;
+  state.jumpTo = -1;
+  state.stopRequested = true;
+  state.playing = false;
+  stopSources();
+  if (resumeAt >= 0) setPos(resumeAt);
+  renderPlayLabel();
+  elCurrent.textContent = `Paused at #${state.pos + 1} ${sentences()[state.pos]?.text || ''}`;
+}
+async function playFromIndex(startIndex) {
+  if (state.playing) { pausePlayback(); return; }
+  state.stopRequested = false;
+  state.playing = true;
+  state.jumpTo = -1;
+  state.playingIndex = startIndex;
+  renderPlayLabel();
+  const unlocked = unlockAudio();
+  try {
+    await Promise.all([ensureAudioContext(), unlocked]);
+    let i = state.jumpTo >= 0 ? state.jumpTo : startIndex;
+    state.jumpTo = -1;
+    while (i < sentences().length && !state.stopRequested) {
+      await playSentence(i);
+      if (state.jumpTo >= 0) { i = state.jumpTo; state.jumpTo = -1; } else i += 1;
+    }
+    if (!state.stopRequested) {
+      state.currentIndex = -1;
+      markActive();
+      elCurrent.textContent = 'Finished.';
+    }
+  } catch (err) {
+    console.error(err);
+    elCurrent.textContent = `Error: ${err.message}`;
+  } finally {
+    state.playing = false;
+    renderPlayLabel();
+  }
+}
+
+// ---- settings ----
+function paintToggle(button, on) {
+  button.dataset.selected = on ? '1' : '0';
+  button.setAttribute('aria-pressed', on ? 'true' : 'false');
+}
+function paintLang() {
+  btnTransLang.textContent = LANG_LABEL[state.translations];
+  langMenu.querySelectorAll('[data-lang]').forEach((btn) => {
+    btn.setAttribute('aria-checked', btn.dataset.lang === state.translations ? 'true' : 'false');
+  });
+}
+function paintPause(key) {
+  const n = key.slice(1);
+  $(`pause${n}`).value = String(state.pauses[key]);
+  $(`pause${n}v`).textContent = `${state.pauses[key].toFixed(1)} с`;
+}
+function readSettings() {
+  state.onlyNew = lsGet(LS_SKIP_KEY) === '1';
+  state.repeatSv = lsGet(LS_REPEAT_KEY) !== '0';
+  state.translations = lsGet(LS_LANG_KEY) === 'off' ? 'off' : 'uk';
+  for (const key of Object.keys(Q.PAUSE_DEFAULTS)) {
+    const stored = lsGet(LS_PAUSE_KEY(key));
+    state.pauses[key] = stored == null ? Q.PAUSE_DEFAULTS[key] : Q.clampPause(stored, Q.PAUSE_DEFAULTS[key]);
+    paintPause(key);
+  }
+  paintToggle(btnSkipKnown, state.onlyNew);
+  paintToggle(btnRepeatSv, state.repeatSv);
+  paintLang();
+}
+for (const key of Object.keys(Q.PAUSE_DEFAULTS)) {
+  $(`pause${key.slice(1)}`).addEventListener('input', (event) => {
+    state.pauses[key] = Q.clampPause(event.target.value, Q.PAUSE_DEFAULTS[key]);
+    lsSet(LS_PAUSE_KEY(key), String(state.pauses[key]));
+    paintPause(key);
+  });
+}
+// A changed list of played sentences keeps the place; playing goes on from the sentence being played.
+function settingsChanged() {
+  refreshKnownUi();
+  renderCardList();
+  if (dlgList.dataset.view === 'lessons') renderMenuList();
+}
+btnSkipKnown.addEventListener('click', () => {
+  state.onlyNew = !state.onlyNew;
+  lsSet(LS_SKIP_KEY, state.onlyNew ? '1' : '0');
+  paintToggle(btnSkipKnown, state.onlyNew);
+  settingsChanged();
+});
+btnRepeatSv.addEventListener('click', () => {
+  state.repeatSv = !state.repeatSv;
+  lsSet(LS_REPEAT_KEY, state.repeatSv ? '1' : '0');
+  paintToggle(btnRepeatSv, state.repeatSv);
+});
+btnTransLang.addEventListener('click', (event) => {
+  event.stopPropagation();
+  const open = !langWrap.classList.contains('is-open');
+  langWrap.classList.toggle('is-open', open);
+  btnTransLang.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+langMenu.addEventListener('click', (event) => {
+  const item = event.target.closest('[data-lang]');
+  if (!item) return;
+  state.translations = item.dataset.lang === 'off' ? 'off' : 'uk';
+  lsSet(LS_LANG_KEY, state.translations);
+  paintLang();
+  settingsChanged();
+});
+
+// ---- mark mode: the insert words ----
+function paintMarkStatus(note) {
+  const words = Q.uniqueInserts(state.marks);
+  const known = words.filter((row) => knownWords[row.key]).length;
+  elListStatus.textContent = note || `${words.length} words · ✓ ${known}`;
+  $('markAll').textContent = `All ${words.length}`;
+  $('markKnown').textContent = `✓ ${known}`;
+  $('markAll').dataset.selected = knownOnly ? '0' : '1';
+  $('markKnown').dataset.selected = knownOnly ? '1' : '0';
+}
+function renderMarkList() {
+  elMarkList.innerHTML = '';
+  Q.uniqueInserts(state.marks)
+    .filter((row) => !knownOnly || knownWords[row.key])
+    .forEach((row) => {
+      const li = document.createElement('li');
+      const on = !!knownWords[row.key];
+      li.dataset.known = on ? '1' : '0';
+      li.setAttribute('role', 'button');
+      li.setAttribute('aria-pressed', on ? 'true' : 'false');
+      const text = document.createElement('span');
+      text.className = 'wd';
+      const word = document.createElement('b');
+      word.textContent = row.lemma;
+      const tr = document.createElement('small');
+      tr.textContent = row.level ? `${row.uk} · ${row.level}` : row.uk;
+      text.append(word, tr);
+      const mark = document.createElement('span');
+      mark.className = 'mk';
+      mark.textContent = on ? '✓' : '';
+      li.append(text, mark);
+      li.onclick = () => toggleKnown(row.key);
+      elMarkList.appendChild(li);
+    });
+  paintMarkStatus();
+}
+function paintMarkTr(on) {
+  elMarkList.dataset.noTr = on ? '0' : '1';
+  $('markTr').dataset.selected = on ? '1' : '0';
+  $('markTr').setAttribute('aria-pressed', on ? 'true' : 'false');
+}
+$('markTr').onclick = () => {
+  const on = elMarkList.dataset.noTr === '1';
+  lsSet(LS_MARK_TR_KEY, on ? '1' : '0');
+  paintMarkTr(on);
+};
+paintMarkTr(lsGet(LS_MARK_TR_KEY) !== '0');
+$('markAll').onclick = () => { knownOnly = false; renderMarkList(); };
+$('markKnown').onclick = () => { knownOnly = true; renderMarkList(); };
+
+function setDialogView(view) {
+  dlgList.dataset.view = view;
+  const listen = view === 'lessons';
+  btnModeListen.dataset.selected = listen ? '1' : '0';
+  btnModeMark.dataset.selected = view === 'mark' ? '1' : '0';
+  btnModeSettings.dataset.selected = view === 'settings' ? '1' : '0';
+  btnModeListen.toggleAttribute('aria-current', listen);
+  btnModeMark.toggleAttribute('aria-current', view === 'mark');
+  btnModeSettings.toggleAttribute('aria-current', view === 'settings');
+  if (view === 'settings') { elListStatus.textContent = ''; return; }
+  if (view === 'mark') {
+    knownWords = readLocalKnown();
+    knownOnly = false;
+    renderMarkList();
+    syncKnown();
+  } else {
+    renderMenuList();
+  }
+}
+$('btnListMenu').onclick = () => {
+  dlgList.showModal();
+  setDialogView('lessons');
+};
+btnModeListen.onclick = () => {
+  if (dlgList.dataset.view === 'lessons') dlgList.close();
+  else setDialogView('lessons');
+};
+btnModeMark.onclick = () => setDialogView('mark');
+btnModeSettings.onclick = () => setDialogView('settings');
+elFilter.oninput = renderMenuList;
+dlgList.querySelector('form').addEventListener('submit', (event) => {
+  if (event.submitter && event.submitter.id === 'btnListClose') return;
+  event.preventDefault();
+});
+document.addEventListener('click', (event) => {
+  if (!langWrap.contains(event.target)) {
+    langWrap.classList.remove('is-open');
+    btnTransLang.setAttribute('aria-expanded', 'false');
+  }
+});
+
+// ---- dock ----
+$('btnToStart').addEventListener('click', () => { if (!state.playing) setPos(0); });
+btnPlayFromN.addEventListener('click', () => {
+  if (state.playing) pausePlayback();
+  else playFromIndex(state.pos);
+});
+if (sessionKeeper) {
+  sessionKeeper.addEventListener('pause', () => {
+    if (state.playing && sessionKeeper.paused) sessionKeeper.play().catch(() => {});
+  });
+}
+$('elChannel').textContent = `${IS_LOCAL ? 'ЛОКАЛЬНО ' : ''}v${VERSION}`;
+
+async function start() {
+  const res = await fetch(`${BASE}marks.json`);
+  if (!res.ok) throw new Error(`Failed to fetch marks: ${res.status}`);
+  state.marks = await res.json();
+  $('elMediaLog').textContent = state.marks.title;
+  document.title = state.marks.title;
+  readSettings();
+  knownWords = readLocalKnown();
+  renderCardList();
+  inPos.max = String(sentences().length);
+  const saved = lsGet(LS_IDX_KEY);
+  setPos(saved == null ? 0 : Math.max(clampIndex(saved), 0));
+  showTotal();
+  syncKnown();
+}
+start().catch((err) => {
+  console.error(err);
+  elCurrent.textContent = `Load error: ${err.message}`;
+});
+</script>
+<script>
+// UI-only additions: theme toggle + progress bar (no changes to original logic)
+(function(){
+  const h=document.documentElement,k='voicetrain_theme',t=localStorage.getItem(k),bt=document.getElementById('btnTheme');
+  const themes=['light','dark','light-big','dark-big'],names={light:'Світла',dark:'Темна','light-big':'Світла, крупний шрифт','dark-big':'Темна, крупний шрифт'};
+  const tw=document.getElementById('themeWrap'),tm=document.getElementById('themeMenu');
+  function cur(){return h.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');}
+  function show(){const c=cur();bt.textContent=c.endsWith('-big')?'A◐':'◐';bt.title=names[c];tm.querySelectorAll('[data-theme-pick]').forEach(b=>b.setAttribute('aria-checked',b.dataset.themePick===c?'true':'false'));}
+  function setOpen(o){tw.classList.toggle('is-open',o);bt.setAttribute('aria-expanded',o?'true':'false');}
+  if(themes.includes(t))h.dataset.theme=t;show();
+  bt.onclick=()=>setOpen(!tw.classList.contains('is-open'));
+  tm.addEventListener('click',e=>{const b=e.target.closest('[data-theme-pick]');if(!b)return;h.dataset.theme=b.dataset.themePick;localStorage.setItem(k,h.dataset.theme);show();setOpen(false);});
+  document.addEventListener('click',e=>{if(!tw.contains(e.target))setOpen(false);},true);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false);});
+  const list=document.getElementById('cardList'),bar=document.getElementById('progBar'),of=document.getElementById('posOf');
+  function upd(){const n=list.children.length;const a=list.querySelector('li[data-active="1"]');const i=a?[...list.children].indexOf(a)+1:(+document.getElementById('inPos').value||0);bar.style.width=n?Math.min(100,i/n*100)+'%':'0';of.textContent=n?`з ${n}`:'';}
+  new MutationObserver(upd).observe(list,{subtree:true,childList:true,attributes:true,attributeFilter:['data-active']});
+  document.getElementById('inPos').addEventListener('input',upd);
+})();
+</script>
+</body>
+</html>

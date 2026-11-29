@@ -1,0 +1,5497 @@
+{
+ "video_id": "8VuKrXu49pc",
+ "title": "Ensam vid en busshållplats hela natten?",
+ "audio": "orig.mp3",
+ "kbps": 48,
+ "sample_rate": 24000,
+ "duration": 1583.472,
+ "sentences": [
+  {
+   "n": 1,
+   "text": "Klockan var nitton fyrtiosex när Elin såg bakljusen från bussen försvinna bakom träden.",
+   "start": 0.0,
+   "end": 6.64,
+   "a": 0.0,
+   "b": 7.204,
+   "gap": 0.42,
+   "bytes": [
+    0,
+    43200
+   ],
+   "inserts": [
+    {
+     "lemma": "bakljus",
+     "forms": [
+      "bakljusen"
+     ],
+     "uk": "задні ліхтарі",
+     "level": "—",
+     "sv_file": "tts/sv_bakljus.mp3",
+     "uk_file": "tts/uk_bakljus.mp3"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "text": "Hon sprang några meter längs vägen och vinkade med båda armarna, men det var för sent.",
+   "start": 7.06,
+   "end": 13.96,
+   "a": 7.204,
+   "b": 14.153,
+   "gap": 0.88,
+   "bytes": [
+    43200,
+    84960
+   ],
+   "inserts": [
+    {
+     "lemma": "vinka",
+     "forms": [
+      "vinkade"
+     ],
+     "uk": "махати",
+     "level": "C1",
+     "sv_file": "tts/sv_vinka.mp3",
+     "uk_file": "tts/uk_vinka.mp3"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "text": "Bussen fortsatte bort genom regnet.",
+   "start": 14.84,
+   "end": 17.76,
+   "a": 14.153,
+   "b": 18.497,
+   "gap": 1.28,
+   "bytes": [
+    84960,
+    111024
+   ],
+   "inserts": []
+  },
+  {
+   "n": 4,
+   "text": "Elin stannade mitt på den tomma landsvägen och försökte förstå vad som just hade hänt.",
+   "start": 19.04,
+   "end": 26.0,
+   "a": 18.497,
+   "b": 26.09,
+   "gap": 0.0,
+   "bytes": [
+    111024,
+    156528
+   ],
+   "inserts": [
+    {
+     "lemma": "landsväg",
+     "forms": [
+      "landsvägen",
+      "landsväg"
+     ],
+     "uk": "заміська дорога",
+     "level": "—",
+     "sv_file": "tts/sv_landsväg.mp3",
+     "uk_file": "tts/uk_landsväg.mp3"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "text": "Det här var den sista bussen hem.",
+   "start": 26.0,
+   "end": 29.66,
+   "a": 26.09,
+   "b": 30.278,
+   "gap": 0.56,
+   "bytes": [
+    156528,
+    181728
+   ],
+   "inserts": []
+  },
+  {
+   "n": 6,
+   "text": "Nästa buss skulle gå nästa morgon.",
+   "start": 30.22,
+   "end": 33.3,
+   "a": 30.278,
+   "b": 34.81,
+   "gap": 1.38,
+   "bytes": [
+    181728,
+    208800
+   ],
+   "inserts": []
+  },
+  {
+   "n": 7,
+   "text": "Runt henne fanns bara mörk skog, ett litet busskur och en smal väg som glänste av vatten.",
+   "start": 34.68,
+   "end": 43.28,
+   "a": 34.81,
+   "b": 43.968,
+   "gap": 0.98,
+   "bytes": [
+    208800,
+    263808
+   ],
+   "inserts": [
+    {
+     "lemma": "busskur",
+     "forms": [
+      "busskur",
+      "busskuren"
+     ],
+     "uk": "автобусна будка",
+     "level": "—",
+     "sv_file": "tts/sv_busskur.mp3",
+     "uk_file": "tts/uk_busskur.mp3"
+    },
+    {
+     "lemma": "glänsa",
+     "forms": [
+      "glänste"
+     ],
+     "uk": "блищати",
+     "level": "C2",
+     "sv_file": "tts/sv_glänsa.mp3",
+     "uk_file": "tts/uk_glänsa.mp3"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "text": "Regnet föll hårdare för varje minut.",
+   "start": 44.26,
+   "end": 47.7,
+   "a": 43.968,
+   "b": 48.998,
+   "gap": 1.2,
+   "bytes": [
+    263808,
+    294048
+   ],
+   "inserts": []
+  },
+  {
+   "n": 9,
+   "text": "Hon tog fram mobilen.",
+   "start": 48.9,
+   "end": 50.96,
+   "a": 48.998,
+   "b": 51.526,
+   "gap": 0.66,
+   "bytes": [
+    294048,
+    309168
+   ],
+   "inserts": [
+    {
+     "lemma": "mobil",
+     "forms": [
+      "mobilen"
+     ],
+     "uk": "мобільний",
+     "level": "B1",
+     "sv_file": "tts/sv_mobil.mp3",
+     "uk_file": "tts/uk_mobil.mp3"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "text": "Batteriet visade arton procent.",
+   "start": 51.62,
+   "end": 54.44,
+   "a": 51.526,
+   "b": 54.659,
+   "gap": 0.0,
+   "bytes": [
+    309168,
+    327888
+   ],
+   "inserts": [
+    {
+     "lemma": "batteri",
+     "forms": [
+      "Batteriet",
+      "batteri",
+      "batteriet"
+     ],
+     "uk": "батарея",
+     "level": "C1",
+     "sv_file": "tts/sv_batteri.mp3",
+     "uk_file": "tts/uk_batteri.mp3"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "text": "Det fanns nästan ingen täckning.",
+   "start": 54.44,
+   "end": 58.8,
+   "a": 54.659,
+   "b": 58.611,
+   "gap": 0.0,
+   "bytes": [
+    327888,
+    351648
+   ],
+   "inserts": [
+    {
+     "lemma": "täckning",
+     "forms": [
+      "täckning",
+      "Täckning"
+     ],
+     "uk": "покриття мережі",
+     "level": "C1",
+     "sv_file": "tts/sv_täckning.mp3",
+     "uk_file": "tts/uk_täckning.mp3"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "text": "För bara en timme sedan hade dagen varit helt normal.",
+   "start": 58.8,
+   "end": 62.92,
+   "a": 58.611,
+   "b": 63.732,
+   "gap": 0.98,
+   "bytes": [
+    351648,
+    382464
+   ],
+   "inserts": []
+  },
+  {
+   "n": 13,
+   "text": "Nu var hon ensam vid en busshållplats långt från stan och hon hade ingen aning om hur hon skulle komma hem.",
+   "start": 63.9,
+   "end": 72.5,
+   "a": 63.732,
+   "b": 73.792,
+   "gap": 1.58,
+   "bytes": [
+    382464,
+    442800
+   ],
+   "inserts": [
+    {
+     "lemma": "busshållplats",
+     "forms": [
+      "busshållplats",
+      "busshållplatsen"
+     ],
+     "uk": "автобусна зупинка",
+     "level": "—",
+     "sv_file": "tts/sv_busshållplats.mp3",
+     "uk_file": "tts/uk_busshållplats.mp3"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "text": "Elin var tjugosju år och hade bott i Sverige i ungefär två år.",
+   "start": 74.08,
+   "end": 79.9,
+   "a": 73.792,
+   "b": 80.13,
+   "gap": 0.0,
+   "bytes": [
+    442800,
+    480816
+   ],
+   "inserts": []
+  },
+  {
+   "n": 15,
+   "text": "Hon bodde i Uppsala och hade den dagen hälsat på en vän som nyligen hade flyttat till en liten ort utanför staden.",
+   "start": 79.9,
+   "end": 89.86,
+   "a": 80.13,
+   "b": 90.359,
+   "gap": 0.9,
+   "bytes": [
+    480816,
+    542160
+   ],
+   "inserts": []
+  },
+  {
+   "n": 16,
+   "text": "På eftermiddagen hade de druckit kaffe, gått en promenad och pratat länge.",
+   "start": 90.76,
+   "end": 96.76,
+   "a": 90.359,
+   "b": 97.601,
+   "gap": 1.1,
+   "bytes": [
+    542160,
+    585648
+   ],
+   "inserts": []
+  },
+  {
+   "n": 17,
+   "text": "När Elin såg tiden hade hon sagt: \"Jag måste gå.",
+   "start": 97.86,
+   "end": 102.16,
+   "a": 97.601,
+   "b": 102.56,
+   "gap": 0.3,
+   "bytes": [
+    585648,
+    615312
+   ],
+   "inserts": []
+  },
+  {
+   "n": 18,
+   "text": "Min buss går snart.\"",
+   "start": 102.46,
+   "end": 103.9,
+   "a": 102.56,
+   "b": 104.638,
+   "gap": 0.86,
+   "bytes": [
+    615312,
+    627840
+   ],
+   "inserts": []
+  },
+  {
+   "n": 19,
+   "text": "Hennes vän hade erbjudit sig att köra henne till hållplatsen, men Elin hade sagt nej.",
+   "start": 104.76,
+   "end": 111.36,
+   "a": 104.638,
+   "b": 111.825,
+   "gap": 0.9,
+   "bytes": [
+    627840,
+    670896
+   ],
+   "inserts": [
+    {
+     "lemma": "hållplats",
+     "forms": [
+      "hållplatsen",
+      "hållplatsens",
+      "hållplats",
+      "Hållplats"
+     ],
+     "uk": "зупинка",
+     "level": "C2",
+     "sv_file": "tts/sv_hållplats.mp3",
+     "uk_file": "tts/uk_hållplats.mp3"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "text": "\"Det tar bara tio minuter att gå.\"",
+   "start": 112.26,
+   "end": 114.56,
+   "a": 111.825,
+   "b": 115.311,
+   "gap": 1.46,
+   "bytes": [
+    670896,
+    691920
+   ],
+   "inserts": []
+  },
+  {
+   "n": 21,
+   "text": "Det hade varit lite grått ute, men inget regn.",
+   "start": 116.02,
+   "end": 119.94,
+   "a": 115.311,
+   "b": 120.565,
+   "gap": 1.16,
+   "bytes": [
+    691920,
+    723456
+   ],
+   "inserts": [
+    {
+     "lemma": "grå",
+     "forms": [
+      "grått"
+     ],
+     "uk": "сірий",
+     "level": "B1",
+     "sv_file": "tts/sv_grå.mp3",
+     "uk_file": "tts/uk_grå.mp3"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "text": "Fem minuter senare började det blåsa.",
+   "start": 121.1,
+   "end": 123.96,
+   "a": 120.565,
+   "b": 124.259,
+   "gap": 0.56,
+   "bytes": [
+    723456,
+    745488
+   ],
+   "inserts": []
+  },
+  {
+   "n": 23,
+   "text": "Sen kom regnet.",
+   "start": 124.52,
+   "end": 126.3,
+   "a": 124.259,
+   "b": 127.322,
+   "gap": 1.82,
+   "bytes": [
+    745488,
+    763920
+   ],
+   "inserts": []
+  },
+  {
+   "n": 24,
+   "text": "Elin gick snabbare, men vägen var längre än hon mindes.",
+   "start": 128.12,
+   "end": 132.64,
+   "a": 127.322,
+   "b": 132.87,
+   "gap": 0.0,
+   "bytes": [
+    763920,
+    797184
+   ],
+   "inserts": []
+  },
+  {
+   "n": 25,
+   "text": "När hon såg busskuren längre fram såg hon också bussen stå där.",
+   "start": 132.64,
+   "end": 139.24,
+   "a": 132.87,
+   "b": 139.854,
+   "gap": 1.06,
+   "bytes": [
+    797184,
+    839088
+   ],
+   "inserts": []
+  },
+  {
+   "n": 26,
+   "text": "\"Vänta!\"",
+   "start": 140.3,
+   "end": 141.26,
+   "a": 139.854,
+   "b": 141.626,
+   "gap": 0.36,
+   "bytes": [
+    839088,
+    849744
+   ],
+   "inserts": []
+  },
+  {
+   "n": 27,
+   "text": "ropade hon och började springa.",
+   "start": 141.62,
+   "end": 144.12,
+   "a": 141.626,
+   "b": 144.582,
+   "gap": 1.1,
+   "bytes": [
+    849744,
+    867456
+   ],
+   "inserts": []
+  },
+  {
+   "n": 28,
+   "text": "Men chauffören kunde inte se henne genom regnet.",
+   "start": 145.22,
+   "end": 148.92,
+   "a": 144.582,
+   "b": 150.007,
+   "gap": 1.16,
+   "bytes": [
+    867456,
+    900000
+   ],
+   "inserts": [
+    {
+     "lemma": "chaufför",
+     "forms": [
+      "chauffören",
+      "Chauffören"
+     ],
+     "uk": "водій",
+     "level": "B2",
+     "sv_file": "tts/sv_chaufför.mp3",
+     "uk_file": "tts/uk_chaufför.mp3"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "text": "När Elin kom fram hade bussen redan börjat köra.",
+   "start": 150.08,
+   "end": 154.16,
+   "a": 150.007,
+   "b": 155.22,
+   "gap": 0.9,
+   "bytes": [
+    900000,
+    931392
+   ],
+   "inserts": []
+  },
+  {
+   "n": 30,
+   "text": "Hon gick in i busskuren och satte väskan på den våta bänken.",
+   "start": 155.06,
+   "end": 160.42,
+   "a": 155.22,
+   "b": 160.295,
+   "gap": 0.0,
+   "bytes": [
+    931392,
+    961776
+   ],
+   "inserts": [
+    {
+     "lemma": "väska",
+     "forms": [
+      "väskan"
+     ],
+     "uk": "сумка",
+     "level": "B1",
+     "sv_file": "tts/sv_väska.mp3",
+     "uk_file": "tts/uk_väska.mp3"
+    },
+    {
+     "lemma": "våt",
+     "forms": [
+      "våta"
+     ],
+     "uk": "мокрий",
+     "level": "C1",
+     "sv_file": "tts/sv_våt.mp3",
+     "uk_file": "tts/uk_våt.mp3"
+    },
+    {
+     "lemma": "bänk",
+     "forms": [
+      "bänken"
+     ],
+     "uk": "лавка",
+     "level": "B2",
+     "sv_file": "tts/sv_bänk.mp3",
+     "uk_file": "tts/uk_bänk.mp3"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "text": "Jackan var genomblöt på axlarna och håret låg mot ansiktet.",
+   "start": 160.42,
+   "end": 167.34,
+   "a": 160.295,
+   "b": 167.35,
+   "gap": 0.91,
+   "bytes": [
+    961776,
+    1004112
+   ],
+   "inserts": [
+    {
+     "lemma": "jacka",
+     "forms": [
+      "Jackan",
+      "jackan"
+     ],
+     "uk": "куртка",
+     "level": "B2",
+     "sv_file": "tts/sv_jacka.mp3",
+     "uk_file": "tts/uk_jacka.mp3"
+    },
+    {
+     "lemma": "genomblöt",
+     "forms": [
+      "genomblöt"
+     ],
+     "uk": "наскрізь мокра",
+     "level": "—",
+     "sv_file": "tts/sv_genomblöt.mp3",
+     "uk_file": "tts/uk_genomblöt.mp3"
+    },
+    {
+     "lemma": "axel",
+     "forms": [
+      "axlarna"
+     ],
+     "uk": "плече",
+     "level": "B1",
+     "sv_file": "tts/sv_axel.mp3",
+     "uk_file": "tts/uk_axel.mp3"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "text": "Hon öppnade trafikappen och försökte söka efter nästa resa.",
+   "start": 168.25,
+   "end": 173.8,
+   "a": 167.35,
+   "b": 174.579,
+   "gap": 0.84,
+   "bytes": [
+    1004112,
+    1047456
+   ],
+   "inserts": [
+    {
+     "lemma": "trafikapp",
+     "forms": [
+      "trafikappen"
+     ],
+     "uk": "додаток громадського транспорту",
+     "level": "—",
+     "sv_file": "tts/sv_trafikapp.mp3",
+     "uk_file": "tts/uk_trafikapp.mp3"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "text": "Skärmen laddade länge.",
+   "start": 174.64,
+   "end": 176.84,
+   "a": 174.579,
+   "b": 177.24,
+   "gap": 0.84,
+   "bytes": [
+    1047456,
+    1063440
+   ],
+   "inserts": [
+    {
+     "lemma": "skärm",
+     "forms": [
+      "Skärmen"
+     ],
+     "uk": "екран",
+     "level": "B1",
+     "sv_file": "tts/sv_skärm.mp3",
+     "uk_file": "tts/uk_skärm.mp3"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "text": "Sen kom informationen.",
+   "start": 177.68,
+   "end": 179.88,
+   "a": 177.24,
+   "b": 180.359,
+   "gap": 0.58,
+   "bytes": [
+    1063440,
+    1082160
+   ],
+   "inserts": []
+  },
+  {
+   "n": 35,
+   "text": "Nästa buss, noll sex trettioåtta.",
+   "start": 180.46,
+   "end": 184.92,
+   "a": 180.359,
+   "b": 184.761,
+   "gap": 0.0,
+   "bytes": [
+    1082160,
+    1108512
+   ],
+   "inserts": []
+  },
+  {
+   "n": 36,
+   "text": "Elin stirrade på tiden.",
+   "start": 184.92,
+   "end": 187.5,
+   "a": 184.761,
+   "b": 188.287,
+   "gap": 0.95,
+   "bytes": [
+    1108512,
+    1129680
+   ],
+   "inserts": [
+    {
+     "lemma": "stirra",
+     "forms": [
+      "stirrade"
+     ],
+     "uk": "витріщатися",
+     "level": "B2",
+     "sv_file": "tts/sv_stirra.mp3",
+     "uk_file": "tts/uk_stirra.mp3"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "text": "\"Det kan inte vara sant\", sa hon tyst.",
+   "start": 188.45,
+   "end": 192.1,
+   "a": 188.287,
+   "b": 192.494,
+   "gap": 0.91,
+   "bytes": [
+    1129680,
+    1155024
+   ],
+   "inserts": []
+  },
+  {
+   "n": 38,
+   "text": "Hon försökte igen, men resultatet var samma.",
+   "start": 193.01,
+   "end": 197.02,
+   "a": 192.494,
+   "b": 197.801,
+   "gap": 0.82,
+   "bytes": [
+    1155024,
+    1186848
+   ],
+   "inserts": []
+  },
+  {
+   "n": 39,
+   "text": "Hon tittade runt.",
+   "start": 197.84,
+   "end": 199.4,
+   "a": 197.801,
+   "b": 200.105,
+   "gap": 0.72,
+   "bytes": [
+    1186848,
+    1200672
+   ],
+   "inserts": []
+  },
+  {
+   "n": 40,
+   "text": "På andra sidan vägen fanns skog.",
+   "start": 200.12,
+   "end": 203.08,
+   "a": 200.105,
+   "b": 203.478,
+   "gap": 0.72,
+   "bytes": [
+    1200672,
+    1220832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 41,
+   "text": "Bakom busshållplatsen fanns ett öppet fält och längre bort några mörka hus, men hon visste inte hur långt bort de låg.",
+   "start": 203.8,
+   "end": 214.18,
+   "a": 203.478,
+   "b": 214.41,
+   "gap": 0.0,
+   "bytes": [
+    1220832,
+    1286496
+   ],
+   "inserts": []
+  },
+  {
+   "n": 42,
+   "text": "Hon hade ingen bil, ingen taxiapp fungerade ordentligt och hennes vän bodde nästan fyra kilometer därifrån.",
+   "start": 214.18,
+   "end": 225.48,
+   "a": 214.41,
+   "b": 225.71,
+   "gap": 0.0,
+   "bytes": [
+    1286496,
+    1354320
+   ],
+   "inserts": [
+    {
+     "lemma": "taxiapp",
+     "forms": [
+      "taxiapp"
+     ],
+     "uk": "додаток таксі",
+     "level": "—",
+     "sv_file": "tts/sv_taxiapp.mp3",
+     "uk_file": "tts/uk_taxiapp.mp3"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "text": "Att gå tillbaka i mörker och kraftigt regn kändes inte som en bra idé.",
+   "start": 225.48,
+   "end": 232.98,
+   "a": 225.71,
+   "b": 233.115,
+   "gap": 0.0,
+   "bytes": [
+    1354320,
+    1398672
+   ],
+   "inserts": []
+  },
+  {
+   "n": 44,
+   "text": "Dessutom gick en del av vägen utan trottoar.",
+   "start": 232.98,
+   "end": 238.04,
+   "a": 233.115,
+   "b": 238.27,
+   "gap": 0.0,
+   "bytes": [
+    1398672,
+    1429632
+   ],
+   "inserts": [
+    {
+     "lemma": "trottoar",
+     "forms": [
+      "trottoar"
+     ],
+     "uk": "тротуар",
+     "level": "C1",
+     "sv_file": "tts/sv_trottoar.mp3",
+     "uk_file": "tts/uk_trottoar.mp3"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "text": "Elin försökte tänka lugnt.",
+   "start": 238.04,
+   "end": 242.18,
+   "a": 238.27,
+   "b": 242.179,
+   "gap": 0.0,
+   "bytes": [
+    1429632,
+    1453104
+   ],
+   "inserts": []
+  },
+  {
+   "n": 46,
+   "text": "Först behövde hon förstå var hon var.",
+   "start": 242.18,
+   "end": 245.72,
+   "a": 242.179,
+   "b": 246.935,
+   "gap": 1.02,
+   "bytes": [
+    1453104,
+    1481616
+   ],
+   "inserts": []
+  },
+  {
+   "n": 47,
+   "text": "På skylten stod hållplatsens namn, Björkebo Vägskäl.",
+   "start": 246.74,
+   "end": 252.7,
+   "a": 246.935,
+   "b": 252.929,
+   "gap": 0.0,
+   "bytes": [
+    1481616,
+    1517616
+   ],
+   "inserts": [
+    {
+     "lemma": "skylt",
+     "forms": [
+      "skylten"
+     ],
+     "uk": "табличка",
+     "level": "B1",
+     "sv_file": "tts/sv_skylt.mp3",
+     "uk_file": "tts/uk_skylt.mp3"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "text": "Under namnet fanns ett nummer och en liten tidtabell bakom plast.",
+   "start": 252.7,
+   "end": 259.36,
+   "a": 252.929,
+   "b": 260.225,
+   "gap": 1.02,
+   "bytes": [
+    1517616,
+    1561392
+   ],
+   "inserts": [
+    {
+     "lemma": "tidtabell",
+     "forms": [
+      "tidtabell",
+      "tidtabellen",
+      "Tidtabell"
+     ],
+     "uk": "розклад",
+     "level": "C1",
+     "sv_file": "tts/sv_tidtabell.mp3",
+     "uk_file": "tts/uk_tidtabell.mp3"
+    },
+    {
+     "lemma": "plast",
+     "forms": [
+      "plast"
+     ],
+     "uk": "пластик",
+     "level": "B2",
+     "sv_file": "tts/sv_plast.mp3",
+     "uk_file": "tts/uk_plast.mp3"
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "text": "Hon lyste med mobilen och läste.",
+   "start": 260.38,
+   "end": 263.22,
+   "a": 260.225,
+   "b": 263.834,
+   "gap": 0.88,
+   "bytes": [
+    1561392,
+    1582992
+   ],
+   "inserts": []
+  },
+  {
+   "n": 50,
+   "text": "De flesta tiderna gällde vardagar.",
+   "start": 264.1,
+   "end": 267.24,
+   "a": 263.834,
+   "b": 267.664,
+   "gap": 0.54,
+   "bytes": [
+    1582992,
+    1606032
+   ],
+   "inserts": []
+  },
+  {
+   "n": 51,
+   "text": "Det var fredag kväll.",
+   "start": 267.78,
+   "end": 270.94,
+   "a": 267.664,
+   "b": 271.075,
+   "gap": 0.0,
+   "bytes": [
+    1606032,
+    1626480
+   ],
+   "inserts": []
+  },
+  {
+   "n": 52,
+   "text": "Längst ner stod ett telefonnummer till trafikföretagets kundservice.",
+   "start": 270.94,
+   "end": 276.34,
+   "a": 271.075,
+   "b": 277.084,
+   "gap": 0.9,
+   "bytes": [
+    1626480,
+    1662480
+   ],
+   "inserts": [
+    {
+     "lemma": "telefonnummer",
+     "forms": [
+      "telefonnummer"
+     ],
+     "uk": "номер телефону",
+     "level": "C1",
+     "sv_file": "tts/sv_telefonnummer.mp3",
+     "uk_file": "tts/uk_telefonnummer.mp3"
+    },
+    {
+     "lemma": "trafikföretag",
+     "forms": [
+      "trafikföretagets"
+     ],
+     "uk": "транспортна компанія",
+     "level": "—",
+     "sv_file": "tts/sv_trafikföretag.mp3",
+     "uk_file": "tts/uk_trafikföretag.mp3"
+    },
+    {
+     "lemma": "kundservice",
+     "forms": [
+      "kundservice",
+      "Kundservice"
+     ],
+     "uk": "служба підтримки клієнтів",
+     "level": "—",
+     "sv_file": "tts/sv_kundservice.mp3",
+     "uk_file": "tts/uk_kundservice.mp3"
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "text": "Hon ringde.",
+   "start": 277.24,
+   "end": 278.38,
+   "a": 277.084,
+   "b": 278.807,
+   "gap": 0.96,
+   "bytes": [
+    1662480,
+    1672848
+   ],
+   "inserts": []
+  },
+  {
+   "n": 54,
+   "text": "Telefonen började signalera, men efter några sekunder bröt samtalet.",
+   "start": 279.34,
+   "end": 285.92,
+   "a": 278.807,
+   "b": 286.529,
+   "gap": 0.46,
+   "bytes": [
+    1672848,
+    1719216
+   ],
+   "inserts": [
+    {
+     "lemma": "signalera",
+     "forms": [
+      "signalera"
+     ],
+     "uk": "подавати сигнал",
+     "level": "C1",
+     "sv_file": "tts/sv_signalera.mp3",
+     "uk_file": "tts/uk_signalera.mp3"
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "text": "Ingen täckning.",
+   "start": 286.38,
+   "end": 313.32,
+   "a": 286.529,
+   "b": 313.205,
+   "gap": 0.0,
+   "bytes": [
+    1719216,
+    1879200
+   ],
+   "inserts": []
+  },
+  {
+   "n": 56,
+   "text": "Elin höll mobilen högre i luften och gick ett par steg ut ur busskuren.",
+   "start": 313.32,
+   "end": 319.98,
+   "a": 313.205,
+   "b": 320.134,
+   "gap": 0.0,
+   "bytes": [
+    1879200,
+    1920816
+   ],
+   "inserts": []
+  },
+  {
+   "n": 57,
+   "text": "En stapel kom tillbaka.",
+   "start": 319.98,
+   "end": 323.12,
+   "a": 320.134,
+   "b": 323.842,
+   "gap": 0.7,
+   "bytes": [
+    1920816,
+    1942992
+   ],
+   "inserts": [
+    {
+     "lemma": "stapel",
+     "forms": [
+      "stapel"
+     ],
+     "uk": "смужка сигналу",
+     "level": "—",
+     "sv_file": "tts/sv_stapel.mp3",
+     "uk_file": "tts/uk_stapel.mp3"
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "text": "Hon ringde igen.",
+   "start": 323.82,
+   "end": 325.5,
+   "a": 323.842,
+   "b": 325.865,
+   "gap": 0.54,
+   "bytes": [
+    1942992,
+    1955232
+   ],
+   "inserts": []
+  },
+  {
+   "n": 59,
+   "text": "Efter en stund svarade en kvinna.",
+   "start": 326.04,
+   "end": 328.38,
+   "a": 325.865,
+   "b": 329.05,
+   "gap": 0.48,
+   "bytes": [
+    1955232,
+    1974240
+   ],
+   "inserts": []
+  },
+  {
+   "n": 60,
+   "text": "\"Kundservice, det är Maria.\"",
+   "start": 328.86,
+   "end": 330.62,
+   "a": 329.05,
+   "b": 331.688,
+   "gap": 0.94,
+   "bytes": [
+    1974240,
+    1990080
+   ],
+   "inserts": []
+  },
+  {
+   "n": 61,
+   "text": "Elin drog efter andan.",
+   "start": 331.56,
+   "end": 333.64,
+   "a": 331.688,
+   "b": 334.009,
+   "gap": 0.64,
+   "bytes": [
+    1990080,
+    2004048
+   ],
+   "inserts": []
+  },
+  {
+   "n": 62,
+   "text": "Hon försökte prata tydligt trots regnet.",
+   "start": 334.28,
+   "end": 337.72,
+   "a": 334.009,
+   "b": 338.657,
+   "gap": 0.94,
+   "bytes": [
+    2004048,
+    2031984
+   ],
+   "inserts": []
+  },
+  {
+   "n": 63,
+   "text": "\"Hej, jag har missat sista bussen från Björkebo Vägskäl.",
+   "start": 338.66,
+   "end": 343.88,
+   "a": 338.657,
+   "b": 344.108,
+   "gap": 0.36,
+   "bytes": [
+    2031984,
+    2064672
+   ],
+   "inserts": []
+  },
+  {
+   "n": 64,
+   "text": "Jag försöker komma tillbaka till Uppsala.",
+   "start": 344.24,
+   "end": 346.7,
+   "a": 344.108,
+   "b": 347.17,
+   "gap": 0.46,
+   "bytes": [
+    2064672,
+    2082960
+   ],
+   "inserts": []
+  },
+  {
+   "n": 65,
+   "text": "Finns det någon annan buss?\"",
+   "start": 347.16,
+   "end": 348.72,
+   "a": 347.17,
+   "b": 349.916,
+   "gap": 1.06,
+   "bytes": [
+    2082960,
+    2099520
+   ],
+   "inserts": []
+  },
+  {
+   "n": 66,
+   "text": "Kvinnan bad henne vänta medan hon kontrollerade.",
+   "start": 349.78,
+   "end": 353.22,
+   "a": 349.916,
+   "b": 353.978,
+   "gap": 0.76,
+   "bytes": [
+    2099520,
+    2123856
+   ],
+   "inserts": []
+  },
+  {
+   "n": 67,
+   "text": "Elin hörde tangentbord på andra sidan.",
+   "start": 353.98,
+   "end": 357.08,
+   "a": 353.978,
+   "b": 357.758,
+   "gap": 1.52,
+   "bytes": [
+    2123856,
+    2146608
+   ],
+   "inserts": [
+    {
+     "lemma": "tangentbord",
+     "forms": [
+      "tangentbord"
+     ],
+     "uk": "клавіатура",
+     "level": "C1",
+     "sv_file": "tts/sv_tangentbord.mp3",
+     "uk_file": "tts/uk_tangentbord.mp3"
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "text": "\"Tyvärr\", sa kvinnan efter en stund.",
+   "start": 358.6,
+   "end": 361.24,
+   "a": 357.758,
+   "b": 361.528,
+   "gap": 0.46,
+   "bytes": [
+    2146608,
+    2169216
+   ],
+   "inserts": []
+  },
+  {
+   "n": 69,
+   "text": "\"Det verkar inte gå fler bussar därifrån ikväll.\"",
+   "start": 361.7,
+   "end": 364.68,
+   "a": 361.528,
+   "b": 366.159,
+   "gap": 1.48,
+   "bytes": [
+    2169216,
+    2197008
+   ],
+   "inserts": []
+  },
+  {
+   "n": 70,
+   "text": "Elin tittade ut mot den mörka vägen.",
+   "start": 366.16,
+   "end": 369.02,
+   "a": 366.159,
+   "b": 370.056,
+   "gap": 1.06,
+   "bytes": [
+    2197008,
+    2220336
+   ],
+   "inserts": []
+  },
+  {
+   "n": 71,
+   "text": "\"Finns det någon annan hållplats nära?\"",
+   "start": 370.08,
+   "end": 372.86,
+   "a": 370.056,
+   "b": 373.933,
+   "gap": 1.14,
+   "bytes": [
+    2220336,
+    2243664
+   ],
+   "inserts": []
+  },
+  {
+   "n": 72,
+   "text": "Maria hittade en annan linje ungefär fem kilometer bort, men den sista bussen därifrån hade också nästan gått.",
+   "start": 374.0,
+   "end": 383.2,
+   "a": 373.933,
+   "b": 384.117,
+   "gap": 1.06,
+   "bytes": [
+    2243664,
+    2304720
+   ],
+   "inserts": []
+  },
+  {
+   "n": 73,
+   "text": "Elin skulle inte hinna dit till fots.",
+   "start": 384.26,
+   "end": 386.96,
+   "a": 384.117,
+   "b": 387.962,
+   "gap": 1.44,
+   "bytes": [
+    2304720,
+    2327760
+   ],
+   "inserts": []
+  },
+  {
+   "n": 74,
+   "text": "\"Kan ni skicka en taxi?\"",
+   "start": 388.4,
+   "end": 390.14,
+   "a": 387.962,
+   "b": 390.616,
+   "gap": 0.32,
+   "bytes": [
+    2327760,
+    2343744
+   ],
+   "inserts": [
+    {
+     "lemma": "taxi",
+     "forms": [
+      "taxi"
+     ],
+     "uk": "таксі",
+     "level": "B1",
+     "sv_file": "tts/sv_taxi.mp3",
+     "uk_file": "tts/uk_taxi.mp3"
+    }
+   ]
+  },
+  {
+   "n": 75,
+   "text": "frågade Elin.",
+   "start": 390.46,
+   "end": 391.5,
+   "a": 390.616,
+   "b": 392.621,
+   "gap": 1.34,
+   "bytes": [
+    2343744,
+    2355696
+   ],
+   "inserts": []
+  },
+  {
+   "n": 76,
+   "text": "Kvinnan förklarade att kundservice inte kunde ordna en vanlig taxi bara för att hon hade missat bussen.",
+   "start": 392.84,
+   "end": 399.96,
+   "a": 392.621,
+   "b": 400.73,
+   "gap": 0.62,
+   "bytes": [
+    2355696,
+    2404368
+   ],
+   "inserts": []
+  },
+  {
+   "n": 77,
+   "text": "Om bussen själv hade varit inställd kunde andra regler gälla, men i det här fallet hade bussen gått enligt tidtabellen.",
+   "start": 400.58,
+   "end": 409.36,
+   "a": 400.73,
+   "b": 410.989,
+   "gap": 1.42,
+   "bytes": [
+    2404368,
+    2466000
+   ],
+   "inserts": [
+    {
+     "lemma": "inställd",
+     "forms": [
+      "inställd",
+      "Inställd"
+     ],
+     "uk": "скасований",
+     "level": "—",
+     "sv_file": "tts/sv_inställd.mp3",
+     "uk_file": "tts/uk_inställd.mp3"
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "text": "Elin kände sig dum.",
+   "start": 410.78,
+   "end": 412.22,
+   "a": 410.989,
+   "b": 412.949,
+   "gap": 0.94,
+   "bytes": [
+    2466000,
+    2477664
+   ],
+   "inserts": []
+  },
+  {
+   "n": 79,
+   "text": "Hon hade hoppats att det skulle finnas en enkel lösning.",
+   "start": 413.16,
+   "end": 416.6,
+   "a": 412.949,
+   "b": 417.741,
+   "gap": 1.64,
+   "bytes": [
+    2477664,
+    2506464
+   ],
+   "inserts": []
+  },
+  {
+   "n": 80,
+   "text": "\"Okej\", sa hon.",
+   "start": 418.24,
+   "end": 419.84,
+   "a": 417.741,
+   "b": 420.609,
+   "gap": 0.56,
+   "bytes": [
+    2506464,
+    2523600
+   ],
+   "inserts": []
+  },
+  {
+   "n": 81,
+   "text": "\"Tack ändå.\"",
+   "start": 420.4,
+   "end": 421.26,
+   "a": 420.609,
+   "b": 422.993,
+   "gap": 1.54,
+   "bytes": [
+    2523600,
+    2538000
+   ],
+   "inserts": []
+  },
+  {
+   "n": 82,
+   "text": "Innan de avslutade frågade kvinnan om Elin var på en säker plats.",
+   "start": 422.8,
+   "end": 428.32,
+   "a": 422.993,
+   "b": 429.086,
+   "gap": 1.2,
+   "bytes": [
+    2538000,
+    2574576
+   ],
+   "inserts": []
+  },
+  {
+   "n": 83,
+   "text": "Elin berättade att hon stod i ett busskur och att vädret var dåligt, men att hon inte var skadad.",
+   "start": 429.52,
+   "end": 436.78,
+   "a": 429.086,
+   "b": 437.887,
+   "gap": 1.14,
+   "bytes": [
+    2574576,
+    2627280
+   ],
+   "inserts": [
+    {
+     "lemma": "skadad",
+     "forms": [
+      "skadad"
+     ],
+     "uk": "поранений",
+     "level": "B1",
+     "sv_file": "tts/sv_skadad.mp3",
+     "uk_file": "tts/uk_skadad.mp3"
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "text": "Kvinnan sa att om situationen blev akut eller farlig skulle Elin ringa 112.",
+   "start": 437.92,
+   "end": 444.72,
+   "a": 437.887,
+   "b": 444.609,
+   "gap": 0.0,
+   "bytes": [
+    2627280,
+    2667600
+   ],
+   "inserts": [
+    {
+     "lemma": "akut",
+     "forms": [
+      "akut"
+     ],
+     "uk": "невідкладний",
+     "level": "B1",
+     "sv_file": "tts/sv_akut.mp3",
+     "uk_file": "tts/uk_akut.mp3"
+    }
+   ]
+  },
+  {
+   "n": 85,
+   "text": "Men annars kunde hon försöka kontakta någon som kunde hämta henne eller beställa taxi när hon fick bättre täckning.",
+   "start": 444.72,
+   "end": 453.12,
+   "a": 444.609,
+   "b": 454.099,
+   "gap": 1.08,
+   "bytes": [
+    2667600,
+    2724624
+   ],
+   "inserts": []
+  },
+  {
+   "n": 86,
+   "text": "När samtalet var slut kände Elin sig både lugnare och mer ensam.",
+   "start": 454.2,
+   "end": 460.42,
+   "a": 454.099,
+   "b": 461.077,
+   "gap": 1.2,
+   "bytes": [
+    2724624,
+    2766528
+   ],
+   "inserts": []
+  },
+  {
+   "n": 87,
+   "text": "Nu visste hon åtminstone att ingen buss skulle komma.",
+   "start": 461.62,
+   "end": 465.06,
+   "a": 461.077,
+   "b": 465.866,
+   "gap": 0.78,
+   "bytes": [
+    2766528,
+    2795184
+   ],
+   "inserts": []
+  },
+  {
+   "n": 88,
+   "text": "Det var bättre än att stå och vänta på något som aldrig skulle hända.",
+   "start": 465.84,
+   "end": 470.28,
+   "a": 465.866,
+   "b": 471.03,
+   "gap": 0.84,
+   "bytes": [
+    2795184,
+    2826144
+   ],
+   "inserts": []
+  },
+  {
+   "n": 89,
+   "text": "Men hon behövde hitta en ny plan.",
+   "start": 471.12,
+   "end": 473.54,
+   "a": 471.03,
+   "b": 474.478,
+   "gap": 1.14,
+   "bytes": [
+    2826144,
+    2846880
+   ],
+   "inserts": []
+  },
+  {
+   "n": 90,
+   "text": "Hon ringde sin vän.",
+   "start": 474.68,
+   "end": 476.42,
+   "a": 474.478,
+   "b": 477.267,
+   "gap": 1.2,
+   "bytes": [
+    2846880,
+    2863584
+   ],
+   "inserts": []
+  },
+  {
+   "n": 91,
+   "text": "Första samtalet gick inte fram.",
+   "start": 477.62,
+   "end": 479.76,
+   "a": 477.267,
+   "b": 480.98,
+   "gap": 1.04,
+   "bytes": [
+    2863584,
+    2885904
+   ],
+   "inserts": []
+  },
+  {
+   "n": 92,
+   "text": "Andra gången hörde hon en signal.",
+   "start": 480.8,
+   "end": 483.22,
+   "a": 480.98,
+   "b": 484.172,
+   "gap": 0.82,
+   "bytes": [
+    2885904,
+    2905056
+   ],
+   "inserts": []
+  },
+  {
+   "n": 93,
+   "text": "Sen svarade telefonsvararen.",
+   "start": 484.04,
+   "end": 486.44,
+   "a": 484.172,
+   "b": 487.391,
+   "gap": 1.28,
+   "bytes": [
+    2905056,
+    2924352
+   ],
+   "inserts": [
+    {
+     "lemma": "telefonsvarare",
+     "forms": [
+      "telefonsvararen"
+     ],
+     "uk": "автовідповідач",
+     "level": "—",
+     "sv_file": "tts/sv_telefonsvarare.mp3",
+     "uk_file": "tts/uk_telefonsvarare.mp3"
+    }
+   ]
+  },
+  {
+   "n": 94,
+   "text": "\"Hej, det är jag\", sa Elin.",
+   "start": 487.72,
+   "end": 490.24,
+   "a": 487.391,
+   "b": 490.749,
+   "gap": 0.62,
+   "bytes": [
+    2924352,
+    2944512
+   ],
+   "inserts": []
+  },
+  {
+   "n": 95,
+   "text": "\"Jag missade bussen.",
+   "start": 490.86,
+   "end": 492.54,
+   "a": 490.749,
+   "b": 493.23,
+   "gap": 0.5,
+   "bytes": [
+    2944512,
+    2959344
+   ],
+   "inserts": []
+  },
+  {
+   "n": 96,
+   "text": "Ring mig när du ser det här.\"",
+   "start": 493.04,
+   "end": 494.86,
+   "a": 493.23,
+   "b": 495.218,
+   "gap": 0.2,
+   "bytes": [
+    2959344,
+    2971296
+   ],
+   "inserts": []
+  },
+  {
+   "n": 97,
+   "text": "Hon skickade också ett meddelande.",
+   "start": 495.06,
+   "end": 498.42,
+   "a": 495.218,
+   "b": 499.269,
+   "gap": 0.9,
+   "bytes": [
+    2971296,
+    2995632
+   ],
+   "inserts": []
+  },
+  {
+   "n": 98,
+   "text": "Sen försökte hon beställa taxi genom en app.",
+   "start": 499.32,
+   "end": 502.3,
+   "a": 499.269,
+   "b": 503.245,
+   "gap": 1.0,
+   "bytes": [
+    2995632,
+    3019536
+   ],
+   "inserts": [
+    {
+     "lemma": "app",
+     "forms": [
+      "app",
+      "Appen",
+      "appen"
+     ],
+     "uk": "застосунок",
+     "level": "—",
+     "sv_file": "tts/sv_app.mp3",
+     "uk_file": "tts/uk_app.mp3"
+    }
+   ]
+  },
+  {
+   "n": 99,
+   "text": "Appen öppnades, men kartan laddade inte.",
+   "start": 503.3,
+   "end": 506.94,
+   "a": 503.245,
+   "b": 507.993,
+   "gap": 1.1,
+   "bytes": [
+    3019536,
+    3047904
+   ],
+   "inserts": []
+  },
+  {
+   "n": 100,
+   "text": "Hon skrev hållplatsens namn, men ingenting hände.",
+   "start": 508.04,
+   "end": 512.12,
+   "a": 507.993,
+   "b": 513.276,
+   "gap": 1.18,
+   "bytes": [
+    3047904,
+    3079584
+   ],
+   "inserts": []
+  },
+  {
+   "n": 101,
+   "text": "Batteriet var nu tretton procent.",
+   "start": 513.3,
+   "end": 516.9,
+   "a": 513.276,
+   "b": 516.938,
+   "gap": 0.0,
+   "bytes": [
+    3079584,
+    3101616
+   ],
+   "inserts": []
+  },
+  {
+   "n": 102,
+   "text": "Elin stängde appen.",
+   "start": 516.9,
+   "end": 518.7,
+   "a": 516.938,
+   "b": 519.159,
+   "gap": 0.7,
+   "bytes": [
+    3101616,
+    3115008
+   ],
+   "inserts": []
+  },
+  {
+   "n": 103,
+   "text": "Hon kunde inte använda mobilen hela tiden.",
+   "start": 519.4,
+   "end": 522.4,
+   "a": 519.159,
+   "b": 522.403,
+   "gap": 0.0,
+   "bytes": [
+    3115008,
+    3134448
+   ],
+   "inserts": []
+  },
+  {
+   "n": 104,
+   "text": "Då kom en kraftig vind.",
+   "start": 522.4,
+   "end": 526.54,
+   "a": 522.403,
+   "b": 526.702,
+   "gap": 0.0,
+   "bytes": [
+    3134448,
+    3160224
+   ],
+   "inserts": []
+  },
+  {
+   "n": 105,
+   "text": "Regnet slog snett in i busskuren och en tom plastflaska rullade över vägen.",
+   "start": 526.54,
+   "end": 539.32,
+   "a": 526.702,
+   "b": 539.362,
+   "gap": 0.0,
+   "bytes": [
+    3160224,
+    3236112
+   ],
+   "inserts": [
+    {
+     "lemma": "snett",
+     "forms": [
+      "snett"
+     ],
+     "uk": "навскіс",
+     "level": "B2",
+     "sv_file": "tts/sv_snett.mp3",
+     "uk_file": "tts/uk_snett.mp3"
+    },
+    {
+     "lemma": "plastflaska",
+     "forms": [
+      "plastflaska"
+     ],
+     "uk": "пластикова пляшка",
+     "level": "—",
+     "sv_file": "tts/sv_plastflaska.mp3",
+     "uk_file": "tts/uk_plastflaska.mp3"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "text": "Träden böjde sig i mörkret.",
+   "start": 539.32,
+   "end": 539.32,
+   "a": 539.362,
+   "b": 539.362,
+   "gap": 0.0,
+   "bytes": [
+    3236112,
+    3236112
+   ],
+   "inserts": [
+    {
+     "lemma": "böja",
+     "forms": [
+      "böjde"
+     ],
+     "uk": "гнутися",
+     "level": "B2",
+     "sv_file": "tts/sv_böja.mp3",
+     "uk_file": "tts/uk_böja.mp3"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "text": "Elin drog jackan tätare omkring sig.",
+   "start": 539.32,
+   "end": 542.38,
+   "a": 539.362,
+   "b": 542.61,
+   "gap": 0.0,
+   "bytes": [
+    3236112,
+    3255696
+   ],
+   "inserts": [
+    {
+     "lemma": "tät",
+     "forms": [
+      "tätare"
+     ],
+     "uk": "щільніше",
+     "level": "B1",
+     "sv_file": "tts/sv_tät.mp3",
+     "uk_file": "tts/uk_tät.mp3"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "text": "Hon började känna kylan genom de våta kläderna.",
+   "start": 542.38,
+   "end": 547.26,
+   "a": 542.61,
+   "b": 547.489,
+   "gap": 0.0,
+   "bytes": [
+    3255696,
+    3284928
+   ],
+   "inserts": [
+    {
+     "lemma": "kyla",
+     "forms": [
+      "kylan"
+     ],
+     "uk": "холод",
+     "level": "B1",
+     "sv_file": "tts/sv_kyla.mp3",
+     "uk_file": "tts/uk_kyla.mp3"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "text": "För första gången tänkte hon: \"Jag kanske faktiskt måste vara här länge.\"",
+   "start": 547.26,
+   "end": 554.16,
+   "a": 547.489,
+   "b": 554.465,
+   "gap": 0.7,
+   "bytes": [
+    3284928,
+    3326832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 110,
+   "text": "Elin bestämde sig för att göra en sak i taget.",
+   "start": 554.86,
+   "end": 558.32,
+   "a": 554.465,
+   "b": 558.898,
+   "gap": 0.74,
+   "bytes": [
+    3326832,
+    3353328
+   ],
+   "inserts": []
+  },
+  {
+   "n": 111,
+   "text": "Först flyttade hon sig längst in i busskuren där det var torrare.",
+   "start": 559.06,
+   "end": 563.38,
+   "a": 558.898,
+   "b": 563.789,
+   "gap": 0.9,
+   "bytes": [
+    3353328,
+    3382704
+   ],
+   "inserts": [
+    {
+     "lemma": "torr",
+     "forms": [
+      "torrare"
+     ],
+     "uk": "сухіший",
+     "level": "B1",
+     "sv_file": "tts/sv_torr.mp3",
+     "uk_file": "tts/uk_torr.mp3"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "text": "Hon tog fram en tunn tröja ur väskan och satte den under jackan.",
+   "start": 564.28,
+   "end": 568.82,
+   "a": 563.789,
+   "b": 569.69,
+   "gap": 0.92,
+   "bytes": [
+    3382704,
+    3418128
+   ],
+   "inserts": [
+    {
+     "lemma": "tunn",
+     "forms": [
+      "tunn"
+     ],
+     "uk": "тонкий",
+     "level": "B1",
+     "sv_file": "tts/sv_tunn.mp3",
+     "uk_file": "tts/uk_tunn.mp3"
+    },
+    {
+     "lemma": "tröja",
+     "forms": [
+      "tröja"
+     ],
+     "uk": "светр",
+     "level": "B1",
+     "sv_file": "tts/sv_tröja.mp3",
+     "uk_file": "tts/uk_tröja.mp3"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "text": "Sen stängde hon av Bluetooth, sänkte ljuset på mobilen och aktiverade batterisparläge.",
+   "start": 569.74,
+   "end": 576.94,
+   "a": 569.69,
+   "b": 577.808,
+   "gap": 1.03,
+   "bytes": [
+    3418128,
+    3466800
+   ],
+   "inserts": [
+    {
+     "lemma": "aktivera",
+     "forms": [
+      "aktiverade"
+     ],
+     "uk": "увімкнути",
+     "level": "B2",
+     "sv_file": "tts/sv_aktivera.mp3",
+     "uk_file": "tts/uk_aktivera.mp3"
+    },
+    {
+     "lemma": "batterisparläge",
+     "forms": [
+      "batterisparläge"
+     ],
+     "uk": "режим економії батареї",
+     "level": "—",
+     "sv_file": "tts/sv_batterisparläge.mp3",
+     "uk_file": "tts/uk_batterisparläge.mp3"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "text": "Hon hade lärt sig det efter en resa när mobilen nästan hade dött på ett tåg.",
+   "start": 577.97,
+   "end": 582.82,
+   "a": 577.808,
+   "b": 583.078,
+   "gap": 0.93,
+   "bytes": [
+    3466800,
+    3498480
+   ],
+   "inserts": []
+  },
+  {
+   "n": 115,
+   "text": "Den kunskapen kändes plötsligt mycket viktigare ändå.",
+   "start": 583.75,
+   "end": 587.74,
+   "a": 583.078,
+   "b": 588.592,
+   "gap": 1.0,
+   "bytes": [
+    3498480,
+    3531600
+   ],
+   "inserts": []
+  },
+  {
+   "n": 116,
+   "text": "Hon tittade på kartan som hon hade hunnit öppna tidigare.",
+   "start": 588.74,
+   "end": 592.62,
+   "a": 588.592,
+   "b": 592.85,
+   "gap": 0.0,
+   "bytes": [
+    3531600,
+    3557088
+   ],
+   "inserts": []
+  },
+  {
+   "n": 117,
+   "text": "Det fanns några hus längre bort längs en mindre väg.",
+   "start": 592.62,
+   "end": 597.02,
+   "a": 592.85,
+   "b": 597.252,
+   "gap": 0.52,
+   "bytes": [
+    3557088,
+    3583440
+   ],
+   "inserts": []
+  },
+  {
+   "n": 118,
+   "text": "Ett av dem låg kanske en kilometer bort.",
+   "start": 597.54,
+   "end": 600.7,
+   "a": 597.252,
+   "b": 601.183,
+   "gap": 1.18,
+   "bytes": [
+    3583440,
+    3607056
+   ],
+   "inserts": []
+  },
+  {
+   "n": 119,
+   "text": "Hon funderade på att gå dit och fråga om hjälp, men hon kände inte området.",
+   "start": 601.88,
+   "end": 607.92,
+   "a": 601.183,
+   "b": 607.989,
+   "gap": 0.76,
+   "bytes": [
+    3607056,
+    3647952
+   ],
+   "inserts": []
+  },
+  {
+   "n": 120,
+   "text": "Vägen var mörk och regnet gjorde sikten dålig.",
+   "start": 608.68,
+   "end": 612.82,
+   "a": 607.989,
+   "b": 613.6,
+   "gap": 1.04,
+   "bytes": [
+    3647952,
+    3681648
+   ],
+   "inserts": []
+  },
+  {
+   "n": 121,
+   "text": "Hon tänkte på vad som var säkrast.",
+   "start": 613.86,
+   "end": 616.78,
+   "a": 613.6,
+   "b": 616.863,
+   "gap": 0.0,
+   "bytes": [
+    3681648,
+    3701232
+   ],
+   "inserts": []
+  },
+  {
+   "n": 122,
+   "text": "Att stanna i ett upplyst busskur nära en väg där bilar ibland passerade kändes bättre än att gå ut i mörkret utan att veta exakt vart hon skulle.",
+   "start": 616.78,
+   "end": 629.78,
+   "a": 616.863,
+   "b": 630.683,
+   "gap": 0.9,
+   "bytes": [
+    3701232,
+    3784032
+   ],
+   "inserts": [
+    {
+     "lemma": "upplyst",
+     "forms": [
+      "upplyst"
+     ],
+     "uk": "освітлений",
+     "level": "—",
+     "sv_file": "tts/sv_upplyst.mp3",
+     "uk_file": "tts/uk_upplyst.mp3"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "text": "Så hon väntade.",
+   "start": 630.68,
+   "end": 632.4,
+   "a": 630.683,
+   "b": 633.13,
+   "gap": 1.34,
+   "bytes": [
+    3784032,
+    3798720
+   ],
+   "inserts": []
+  },
+  {
+   "n": 124,
+   "text": "Tio minuter gick.",
+   "start": 633.74,
+   "end": 635.56,
+   "a": 633.13,
+   "b": 636.089,
+   "gap": 0.8,
+   "bytes": [
+    3798720,
+    3816576
+   ],
+   "inserts": []
+  },
+  {
+   "n": 125,
+   "text": "Sen tjugo.",
+   "start": 636.36,
+   "end": 637.66,
+   "a": 636.089,
+   "b": 638.616,
+   "gap": 1.8,
+   "bytes": [
+    3816576,
+    3831696
+   ],
+   "inserts": []
+  },
+  {
+   "n": 126,
+   "text": "Varje gång en bil kom reste hon sig och tittade, men ingen stannade.",
+   "start": 639.46,
+   "end": 645.28,
+   "a": 638.616,
+   "b": 647.092,
+   "gap": 1.66,
+   "bytes": [
+    3831696,
+    3882528
+   ],
+   "inserts": []
+  },
+  {
+   "n": 127,
+   "text": "Elin började tänka på alla små saker hon hade gjort fel.",
+   "start": 646.94,
+   "end": 651.76,
+   "a": 647.092,
+   "b": 652.434,
+   "gap": 0.84,
+   "bytes": [
+    3882528,
+    3914640
+   ],
+   "inserts": []
+  },
+  {
+   "n": 128,
+   "text": "Hon hade gått hemifrån med bara fyrtiotvå procent batteri.",
+   "start": 652.6,
+   "end": 656.78,
+   "a": 652.434,
+   "b": 657.239,
+   "gap": 0.96,
+   "bytes": [
+    3914640,
+    3943440
+   ],
+   "inserts": [
+    {
+     "lemma": "hemifrån",
+     "forms": [
+      "hemifrån"
+     ],
+     "uk": "з дому",
+     "level": "B2",
+     "sv_file": "tts/sv_hemifrån.mp3",
+     "uk_file": "tts/uk_hemifrån.mp3"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "text": "Hon hade inte kollat sista bussen ordentligt.",
+   "start": 657.74,
+   "end": 660.88,
+   "a": 657.239,
+   "b": 660.939,
+   "gap": 1.02,
+   "bytes": [
+    3943440,
+    3965616
+   ],
+   "inserts": []
+  },
+  {
+   "n": 130,
+   "text": "Hon hade sagt nej när vännen erbjöd skjuts.",
+   "start": 661.9,
+   "end": 665.16,
+   "a": 660.939,
+   "b": 666.083,
+   "gap": 1.36,
+   "bytes": [
+    3965616,
+    3996432
+   ],
+   "inserts": [
+    {
+     "lemma": "skjuts",
+     "forms": [
+      "skjuts"
+     ],
+     "uk": "підвезення",
+     "level": "—",
+     "sv_file": "tts/sv_skjuts.mp3",
+     "uk_file": "tts/uk_skjuts.mp3"
+    }
+   ]
+  },
+  {
+   "n": 131,
+   "text": "\"Bra jobbat, Elin\", sa hon tyst till sig själv.",
+   "start": 666.52,
+   "end": 670.86,
+   "a": 666.083,
+   "b": 671.09,
+   "gap": 0.0,
+   "bytes": [
+    3996432,
+    4026528
+   ],
+   "inserts": []
+  },
+  {
+   "n": 132,
+   "text": "Men efter en stund märkte hon att det inte hjälpte att kritisera sig själv.",
+   "start": 670.86,
+   "end": 676.9,
+   "a": 671.09,
+   "b": 677.885,
+   "gap": 0.84,
+   "bytes": [
+    4026528,
+    4067280
+   ],
+   "inserts": []
+  },
+  {
+   "n": 133,
+   "text": "Bussen var redan borta.",
+   "start": 677.74,
+   "end": 679.52,
+   "a": 677.885,
+   "b": 680.178,
+   "gap": 1.11,
+   "bytes": [
+    4067280,
+    4081104
+   ],
+   "inserts": []
+  },
+  {
+   "n": 134,
+   "text": "Hon behövde lösa situationen som den var nu.",
+   "start": 680.63,
+   "end": 683.9,
+   "a": 680.178,
+   "b": 684.305,
+   "gap": 0.62,
+   "bytes": [
+    4081104,
+    4105872
+   ],
+   "inserts": []
+  },
+  {
+   "n": 135,
+   "text": "Efter ungefär en halvtimme såg hon plötsligt ljus mellan träden.",
+   "start": 684.52,
+   "end": 689.14,
+   "a": 684.305,
+   "b": 689.37,
+   "gap": 0.0,
+   "bytes": [
+    4105872,
+    4136256
+   ],
+   "inserts": [
+    {
+     "lemma": "halvtimme",
+     "forms": [
+      "halvtimme"
+     ],
+     "uk": "півгодини",
+     "level": "B1",
+     "sv_file": "tts/sv_halvtimme.mp3",
+     "uk_file": "tts/uk_halvtimme.mp3"
+    }
+   ]
+  },
+  {
+   "n": 136,
+   "text": "En bil kom långsamt längs vägen och stannade några meter från busskuren.",
+   "start": 689.14,
+   "end": 695.44,
+   "a": 689.37,
+   "b": 696.818,
+   "gap": 1.34,
+   "bytes": [
+    4136256,
+    4180896
+   ],
+   "inserts": [
+    {
+     "lemma": "långsamt",
+     "forms": [
+      "långsamt"
+     ],
+     "uk": "повільно",
+     "level": "B1",
+     "sv_file": "tts/sv_långsamt.mp3",
+     "uk_file": "tts/uk_långsamt.mp3"
+    }
+   ]
+  },
+  {
+   "n": 137,
+   "text": "Elin blev först osäker.",
+   "start": 696.78,
+   "end": 699.26,
+   "a": 696.818,
+   "b": 700.207,
+   "gap": 1.04,
+   "bytes": [
+    4180896,
+    4201200
+   ],
+   "inserts": []
+  },
+  {
+   "n": 138,
+   "text": "En äldre kvinna öppnade bildörren men satt kvar.",
+   "start": 700.3,
+   "end": 704.1,
+   "a": 700.207,
+   "b": 704.329,
+   "gap": 0.0,
+   "bytes": [
+    4201200,
+    4225968
+   ],
+   "inserts": [
+    {
+     "lemma": "bildörr",
+     "forms": [
+      "bildörren"
+     ],
+     "uk": "двері автомобіля",
+     "level": "—",
+     "sv_file": "tts/sv_bildörr.mp3",
+     "uk_file": "tts/uk_bildörr.mp3"
+    }
+   ]
+  },
+  {
+   "n": 139,
+   "text": "\"Har bussen inte kommit?\"",
+   "start": 704.1,
+   "end": 706.74,
+   "a": 704.329,
+   "b": 707.228,
+   "gap": 0.26,
+   "bytes": [
+    4225968,
+    4243392
+   ],
+   "inserts": []
+  },
+  {
+   "n": 140,
+   "text": "ropade hon.",
+   "start": 707.0,
+   "end": 707.86,
+   "a": 707.228,
+   "b": 708.59,
+   "gap": 1.42,
+   "bytes": [
+    4243392,
+    4251600
+   ],
+   "inserts": []
+  },
+  {
+   "n": 141,
+   "text": "Elin gick inte ända fram utan stannade nära busskuren.",
+   "start": 709.28,
+   "end": 713.36,
+   "a": 708.59,
+   "b": 714.295,
+   "gap": 0.88,
+   "bytes": [
+    4251600,
+    4285728
+   ],
+   "inserts": []
+  },
+  {
+   "n": 142,
+   "text": "\"Jag missade den.",
+   "start": 714.24,
+   "end": 715.9,
+   "a": 714.295,
+   "b": 716.456,
+   "gap": 0.36,
+   "bytes": [
+    4285728,
+    4298688
+   ],
+   "inserts": []
+  },
+  {
+   "n": 143,
+   "text": "Det var sista bussen.\"",
+   "start": 716.26,
+   "end": 717.74,
+   "a": 716.456,
+   "b": 718.39,
+   "gap": 1.1,
+   "bytes": [
+    4298688,
+    4310352
+   ],
+   "inserts": []
+  },
+  {
+   "n": 144,
+   "text": "Kvinnan nickade.",
+   "start": 718.84,
+   "end": 720.08,
+   "a": 718.39,
+   "b": 720.932,
+   "gap": 0.8,
+   "bytes": [
+    4310352,
+    4325616
+   ],
+   "inserts": [
+    {
+     "lemma": "nicka",
+     "forms": [
+      "nickade"
+     ],
+     "uk": "кивнути",
+     "level": "B2",
+     "sv_file": "tts/sv_nicka.mp3",
+     "uk_file": "tts/uk_nicka.mp3"
+    }
+   ]
+  },
+  {
+   "n": 145,
+   "text": "\"Jag tänkte nästan det.",
+   "start": 720.88,
+   "end": 722.52,
+   "a": 720.932,
+   "b": 723.347,
+   "gap": 0.72,
+   "bytes": [
+    4325616,
+    4340016
+   ],
+   "inserts": []
+  },
+  {
+   "n": 146,
+   "text": "Jag bor där borta och såg att någon stod här länge.\"",
+   "start": 723.24,
+   "end": 726.3,
+   "a": 723.347,
+   "b": 727.095,
+   "gap": 1.01,
+   "bytes": [
+    4340016,
+    4362624
+   ],
+   "inserts": []
+  },
+  {
+   "n": 147,
+   "text": "Hon pekade mot husen längre bort.",
+   "start": 727.31,
+   "end": 729.6,
+   "a": 727.095,
+   "b": 730.692,
+   "gap": 1.74,
+   "bytes": [
+    4362624,
+    4384224
+   ],
+   "inserts": []
+  },
+  {
+   "n": 148,
+   "text": "Kvinnan hette Kerstin och frågade om Elin ville komma in och vänta tills hon kunde få skjuts.",
+   "start": 731.34,
+   "end": 737.08,
+   "a": 730.692,
+   "b": 738.162,
+   "gap": 1.28,
+   "bytes": [
+    4384224,
+    4429008
+   ],
+   "inserts": []
+  },
+  {
+   "n": 149,
+   "text": "Elin kände en stor lättnad, men hon var fortfarande försiktig.",
+   "start": 738.36,
+   "end": 743.3,
+   "a": 738.162,
+   "b": 744.503,
+   "gap": 1.02,
+   "bytes": [
+    4429008,
+    4467024
+   ],
+   "inserts": [
+    {
+     "lemma": "lättnad",
+     "forms": [
+      "lättnad"
+     ],
+     "uk": "полегшення",
+     "level": "B2",
+     "sv_file": "tts/sv_lättnad.mp3",
+     "uk_file": "tts/uk_lättnad.mp3"
+    },
+    {
+     "lemma": "försiktig",
+     "forms": [
+      "försiktig"
+     ],
+     "uk": "обережний",
+     "level": "B1",
+     "sv_file": "tts/sv_försiktig.mp3",
+     "uk_file": "tts/uk_försiktig.mp3"
+    }
+   ]
+  },
+  {
+   "n": 150,
+   "text": "Hon ringde snabbt sin vän igen och den här gången svarade hon.",
+   "start": 744.32,
+   "end": 748.54,
+   "a": 744.503,
+   "b": 749.564,
+   "gap": 0.88,
+   "bytes": [
+    4467024,
+    4497408
+   ],
+   "inserts": []
+  },
+  {
+   "n": 151,
+   "text": "\"Var är du?\"",
+   "start": 749.42,
+   "end": 750.56,
+   "a": 749.564,
+   "b": 751.169,
+   "gap": 0.38,
+   "bytes": [
+    4497408,
+    4507056
+   ],
+   "inserts": []
+  },
+  {
+   "n": 152,
+   "text": "Frågade vännen direkt.",
+   "start": 750.94,
+   "end": 752.4,
+   "a": 751.169,
+   "b": 753.621,
+   "gap": 1.24,
+   "bytes": [
+    4507056,
+    4521744
+   ],
+   "inserts": []
+  },
+  {
+   "n": 153,
+   "text": "Elin berättade vad som hänt och att en kvinna från ett hus i närheten hade erbjudit hjälp.",
+   "start": 753.64,
+   "end": 760.12,
+   "a": 753.621,
+   "b": 760.932,
+   "gap": 1.12,
+   "bytes": [
+    4521744,
+    4565664
+   ],
+   "inserts": []
+  },
+  {
+   "n": 154,
+   "text": "Vännen bad att få prata kort med kvinnan.",
+   "start": 761.24,
+   "end": 763.96,
+   "a": 760.932,
+   "b": 764.799,
+   "gap": 1.3,
+   "bytes": [
+    4565664,
+    4588848
+   ],
+   "inserts": []
+  },
+  {
+   "n": 155,
+   "text": "Kerstin skrattade när Elin frågade: \"Självklart.\"",
+   "start": 765.26,
+   "end": 769.16,
+   "a": 764.799,
+   "b": 770.689,
+   "gap": 1.48,
+   "bytes": [
+    4588848,
+    4624128
+   ],
+   "inserts": []
+  },
+  {
+   "n": 156,
+   "text": "De pratade några sekunder och sedan sa vännen till Elin att hon själv skulle komma och hämta henne.",
+   "start": 770.64,
+   "end": 776.96,
+   "a": 770.689,
+   "b": 777.153,
+   "gap": 0.0,
+   "bytes": [
+    4624128,
+    4662864
+   ],
+   "inserts": []
+  },
+  {
+   "n": 157,
+   "text": "Men det skulle ta ungefär trettiofem minuter eftersom hennes sambo hade bilen och först var på väg hem.",
+   "start": 776.96,
+   "end": 784.26,
+   "a": 777.153,
+   "b": 785.71,
+   "gap": 1.44,
+   "bytes": [
+    4662864,
+    4714272
+   ],
+   "inserts": [
+    {
+     "lemma": "sambo",
+     "forms": [
+      "sambo"
+     ],
+     "uk": "співмешканець",
+     "level": "B1",
+     "sv_file": "tts/sv_sambo.mp3",
+     "uk_file": "tts/uk_sambo.mp3"
+    }
+   ]
+  },
+  {
+   "n": 158,
+   "text": "Nu fanns en plan.",
+   "start": 785.7,
+   "end": 787.02,
+   "a": 785.71,
+   "b": 788.314,
+   "gap": 1.12,
+   "bytes": [
+    4714272,
+    4729824
+   ],
+   "inserts": []
+  },
+  {
+   "n": 159,
+   "text": "Elin tackade Kerstin och följde med henne till huset.",
+   "start": 788.14,
+   "end": 791.76,
+   "a": 788.314,
+   "b": 792.4,
+   "gap": 0.9,
+   "bytes": [
+    4729824,
+    4754448
+   ],
+   "inserts": []
+  },
+  {
+   "n": 160,
+   "text": "Det låg bara några minuters promenad från hållplatsen.",
+   "start": 792.66,
+   "end": 796.14,
+   "a": 792.4,
+   "b": 797.197,
+   "gap": 1.3,
+   "bytes": [
+    4754448,
+    4783248
+   ],
+   "inserts": []
+  },
+  {
+   "n": 161,
+   "text": "Kerstin gav henne en handduk och sa: \"Du ser ut som om du har badat med kläderna på.\"",
+   "start": 797.44,
+   "end": 802.94,
+   "a": 797.197,
+   "b": 803.921,
+   "gap": 1.38,
+   "bytes": [
+    4783248,
+    4823568
+   ],
+   "inserts": [
+    {
+     "lemma": "handduk",
+     "forms": [
+      "handduk"
+     ],
+     "uk": "рушник",
+     "level": "C1",
+     "sv_file": "tts/sv_handduk.mp3",
+     "uk_file": "tts/uk_handduk.mp3"
+    },
+    {
+     "lemma": "bada",
+     "forms": [
+      "badat"
+     ],
+     "uk": "купатися",
+     "level": "B1",
+     "sv_file": "tts/sv_bada.mp3",
+     "uk_file": "tts/uk_bada.mp3"
+    }
+   ]
+  },
+  {
+   "n": 162,
+   "text": "Elin började skratta för första gången sedan bussen försvann.",
+   "start": 804.32,
+   "end": 808.32,
+   "a": 803.921,
+   "b": 808.528,
+   "gap": 0.0,
+   "bytes": [
+    4823568,
+    4851216
+   ],
+   "inserts": []
+  },
+  {
+   "n": 163,
+   "text": "I köket var det varmt och ljust.",
+   "start": 808.32,
+   "end": 811.22,
+   "a": 808.528,
+   "b": 811.867,
+   "gap": 0.82,
+   "bytes": [
+    4851216,
+    4871232
+   ],
+   "inserts": []
+  },
+  {
+   "n": 164,
+   "text": "Kerstin satte på vattenkokaren och frågade om Elin ville ha te.",
+   "start": 812.04,
+   "end": 816.24,
+   "a": 811.867,
+   "b": 817.252,
+   "gap": 1.14,
+   "bytes": [
+    4871232,
+    4903488
+   ],
+   "inserts": [
+    {
+     "lemma": "vattenkokare",
+     "forms": [
+      "vattenkokaren"
+     ],
+     "uk": "електрочайник",
+     "level": "—",
+     "sv_file": "tts/sv_vattenkokare.mp3",
+     "uk_file": "tts/uk_vattenkokare.mp3"
+    }
+   ]
+  },
+  {
+   "n": 165,
+   "text": "Elin tackade ja och satte mobilen på laddning.",
+   "start": 817.38,
+   "end": 820.62,
+   "a": 817.252,
+   "b": 821.448,
+   "gap": 1.44,
+   "bytes": [
+    4903488,
+    4928688
+   ],
+   "inserts": [
+    {
+     "lemma": "laddning",
+     "forms": [
+      "laddning"
+     ],
+     "uk": "зарядка",
+     "level": "B2",
+     "sv_file": "tts/sv_laddning.mp3",
+     "uk_file": "tts/uk_laddning.mp3"
+    }
+   ]
+  },
+  {
+   "n": 166,
+   "text": "De började prata.",
+   "start": 822.06,
+   "end": 823.28,
+   "a": 821.448,
+   "b": 823.917,
+   "gap": 0.98,
+   "bytes": [
+    4928688,
+    4943520
+   ],
+   "inserts": []
+  },
+  {
+   "n": 167,
+   "text": "Kerstin hade bott i området i nästan fyrtio år.",
+   "start": 824.26,
+   "end": 828.0,
+   "a": 823.917,
+   "b": 828.715,
+   "gap": 1.0,
+   "bytes": [
+    4943520,
+    4972320
+   ],
+   "inserts": []
+  },
+  {
+   "n": 168,
+   "text": "Hon berättade att bussarna var bra på morgonen och eftermiddagen, men mycket färre på kvällen.",
+   "start": 829.0,
+   "end": 835.2,
+   "a": 828.715,
+   "b": 836.238,
+   "gap": 1.14,
+   "bytes": [
+    4972320,
+    5017392
+   ],
+   "inserts": []
+  },
+  {
+   "n": 169,
+   "text": "\"Här måste man alltid veta när sista bussen går\", sa hon.",
+   "start": 836.34,
+   "end": 840.3,
+   "a": 836.238,
+   "b": 840.875,
+   "gap": 0.64,
+   "bytes": [
+    5017392,
+    5045184
+   ],
+   "inserts": []
+  },
+  {
+   "n": 170,
+   "text": "\"Annars kan man få en väldigt lång kväll.\"",
+   "start": 840.94,
+   "end": 843.4,
+   "a": 840.875,
+   "b": 844.234,
+   "gap": 1.26,
+   "bytes": [
+    5045184,
+    5065344
+   ],
+   "inserts": []
+  },
+  {
+   "n": 171,
+   "text": "Elin log.",
+   "start": 844.66,
+   "end": 845.98,
+   "a": 844.234,
+   "b": 846.21,
+   "gap": 0.0,
+   "bytes": [
+    5065344,
+    5077296
+   ],
+   "inserts": []
+  },
+  {
+   "n": 172,
+   "text": "\"Det har jag förstått nu.\"",
+   "start": 845.98,
+   "end": 848.38,
+   "a": 846.21,
+   "b": 849.45,
+   "gap": 1.92,
+   "bytes": [
+    5077296,
+    5096736
+   ],
+   "inserts": []
+  },
+  {
+   "n": 173,
+   "text": "Kerstin berättade att hon själv inte körde så mycket på vintern längre.",
+   "start": 850.3,
+   "end": 854.42,
+   "a": 849.45,
+   "b": 854.94,
+   "gap": 0.84,
+   "bytes": [
+    5096736,
+    5129568
+   ],
+   "inserts": []
+  },
+  {
+   "n": 174,
+   "text": "Om det var mycket snö planerade hon resor efter bussarna.",
+   "start": 855.26,
+   "end": 859.0,
+   "a": 854.94,
+   "b": 859.642,
+   "gap": 1.18,
+   "bytes": [
+    5129568,
+    5157792
+   ],
+   "inserts": []
+  },
+  {
+   "n": 175,
+   "text": "Hon visade en pappersversion av tidtabellen som låg på kylskåpet.",
+   "start": 860.18,
+   "end": 865.9,
+   "a": 859.642,
+   "b": 865.837,
+   "gap": 0.0,
+   "bytes": [
+    5157792,
+    5195088
+   ],
+   "inserts": [
+    {
+     "lemma": "pappersversion",
+     "forms": [
+      "pappersversion"
+     ],
+     "uk": "паперова версія",
+     "level": "—",
+     "sv_file": "tts/sv_pappersversion.mp3",
+     "uk_file": "tts/uk_pappersversion.mp3"
+    },
+    {
+     "lemma": "kylskåp",
+     "forms": [
+      "kylskåpet"
+     ],
+     "uk": "холодильник",
+     "level": "C1",
+     "sv_file": "tts/sv_kylskåp.mp3",
+     "uk_file": "tts/uk_kylskåp.mp3"
+    }
+   ]
+  },
+  {
+   "n": 176,
+   "text": "Elin blev förvånad.",
+   "start": 865.9,
+   "end": 867.64,
+   "a": 865.837,
+   "b": 868.122,
+   "gap": 1.0,
+   "bytes": [
+    5195088,
+    5208768
+   ],
+   "inserts": []
+  },
+  {
+   "n": 177,
+   "text": "\"Använder du inte appen?\"",
+   "start": 868.64,
+   "end": 870.42,
+   "a": 868.122,
+   "b": 871.391,
+   "gap": 1.42,
+   "bytes": [
+    5208768,
+    5228352
+   ],
+   "inserts": []
+  },
+  {
+   "n": 178,
+   "text": "Kerstin tog en klunk te.",
+   "start": 871.84,
+   "end": 873.64,
+   "a": 871.391,
+   "b": 873.493,
+   "gap": 0.0,
+   "bytes": [
+    5228352,
+    5241024
+   ],
+   "inserts": [
+    {
+     "lemma": "klunk",
+     "forms": [
+      "klunk"
+     ],
+     "uk": "ковток",
+     "level": "—",
+     "sv_file": "tts/sv_klunk.mp3",
+     "uk_file": "tts/uk_klunk.mp3"
+    }
+   ]
+  },
+  {
+   "n": 179,
+   "text": "\"Jo, men papper behöver inget batteri.\"",
+   "start": 873.64,
+   "end": 877.54,
+   "a": 873.493,
+   "b": 878.608,
+   "gap": 1.68,
+   "bytes": [
+    5241024,
+    5271696
+   ],
+   "inserts": []
+  },
+  {
+   "n": 180,
+   "text": "Elin skrattade igen.",
+   "start": 879.22,
+   "end": 880.8,
+   "a": 878.608,
+   "b": 881.406,
+   "gap": 0.6,
+   "bytes": [
+    5271696,
+    5288400
+   ],
+   "inserts": []
+  },
+  {
+   "n": 181,
+   "text": "Det var svårt att säga emot.",
+   "start": 881.4,
+   "end": 883.36,
+   "a": 881.406,
+   "b": 885.271,
+   "gap": 2.02,
+   "bytes": [
+    5288400,
+    5311584
+   ],
+   "inserts": []
+  },
+  {
+   "n": 182,
+   "text": "Medan de väntade började Elin tänka på hur beroende hon var av mobilen.",
+   "start": 885.38,
+   "end": 891.16,
+   "a": 885.271,
+   "b": 891.873,
+   "gap": 0.96,
+   "bytes": [
+    5311584,
+    5351184
+   ],
+   "inserts": [
+    {
+     "lemma": "beroende",
+     "forms": [
+      "beroende"
+     ],
+     "uk": "залежний",
+     "level": "B2",
+     "sv_file": "tts/sv_beroende.mp3",
+     "uk_file": "tts/uk_beroende.mp3"
+    }
+   ]
+  },
+  {
+   "n": 183,
+   "text": "Biljett, karta, tidtabell, taxi, telefonnummer, kontakt med vänner.",
+   "start": 892.12,
+   "end": 900.1,
+   "a": 891.873,
+   "b": 900.33,
+   "gap": 0.0,
+   "bytes": [
+    5351184,
+    5402016
+   ],
+   "inserts": [
+    {
+     "lemma": "biljett",
+     "forms": [
+      "Biljett"
+     ],
+     "uk": "квиток",
+     "level": "B1",
+     "sv_file": "tts/sv_biljett.mp3",
+     "uk_file": "tts/uk_biljett.mp3"
+    }
+   ]
+  },
+  {
+   "n": 184,
+   "text": "Nästan allt fanns i samma lilla apparat.",
+   "start": 900.1,
+   "end": 903.92,
+   "a": 900.33,
+   "b": 904.891,
+   "gap": 1.18,
+   "bytes": [
+    5402016,
+    5429376
+   ],
+   "inserts": [
+    {
+     "lemma": "apparat",
+     "forms": [
+      "apparat"
+     ],
+     "uk": "пристрій",
+     "level": "B2",
+     "sv_file": "tts/sv_apparat.mp3",
+     "uk_file": "tts/uk_apparat.mp3"
+    }
+   ]
+  },
+  {
+   "n": 185,
+   "text": "När batteriet blev lågt hade hon plötsligt blivit mycket mer sårbar.",
+   "start": 905.1,
+   "end": 910.4,
+   "a": 904.891,
+   "b": 911.958,
+   "gap": 1.4,
+   "bytes": [
+    5429376,
+    5471712
+   ],
+   "inserts": [
+    {
+     "lemma": "sårbar",
+     "forms": [
+      "sårbar"
+     ],
+     "uk": "вразливий",
+     "level": "C1",
+     "sv_file": "tts/sv_sårbar.mp3",
+     "uk_file": "tts/uk_sårbar.mp3"
+    }
+   ]
+  },
+  {
+   "n": 186,
+   "text": "Hon tänkte på bank-ID-problemet hon en gång hade haft och log för sig själv.",
+   "start": 911.8,
+   "end": 917.36,
+   "a": 911.958,
+   "b": 918.079,
+   "gap": 1.3,
+   "bytes": [
+    5471712,
+    5508432
+   ],
+   "inserts": [
+    {
+     "lemma": "bank-id-problem",
+     "forms": [
+      "bank-ID-problemet"
+     ],
+     "uk": "проблема з банк-ID",
+     "level": "—",
+     "sv_file": "tts/sv_bank-id-problem.mp3",
+     "uk_file": "tts/uk_bank-id-problem.mp3"
+    }
+   ]
+  },
+  {
+   "n": 187,
+   "text": "Teknik gjorde livet enkelt när den fungerade, men det var bra att ha en plan när den inte gjorde det.",
+   "start": 918.66,
+   "end": 926.38,
+   "a": 918.079,
+   "b": 926.729,
+   "gap": 0.78,
+   "bytes": [
+    5508432,
+    5560416
+   ],
+   "inserts": []
+  },
+  {
+   "n": 188,
+   "text": "Samtalet gick sedan över till säkerhet.",
+   "start": 927.16,
+   "end": 929.62,
+   "a": 926.729,
+   "b": 930.085,
+   "gap": 0.74,
+   "bytes": [
+    5560416,
+    5580576
+   ],
+   "inserts": []
+  },
+  {
+   "n": 189,
+   "text": "Kerstin frågade varför Elin inte hade gått tillbaka till sin vän.",
+   "start": 930.36,
+   "end": 933.76,
+   "a": 930.085,
+   "b": 933.99,
+   "gap": 0.0,
+   "bytes": [
+    5580576,
+    5603904
+   ],
+   "inserts": []
+  },
+  {
+   "n": 190,
+   "text": "Elin förklarade att vägen var mörk och att hon inte ville gå flera kilometer längs en landsväg i regnet.",
+   "start": 933.76,
+   "end": 941.7,
+   "a": 933.99,
+   "b": 943.155,
+   "gap": 1.28,
+   "bytes": [
+    5603904,
+    5658912
+   ],
+   "inserts": []
+  },
+  {
+   "n": 191,
+   "text": "Kerstin nickade.",
+   "start": 942.98,
+   "end": 944.18,
+   "a": 943.155,
+   "b": 944.88,
+   "gap": 0.94,
+   "bytes": [
+    5658912,
+    5669280
+   ],
+   "inserts": []
+  },
+  {
+   "n": 192,
+   "text": "\"Bra.",
+   "start": 945.12,
+   "end": 945.66,
+   "a": 944.88,
+   "b": 945.432,
+   "gap": 0.44,
+   "bytes": [
+    5669280,
+    5672592
+   ],
+   "inserts": []
+  },
+  {
+   "n": 193,
+   "text": "Folk tänker ibland att de måste göra något direkt, men ibland är det bättre att stanna där man syns och ringa någon.\"",
+   "start": 946.1,
+   "end": 953.66,
+   "a": 945.432,
+   "b": 954.885,
+   "gap": 1.72,
+   "bytes": [
+    5672592,
+    5729328
+   ],
+   "inserts": []
+  },
+  {
+   "n": 194,
+   "text": "Elin tänkte på det.",
+   "start": 955.38,
+   "end": 956.84,
+   "a": 954.885,
+   "b": 957.429,
+   "gap": 0.84,
+   "bytes": [
+    5729328,
+    5744592
+   ],
+   "inserts": []
+  },
+  {
+   "n": 195,
+   "text": "Hon hade känt sig passiv när hon satt i busskuren, men kanske hade det faktiskt varit ett klokt beslut.",
+   "start": 957.68,
+   "end": 964.68,
+   "a": 957.429,
+   "b": 965.537,
+   "gap": 1.58,
+   "bytes": [
+    5744592,
+    5793264
+   ],
+   "inserts": [
+    {
+     "lemma": "passiv",
+     "forms": [
+      "passiv"
+     ],
+     "uk": "пасивний",
+     "level": "B1",
+     "sv_file": "tts/sv_passiv.mp3",
+     "uk_file": "tts/uk_passiv.mp3"
+    }
+   ]
+  },
+  {
+   "n": 196,
+   "text": "Kerstin berättade också att om Elin hade blivit mycket kall, skadad eller känt sig i verklig fara, skulle hon förstås inte ha behövt tveka att söka akut hjälp.",
+   "start": 966.26,
+   "end": 977.96,
+   "a": 965.537,
+   "b": 979.15,
+   "gap": 0.96,
+   "bytes": [
+    5793264,
+    5874912
+   ],
+   "inserts": [
+    {
+     "lemma": "tveka",
+     "forms": [
+      "tveka"
+     ],
+     "uk": "вагатися",
+     "level": "B1",
+     "sv_file": "tts/sv_tveka.mp3",
+     "uk_file": "tts/uk_tveka.mp3"
+    }
+   ]
+  },
+  {
+   "n": 197,
+   "text": "Men att missa en buss var inte automatiskt en nödsituation.",
+   "start": 978.92,
+   "end": 982.94,
+   "a": 979.15,
+   "b": 984.215,
+   "gap": 1.06,
+   "bytes": [
+    5874912,
+    5905296
+   ],
+   "inserts": [
+    {
+     "lemma": "nödsituation",
+     "forms": [
+      "nödsituation"
+     ],
+     "uk": "надзвичайна ситуація",
+     "level": "—",
+     "sv_file": "tts/sv_nödsituation.mp3",
+     "uk_file": "tts/uk_nödsituation.mp3"
+    }
+   ]
+  },
+  {
+   "n": 198,
+   "text": "Det var en viktig skillnad.",
+   "start": 984.0,
+   "end": 986.36,
+   "a": 984.215,
+   "b": 986.922,
+   "gap": 0.88,
+   "bytes": [
+    5905296,
+    5921568
+   ],
+   "inserts": []
+  },
+  {
+   "n": 199,
+   "text": "När man blir stressad kan allt kännas akut, men det hjälper att fråga sig: \"Är jag i omedelbar fara?",
+   "start": 987.24,
+   "end": 996.36,
+   "a": 986.922,
+   "b": 996.856,
+   "gap": 0.48,
+   "bytes": [
+    5921568,
+    5981184
+   ],
+   "inserts": [
+    {
+     "lemma": "stressad",
+     "forms": [
+      "stressad"
+     ],
+     "uk": "у стресі",
+     "level": "—",
+     "sv_file": "tts/sv_stressad.mp3",
+     "uk_file": "tts/uk_stressad.mp3"
+    }
+   ]
+  },
+  {
+   "n": 200,
+   "text": "Är jag skadad?",
+   "start": 996.84,
+   "end": 998.72,
+   "a": 996.856,
+   "b": 999.569,
+   "gap": 0.72,
+   "bytes": [
+    5981184,
+    5997456
+   ],
+   "inserts": []
+  },
+  {
+   "n": 201,
+   "text": "Behöver jag räddningstjänst eller sjukvård?",
+   "start": 999.44,
+   "end": 1002.66,
+   "a": 999.569,
+   "b": 1003.115,
+   "gap": 0.58,
+   "bytes": [
+    5997456,
+    6018624
+   ],
+   "inserts": [
+    {
+     "lemma": "räddningstjänst",
+     "forms": [
+      "räddningstjänst"
+     ],
+     "uk": "рятувальна служба",
+     "level": "—",
+     "sv_file": "tts/sv_räddningstjänst.mp3",
+     "uk_file": "tts/uk_räddningstjänst.mp3"
+    }
+   ]
+  },
+  {
+   "n": 202,
+   "text": "Eller behöver jag bara hitta ett säkert sätt hem?\"",
+   "start": 1003.24,
+   "end": 1006.72,
+   "a": 1003.115,
+   "b": 1007.883,
+   "gap": 1.1,
+   "bytes": [
+    6018624,
+    6047280
+   ],
+   "inserts": []
+  },
+  {
+   "n": 203,
+   "text": "För Elin var svaret det sista.",
+   "start": 1007.82,
+   "end": 1010.78,
+   "a": 1007.883,
+   "b": 1011.42,
+   "gap": 0.78,
+   "bytes": [
+    6047280,
+    6068448
+   ],
+   "inserts": []
+  },
+  {
+   "n": 204,
+   "text": "Hon var kall och blöt, men hon var säker, hade kontakt med en vän och satt nu i ett varmt hus.",
+   "start": 1011.56,
+   "end": 1019.86,
+   "a": 1011.42,
+   "b": 1020.898,
+   "gap": 1.28,
+   "bytes": [
+    6068448,
+    6125328
+   ],
+   "inserts": [
+    {
+     "lemma": "blöt",
+     "forms": [
+      "blöt",
+      "blöta"
+     ],
+     "uk": "мокра",
+     "level": "B2",
+     "sv_file": "tts/sv_blöt.mp3",
+     "uk_file": "tts/uk_blöt.mp3"
+    }
+   ]
+  },
+  {
+   "n": 205,
+   "text": "Problemet hade blivit mycket mindre bara genom att hon tog det steg för steg.",
+   "start": 1021.14,
+   "end": 1026.86,
+   "a": 1020.898,
+   "b": 1027.09,
+   "gap": 0.0,
+   "bytes": [
+    6125328,
+    6162480
+   ],
+   "inserts": []
+  },
+  {
+   "n": 206,
+   "text": "Strax efter klockan nio såg de billyktor utanför huset.",
+   "start": 1026.86,
+   "end": 1031.94,
+   "a": 1027.09,
+   "b": 1032.272,
+   "gap": 0.7,
+   "bytes": [
+    6162480,
+    6193584
+   ],
+   "inserts": [
+    {
+     "lemma": "billykt",
+     "forms": [
+      "billyktor"
+     ],
+     "uk": "фара автомобіля",
+     "level": "—",
+     "sv_file": "tts/sv_billykt.mp3",
+     "uk_file": "tts/uk_billykt.mp3"
+    }
+   ]
+  },
+  {
+   "n": 207,
+   "text": "Elins vän kom springande genom regnet med ett paraply.",
+   "start": 1032.64,
+   "end": 1036.52,
+   "a": 1032.272,
+   "b": 1037.253,
+   "gap": 0.92,
+   "bytes": [
+    6193584,
+    6223536
+   ],
+   "inserts": [
+    {
+     "lemma": "paraply",
+     "forms": [
+      "paraply"
+     ],
+     "uk": "парасоля",
+     "level": "C2",
+     "sv_file": "tts/sv_paraply.mp3",
+     "uk_file": "tts/uk_paraply.mp3"
+    }
+   ]
+  },
+  {
+   "n": 208,
+   "text": "\"Förlåt\", sa hon redan i dörren.",
+   "start": 1037.44,
+   "end": 1040.0,
+   "a": 1037.253,
+   "b": 1040.476,
+   "gap": 0.8,
+   "bytes": [
+    6223536,
+    6242832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 209,
+   "text": "Elin reste sig och kramade henne.",
+   "start": 1040.8,
+   "end": 1043.4,
+   "a": 1040.476,
+   "b": 1043.63,
+   "gap": 0.0,
+   "bytes": [
+    6242832,
+    6261840
+   ],
+   "inserts": [
+    {
+     "lemma": "krama",
+     "forms": [
+      "kramade"
+     ],
+     "uk": "обійняти",
+     "level": "B2",
+     "sv_file": "tts/sv_krama.mp3",
+     "uk_file": "tts/uk_krama.mp3"
+    }
+   ]
+  },
+  {
+   "n": 210,
+   "text": "\"Det var inte ditt fel.",
+   "start": 1043.4,
+   "end": 1045.4,
+   "a": 1043.63,
+   "b": 1045.822,
+   "gap": 0.36,
+   "bytes": [
+    6261840,
+    6274944
+   ],
+   "inserts": []
+  },
+  {
+   "n": 211,
+   "text": "Jag missade bussen.\"",
+   "start": 1045.76,
+   "end": 1046.88,
+   "a": 1045.822,
+   "b": 1047.398,
+   "gap": 1.4,
+   "bytes": [
+    6274944,
+    6284448
+   ],
+   "inserts": []
+  },
+  {
+   "n": 212,
+   "text": "Kerstin stod i köket och log.",
+   "start": 1048.28,
+   "end": 1051.04,
+   "a": 1047.398,
+   "b": 1050.841,
+   "gap": 0.0,
+   "bytes": [
+    6284448,
+    6305040
+   ],
+   "inserts": []
+  },
+  {
+   "n": 213,
+   "text": "Vännen tackade henne flera gånger för hjälpen.",
+   "start": 1051.04,
+   "end": 1054.32,
+   "a": 1050.841,
+   "b": 1054.163,
+   "gap": 0.0,
+   "bytes": [
+    6305040,
+    6324912
+   ],
+   "inserts": []
+  },
+  {
+   "n": 214,
+   "text": "Innan Elin gick skrev hon ner Kerstins namn och lovade att komma förbi med något nästa gång hon besökte området.",
+   "start": 1054.32,
+   "end": 1063.3,
+   "a": 1054.163,
+   "b": 1063.397,
+   "gap": 0.0,
+   "bytes": [
+    6324912,
+    6380352
+   ],
+   "inserts": []
+  },
+  {
+   "n": 215,
+   "text": "\"Du behöver inte\", sa Kerstin.",
+   "start": 1063.3,
+   "end": 1066.62,
+   "a": 1063.397,
+   "b": 1066.877,
+   "gap": 0.44,
+   "bytes": [
+    6380352,
+    6401232
+   ],
+   "inserts": []
+  },
+  {
+   "n": 216,
+   "text": "\"Nästa gång kommer du säkert bara komma ihåg bussen.\"",
+   "start": 1067.06,
+   "end": 1070.08,
+   "a": 1066.877,
+   "b": 1070.681,
+   "gap": 0.88,
+   "bytes": [
+    6401232,
+    6424128
+   ],
+   "inserts": []
+  },
+  {
+   "n": 217,
+   "text": "Elin skrattade.",
+   "start": 1070.96,
+   "end": 1072.5,
+   "a": 1070.681,
+   "b": 1072.929,
+   "gap": 0.48,
+   "bytes": [
+    6424128,
+    6437520
+   ],
+   "inserts": []
+  },
+  {
+   "n": 218,
+   "text": "\"Det kommer jag definitivt.\"",
+   "start": 1072.98,
+   "end": 1074.76,
+   "a": 1072.929,
+   "b": 1075.105,
+   "gap": 1.08,
+   "bytes": [
+    6437520,
+    6450624
+   ],
+   "inserts": []
+  },
+  {
+   "n": 219,
+   "text": "De satte sig i bilen och började köra mot Uppsala.",
+   "start": 1075.84,
+   "end": 1080.22,
+   "a": 1075.105,
+   "b": 1080.928,
+   "gap": 0.84,
+   "bytes": [
+    6450624,
+    6485616
+   ],
+   "inserts": []
+  },
+  {
+   "n": 220,
+   "text": "Regnet slog fortfarande mot vindrutan, men nu lät det nästan lugnande.",
+   "start": 1081.06,
+   "end": 1087.32,
+   "a": 1080.928,
+   "b": 1088.047,
+   "gap": 1.04,
+   "bytes": [
+    6485616,
+    6528240
+   ],
+   "inserts": [
+    {
+     "lemma": "vindruta",
+     "forms": [
+      "vindrutan"
+     ],
+     "uk": "лобове скло",
+     "level": "—",
+     "sv_file": "tts/sv_vindruta.mp3",
+     "uk_file": "tts/uk_vindruta.mp3"
+    },
+    {
+     "lemma": "lugnande",
+     "forms": [
+      "lugnande"
+     ],
+     "uk": "заспокійливий",
+     "level": "—",
+     "sv_file": "tts/sv_lugnande.mp3",
+     "uk_file": "tts/uk_lugnande.mp3"
+    }
+   ]
+  },
+  {
+   "n": 221,
+   "text": "Elin satt med värmen på högsta nivå och tittade ut på den mörka skogen.",
+   "start": 1088.36,
+   "end": 1094.38,
+   "a": 1088.047,
+   "b": 1095.213,
+   "gap": 0.68,
+   "bytes": [
+    6528240,
+    6571296
+   ],
+   "inserts": []
+  },
+  {
+   "n": 222,
+   "text": "För bara en timme sedan hade samma väg känts hotfull och tom.",
+   "start": 1095.06,
+   "end": 1100.54,
+   "a": 1095.213,
+   "b": 1100.355,
+   "gap": 0.0,
+   "bytes": [
+    6571296,
+    6602112
+   ],
+   "inserts": [
+    {
+     "lemma": "hotfull",
+     "forms": [
+      "hotfull"
+     ],
+     "uk": "загрозлива",
+     "level": "C1",
+     "sv_file": "tts/sv_hotfull.mp3",
+     "uk_file": "tts/uk_hotfull.mp3"
+    }
+   ]
+  },
+  {
+   "n": 223,
+   "text": "Nu satt hon tryggt i bilen och kunde tänka tydligare.",
+   "start": 1100.54,
+   "end": 1105.54,
+   "a": 1100.355,
+   "b": 1106.568,
+   "gap": 1.12,
+   "bytes": [
+    6602112,
+    6639408
+   ],
+   "inserts": [
+    {
+     "lemma": "tryggt",
+     "forms": [
+      "tryggt"
+     ],
+     "uk": "безпечно",
+     "level": "C1",
+     "sv_file": "tts/sv_tryggt.mp3",
+     "uk_file": "tts/uk_tryggt.mp3"
+    }
+   ]
+  },
+  {
+   "n": 224,
+   "text": "Hennes vän frågade vad som hade hänt från början och Elin berättade allt.",
+   "start": 1106.66,
+   "end": 1112.72,
+   "a": 1106.568,
+   "b": 1113.222,
+   "gap": 0.8,
+   "bytes": [
+    6639408,
+    6679296
+   ],
+   "inserts": []
+  },
+  {
+   "n": 225,
+   "text": "Hur hon hade sett bussen köra, hur hon ringt kundservice, hur mobilen nästan dog och hur Kerstin till slut hade kommit.",
+   "start": 1113.52,
+   "end": 1123.52,
+   "a": 1113.222,
+   "b": 1124.367,
+   "gap": 1.04,
+   "bytes": [
+    6679296,
+    6746256
+   ],
+   "inserts": []
+  },
+  {
+   "n": 226,
+   "text": "När hon berättade det lät situationen nästan som en liten film.",
+   "start": 1124.56,
+   "end": 1129.04,
+   "a": 1124.367,
+   "b": 1129.897,
+   "gap": 1.5,
+   "bytes": [
+    6746256,
+    6779376
+   ],
+   "inserts": []
+  },
+  {
+   "n": 227,
+   "text": "\"Du kommer skratta åt det här imorgon\", sa vännen.",
+   "start": 1130.54,
+   "end": 1133.62,
+   "a": 1129.897,
+   "b": 1134.003,
+   "gap": 1.0,
+   "bytes": [
+    6779376,
+    6804000
+   ],
+   "inserts": []
+  },
+  {
+   "n": 228,
+   "text": "Elin tittade på sina våta skor.",
+   "start": 1134.62,
+   "end": 1137.38,
+   "a": 1134.003,
+   "b": 1138.419,
+   "gap": 1.04,
+   "bytes": [
+    6804000,
+    6830496
+   ],
+   "inserts": []
+  },
+  {
+   "n": 229,
+   "text": "\"Inte riktigt än.\"",
+   "start": 1138.42,
+   "end": 1139.82,
+   "a": 1138.419,
+   "b": 1140.137,
+   "gap": 0.56,
+   "bytes": [
+    6830496,
+    6840864
+   ],
+   "inserts": []
+  },
+  {
+   "n": 230,
+   "text": "När Elin kom hem var klockan nästan tio.",
+   "start": 1140.38,
+   "end": 1143.08,
+   "a": 1140.137,
+   "b": 1143.717,
+   "gap": 0.82,
+   "bytes": [
+    6840864,
+    6862320
+   ],
+   "inserts": []
+  },
+  {
+   "n": 231,
+   "text": "Hon hängde den blöta jackan i badrummet, tog en varm dusch och gjorde en smörgås.",
+   "start": 1143.9,
+   "end": 1149.52,
+   "a": 1143.717,
+   "b": 1150.041,
+   "gap": 0.6,
+   "bytes": [
+    6862320,
+    6900192
+   ],
+   "inserts": [
+    {
+     "lemma": "badrum",
+     "forms": [
+      "badrummet"
+     ],
+     "uk": "ванна кімната",
+     "level": "B2",
+     "sv_file": "tts/sv_badrum.mp3",
+     "uk_file": "tts/uk_badrum.mp3"
+    },
+    {
+     "lemma": "dusch",
+     "forms": [
+      "dusch"
+     ],
+     "uk": "душ",
+     "level": "B2",
+     "sv_file": "tts/sv_dusch.mp3",
+     "uk_file": "tts/uk_dusch.mp3"
+    },
+    {
+     "lemma": "smörgås",
+     "forms": [
+      "smörgås"
+     ],
+     "uk": "бутерброд",
+     "level": "C2",
+     "sv_file": "tts/sv_smörgås.mp3",
+     "uk_file": "tts/uk_smörgås.mp3"
+    }
+   ]
+  },
+  {
+   "n": 232,
+   "text": "Sen satte hon sig i soffan med mobilen.",
+   "start": 1150.12,
+   "end": 1152.94,
+   "a": 1150.041,
+   "b": 1153.44,
+   "gap": 0.82,
+   "bytes": [
+    6900192,
+    6920640
+   ],
+   "inserts": [
+    {
+     "lemma": "soffa",
+     "forms": [
+      "soffan"
+     ],
+     "uk": "диван",
+     "level": "B1",
+     "sv_file": "tts/sv_soffa.mp3",
+     "uk_file": "tts/uk_soffa.mp3"
+    }
+   ]
+  },
+  {
+   "n": 233,
+   "text": "Hon öppnade trafikappen igen och tittade på hållplatsen.",
+   "start": 1153.76,
+   "end": 1157.8,
+   "a": 1153.44,
+   "b": 1158.03,
+   "gap": 0.0,
+   "bytes": [
+    6920640,
+    6948144
+   ],
+   "inserts": []
+  },
+  {
+   "n": 234,
+   "text": "Björkebo Vägskäl.",
+   "start": 1157.8,
+   "end": 1160.46,
+   "a": 1158.03,
+   "b": 1161.06,
+   "gap": 0.8,
+   "bytes": [
+    6948144,
+    6966432
+   ],
+   "inserts": []
+  },
+  {
+   "n": 235,
+   "text": "Där stod fortfarande nästa avgång, 06:38.",
+   "start": 1161.26,
+   "end": 1167.54,
+   "a": 1161.06,
+   "b": 1167.517,
+   "gap": 0.0,
+   "bytes": [
+    6966432,
+    7005168
+   ],
+   "inserts": [
+    {
+     "lemma": "avgång",
+     "forms": [
+      "avgång",
+      "Avgång"
+     ],
+     "uk": "відправлення",
+     "level": "B2",
+     "sv_file": "tts/sv_avgång.mp3",
+     "uk_file": "tts/uk_avgång.mp3"
+    }
+   ]
+  },
+  {
+   "n": 236,
+   "text": "Hon tänkte på hur annorlunda kvällen hade blivit på grund av några få minuter.",
+   "start": 1167.54,
+   "end": 1174.08,
+   "a": 1167.517,
+   "b": 1174.878,
+   "gap": 0.76,
+   "bytes": [
+    7005168,
+    7049232
+   ],
+   "inserts": []
+  },
+  {
+   "n": 237,
+   "text": "Om hon hade gått från vännen fem minuter tidigare hade hon varit hemma för länge sedan.",
+   "start": 1174.84,
+   "end": 1180.72,
+   "a": 1174.878,
+   "b": 1181.399,
+   "gap": 0.88,
+   "bytes": [
+    7049232,
+    7088400
+   ],
+   "inserts": []
+  },
+  {
+   "n": 238,
+   "text": "Men samtidigt hade hon lärt sig mer under de här två timmarna än hon hade gjort under många vanliga bussresor.",
+   "start": 1181.6,
+   "end": 1189.46,
+   "a": 1181.399,
+   "b": 1189.69,
+   "gap": 0.0,
+   "bytes": [
+    7088400,
+    7138080
+   ],
+   "inserts": [
+    {
+     "lemma": "bussresa",
+     "forms": [
+      "bussresor"
+     ],
+     "uk": "поїздка автобусом",
+     "level": "—",
+     "sv_file": "tts/sv_bussresa.mp3",
+     "uk_file": "tts/uk_bussresa.mp3"
+    }
+   ]
+  },
+  {
+   "n": 239,
+   "text": "Hon hade lärt sig att läsa hela tidtabellen, inte bara nästa buss i appen.",
+   "start": 1189.46,
+   "end": 1196.22,
+   "a": 1189.69,
+   "b": 1196.743,
+   "gap": 0.62,
+   "bytes": [
+    7138080,
+    7180416
+   ],
+   "inserts": []
+  },
+  {
+   "n": 240,
+   "text": "Hon hade lärt sig att det kan finnas mycket få kvällsbussar utanför städerna.",
+   "start": 1196.84,
+   "end": 1202.52,
+   "a": 1196.743,
+   "b": 1203.243,
+   "gap": 0.88,
+   "bytes": [
+    7180416,
+    7219440
+   ],
+   "inserts": [
+    {
+     "lemma": "kvällsbuss",
+     "forms": [
+      "kvällsbussar"
+     ],
+     "uk": "вечірній автобус",
+     "level": "—",
+     "sv_file": "tts/sv_kvällsbuss.mp3",
+     "uk_file": "tts/uk_kvällsbuss.mp3"
+    }
+   ]
+  },
+  {
+   "n": 241,
+   "text": "Hon hade lärt sig att mobilen behöver batteri när man är långt hemifrån.",
+   "start": 1203.4,
+   "end": 1208.38,
+   "a": 1203.243,
+   "b": 1209.056,
+   "gap": 1.08,
+   "bytes": [
+    7219440,
+    7254288
+   ],
+   "inserts": []
+  },
+  {
+   "n": 242,
+   "text": "Och framför allt hade hon lärt sig att panik inte hjälper när en plan går fel.",
+   "start": 1209.46,
+   "end": 1215.5,
+   "a": 1209.056,
+   "b": 1215.881,
+   "gap": 0.5,
+   "bytes": [
+    7254288,
+    7295328
+   ],
+   "inserts": [
+    {
+     "lemma": "panik",
+     "forms": [
+      "panik"
+     ],
+     "uk": "паніка",
+     "level": "B1",
+     "sv_file": "tts/sv_panik.mp3",
+     "uk_file": "tts/uk_panik.mp3"
+    }
+   ]
+  },
+  {
+   "n": 243,
+   "text": "Nästa dag skickade Elin ett meddelande till Kerstin och tackade igen.",
+   "start": 1216.0,
+   "end": 1220.66,
+   "a": 1215.881,
+   "b": 1221.183,
+   "gap": 0.62,
+   "bytes": [
+    7295328,
+    7327152
+   ],
+   "inserts": []
+  },
+  {
+   "n": 244,
+   "text": "Sen gick hon till en butik och köpte en liten powerbank.",
+   "start": 1221.28,
+   "end": 1225.12,
+   "a": 1221.183,
+   "b": 1225.602,
+   "gap": 0.42,
+   "bytes": [
+    7327152,
+    7353648
+   ],
+   "inserts": [
+    {
+     "lemma": "powerbank",
+     "forms": [
+      "powerbank"
+     ],
+     "uk": "павербанк",
+     "level": "—",
+     "sv_file": "tts/sv_powerbank.mp3",
+     "uk_file": "tts/uk_powerbank.mp3"
+    }
+   ]
+  },
+  {
+   "n": 245,
+   "text": "Hon la den i väskan och skickade en bild till sin vän.",
+   "start": 1225.54,
+   "end": 1228.92,
+   "a": 1225.602,
+   "b": 1229.15,
+   "gap": 0.0,
+   "bytes": [
+    7353648,
+    7374960
+   ],
+   "inserts": []
+  },
+  {
+   "n": 246,
+   "text": "\"Min nya bästa vän.\"",
+   "start": 1228.92,
+   "end": 1232.5,
+   "a": 1229.15,
+   "b": 1232.309,
+   "gap": 0.0,
+   "bytes": [
+    7374960,
+    7393824
+   ],
+   "inserts": []
+  },
+  {
+   "n": 247,
+   "text": "Vännen svarade med en skrattande emoji och skrev: \"Och nästa gång kör jag dig till hållplatsen.\"",
+   "start": 1232.5,
+   "end": 1239.5,
+   "a": 1232.309,
+   "b": 1240.113,
+   "gap": 1.01,
+   "bytes": [
+    7393824,
+    7440624
+   ],
+   "inserts": [
+    {
+     "lemma": "skrattande",
+     "forms": [
+      "skrattande"
+     ],
+     "uk": "усміхнений",
+     "level": "—",
+     "sv_file": "tts/sv_skrattande.mp3",
+     "uk_file": "tts/uk_skrattande.mp3"
+    },
+    {
+     "lemma": "emoji",
+     "forms": [
+      "emoji"
+     ],
+     "uk": "емодзі",
+     "level": "—",
+     "sv_file": "tts/sv_emoji.mp3",
+     "uk_file": "tts/uk_emoji.mp3"
+    }
+   ]
+  },
+  {
+   "n": 248,
+   "text": "Elin svarade: \"Ja, tack.\"",
+   "start": 1240.51,
+   "end": 1242.62,
+   "a": 1240.113,
+   "b": 1243.872,
+   "gap": 1.48,
+   "bytes": [
+    7440624,
+    7463232
+   ],
+   "inserts": []
+  },
+  {
+   "n": 249,
+   "text": "Några veckor senare besökte hon samma vän igen.",
+   "start": 1244.1,
+   "end": 1247.86,
+   "a": 1243.872,
+   "b": 1248.459,
+   "gap": 0.62,
+   "bytes": [
+    7463232,
+    7490736
+   ],
+   "inserts": []
+  },
+  {
+   "n": 250,
+   "text": "Den här gången kontrollerade hon bussarna redan på morgonen.",
+   "start": 1248.48,
+   "end": 1252.38,
+   "a": 1248.459,
+   "b": 1253.088,
+   "gap": 0.84,
+   "bytes": [
+    7490736,
+    7518528
+   ],
+   "inserts": []
+  },
+  {
+   "n": 251,
+   "text": "Sista bussen gick 19:40.",
+   "start": 1253.22,
+   "end": 1255.76,
+   "a": 1253.088,
+   "b": 1255.75,
+   "gap": 0.0,
+   "bytes": [
+    7518528,
+    7534512
+   ],
+   "inserts": []
+  },
+  {
+   "n": 252,
+   "text": "Hon ställde ett alarm på mobilen klockan 19:00.",
+   "start": 1255.76,
+   "end": 1261.3,
+   "a": 1255.75,
+   "b": 1261.484,
+   "gap": 0.0,
+   "bytes": [
+    7534512,
+    7568928
+   ],
+   "inserts": [
+    {
+     "lemma": "alarm",
+     "forms": [
+      "alarm"
+     ],
+     "uk": "будильник",
+     "level": "C2",
+     "sv_file": "tts/sv_alarm.mp3",
+     "uk_file": "tts/uk_alarm.mp3"
+    }
+   ]
+  },
+  {
+   "n": 253,
+   "text": "Vid halv sju började vännen skratta.",
+   "start": 1261.3,
+   "end": 1264.66,
+   "a": 1261.484,
+   "b": 1265.29,
+   "gap": 0.73,
+   "bytes": [
+    7568928,
+    7591680
+   ],
+   "inserts": []
+  },
+  {
+   "n": 254,
+   "text": "\"Du har blivit väldigt organiserad.\"",
+   "start": 1265.39,
+   "end": 1268.1,
+   "a": 1265.29,
+   "b": 1268.682,
+   "gap": 1.04,
+   "bytes": [
+    7591680,
+    7612128
+   ],
+   "inserts": []
+  },
+  {
+   "n": 255,
+   "text": "Elin tog på sig jackan.",
+   "start": 1269.14,
+   "end": 1271.0,
+   "a": 1268.682,
+   "b": 1271.403,
+   "gap": 0.68,
+   "bytes": [
+    7612128,
+    7628400
+   ],
+   "inserts": []
+  },
+  {
+   "n": 256,
+   "text": "\"En höststorm kan förändra en människa.\"",
+   "start": 1271.68,
+   "end": 1274.48,
+   "a": 1271.403,
+   "b": 1275.831,
+   "gap": 1.45,
+   "bytes": [
+    7628400,
+    7655040
+   ],
+   "inserts": [
+    {
+     "lemma": "höststorm",
+     "forms": [
+      "höststorm"
+     ],
+     "uk": "осінній шторм",
+     "level": "—",
+     "sv_file": "tts/sv_höststorm.mp3",
+     "uk_file": "tts/uk_höststorm.mp3"
+    }
+   ]
+  },
+  {
+   "n": 257,
+   "text": "De gick tillsammans till hållplatsen.",
+   "start": 1275.93,
+   "end": 1278.38,
+   "a": 1275.831,
+   "b": 1278.801,
+   "gap": 0.52,
+   "bytes": [
+    7655040,
+    7672752
+   ],
+   "inserts": []
+  },
+  {
+   "n": 258,
+   "text": "Det var mörkt, men vädret var lugnt.",
+   "start": 1278.9,
+   "end": 1281.56,
+   "a": 1278.801,
+   "b": 1281.526,
+   "gap": 0.0,
+   "bytes": [
+    7672752,
+    7689168
+   ],
+   "inserts": []
+  },
+  {
+   "n": 259,
+   "text": "När bussen kom stod Elin redan där tio minuter för tidigt.",
+   "start": 1281.56,
+   "end": 1287.12,
+   "a": 1281.526,
+   "b": 1287.097,
+   "gap": 1.04,
+   "bytes": [
+    7689168,
+    7722576
+   ],
+   "inserts": []
+  },
+  {
+   "n": 260,
+   "text": "Chauffören öppnade dörren och hon gick ombord.",
+   "start": 1288.16,
+   "end": 1290.96,
+   "a": 1287.097,
+   "b": 1292.017,
+   "gap": 1.24,
+   "bytes": [
+    7722576,
+    7752096
+   ],
+   "inserts": [
+    {
+     "lemma": "ombord",
+     "forms": [
+      "ombord"
+     ],
+     "uk": "на борт",
+     "level": "B1",
+     "sv_file": "tts/sv_ombord.mp3",
+     "uk_file": "tts/uk_ombord.mp3"
+    }
+   ]
+  },
+  {
+   "n": 261,
+   "text": "Hon satte sig vid fönstret och såg hållplatsen försvinna bakom sig.",
+   "start": 1292.2,
+   "end": 1297.12,
+   "a": 1292.017,
+   "b": 1297.797,
+   "gap": 0.92,
+   "bytes": [
+    7752096,
+    7786800
+   ],
+   "inserts": []
+  },
+  {
+   "n": 262,
+   "text": "Den såg liten och helt vanlig ut.",
+   "start": 1298.04,
+   "end": 1301.18,
+   "a": 1297.797,
+   "b": 1301.194,
+   "gap": 0.0,
+   "bytes": [
+    7786800,
+    7807104
+   ],
+   "inserts": []
+  },
+  {
+   "n": 263,
+   "text": "Ingen som körde förbi skulle veta att Elin en regnig kväll hade stått där och trott att hon kanske skulle bli kvar hela natten.",
+   "start": 1301.18,
+   "end": 1311.54,
+   "a": 1301.194,
+   "b": 1311.809,
+   "gap": 0.46,
+   "bytes": [
+    7807104,
+    7870896
+   ],
+   "inserts": [
+    {
+     "lemma": "regnig",
+     "forms": [
+      "regnig"
+     ],
+     "uk": "дощовий",
+     "level": "—",
+     "sv_file": "tts/sv_regnig.mp3",
+     "uk_file": "tts/uk_regnig.mp3"
+    }
+   ]
+  },
+  {
+   "n": 264,
+   "text": "På vägen hem tänkte hon på hur annorlunda vardagen kan vara beroende på var i Sverige man befinner sig.",
+   "start": 1312.0,
+   "end": 1319.72,
+   "a": 1311.809,
+   "b": 1319.95,
+   "gap": 0.0,
+   "bytes": [
+    7870896,
+    7919712
+   ],
+   "inserts": []
+  },
+  {
+   "n": 265,
+   "text": "I en stor stad kanske nästa buss kommer om tio minuter.",
+   "start": 1319.72,
+   "end": 1325.46,
+   "a": 1319.95,
+   "b": 1325.828,
+   "gap": 0.48,
+   "bytes": [
+    7919712,
+    7954992
+   ],
+   "inserts": []
+  },
+  {
+   "n": 266,
+   "text": "Det finns tunnelbana, taxi, butiker och människor omkring dig.",
+   "start": 1325.94,
+   "end": 1331.02,
+   "a": 1325.828,
+   "b": 1331.72,
+   "gap": 0.98,
+   "bytes": [
+    7954992,
+    7990272
+   ],
+   "inserts": [
+    {
+     "lemma": "tunnelbana",
+     "forms": [
+      "tunnelbana"
+     ],
+     "uk": "метро",
+     "level": "B1",
+     "sv_file": "tts/sv_tunnelbana.mp3",
+     "uk_file": "tts/uk_tunnelbana.mp3"
+    }
+   ]
+  },
+  {
+   "n": 267,
+   "text": "På landsbygden kan nästa buss komma flera timmar senare eller först nästa dag.",
+   "start": 1332.0,
+   "end": 1338.86,
+   "a": 1331.72,
+   "b": 1339.839,
+   "gap": 1.12,
+   "bytes": [
+    7990272,
+    8039088
+   ],
+   "inserts": []
+  },
+  {
+   "n": 268,
+   "text": "Det betyder inte att livet där är sämre, men det kräver ibland mer planering.",
+   "start": 1339.98,
+   "end": 1346.78,
+   "a": 1339.839,
+   "b": 1347.743,
+   "gap": 0.84,
+   "bytes": [
+    8039088,
+    8086464
+   ],
+   "inserts": []
+  },
+  {
+   "n": 269,
+   "text": "Man behöver känna till avstånden, tiderna och vilka alternativ som finns.",
+   "start": 1347.62,
+   "end": 1353.96,
+   "a": 1347.743,
+   "b": 1355.124,
+   "gap": 1.04,
+   "bytes": [
+    8086464,
+    8130816
+   ],
+   "inserts": []
+  },
+  {
+   "n": 270,
+   "text": "För någon som nyligen har flyttat till Sverige är det lätt att tro att kollektivtrafiken fungerar ungefär likadant överallt.",
+   "start": 1355.0,
+   "end": 1365.02,
+   "a": 1355.124,
+   "b": 1365.933,
+   "gap": 0.76,
+   "bytes": [
+    8130816,
+    8195616
+   ],
+   "inserts": [
+    {
+     "lemma": "kollektivtrafik",
+     "forms": [
+      "kollektivtrafiken"
+     ],
+     "uk": "громадський транспорт",
+     "level": "B1",
+     "sv_file": "tts/sv_kollektivtrafik.mp3",
+     "uk_file": "tts/uk_kollektivtrafik.mp3"
+    },
+    {
+     "lemma": "likadan",
+     "forms": [
+      "likadant"
+     ],
+     "uk": "однаково",
+     "level": "B1",
+     "sv_file": "tts/sv_likadan.mp3",
+     "uk_file": "tts/uk_likadan.mp3"
+    }
+   ]
+  },
+  {
+   "n": 271,
+   "text": "Men en busshållplats mitt i Stockholm och en busshållplats bredvid en mörk skog är två väldigt olika platser efter klockan åtta på kvällen.",
+   "start": 1365.78,
+   "end": 1377.34,
+   "a": 1365.933,
+   "b": 1378.927,
+   "gap": 1.64,
+   "bytes": [
+    8195616,
+    8273520
+   ],
+   "inserts": [
+    {
+     "lemma": "olika",
+     "forms": [
+      "olika"
+     ],
+     "uk": "різний",
+     "level": "—",
+     "sv_file": "tts/sv_olika.mp3",
+     "uk_file": "tts/uk_olika.mp3"
+    }
+   ]
+  },
+  {
+   "n": 272,
+   "text": "Elin hade också förstått något om svenska ord som hon tidigare bara hade sett i böcker.",
+   "start": 1378.98,
+   "end": 1403.56,
+   "a": 1378.927,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8273520,
+    8420832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 273,
+   "text": "Sista bussen.",
+   "start": 1403.56,
+   "end": 1403.56,
+   "a": 1403.46,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8420832,
+    8420832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 274,
+   "text": "Inställd.",
+   "start": 1403.56,
+   "end": 1403.56,
+   "a": 1403.46,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8420832,
+    8420832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 275,
+   "text": "Försenad.",
+   "start": 1403.56,
+   "end": 1403.56,
+   "a": 1403.46,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8420832,
+    8420832
+   ],
+   "inserts": [
+    {
+     "lemma": "försenad",
+     "forms": [
+      "Försenad"
+     ],
+     "uk": "із запізненням",
+     "level": "—",
+     "sv_file": "tts/sv_försenad.mp3",
+     "uk_file": "tts/uk_försenad.mp3"
+    }
+   ]
+  },
+  {
+   "n": 276,
+   "text": "Hållplats.",
+   "start": 1403.56,
+   "end": 1403.56,
+   "a": 1403.46,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8420832,
+    8420832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 277,
+   "text": "Avgång.",
+   "start": 1403.56,
+   "end": 1403.56,
+   "a": 1403.46,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8420832,
+    8420832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 278,
+   "text": "Tidtabell.",
+   "start": 1403.56,
+   "end": 1403.56,
+   "a": 1403.46,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8420832,
+    8420832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 279,
+   "text": "Kundservice.",
+   "start": 1403.56,
+   "end": 1403.56,
+   "a": 1403.46,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8420832,
+    8420832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 280,
+   "text": "Täckning.",
+   "start": 1403.56,
+   "end": 1403.56,
+   "a": 1403.46,
+   "b": 1403.46,
+   "gap": 0.0,
+   "bytes": [
+    8420832,
+    8420832
+   ],
+   "inserts": []
+  },
+  {
+   "n": 281,
+   "text": "Orden hade plötsligt fått en verklig situation.",
+   "start": 1403.56,
+   "end": 1407.4,
+   "a": 1403.46,
+   "b": 1408.862,
+   "gap": 1.32,
+   "bytes": [
+    8420832,
+    8453232
+   ],
+   "inserts": []
+  },
+  {
+   "n": 282,
+   "text": "När hon senare hörde någon säga: \"Jag måste gå nu, annars missar jag sista bussen\", förstod hon exakt varför personen reste sig så snabbt.",
+   "start": 1408.72,
+   "end": 1420.24,
+   "a": 1408.862,
+   "b": 1420.505,
+   "gap": 0.22,
+   "bytes": [
+    8453232,
+    8523072
+   ],
+   "inserts": []
+  },
+  {
+   "n": 283,
+   "text": "Men det Elin mindes bäst var inte regnet, den tomma vägen eller den låga batterinivån.",
+   "start": 1420.46,
+   "end": 1428.76,
+   "a": 1420.505,
+   "b": 1428.989,
+   "gap": 0.0,
+   "bytes": [
+    8523072,
+    8573904
+   ],
+   "inserts": [
+    {
+     "lemma": "batterinivå",
+     "forms": [
+      "batterinivån"
+     ],
+     "uk": "рівень батареї",
+     "level": "—",
+     "sv_file": "tts/sv_batterinivå.mp3",
+     "uk_file": "tts/uk_batterinivå.mp3"
+    }
+   ]
+  },
+  {
+   "n": 284,
+   "text": "Hon mindes ljuset från Kerstins bil.",
+   "start": 1428.76,
+   "end": 1433.2,
+   "a": 1428.989,
+   "b": 1433.689,
+   "gap": 1.2,
+   "bytes": [
+    8573904,
+    8602128
+   ],
+   "inserts": []
+  },
+  {
+   "n": 285,
+   "text": "En person hade sett en främling stå ensam vid en hållplats och hade valt att fråga om allt var okej.",
+   "start": 1434.4,
+   "end": 1442.02,
+   "a": 1433.689,
+   "b": 1442.842,
+   "gap": 1.34,
+   "bytes": [
+    8602128,
+    8656992
+   ],
+   "inserts": [
+    {
+     "lemma": "främling",
+     "forms": [
+      "främling"
+     ],
+     "uk": "незнайомець",
+     "level": "B2",
+     "sv_file": "tts/sv_främling.mp3",
+     "uk_file": "tts/uk_främling.mp3"
+    },
+    {
+     "lemma": "okej",
+     "forms": [
+      "okej"
+     ],
+     "uk": "гаразд",
+     "level": "B1",
+     "sv_file": "tts/sv_okej.mp3",
+     "uk_file": "tts/uk_okej.mp3"
+    }
+   ]
+  },
+  {
+   "n": 286,
+   "text": "Det lilla beslutet hade förändrat hela kvällen.",
+   "start": 1443.36,
+   "end": 1447.66,
+   "a": 1442.842,
+   "b": 1448.269,
+   "gap": 2.16,
+   "bytes": [
+    8656992,
+    8689680
+   ],
+   "inserts": []
+  },
+  {
+   "n": 287,
+   "text": "När något oväntat händer i ett nytt land kan det kännas extra svårt.",
+   "start": 1449.82,
+   "end": 1454.98,
+   "a": 1448.269,
+   "b": 1455.025,
+   "gap": 0.0,
+   "bytes": [
+    8689680,
+    8730144
+   ],
+   "inserts": [
+    {
+     "lemma": "oväntad",
+     "forms": [
+      "oväntat"
+     ],
+     "uk": "несподіваний",
+     "level": "B1",
+     "sv_file": "tts/sv_oväntad.mp3",
+     "uk_file": "tts/uk_oväntad.mp3"
+    }
+   ]
+  },
+  {
+   "n": 288,
+   "text": "Man måste inte bara lösa problemet, man måste göra det på ett språk man fortfarande lär sig och i ett system man kanske inte känner.",
+   "start": 1454.98,
+   "end": 1465.68,
+   "a": 1455.025,
+   "b": 1466.324,
+   "gap": 1.14,
+   "bytes": [
+    8730144,
+    8797968
+   ],
+   "inserts": []
+  },
+  {
+   "n": 289,
+   "text": "Men Elin hade klarat det.",
+   "start": 1466.82,
+   "end": 1469.08,
+   "a": 1466.324,
+   "b": 1470.06,
+   "gap": 0.89,
+   "bytes": [
+    8797968,
+    8820288
+   ],
+   "inserts": []
+  },
+  {
+   "n": 290,
+   "text": "Hon hade ringt kundservice.",
+   "start": 1469.97,
+   "end": 1471.82,
+   "a": 1470.06,
+   "b": 1472.255,
+   "gap": 0.54,
+   "bytes": [
+    8820288,
+    8833536
+   ],
+   "inserts": []
+  },
+  {
+   "n": 291,
+   "text": "Hon hade förklarat var hon var.",
+   "start": 1472.36,
+   "end": 1474.36,
+   "a": 1472.255,
+   "b": 1474.86,
+   "gap": 0.67,
+   "bytes": [
+    8833536,
+    8849088
+   ],
+   "inserts": []
+  },
+  {
+   "n": 292,
+   "text": "Hon hade förstått informationen.",
+   "start": 1475.03,
+   "end": 1477.24,
+   "a": 1474.86,
+   "b": 1477.663,
+   "gap": 0.38,
+   "bytes": [
+    8849088,
+    8865936
+   ],
+   "inserts": []
+  },
+  {
+   "n": 293,
+   "text": "Hon hade gjort en ny plan när den första inte fungerade och hon hade vågat be om hjälp.",
+   "start": 1477.62,
+   "end": 1485.7,
+   "a": 1477.663,
+   "b": 1485.905,
+   "gap": 0.52,
+   "bytes": [
+    8865936,
+    8915472
+   ],
+   "inserts": []
+  },
+  {
+   "n": 294,
+   "text": "Några månader senare berättade hon historien för en ny kollega som precis hade flyttat till Sverige.",
+   "start": 1486.22,
+   "end": 1492.36,
+   "a": 1485.905,
+   "b": 1493.087,
+   "gap": 1.02,
+   "bytes": [
+    8915472,
+    8958528
+   ],
+   "inserts": []
+  },
+  {
+   "n": 295,
+   "text": "Kollegan frågade: \"Vad gjorde du när du förstod att det inte gick fler bussar?\"",
+   "start": 1493.38,
+   "end": 1498.48,
+   "a": 1493.087,
+   "b": 1499.028,
+   "gap": 1.0,
+   "bytes": [
+    8958528,
+    8994240
+   ],
+   "inserts": []
+  },
+  {
+   "n": 296,
+   "text": "Elin tänkte efter.",
+   "start": 1499.48,
+   "end": 1501.06,
+   "a": 1499.028,
+   "b": 1501.718,
+   "gap": 1.31,
+   "bytes": [
+    8994240,
+    9010368
+   ],
+   "inserts": []
+  },
+  {
+   "n": 297,
+   "text": "\"Först fick jag panik\", sa hon.",
+   "start": 1502.37,
+   "end": 1504.48,
+   "a": 1501.718,
+   "b": 1504.823,
+   "gap": 0.68,
+   "bytes": [
+    9010368,
+    9028944
+   ],
+   "inserts": []
+  },
+  {
+   "n": 298,
+   "text": "\"Sen gjorde jag en sak i taget.\"",
+   "start": 1505.16,
+   "end": 1508.16,
+   "a": 1504.823,
+   "b": 1508.988,
+   "gap": 0.92,
+   "bytes": [
+    9028944,
+    9053856
+   ],
+   "inserts": []
+  },
+  {
+   "n": 299,
+   "text": "Hon berättade om trafikappen, kundservice, batteriet och kvinnan som hjälpte henne.",
+   "start": 1509.08,
+   "end": 1515.62,
+   "a": 1508.988,
+   "b": 1516.41,
+   "gap": 1.26,
+   "bytes": [
+    9053856,
+    9098496
+   ],
+   "inserts": []
+  },
+  {
+   "n": 300,
+   "text": "Kollegan skrattade och frågade om hon fortfarande åkte buss på landsbygden.",
+   "start": 1516.88,
+   "end": 1521.52,
+   "a": 1516.41,
+   "b": 1522.555,
+   "gap": 1.26,
+   "bytes": [
+    9098496,
+    9135360
+   ],
+   "inserts": []
+  },
+  {
+   "n": 301,
+   "text": "\"Självklart\", svarade Elin.",
+   "start": 1522.78,
+   "end": 1524.56,
+   "a": 1522.555,
+   "b": 1524.893,
+   "gap": 0.5,
+   "bytes": [
+    9135360,
+    9149328
+   ],
+   "inserts": []
+  },
+  {
+   "n": 302,
+   "text": "\"Men nu vet jag alltid när den sista går.\"",
+   "start": 1525.06,
+   "end": 1528.34,
+   "a": 1524.893,
+   "b": 1528.697,
+   "gap": 0.6,
+   "bytes": [
+    9149328,
+    9172224
+   ],
+   "inserts": []
+  },
+  {
+   "n": 303,
+   "text": "Och kanske var det hela lärdomen från den där kvällen.",
+   "start": 1528.94,
+   "end": 1532.5,
+   "a": 1528.697,
+   "b": 1533.347,
+   "gap": 0.8,
+   "bytes": [
+    9172224,
+    9200016
+   ],
+   "inserts": [
+    {
+     "lemma": "lärdom",
+     "forms": [
+      "lärdomen"
+     ],
+     "uk": "урок",
+     "level": "B1",
+     "sv_file": "tts/sv_lärdom.mp3",
+     "uk_file": "tts/uk_lärdom.mp3"
+    }
+   ]
+  },
+  {
+   "n": 304,
+   "text": "En dålig dag behöver inte bli en katastrof bara för att planen går sönder.",
+   "start": 1533.3,
+   "end": 1538.92,
+   "a": 1533.347,
+   "b": 1539.498,
+   "gap": 1.36,
+   "bytes": [
+    9200016,
+    9237024
+   ],
+   "inserts": []
+  },
+  {
+   "n": 305,
+   "text": "Ibland måste man stå kvar en stund i regnet, läsa skylten en gång till och hitta nästa steg.",
+   "start": 1540.28,
+   "end": 1547.76,
+   "a": 1539.498,
+   "b": 1548.316,
+   "gap": 1.26,
+   "bytes": [
+    9237024,
+    9289872
+   ],
+   "inserts": []
+  },
+  {
+   "n": 306,
+   "text": "För i Sverige, precis som överallt annars, kommer inte alltid nästa buss när man vill.",
+   "start": 1549.02,
+   "end": 1556.52,
+   "a": 1548.316,
+   "b": 1556.692,
+   "gap": 0.0,
+   "bytes": [
+    9289872,
+    9340128
+   ],
+   "inserts": []
+  },
+  {
+   "n": 307,
+   "text": "Och ibland kommer den inte förrän 06:38 nästa morgon.",
+   "start": 1556.52,
+   "end": 1562.42,
+   "a": 1556.692,
+   "b": 1583.472,
+   "gap": null,
+   "bytes": [
+    9340128,
+    9500832
+   ],
+   "inserts": []
+  }
+ ],
+ "sv_voice": "sv-SE-SofieNeural",
+ "uk_voice": "uk-UA-PolinaNeural"
+}
