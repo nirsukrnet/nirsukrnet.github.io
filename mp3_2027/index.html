@@ -152,6 +152,10 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 <style id="mp3_2027">
 /* mp3_2027: word markup, settings dialog */
 .w{border-radius:4px}
+/* незнайоме слово в оригіналі підсвічується завжди, незалежно від розмітки */
+.w[data-st=unknown]{background:#ffd9a8;color:#5a2d00}
+html[data-theme^=dark] .w[data-st=unknown]{background:#6b3a0a;color:#ffe2bf}
+@media (prefers-color-scheme:dark){html:not([data-theme]) .w[data-st=unknown]{background:#6b3a0a;color:#ffe2bf}}
 html.markup .w{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--mut) 70%,transparent);text-underline-offset:3px}
 html.markup .w[data-st=unknown]{background:#ffd9a8;color:#5a2d00;text-decoration:none}
 html.markup .w[data-st=known]{background:#c9f0d2;color:#0f4a22;text-decoration:none}
@@ -164,7 +168,12 @@ html[data-theme^=dark].markup .w[data-st=known]{background:#1b4d2c;color:#d3f7dc
 #dlgSettings label{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0}
 #dlgSettings .hintp{margin:2px 0 0;color:var(--mut);font-size:12px}
 #btnSettingsClose{position:absolute;top:8px;right:8px;width:40px;padding:0;font-size:20px;border-radius:50%}
-#btnMarkup[aria-pressed=true]{background:var(--soft);border-color:var(--acc);color:var(--acc2)}
+#btnInserts[aria-pressed=true],#btnOnlyUnknown[aria-pressed=true],#btnMarkup[aria-pressed=true]{background:var(--soft);border-color:var(--acc);color:var(--acc2)}
+.ins{margin:2px 0 0 18px;padding:1px 8px;border-left:3px solid var(--line);border-radius:4px;background:var(--hint);color:var(--hintfg);font-size:13px;line-height:1.3}
+.ins-sv{font-weight:700;color:var(--fg)}
+li.empty{cursor:default;color:var(--mut);text-align:center;padding:12px}
+li.empty::before{content:none}
+ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
 </style>
 </head>
 <body>
@@ -215,6 +224,14 @@ html[data-theme^=dark].markup .w[data-st=known]{background:#1b4d2c;color:#d3f7dc
       <button id="btnMarkup" type="button" aria-pressed="false">Вимкнено</button>
     </label>
     <p class="hintp">Увімкнено: клік по слову — незнайоме → знаю → без позначки.</p>
+    <label>Вставки окремими барами
+      <button id="btnInserts" type="button" aria-pressed="false">Вимкнено</button>
+    </label>
+    <p class="hintp">Під реченням показати слово-вставку і її переклад (звук не змінюється).</p>
+    <label>Лише незнайомі
+      <button id="btnOnlyUnknown" type="button" aria-pressed="false">Вимкнено</button>
+    </label>
+    <p class="hintp">Показувати й грати лише речення, де є незнайоме слово.</p>
     <h2 style="margin-top:14px">Паузи (с)</h2>
     <label>Пауза 1 (оригінал → слово)<input id="inPause1" type="number" min="0" max="10" step="0.1" /></label>
     <label>Пауза 2 (слово → переклад)<input id="inPause2" type="number" min="0" max="10" step="0.1" /></label>
@@ -234,6 +251,8 @@ const LS_STEP_KEY = 'mp3_2027_stepIndex';
 const LS_EN_KEY = 'mp3_2027_showEn';
 const LS_UK_KEY = 'mp3_2027_showUk';
 const LS_MARKUP_KEY = 'mp3_2027_markup';
+const LS_INSERTS_KEY = 'mp3_2027_inserts';
+const LS_ONLY_UNKNOWN_KEY = 'mp3_2027_only_unknown';
 const LS_PAUSES_KEY = 'mp3_2027_pauses';
 const LS_WORDS_KEY = 'mp3_2027_words'; // кеш mp3_2027/words, як knownWords у beta
 
@@ -260,6 +279,8 @@ const state = {
   showEn: false,
   showUk: false,
   markup: false,
+  showInserts: false,
+  onlyUnknown: false,
   pauses: DEFAULT_PAUSES.slice(),
 };
 let words = {}; // wordKey -> {status: 'unknown'|'known', at}
@@ -279,6 +300,8 @@ const elMediaLog = document.getElementById('elMediaLog');
 const sessionKeeper = document.getElementById('sessionKeeper');
 const dlgSettings = document.getElementById('dlgSettings');
 const btnMarkup = document.getElementById('btnMarkup');
+const btnInserts = document.getElementById('btnInserts');
+const btnOnlyUnknown = document.getElementById('btnOnlyUnknown');
 
 // ---- ключ слова (з voicetrain/beta/glue_batches.js: wordKey) ----
 function wordKey(word) {
@@ -406,9 +429,14 @@ function renderStepLabel(item, index) {
 
 function goToN() {
   if (btnRestart) btnRestart.hidden = true;
-  const index = readPosIndex();
+  let index = readPosIndex();
   if (index < 0) {
     elCurrent.textContent = 'Enter step number N.';
+    return -1;
+  }
+  index = nearestEligible(index);
+  if (index < 0) {
+    elCurrent.textContent = 'Немає речень з незнайомими словами.';
     return -1;
   }
   setPosInput(index);
@@ -454,15 +482,62 @@ function svHtml(item) {
   }).join('');
 }
 
+// Слова речення (ключі) — той самий розбір, що й у svHtml.
+function itemWordKeys(item) {
+  const keys = [];
+  for (const tok of item.text.split(/\s+/)) {
+    const m = tok.match(/^([^\p{L}\p{M}]*)(.*?[\p{L}\p{M}])([^\p{L}\p{M}]*)$/u);
+    if (m) keys.push(wordKey(m[2].replace(/[^\p{L}\p{M}]/gu, '')));
+  }
+  return keys;
+}
+
+// «Лише незнайомі»: речення придатне, якщо в ньому є хоч одне слово зі статусом unknown.
+function sentenceEligible(item) {
+  if (!state.onlyUnknown) return true;
+  return itemWordKeys(item).some((key) => words[key]?.status === 'unknown');
+}
+
+// Найближче придатне речення від index (вперед, потім назад); -1 — немає жодного.
+function nearestEligible(index) {
+  const list = playList();
+  for (let i = index; i < list.length; i += 1) if (sentenceEligible(list[i])) return i;
+  for (let i = index - 1; i >= 0; i -= 1) if (sentenceEligible(list[i])) return i;
+  return -1;
+}
+
+// Вставки речення, які звучать (і показуються окремими барами).
+function itemInserts(item) {
+  return (state.marks.inserts || []).filter((ins) => ins.n === item.n && insertEligible(ins));
+}
+
+function insertsHtml(item) {
+  if (!state.showInserts) return '';
+  return itemInserts(item).map((ins) =>
+    `<div class="ins"><span class="ins-sv">${esc(ins.form || ins.lemma || '')}</span> — <span class="ins-uk">${esc(ins.uk || '')}</span></div>`
+  ).join('');
+}
+
 function renderCardList() {
   elCardList.innerHTML = '';
+  elCardList.classList.toggle('only-unknown', state.onlyUnknown);
+  let shown = 0;
   playList().forEach((item, index) => {
+    if (!sentenceEligible(item)) return;
+    shown += 1;
     const li = document.createElement('li');
     li.dataset.index = String(index);
     li.dataset.n = String(item.n);
-    li.innerHTML = `<p class="line say" data-seg="sv">${svHtml(item)}</p>${translationHtml(item)}`;
+    li.dataset.pos = String(index + 1);
+    li.innerHTML = `<p class="line say" data-seg="sv">${svHtml(item)}</p>${translationHtml(item)}${insertsHtml(item)}`;
     elCardList.appendChild(li);
   });
+  if (!shown) {
+    const li = document.createElement('li');
+    li.className = 'empty';
+    li.textContent = state.onlyUnknown ? 'Немає речень з незнайомими словами.' : 'Немає речень.';
+    elCardList.appendChild(li);
+  }
   if (state.savedIndex >= 0) markSavedCard(state.savedIndex);
 }
 
@@ -729,7 +804,7 @@ async function playSentence(index, run) {
 // пауза 1 -> sv_file -> пауза 2 -> uk_file -> пауза 3 -> (далі оригінал).
 async function playInserts(index, run) {
   const item = playList()[index];
-  const list = (state.marks.inserts || []).filter((ins) => ins.n === item.n && insertEligible(ins));
+  const list = itemInserts(item);
   for (const ins of list) {
     if (!alive(run)) return;
     try {
@@ -768,6 +843,7 @@ async function playFromIndex(startIndex) {
     const endIndex = playList().length - 1;
     for (let i = startIndex; i <= endIndex; i += 1) {
       if (!alive(run)) break;
+      if (!sentenceEligible(playList()[i])) continue;
       await playSentence(i, run);
       if (!alive(run)) break;
       await playInserts(i, run);
@@ -855,6 +931,18 @@ function applyMarkup(on) {
   }
 }
 
+// Прості перемикачі: стан у state, збереження в localStorage, перемальовка списку.
+function applySetting(prop, button, lsKey, on) {
+  state[prop] = on;
+  button.setAttribute('aria-pressed', on ? 'true' : 'false');
+  button.textContent = on ? 'Увімкнено' : 'Вимкнено';
+  try {
+    localStorage.setItem(lsKey, on ? '1' : '0');
+  } catch {
+    // ignore
+  }
+}
+
 function readPauses() {
   try {
     const arr = JSON.parse(localStorage.getItem(LS_PAUSES_KEY) || 'null');
@@ -888,6 +976,14 @@ document.getElementById('btnSettings').addEventListener('click', () => {
   dlgSettings.showModal();
 });
 btnMarkup.addEventListener('click', () => applyMarkup(!state.markup));
+btnInserts.addEventListener('click', () => {
+  applySetting('showInserts', btnInserts, LS_INSERTS_KEY, !state.showInserts);
+  renderCardList();
+});
+btnOnlyUnknown.addEventListener('click', () => {
+  applySetting('onlyUnknown', btnOnlyUnknown, LS_ONLY_UNKNOWN_KEY, !state.onlyUnknown);
+  renderCardList();
+});
 
 // ---- клік по картці / слову ----
 elCardList.addEventListener('click', (e) => {
@@ -897,7 +993,7 @@ elCardList.addEventListener('click', (e) => {
     return;
   }
   const li = e.target.closest('li');
-  if (!li) return;
+  if (!li || li.classList.contains('empty')) return;
   setPosInput(Number(li.dataset.index));
   goToN();
 });
@@ -952,6 +1048,8 @@ async function start() {
   paintFlag(btnEn, state.showEn);
   paintFlag(btnUk, state.showUk);
   applyMarkup(readFlag(LS_MARKUP_KEY));
+  applySetting('showInserts', btnInserts, LS_INSERTS_KEY, readFlag(LS_INSERTS_KEY));
+  applySetting('onlyUnknown', btnOnlyUnknown, LS_ONLY_UNKNOWN_KEY, readFlag(LS_ONLY_UNKNOWN_KEY));
   document.getElementById('elTotal').textContent = `${state.items.length} речень · ${(state.marks.inserts || []).length} вставок`;
   renderCardList();
   inPos.min = '1';
