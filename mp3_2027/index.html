@@ -157,6 +157,10 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 html[data-theme^=dark] .w[data-st=unknown]{background:#6b3a0a;color:#ffe2bf}
 @media (prefers-color-scheme:dark){html:not([data-theme]) .w[data-st=unknown]{background:#6b3a0a;color:#ffe2bf}}
 html.markup .w{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--mut) 70%,transparent);text-underline-offset:3px}
+/* перша (тимчасова) помітка: клік ще не збережено, другий клік по цьому слову підтверджує */
+html.markup .w.sel{background:#bcd7ff;color:#07306b;text-decoration:none;outline:2px solid #3b82f6;outline-offset:1px}
+html[data-theme^=dark].markup .w.sel{background:#1d3a6b;color:#dbe8ff;outline-color:#60a5fa}
+@media (prefers-color-scheme:dark){html:not([data-theme]).markup .w.sel{background:#1d3a6b;color:#dbe8ff;outline-color:#60a5fa}}
 html.markup .w[data-st=unknown]{background:#ffd9a8;color:#5a2d00;text-decoration:none}
 html.markup .w[data-st=known]{background:#c9f0d2;color:#0f4a22;text-decoration:none}
 html[data-theme^=dark].markup .w[data-st=unknown]{background:#6b3a0a;color:#ffe2bf}
@@ -284,6 +288,7 @@ const state = {
   pauses: DEFAULT_PAUSES.slice(),
 };
 let words = {}; // wordKey -> {status: 'unknown'|'known', at}
+let selSpan = null; // тимчасово вибране слово (перша помітка), ще не збережене
 
 const elCurrent = document.getElementById('currentCard');
 const elCardList = document.getElementById('cardList');
@@ -519,6 +524,7 @@ function insertsHtml(item) {
 }
 
 function renderCardList() {
+  clearWordSel(); // список перемальовується — тимчасовий вибір стає недійсним
   elCardList.innerHTML = '';
   elCardList.classList.toggle('only-unknown', state.onlyUnknown);
   let shown = 0;
@@ -607,6 +613,26 @@ function queueDb(job) {
 }
 
 // Клік по слову: без позначки -> unknown -> known -> без позначки.
+// Зняти тимчасовий вибір (перша помітка) з поточного слова.
+function clearWordSel() {
+  if (selSpan) selSpan.classList.remove('sel');
+  selSpan = null;
+}
+
+// Двокрокова розмітка (як у coll_words.html):
+// клік по невибраному слові — тимчасова помітка (вибір) і зняття її з попереднього;
+// повторний клік по вибраному слові — підтвердження (зміна статусу і запис).
+function markWord(span) {
+  if (span !== selSpan) {
+    clearWordSel();
+    selSpan = span;
+    span.classList.add('sel');
+    return;
+  }
+  clearWordSel();
+  cycleWord(span);
+}
+
 function cycleWord(span) {
   const key = span.dataset.key;
   const form = span.textContent.replace(/[^\p{L}\p{M}]/gu, '');
@@ -921,6 +947,7 @@ btnUk.addEventListener('click', () => toggleFlag('uk'));
 // ---- налаштування: розмітка і паузи ----
 function applyMarkup(on) {
   state.markup = on;
+  if (!on) clearWordSel();
   document.documentElement.classList.toggle('markup', on);
   btnMarkup.setAttribute('aria-pressed', on ? 'true' : 'false');
   btnMarkup.textContent = on ? 'Увімкнено' : 'Вимкнено';
@@ -989,7 +1016,7 @@ btnOnlyUnknown.addEventListener('click', () => {
 elCardList.addEventListener('click', (e) => {
   const span = e.target.closest('.w');
   if (span && state.markup) {
-    cycleWord(span);
+    markWord(span);
     return;
   }
   const li = e.target.closest('li');
