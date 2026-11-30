@@ -12,7 +12,8 @@
         { "label": "Voice Recognition", "href": "rec_voice.html", "icon": "rec" },
         { "label": "YT Trans Text Tools", "href": "yt_text.html", "icon": "text" },
         { "label": "PDF Viewer", "href": "pdf_viewer/pdf_main.html", "icon": "pdf" },
-        { "label": "Phrase Audio Player", "href": "mp3.html", "icon": "phones" }
+        { "label": "Phrase Audio Player", "href": "mp3.html", "icon": "phones" },
+        { "label": "mp3_2027", "href": "mp3_2027/index.html", "icon": "yt" }
       ]
     },
     {

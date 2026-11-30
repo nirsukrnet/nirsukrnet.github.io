@@ -1,0 +1,3138 @@
+{
+  "video_id": "8VuKrXu49pc",
+  "audio": "orig.mp3",
+  "sentences": [
+    {
+      "n": 1,
+      "text_sv": "Klockan var nitton fyrtiosex när Elin såg bakljusen från bussen försvinna bakom träden.",
+      "text_en": "It was seven forty-six in the evening when Elin saw the taillights of the bus disappear behind the trees.",
+      "text_uk": "Було сім сорок шість вечора, коли Елін побачила, як задні вогні автобуса зникли за деревами.",
+      "bytes": [
+        0,
+        43200
+      ]
+    },
+    {
+      "n": 2,
+      "text_sv": "Hon sprang några meter längs vägen och vinkade med båda armarna, men det var för sent.",
+      "text_en": "She ran a few meters along the road and waved with both arms, but it was too late.",
+      "text_uk": "Вона пробігла кілька метрів уздовж дороги й замахала обома руками, але було вже пізно.",
+      "bytes": [
+        43200,
+        84960
+      ]
+    },
+    {
+      "n": 3,
+      "text_sv": "Bussen fortsatte bort genom regnet.",
+      "text_en": "The bus kept going through the rain.",
+      "text_uk": "Автобус поїхав далі крізь дощ.",
+      "bytes": [
+        84960,
+        111024
+      ]
+    },
+    {
+      "n": 4,
+      "text_sv": "Elin stannade mitt på den tomma landsvägen och försökte förstå vad som just hade hänt.",
+      "text_en": "Elin stopped in the middle of the empty country road and tried to understand what had just happened.",
+      "text_uk": "Елін зупинилася посеред порожньої заміської дороги й намагалася зрозуміти, що щойно сталося.",
+      "bytes": [
+        111024,
+        156528
+      ]
+    },
+    {
+      "n": 5,
+      "text_sv": "Det här var den sista bussen hem.",
+      "text_en": "This was the last bus home.",
+      "text_uk": "Це був останній автобус додому.",
+      "bytes": [
+        156528,
+        181728
+      ]
+    },
+    {
+      "n": 6,
+      "text_sv": "Nästa buss skulle gå nästa morgon.",
+      "text_en": "The next bus would leave the next morning.",
+      "text_uk": "Наступний автобус мав вирушити лише наступного ранку.",
+      "bytes": [
+        181728,
+        208800
+      ]
+    },
+    {
+      "n": 7,
+      "text_sv": "Runt henne fanns bara mörk skog, ett litet busskur och en smal väg som glänste av vatten.",
+      "text_en": "Around her there was only dark forest, a small bus shelter, and a narrow road that glistened with water.",
+      "text_uk": "Навколо неї були лише темний ліс, маленький навіс зупинки й вузька дорога, що блищала від води.",
+      "bytes": [
+        208800,
+        263808
+      ]
+    },
+    {
+      "n": 8,
+      "text_sv": "Regnet föll hårdare för varje minut.",
+      "text_en": "The rain fell harder with every minute.",
+      "text_uk": "Дощ із кожною хвилиною лив усе сильніше.",
+      "bytes": [
+        263808,
+        294048
+      ]
+    },
+    {
+      "n": 9,
+      "text_sv": "Hon tog fram mobilen.",
+      "text_en": "She took out her phone.",
+      "text_uk": "Вона дістала телефон.",
+      "bytes": [
+        294048,
+        309168
+      ]
+    },
+    {
+      "n": 10,
+      "text_sv": "Batteriet visade arton procent.",
+      "text_en": "The battery showed eighteen percent.",
+      "text_uk": "Батарея показувала вісімнадцять відсотків.",
+      "bytes": [
+        309168,
+        327888
+      ]
+    },
+    {
+      "n": 11,
+      "text_sv": "Det fanns nästan ingen täckning.",
+      "text_en": "There was almost no signal.",
+      "text_uk": "Зв'язку майже не було.",
+      "bytes": [
+        327888,
+        351648
+      ]
+    },
+    {
+      "n": 12,
+      "text_sv": "För bara en timme sedan hade dagen varit helt normal.",
+      "text_en": "Just an hour ago, the day had been completely normal.",
+      "text_uk": "Ще годину тому день був цілком звичайним.",
+      "bytes": [
+        351648,
+        382464
+      ]
+    },
+    {
+      "n": 13,
+      "text_sv": "Nu var hon ensam vid en busshållplats långt från stan och hon hade ingen aning om hur hon skulle komma hem.",
+      "text_en": "Now she was alone at a bus stop far from town, and she had no idea how she was going to get home.",
+      "text_uk": "Тепер вона була сама на зупинці далеко від міста й зовсім не знала, як їй дістатися додому.",
+      "bytes": [
+        382464,
+        442800
+      ]
+    },
+    {
+      "n": 14,
+      "text_sv": "Elin var tjugosju år och hade bott i Sverige i ungefär två år.",
+      "text_en": "Elin was twenty-seven and had lived in Sweden for about two years.",
+      "text_uk": "Елін було двадцять сім років, і вона жила у Швеції близько двох років.",
+      "bytes": [
+        442800,
+        480816
+      ]
+    },
+    {
+      "n": 15,
+      "text_sv": "Hon bodde i Uppsala och hade den dagen hälsat på en vän som nyligen hade flyttat till en liten ort utanför staden.",
+      "text_en": "She lived in Uppsala, and that day she had visited a friend who had recently moved to a small town outside the city.",
+      "text_uk": "Вона жила в Уппсалі, і того дня відвідала подругу, яка нещодавно переїхала в маленьке містечко за містом.",
+      "bytes": [
+        480816,
+        542160
+      ]
+    },
+    {
+      "n": 16,
+      "text_sv": "På eftermiddagen hade de druckit kaffe, gått en promenad och pratat länge.",
+      "text_en": "In the afternoon they had had coffee, gone for a walk, and talked for a long time.",
+      "text_uk": "Після обіду вони пили каву, прогулялися й довго розмовляли.",
+      "bytes": [
+        542160,
+        585648
+      ]
+    },
+    {
+      "n": 17,
+      "text_sv": "När Elin såg tiden hade hon sagt: \"Jag måste gå.",
+      "text_en": "When Elin saw the time, she had said: \"I have to go.",
+      "text_uk": "Коли Елін подивилася на час, вона сказала: «Мені треба йти.",
+      "bytes": [
+        585648,
+        615312
+      ]
+    },
+    {
+      "n": 18,
+      "text_sv": "Min buss går snart.\"",
+      "text_en": "My bus is leaving soon.\"",
+      "text_uk": "Мій автобус скоро відходить.»",
+      "bytes": [
+        615312,
+        627840
+      ]
+    },
+    {
+      "n": 19,
+      "text_sv": "Hennes vän hade erbjudit sig att köra henne till hållplatsen, men Elin hade sagt nej.",
+      "text_en": "Her friend had offered to drive her to the stop, but Elin had said no.",
+      "text_uk": "Подруга запропонувала підвезти її до зупинки, але Елін відмовилася.",
+      "bytes": [
+        627840,
+        670896
+      ]
+    },
+    {
+      "n": 20,
+      "text_sv": "\"Det tar bara tio minuter att gå.\"",
+      "text_en": "\"It's only a ten-minute walk.\"",
+      "text_uk": "«Це всього десять хвилин пішки.»",
+      "bytes": [
+        670896,
+        691920
+      ]
+    },
+    {
+      "n": 21,
+      "text_sv": "Det hade varit lite grått ute, men inget regn.",
+      "text_en": "It had been a bit gray outside, but no rain.",
+      "text_uk": "Надворі було трохи сіро, але дощу не було.",
+      "bytes": [
+        691920,
+        723456
+      ]
+    },
+    {
+      "n": 22,
+      "text_sv": "Fem minuter senare började det blåsa.",
+      "text_en": "Five minutes later, the wind picked up.",
+      "text_uk": "За п'ять хвилин вітер посилився.",
+      "bytes": [
+        723456,
+        745488
+      ]
+    },
+    {
+      "n": 23,
+      "text_sv": "Sen kom regnet.",
+      "text_en": "Then the rain came.",
+      "text_uk": "Потім пішов дощ.",
+      "bytes": [
+        745488,
+        763920
+      ]
+    },
+    {
+      "n": 24,
+      "text_sv": "Elin gick snabbare, men vägen var längre än hon mindes.",
+      "text_en": "Elin walked faster, but the road was longer than she remembered.",
+      "text_uk": "Елін пішла швидше, але дорога виявилася довшою, ніж вона пам'ятала.",
+      "bytes": [
+        763920,
+        797184
+      ]
+    },
+    {
+      "n": 25,
+      "text_sv": "När hon såg busskuren längre fram såg hon också bussen stå där.",
+      "text_en": "When she saw the bus shelter up ahead, she also saw the bus standing there.",
+      "text_uk": "Коли вона побачила попереду зупинку, то побачила й автобус, що там стояв.",
+      "bytes": [
+        797184,
+        839088
+      ]
+    },
+    {
+      "n": 26,
+      "text_sv": "\"Vänta!\"",
+      "text_en": "\"Wait!\"",
+      "text_uk": "«Зачекайте!»",
+      "bytes": [
+        839088,
+        849744
+      ]
+    },
+    {
+      "n": 27,
+      "text_sv": "ropade hon och började springa.",
+      "text_en": "she shouted and started running.",
+      "text_uk": "крикнула вона й кинулася бігти.",
+      "bytes": [
+        849744,
+        867456
+      ]
+    },
+    {
+      "n": 28,
+      "text_sv": "Men chauffören kunde inte se henne genom regnet.",
+      "text_en": "But the driver couldn't see her through the rain.",
+      "text_uk": "Але водій не бачив її крізь дощ.",
+      "bytes": [
+        867456,
+        900000
+      ]
+    },
+    {
+      "n": 29,
+      "text_sv": "När Elin kom fram hade bussen redan börjat köra.",
+      "text_en": "When Elin got there, the bus had already started to pull away.",
+      "text_uk": "Коли Елін добігла, автобус уже почав від'їжджати.",
+      "bytes": [
+        900000,
+        931392
+      ]
+    },
+    {
+      "n": 30,
+      "text_sv": "Hon gick in i busskuren och satte väskan på den våta bänken.",
+      "text_en": "She went into the bus shelter and put her bag on the wet bench.",
+      "text_uk": "Вона зайшла під навіс і поклала сумку на мокру лавку.",
+      "bytes": [
+        931392,
+        961776
+      ]
+    },
+    {
+      "n": 31,
+      "text_sv": "Jackan var genomblöt på axlarna och håret låg mot ansiktet.",
+      "text_en": "Her jacket was soaked through at the shoulders, and her hair lay against her face.",
+      "text_uk": "Куртка на плечах промокла наскрізь, а волосся липло до обличчя.",
+      "bytes": [
+        961776,
+        1004112
+      ]
+    },
+    {
+      "n": 32,
+      "text_sv": "Hon öppnade trafikappen och försökte söka efter nästa resa.",
+      "text_en": "She opened the transit app and tried to search for the next trip.",
+      "text_uk": "Вона відкрила транспортний додаток і спробувала знайти наступний рейс.",
+      "bytes": [
+        1004112,
+        1047456
+      ]
+    },
+    {
+      "n": 33,
+      "text_sv": "Skärmen laddade länge.",
+      "text_en": "The screen loaded for a long time.",
+      "text_uk": "Екран довго завантажувався.",
+      "bytes": [
+        1047456,
+        1063440
+      ]
+    },
+    {
+      "n": 34,
+      "text_sv": "Sen kom informationen.",
+      "text_en": "Then the information came up.",
+      "text_uk": "Потім з'явилася інформація.",
+      "bytes": [
+        1063440,
+        1082160
+      ]
+    },
+    {
+      "n": 35,
+      "text_sv": "Nästa buss, noll sex trettioåtta.",
+      "text_en": "Next bus, zero six thirty-eight.",
+      "text_uk": "Наступний автобус — нуль шість тридцять вісім.",
+      "bytes": [
+        1082160,
+        1108512
+      ]
+    },
+    {
+      "n": 36,
+      "text_sv": "Elin stirrade på tiden.",
+      "text_en": "Elin stared at the time.",
+      "text_uk": "Елін пильно дивилася на час.",
+      "bytes": [
+        1108512,
+        1129680
+      ]
+    },
+    {
+      "n": 37,
+      "text_sv": "\"Det kan inte vara sant\", sa hon tyst.",
+      "text_en": "\"This can't be true,\" she said quietly.",
+      "text_uk": "«Цього не може бути», — тихо сказала вона.",
+      "bytes": [
+        1129680,
+        1155024
+      ]
+    },
+    {
+      "n": 38,
+      "text_sv": "Hon försökte igen, men resultatet var samma.",
+      "text_en": "She tried again, but the result was the same.",
+      "text_uk": "Вона спробувала ще раз, але результат був той самий.",
+      "bytes": [
+        1155024,
+        1186848
+      ]
+    },
+    {
+      "n": 39,
+      "text_sv": "Hon tittade runt.",
+      "text_en": "She looked around.",
+      "text_uk": "Вона озирнулася.",
+      "bytes": [
+        1186848,
+        1200672
+      ]
+    },
+    {
+      "n": 40,
+      "text_sv": "På andra sidan vägen fanns skog.",
+      "text_en": "On the other side of the road there was forest.",
+      "text_uk": "По той бік дороги був ліс.",
+      "bytes": [
+        1200672,
+        1220832
+      ]
+    },
+    {
+      "n": 41,
+      "text_sv": "Bakom busshållplatsen fanns ett öppet fält och längre bort några mörka hus, men hon visste inte hur långt bort de låg.",
+      "text_en": "Behind the bus stop there was an open field, and farther off a few dark houses, but she didn't know how far away they were.",
+      "text_uk": "За зупинкою було відкрите поле, а далі — кілька темних будинків, але вона не знала, як далеко вони були.",
+      "bytes": [
+        1220832,
+        1286496
+      ]
+    },
+    {
+      "n": 42,
+      "text_sv": "Hon hade ingen bil, ingen taxiapp fungerade ordentligt och hennes vän bodde nästan fyra kilometer därifrån.",
+      "text_en": "She had no car, no taxi app was working properly, and her friend lived almost four kilometers away.",
+      "text_uk": "У неї не було машини, жоден додаток таксі нормально не працював, а подруга жила майже за чотири кілометри.",
+      "bytes": [
+        1286496,
+        1354320
+      ]
+    },
+    {
+      "n": 43,
+      "text_sv": "Att gå tillbaka i mörker och kraftigt regn kändes inte som en bra idé.",
+      "text_en": "Walking back in the dark and heavy rain didn't feel like a good idea.",
+      "text_uk": "Іти пішки назад у темряві й сильному дощі не здавалося хорошою ідеєю.",
+      "bytes": [
+        1354320,
+        1398672
+      ]
+    },
+    {
+      "n": 44,
+      "text_sv": "Dessutom gick en del av vägen utan trottoar.",
+      "text_en": "Besides, part of the road had no sidewalk.",
+      "text_uk": "До того ж на частині дороги не було тротуару.",
+      "bytes": [
+        1398672,
+        1429632
+      ]
+    },
+    {
+      "n": 45,
+      "text_sv": "Elin försökte tänka lugnt.",
+      "text_en": "Elin tried to think calmly.",
+      "text_uk": "Елін спробувала спокійно подумати.",
+      "bytes": [
+        1429632,
+        1453104
+      ]
+    },
+    {
+      "n": 46,
+      "text_sv": "Först behövde hon förstå var hon var.",
+      "text_en": "First she needed to figure out where she was.",
+      "text_uk": "Спершу треба було з'ясувати, де вона є.",
+      "bytes": [
+        1453104,
+        1481616
+      ]
+    },
+    {
+      "n": 47,
+      "text_sv": "På skylten stod hållplatsens namn, Björkebo Vägskäl.",
+      "text_en": "On the sign was the name of the stop, Björkebo Vägskäl.",
+      "text_uk": "На табличці була назва зупинки — Бйоркебу Вегшель.",
+      "bytes": [
+        1481616,
+        1517616
+      ]
+    },
+    {
+      "n": 48,
+      "text_sv": "Under namnet fanns ett nummer och en liten tidtabell bakom plast.",
+      "text_en": "Under the name there was a number and a small timetable behind plastic.",
+      "text_uk": "Під назвою були номер і невеликий розклад за пластиком.",
+      "bytes": [
+        1517616,
+        1561392
+      ]
+    },
+    {
+      "n": 49,
+      "text_sv": "Hon lyste med mobilen och läste.",
+      "text_en": "She shone her phone on it and read.",
+      "text_uk": "Вона посвітила на нього телефоном і прочитала.",
+      "bytes": [
+        1561392,
+        1582992
+      ]
+    },
+    {
+      "n": 50,
+      "text_sv": "De flesta tiderna gällde vardagar.",
+      "text_en": "Most of the times were for weekdays.",
+      "text_uk": "Більшість рейсів була на будні.",
+      "bytes": [
+        1582992,
+        1606032
+      ]
+    },
+    {
+      "n": 51,
+      "text_sv": "Det var fredag kväll.",
+      "text_en": "It was Friday evening.",
+      "text_uk": "Був п'ятничний вечір.",
+      "bytes": [
+        1606032,
+        1626480
+      ]
+    },
+    {
+      "n": 52,
+      "text_sv": "Längst ner stod ett telefonnummer till trafikföretagets kundservice.",
+      "text_en": "At the bottom was a phone number for the transit company's customer service.",
+      "text_uk": "Знизу був номер телефону служби підтримки транспортної компанії.",
+      "bytes": [
+        1626480,
+        1662480
+      ]
+    },
+    {
+      "n": 53,
+      "text_sv": "Hon ringde.",
+      "text_en": "She called.",
+      "text_uk": "Вона зателефонувала.",
+      "bytes": [
+        1662480,
+        1672848
+      ]
+    },
+    {
+      "n": 54,
+      "text_sv": "Telefonen började signalera, men efter några sekunder bröt samtalet.",
+      "text_en": "The phone started ringing, but after a few seconds the call dropped.",
+      "text_uk": "Телефон почав дзвонити, але за кілька секунд виклик обірвався.",
+      "bytes": [
+        1672848,
+        1719216
+      ]
+    },
+    {
+      "n": 55,
+      "text_sv": "Ingen täckning.",
+      "text_en": "No signal.",
+      "text_uk": "Немає зв'язку.",
+      "bytes": [
+        1719216,
+        1879200
+      ]
+    },
+    {
+      "n": 56,
+      "text_sv": "Elin höll mobilen högre i luften och gick ett par steg ut ur busskuren.",
+      "text_en": "Elin held her phone higher in the air and took a couple of steps out of the bus shelter.",
+      "text_uk": "Елін підняла телефон вище в повітря й зробила кілька кроків з-під навісу.",
+      "bytes": [
+        1879200,
+        1920816
+      ]
+    },
+    {
+      "n": 57,
+      "text_sv": "En stapel kom tillbaka.",
+      "text_en": "One bar came back.",
+      "text_uk": "Знову з'явилася одна риска сигналу.",
+      "bytes": [
+        1920816,
+        1942992
+      ]
+    },
+    {
+      "n": 58,
+      "text_sv": "Hon ringde igen.",
+      "text_en": "She called again.",
+      "text_uk": "Вона зателефонувала ще раз.",
+      "bytes": [
+        1942992,
+        1955232
+      ]
+    },
+    {
+      "n": 59,
+      "text_sv": "Efter en stund svarade en kvinna.",
+      "text_en": "After a while, a woman answered.",
+      "text_uk": "За якийсь час відповіла жінка.",
+      "bytes": [
+        1955232,
+        1974240
+      ]
+    },
+    {
+      "n": 60,
+      "text_sv": "\"Kundservice, det är Maria.\"",
+      "text_en": "\"Customer service, this is Maria.\"",
+      "text_uk": "«Служба підтримки, це Марія.»",
+      "bytes": [
+        1974240,
+        1990080
+      ]
+    },
+    {
+      "n": 61,
+      "text_sv": "Elin drog efter andan.",
+      "text_en": "Elin caught her breath.",
+      "text_uk": "Елін перевела подих.",
+      "bytes": [
+        1990080,
+        2004048
+      ]
+    },
+    {
+      "n": 62,
+      "text_sv": "Hon försökte prata tydligt trots regnet.",
+      "text_en": "She tried to speak clearly despite the rain.",
+      "text_uk": "Вона намагалася говорити чітко, попри дощ.",
+      "bytes": [
+        2004048,
+        2031984
+      ]
+    },
+    {
+      "n": 63,
+      "text_sv": "\"Hej, jag har missat sista bussen från Björkebo Vägskäl.",
+      "text_en": "\"Hi, I've missed the last bus from Björkebo Vägskäl.",
+      "text_uk": "«Привіт, я спізнилася на останній автобус з Бйоркебу Вегшель.",
+      "bytes": [
+        2031984,
+        2064672
+      ]
+    },
+    {
+      "n": 64,
+      "text_sv": "Jag försöker komma tillbaka till Uppsala.",
+      "text_en": "I'm trying to get back to Uppsala.",
+      "text_uk": "Я намагаюся повернутися до Уппсали.",
+      "bytes": [
+        2064672,
+        2082960
+      ]
+    },
+    {
+      "n": 65,
+      "text_sv": "Finns det någon annan buss?\"",
+      "text_en": "Is there another bus?\"",
+      "text_uk": "Чи є ще якийсь автобус?»",
+      "bytes": [
+        2082960,
+        2099520
+      ]
+    },
+    {
+      "n": 66,
+      "text_sv": "Kvinnan bad henne vänta medan hon kontrollerade.",
+      "text_en": "The woman asked her to wait while she checked.",
+      "text_uk": "Жінка попросила її зачекати, поки вона перевірить.",
+      "bytes": [
+        2099520,
+        2123856
+      ]
+    },
+    {
+      "n": 67,
+      "text_sv": "Elin hörde tangentbord på andra sidan.",
+      "text_en": "Elin heard a keyboard on the other end.",
+      "text_uk": "Елін почула клавіатуру на іншому кінці.",
+      "bytes": [
+        2123856,
+        2146608
+      ]
+    },
+    {
+      "n": 68,
+      "text_sv": "\"Tyvärr\", sa kvinnan efter en stund.",
+      "text_en": "\"Unfortunately,\" the woman said after a moment.",
+      "text_uk": "«На жаль», — сказала жінка за мить.",
+      "bytes": [
+        2146608,
+        2169216
+      ]
+    },
+    {
+      "n": 69,
+      "text_sv": "\"Det verkar inte gå fler bussar därifrån ikväll.\"",
+      "text_en": "\"It doesn't look like there are any more buses from there tonight.\"",
+      "text_uk": "«Схоже, звідти сьогодні ввечері більше немає автобусів.»",
+      "bytes": [
+        2169216,
+        2197008
+      ]
+    },
+    {
+      "n": 70,
+      "text_sv": "Elin tittade ut mot den mörka vägen.",
+      "text_en": "Elin looked out at the dark road.",
+      "text_uk": "Елін подивилася на темну дорогу.",
+      "bytes": [
+        2197008,
+        2220336
+      ]
+    },
+    {
+      "n": 71,
+      "text_sv": "\"Finns det någon annan hållplats nära?\"",
+      "text_en": "\"Is there another stop nearby?\"",
+      "text_uk": "«Чи є інша зупинка неподалік?»",
+      "bytes": [
+        2220336,
+        2243664
+      ]
+    },
+    {
+      "n": 72,
+      "text_sv": "Maria hittade en annan linje ungefär fem kilometer bort, men den sista bussen därifrån hade också nästan gått.",
+      "text_en": "Maria found another line about five kilometers away, but the last bus from there had almost left as well.",
+      "text_uk": "Марія знайшла інший маршрут приблизно за п'ять кілометрів, але останній автобус звідти теж майже відійшов.",
+      "bytes": [
+        2243664,
+        2304720
+      ]
+    },
+    {
+      "n": 73,
+      "text_sv": "Elin skulle inte hinna dit till fots.",
+      "text_en": "Elin wouldn't make it there on foot.",
+      "text_uk": "Елін не встигла б туди пішки.",
+      "bytes": [
+        2304720,
+        2327760
+      ]
+    },
+    {
+      "n": 74,
+      "text_sv": "\"Kan ni skicka en taxi?\"",
+      "text_en": "\"Can you send a taxi?\"",
+      "text_uk": "«Можете прислати таксі?»",
+      "bytes": [
+        2327760,
+        2343744
+      ]
+    },
+    {
+      "n": 75,
+      "text_sv": "frågade Elin.",
+      "text_en": "Elin asked.",
+      "text_uk": "запитала Елін.",
+      "bytes": [
+        2343744,
+        2355696
+      ]
+    },
+    {
+      "n": 76,
+      "text_sv": "Kvinnan förklarade att kundservice inte kunde ordna en vanlig taxi bara för att hon hade missat bussen.",
+      "text_en": "The woman explained that customer service couldn't arrange a regular taxi just because she had missed the bus.",
+      "text_uk": "Жінка пояснила, що служба підтримки не може організувати звичайне таксі лише тому, що вона спізнилася на автобус.",
+      "bytes": [
+        2355696,
+        2404368
+      ]
+    },
+    {
+      "n": 77,
+      "text_sv": "Om bussen själv hade varit inställd kunde andra regler gälla, men i det här fallet hade bussen gått enligt tidtabellen.",
+      "text_en": "If the bus itself had been cancelled, other rules might apply, but in this case the bus had run according to the timetable.",
+      "text_uk": "Якби сам автобус скасували, могли б діяти інші правила, але в цьому випадку автобус пішов за розкладом.",
+      "bytes": [
+        2404368,
+        2466000
+      ]
+    },
+    {
+      "n": 78,
+      "text_sv": "Elin kände sig dum.",
+      "text_en": "Elin felt stupid.",
+      "text_uk": "Елін відчула себе дурною.",
+      "bytes": [
+        2466000,
+        2477664
+      ]
+    },
+    {
+      "n": 79,
+      "text_sv": "Hon hade hoppats att det skulle finnas en enkel lösning.",
+      "text_en": "She had hoped there would be a simple solution.",
+      "text_uk": "Вона сподівалася, що буде просте рішення.",
+      "bytes": [
+        2477664,
+        2506464
+      ]
+    },
+    {
+      "n": 80,
+      "text_sv": "\"Okej\", sa hon.",
+      "text_en": "\"Okay,\" she said.",
+      "text_uk": "«Гаразд», — сказала вона.",
+      "bytes": [
+        2506464,
+        2523600
+      ]
+    },
+    {
+      "n": 81,
+      "text_sv": "\"Tack ändå.\"",
+      "text_en": "\"Thanks anyway.\"",
+      "text_uk": "«Все одно дякую.»",
+      "bytes": [
+        2523600,
+        2538000
+      ]
+    },
+    {
+      "n": 82,
+      "text_sv": "Innan de avslutade frågade kvinnan om Elin var på en säker plats.",
+      "text_en": "Before they hung up, the woman asked if Elin was in a safe place.",
+      "text_uk": "Перш ніж вони поклали слухавку, жінка запитала, чи Елін у безпечному місці.",
+      "bytes": [
+        2538000,
+        2574576
+      ]
+    },
+    {
+      "n": 83,
+      "text_sv": "Elin berättade att hon stod i ett busskur och att vädret var dåligt, men att hon inte var skadad.",
+      "text_en": "Elin said she was standing in a bus shelter and that the weather was bad, but that she wasn't hurt.",
+      "text_uk": "Елін сказала, що стоїть під навісом зупинки і що погода погана, але вона не поранена.",
+      "bytes": [
+        2574576,
+        2627280
+      ]
+    },
+    {
+      "n": 84,
+      "text_sv": "Kvinnan sa att om situationen blev akut eller farlig skulle Elin ringa 112.",
+      "text_en": "The woman said that if the situation became urgent or dangerous, Elin should call 112.",
+      "text_uk": "Жінка сказала, що якщо ситуація стане терміновою чи небезпечною, Елін має зателефонувати на 112.",
+      "bytes": [
+        2627280,
+        2667600
+      ]
+    },
+    {
+      "n": 85,
+      "text_sv": "Men annars kunde hon försöka kontakta någon som kunde hämta henne eller beställa taxi när hon fick bättre täckning.",
+      "text_en": "But otherwise she could try to contact someone who could pick her up, or order a taxi once she got better coverage.",
+      "text_uk": "Але в іншому разі вона могла спробувати зв'язатися з кимось, хто міг би її забрати, або замовити таксі, коли з'явиться краще покриття.",
+      "bytes": [
+        2667600,
+        2724624
+      ]
+    },
+    {
+      "n": 86,
+      "text_sv": "När samtalet var slut kände Elin sig både lugnare och mer ensam.",
+      "text_en": "When the call was over, Elin felt both calmer and more alone.",
+      "text_uk": "Коли розмова закінчилася, Елін відчула себе і спокійнішою, і самотнішою.",
+      "bytes": [
+        2724624,
+        2766528
+      ]
+    },
+    {
+      "n": 87,
+      "text_sv": "Nu visste hon åtminstone att ingen buss skulle komma.",
+      "text_en": "Now she at least knew that no bus was coming.",
+      "text_uk": "Тепер вона принаймні знала, що автобуса не буде.",
+      "bytes": [
+        2766528,
+        2795184
+      ]
+    },
+    {
+      "n": 88,
+      "text_sv": "Det var bättre än att stå och vänta på något som aldrig skulle hända.",
+      "text_en": "That was better than standing there waiting for something that would never happen.",
+      "text_uk": "Це було краще, ніж стояти там і чекати на щось, чого ніколи не станеться.",
+      "bytes": [
+        2795184,
+        2826144
+      ]
+    },
+    {
+      "n": 89,
+      "text_sv": "Men hon behövde hitta en ny plan.",
+      "text_en": "But she needed to find a new plan.",
+      "text_uk": "Але їй треба було знайти новий план.",
+      "bytes": [
+        2826144,
+        2846880
+      ]
+    },
+    {
+      "n": 90,
+      "text_sv": "Hon ringde sin vän.",
+      "text_en": "She called her friend.",
+      "text_uk": "Вона зателефонувала подрузі.",
+      "bytes": [
+        2846880,
+        2863584
+      ]
+    },
+    {
+      "n": 91,
+      "text_sv": "Första samtalet gick inte fram.",
+      "text_en": "The first call didn't go through.",
+      "text_uk": "Перший дзвінок не пройшов.",
+      "bytes": [
+        2863584,
+        2885904
+      ]
+    },
+    {
+      "n": 92,
+      "text_sv": "Andra gången hörde hon en signal.",
+      "text_en": "The second time, she heard it ring.",
+      "text_uk": "Другого разу вона почула, як дзвонить.",
+      "bytes": [
+        2885904,
+        2905056
+      ]
+    },
+    {
+      "n": 93,
+      "text_sv": "Sen svarade telefonsvararen.",
+      "text_en": "Then the voicemail picked up.",
+      "text_uk": "Потім відповіла голосова пошта.",
+      "bytes": [
+        2905056,
+        2924352
+      ]
+    },
+    {
+      "n": 94,
+      "text_sv": "\"Hej, det är jag\", sa Elin.",
+      "text_en": "\"Hi, it's me,\" Elin said.",
+      "text_uk": "«Привіт, це я», — сказала Елін.",
+      "bytes": [
+        2924352,
+        2944512
+      ]
+    },
+    {
+      "n": 95,
+      "text_sv": "\"Jag missade bussen.",
+      "text_en": "\"I missed the bus.",
+      "text_uk": "«Я спізнилася на автобус.",
+      "bytes": [
+        2944512,
+        2959344
+      ]
+    },
+    {
+      "n": 96,
+      "text_sv": "Ring mig när du ser det här.\"",
+      "text_en": "Call me when you see this.\"",
+      "text_uk": "Зателефонуй мені, як побачиш це.»",
+      "bytes": [
+        2959344,
+        2971296
+      ]
+    },
+    {
+      "n": 97,
+      "text_sv": "Hon skickade också ett meddelande.",
+      "text_en": "She also sent a message.",
+      "text_uk": "Вона також надіслала повідомлення.",
+      "bytes": [
+        2971296,
+        2995632
+      ]
+    },
+    {
+      "n": 98,
+      "text_sv": "Sen försökte hon beställa taxi genom en app.",
+      "text_en": "Then she tried to order a taxi through an app.",
+      "text_uk": "Потім вона спробувала замовити таксі через додаток.",
+      "bytes": [
+        2995632,
+        3019536
+      ]
+    },
+    {
+      "n": 99,
+      "text_sv": "Appen öppnades, men kartan laddade inte.",
+      "text_en": "The app opened, but the map wouldn't load.",
+      "text_uk": "Додаток відкрився, але карта не завантажувалася.",
+      "bytes": [
+        3019536,
+        3047904
+      ]
+    },
+    {
+      "n": 100,
+      "text_sv": "Hon skrev hållplatsens namn, men ingenting hände.",
+      "text_en": "She typed in the name of the stop, but nothing happened.",
+      "text_uk": "Вона ввела назву зупинки, але нічого не сталося.",
+      "bytes": [
+        3047904,
+        3079584
+      ]
+    },
+    {
+      "n": 101,
+      "text_sv": "Batteriet var nu tretton procent.",
+      "text_en": "The battery was now at thirteen percent.",
+      "text_uk": "Батарея тепер була на тринадцяти відсотках.",
+      "bytes": [
+        3079584,
+        3101616
+      ]
+    },
+    {
+      "n": 102,
+      "text_sv": "Elin stängde appen.",
+      "text_en": "Elin closed the app.",
+      "text_uk": "Елін закрила додаток.",
+      "bytes": [
+        3101616,
+        3115008
+      ]
+    },
+    {
+      "n": 103,
+      "text_sv": "Hon kunde inte använda mobilen hela tiden.",
+      "text_en": "She couldn't use her phone the whole time.",
+      "text_uk": "Вона не могла користуватися телефоном увесь час.",
+      "bytes": [
+        3115008,
+        3134448
+      ]
+    },
+    {
+      "n": 104,
+      "text_sv": "Då kom en kraftig vind.",
+      "text_en": "Then a strong wind came.",
+      "text_uk": "Потім піднявся сильний вітер.",
+      "bytes": [
+        3134448,
+        3160224
+      ]
+    },
+    {
+      "n": 105,
+      "text_sv": "Regnet slog snett in i busskuren och en tom plastflaska rullade över vägen.",
+      "text_en": "The rain slanted into the bus shelter, and an empty plastic bottle rolled across the road.",
+      "text_uk": "Дощ косо залітав під навіс, а порожня пластикова пляшка котилася через дорогу.",
+      "bytes": [
+        3160224,
+        3236112
+      ]
+    },
+    {
+      "n": 106,
+      "text_sv": "Träden böjde sig i mörkret.",
+      "text_en": "The trees bent in the darkness.",
+      "text_uk": "Дерева гнулися в темряві.",
+      "bytes": [
+        3236112,
+        3236112
+      ]
+    },
+    {
+      "n": 107,
+      "text_sv": "Elin drog jackan tätare omkring sig.",
+      "text_en": "Elin pulled her jacket tighter around herself.",
+      "text_uk": "Елін тугіше закуталася в куртку.",
+      "bytes": [
+        3236112,
+        3255696
+      ]
+    },
+    {
+      "n": 108,
+      "text_sv": "Hon började känna kylan genom de våta kläderna.",
+      "text_en": "She started to feel the cold through her wet clothes.",
+      "text_uk": "Вона почала відчувати холод крізь мокрий одяг.",
+      "bytes": [
+        3255696,
+        3284928
+      ]
+    },
+    {
+      "n": 109,
+      "text_sv": "För första gången tänkte hon: \"Jag kanske faktiskt måste vara här länge.\"",
+      "text_en": "For the first time she thought, \"I might actually have to stay here a long time.\"",
+      "text_uk": "Уперше вона подумала: «Можливо, мені справді доведеться залишатися тут довго.»",
+      "bytes": [
+        3284928,
+        3326832
+      ]
+    },
+    {
+      "n": 110,
+      "text_sv": "Elin bestämde sig för att göra en sak i taget.",
+      "text_en": "Elin decided to do one thing at a time.",
+      "text_uk": "Елін вирішила робити одне за одним.",
+      "bytes": [
+        3326832,
+        3353328
+      ]
+    },
+    {
+      "n": 111,
+      "text_sv": "Först flyttade hon sig längst in i busskuren där det var torrare.",
+      "text_en": "First she moved as far back as she could into the bus shelter, where it was drier.",
+      "text_uk": "Спершу вона відійшла якомога далі вглиб навісу, де було сухіше.",
+      "bytes": [
+        3353328,
+        3382704
+      ]
+    },
+    {
+      "n": 112,
+      "text_sv": "Hon tog fram en tunn tröja ur väskan och satte den under jackan.",
+      "text_en": "She took a thin sweater out of her bag and put it on under her jacket.",
+      "text_uk": "Вона дістала з сумки тонкий светр і наділа його під куртку.",
+      "bytes": [
+        3382704,
+        3418128
+      ]
+    },
+    {
+      "n": 113,
+      "text_sv": "Sen stängde hon av Bluetooth, sänkte ljuset på mobilen och aktiverade batterisparläge.",
+      "text_en": "Then she turned off Bluetooth, dimmed her phone, and turned on battery saver.",
+      "text_uk": "Потім вона вимкнула Bluetooth, зменшила яскравість телефону й увімкнула економію заряду.",
+      "bytes": [
+        3418128,
+        3466800
+      ]
+    },
+    {
+      "n": 114,
+      "text_sv": "Hon hade lärt sig det efter en resa när mobilen nästan hade dött på ett tåg.",
+      "text_en": "She had learned that after a trip when her phone had almost died on a train.",
+      "text_uk": "Вона навчилася цього після поїздки, коли телефон майже сів у поїзді.",
+      "bytes": [
+        3466800,
+        3498480
+      ]
+    },
+    {
+      "n": 115,
+      "text_sv": "Den kunskapen kändes plötsligt mycket viktigare ändå.",
+      "text_en": "That knowledge suddenly felt a lot more important.",
+      "text_uk": "Це знання раптом здалося набагато важливішим.",
+      "bytes": [
+        3498480,
+        3531600
+      ]
+    },
+    {
+      "n": 116,
+      "text_sv": "Hon tittade på kartan som hon hade hunnit öppna tidigare.",
+      "text_en": "She looked at the map she had managed to open earlier.",
+      "text_uk": "Вона подивилася на карту, яку їй раніше вдалося відкрити.",
+      "bytes": [
+        3531600,
+        3557088
+      ]
+    },
+    {
+      "n": 117,
+      "text_sv": "Det fanns några hus längre bort längs en mindre väg.",
+      "text_en": "There were a few houses farther along a smaller road.",
+      "text_uk": "Далі вздовж меншої дороги було кілька будинків.",
+      "bytes": [
+        3557088,
+        3583440
+      ]
+    },
+    {
+      "n": 118,
+      "text_sv": "Ett av dem låg kanske en kilometer bort.",
+      "text_en": "One of them was maybe a kilometer away.",
+      "text_uk": "Один із них був, можливо, за кілометр.",
+      "bytes": [
+        3583440,
+        3607056
+      ]
+    },
+    {
+      "n": 119,
+      "text_sv": "Hon funderade på att gå dit och fråga om hjälp, men hon kände inte området.",
+      "text_en": "She considered walking over there and asking for help, but she didn't know the area.",
+      "text_uk": "Вона подумала піти туди й попросити допомоги, але місцевість вона не знала.",
+      "bytes": [
+        3607056,
+        3647952
+      ]
+    },
+    {
+      "n": 120,
+      "text_sv": "Vägen var mörk och regnet gjorde sikten dålig.",
+      "text_en": "The road was dark and the rain made visibility poor.",
+      "text_uk": "Дорога була темна, а через дощ видимість була погана.",
+      "bytes": [
+        3647952,
+        3681648
+      ]
+    },
+    {
+      "n": 121,
+      "text_sv": "Hon tänkte på vad som var säkrast.",
+      "text_en": "She thought about what was safest.",
+      "text_uk": "Вона подумала, що буде найбезпечнішим.",
+      "bytes": [
+        3681648,
+        3701232
+      ]
+    },
+    {
+      "n": 122,
+      "text_sv": "Att stanna i ett upplyst busskur nära en väg där bilar ibland passerade kändes bättre än att gå ut i mörkret utan att veta exakt vart hon skulle.",
+      "text_en": "Staying in a lit bus shelter near a road where cars passed now and then felt better than heading out into the dark without knowing exactly where she was going.",
+      "text_uk": "Залишатися під освітленим навісом біля дороги, де час від часу проїжджали машини, здавалося кращим, ніж іти в темряву, точно не знаючи, куди вона йде.",
+      "bytes": [
+        3701232,
+        3784032
+      ]
+    },
+    {
+      "n": 123,
+      "text_sv": "Så hon väntade.",
+      "text_en": "So she waited.",
+      "text_uk": "Тож вона чекала.",
+      "bytes": [
+        3784032,
+        3798720
+      ]
+    },
+    {
+      "n": 124,
+      "text_sv": "Tio minuter gick.",
+      "text_en": "Ten minutes passed.",
+      "text_uk": "Минуло десять хвилин.",
+      "bytes": [
+        3798720,
+        3816576
+      ]
+    },
+    {
+      "n": 125,
+      "text_sv": "Sen tjugo.",
+      "text_en": "Then twenty.",
+      "text_uk": "Потім двадцять.",
+      "bytes": [
+        3816576,
+        3831696
+      ]
+    },
+    {
+      "n": 126,
+      "text_sv": "Varje gång en bil kom reste hon sig och tittade, men ingen stannade.",
+      "text_en": "Every time a car came, she stood up and looked, but no one stopped.",
+      "text_uk": "Щоразу, як проїжджала машина, вона вставала й дивилася, але ніхто не зупинявся.",
+      "bytes": [
+        3831696,
+        3882528
+      ]
+    },
+    {
+      "n": 127,
+      "text_sv": "Elin började tänka på alla små saker hon hade gjort fel.",
+      "text_en": "Elin started thinking about all the little things she had done wrong.",
+      "text_uk": "Елін почала думати про всі дрібниці, які вона зробила не так.",
+      "bytes": [
+        3882528,
+        3914640
+      ]
+    },
+    {
+      "n": 128,
+      "text_sv": "Hon hade gått hemifrån med bara fyrtiotvå procent batteri.",
+      "text_en": "She had left home with only forty-two percent battery.",
+      "text_uk": "Вона вийшла з дому лише з сорока двома відсотками батареї.",
+      "bytes": [
+        3914640,
+        3943440
+      ]
+    },
+    {
+      "n": 129,
+      "text_sv": "Hon hade inte kollat sista bussen ordentligt.",
+      "text_en": "She hadn't checked the last bus properly.",
+      "text_uk": "Вона не перевірила як слід останній автобус.",
+      "bytes": [
+        3943440,
+        3965616
+      ]
+    },
+    {
+      "n": 130,
+      "text_sv": "Hon hade sagt nej när vännen erbjöd skjuts.",
+      "text_en": "She had said no when her friend offered her a ride.",
+      "text_uk": "Вона сказала ні, коли подруга запропонувала підвезти її.",
+      "bytes": [
+        3965616,
+        3996432
+      ]
+    },
+    {
+      "n": 131,
+      "text_sv": "\"Bra jobbat, Elin\", sa hon tyst till sig själv.",
+      "text_en": "\"Good job, Elin,\" she said quietly to herself.",
+      "text_uk": "«Молодець, Елін», — сказала вона тихо до себе.",
+      "bytes": [
+        3996432,
+        4026528
+      ]
+    },
+    {
+      "n": 132,
+      "text_sv": "Men efter en stund märkte hon att det inte hjälpte att kritisera sig själv.",
+      "text_en": "But after a while she realized that criticizing herself didn't help.",
+      "text_uk": "Але за якийсь час вона зрозуміла, що критикувати себе не допомагає.",
+      "bytes": [
+        4026528,
+        4067280
+      ]
+    },
+    {
+      "n": 133,
+      "text_sv": "Bussen var redan borta.",
+      "text_en": "The bus was already gone.",
+      "text_uk": "Автобус уже поїхав.",
+      "bytes": [
+        4067280,
+        4081104
+      ]
+    },
+    {
+      "n": 134,
+      "text_sv": "Hon behövde lösa situationen som den var nu.",
+      "text_en": "She needed to deal with the situation as it was now.",
+      "text_uk": "Їй треба було впоратися із ситуацією такою, якою вона була зараз.",
+      "bytes": [
+        4081104,
+        4105872
+      ]
+    },
+    {
+      "n": 135,
+      "text_sv": "Efter ungefär en halvtimme såg hon plötsligt ljus mellan träden.",
+      "text_en": "After about half an hour she suddenly saw lights between the trees.",
+      "text_uk": "Приблизно за пів години вона раптом побачила вогні між деревами.",
+      "bytes": [
+        4105872,
+        4136256
+      ]
+    },
+    {
+      "n": 136,
+      "text_sv": "En bil kom långsamt längs vägen och stannade några meter från busskuren.",
+      "text_en": "A car came slowly along the road and stopped a few meters from the bus shelter.",
+      "text_uk": "Машина повільно їхала дорогою й зупинилася за кілька метрів від навісу зупинки.",
+      "bytes": [
+        4136256,
+        4180896
+      ]
+    },
+    {
+      "n": 137,
+      "text_sv": "Elin blev först osäker.",
+      "text_en": "At first Elin was unsure.",
+      "text_uk": "Спочатку Елін була невпевнена.",
+      "bytes": [
+        4180896,
+        4201200
+      ]
+    },
+    {
+      "n": 138,
+      "text_sv": "En äldre kvinna öppnade bildörren men satt kvar.",
+      "text_en": "An older woman opened the car door but stayed in her seat.",
+      "text_uk": "Старша жінка відкрила двері машини, але лишилася на своєму місці.",
+      "bytes": [
+        4201200,
+        4225968
+      ]
+    },
+    {
+      "n": 139,
+      "text_sv": "\"Har bussen inte kommit?\"",
+      "text_en": "\"Hasn't the bus come?\"",
+      "text_uk": "«Автобус не приїхав?»",
+      "bytes": [
+        4225968,
+        4243392
+      ]
+    },
+    {
+      "n": 140,
+      "text_sv": "ropade hon.",
+      "text_en": "she called.",
+      "text_uk": "гукнула вона.",
+      "bytes": [
+        4243392,
+        4251600
+      ]
+    },
+    {
+      "n": 141,
+      "text_sv": "Elin gick inte ända fram utan stannade nära busskuren.",
+      "text_en": "Elin didn't go all the way over, but stopped near the bus shelter.",
+      "text_uk": "Елін не підійшла зовсім близько, а зупинилася біля навісу зупинки.",
+      "bytes": [
+        4251600,
+        4285728
+      ]
+    },
+    {
+      "n": 142,
+      "text_sv": "\"Jag missade den.",
+      "text_en": "\"I missed it.",
+      "text_uk": "«Я спізнилася.",
+      "bytes": [
+        4285728,
+        4298688
+      ]
+    },
+    {
+      "n": 143,
+      "text_sv": "Det var sista bussen.\"",
+      "text_en": "It was the last bus.\"",
+      "text_uk": "Це був останній автобус.»",
+      "bytes": [
+        4298688,
+        4310352
+      ]
+    },
+    {
+      "n": 144,
+      "text_sv": "Kvinnan nickade.",
+      "text_en": "The woman nodded.",
+      "text_uk": "Жінка кивнула.",
+      "bytes": [
+        4310352,
+        4325616
+      ]
+    },
+    {
+      "n": 145,
+      "text_sv": "\"Jag tänkte nästan det.",
+      "text_en": "\"I thought as much.",
+      "text_uk": "«Я так і думала.",
+      "bytes": [
+        4325616,
+        4340016
+      ]
+    },
+    {
+      "n": 146,
+      "text_sv": "Jag bor där borta och såg att någon stod här länge.\"",
+      "text_en": "I live over there and saw that someone had been standing here a long time.\"",
+      "text_uk": "Я живу он там і бачила, що хтось уже довго тут стоїть.»",
+      "bytes": [
+        4340016,
+        4362624
+      ]
+    },
+    {
+      "n": 147,
+      "text_sv": "Hon pekade mot husen längre bort.",
+      "text_en": "She pointed toward the houses farther away.",
+      "text_uk": "Вона показала в бік будинків далі.",
+      "bytes": [
+        4362624,
+        4384224
+      ]
+    },
+    {
+      "n": 148,
+      "text_sv": "Kvinnan hette Kerstin och frågade om Elin ville komma in och vänta tills hon kunde få skjuts.",
+      "text_en": "The woman's name was Kerstin, and she asked if Elin wanted to come in and wait until she could get a ride.",
+      "text_uk": "Жінку звали Керстін, і вона запитала, чи хоче Елін зайти й почекати, поки її хтось підвезе.",
+      "bytes": [
+        4384224,
+        4429008
+      ]
+    },
+    {
+      "n": 149,
+      "text_sv": "Elin kände en stor lättnad, men hon var fortfarande försiktig.",
+      "text_en": "Elin felt a great relief, but she was still cautious.",
+      "text_uk": "Елін відчула велике полегшення, але все ще була обережною.",
+      "bytes": [
+        4429008,
+        4467024
+      ]
+    },
+    {
+      "n": 150,
+      "text_sv": "Hon ringde snabbt sin vän igen och den här gången svarade hon.",
+      "text_en": "She quickly called her friend again, and this time she answered.",
+      "text_uk": "Вона швидко ще раз зателефонувала подрузі, і цього разу та відповіла.",
+      "bytes": [
+        4467024,
+        4497408
+      ]
+    },
+    {
+      "n": 151,
+      "text_sv": "\"Var är du?\"",
+      "text_en": "\"Where are you?\"",
+      "text_uk": "«Де ти?»",
+      "bytes": [
+        4497408,
+        4507056
+      ]
+    },
+    {
+      "n": 152,
+      "text_sv": "Frågade vännen direkt.",
+      "text_en": "her friend asked right away.",
+      "text_uk": "одразу запитала подруга.",
+      "bytes": [
+        4507056,
+        4521744
+      ]
+    },
+    {
+      "n": 153,
+      "text_sv": "Elin berättade vad som hänt och att en kvinna från ett hus i närheten hade erbjudit hjälp.",
+      "text_en": "Elin told her what had happened and that a woman from a nearby house had offered help.",
+      "text_uk": "Елін розповіла їй, що сталося, і що жінка з будинку неподалік запропонувала допомогу.",
+      "bytes": [
+        4521744,
+        4565664
+      ]
+    },
+    {
+      "n": 154,
+      "text_sv": "Vännen bad att få prata kort med kvinnan.",
+      "text_en": "Her friend asked to speak briefly with the woman.",
+      "text_uk": "Подруга попросила коротко поговорити з жінкою.",
+      "bytes": [
+        4565664,
+        4588848
+      ]
+    },
+    {
+      "n": 155,
+      "text_sv": "Kerstin skrattade när Elin frågade: \"Självklart.\"",
+      "text_en": "Kerstin laughed when Elin asked. \"Of course.\"",
+      "text_uk": "Керстін засміялася, коли Елін запитала. «Звісно.»",
+      "bytes": [
+        4588848,
+        4624128
+      ]
+    },
+    {
+      "n": 156,
+      "text_sv": "De pratade några sekunder och sedan sa vännen till Elin att hon själv skulle komma och hämta henne.",
+      "text_en": "They talked for a few seconds, and then her friend told Elin that she would come pick her up herself.",
+      "text_uk": "Вони поговорили кілька секунд, а потім подруга сказала Елін, що сама приїде її забрати.",
+      "bytes": [
+        4624128,
+        4662864
+      ]
+    },
+    {
+      "n": 157,
+      "text_sv": "Men det skulle ta ungefär trettiofem minuter eftersom hennes sambo hade bilen och först var på väg hem.",
+      "text_en": "But it would take about thirty-five minutes because her partner had the car and was heading home first.",
+      "text_uk": "Але це зайняло б близько тридцяти п'яти хвилин, бо в її партнера була машина, і він спочатку їхав додому.",
+      "bytes": [
+        4662864,
+        4714272
+      ]
+    },
+    {
+      "n": 158,
+      "text_sv": "Nu fanns en plan.",
+      "text_en": "Now there was a plan.",
+      "text_uk": "Тепер був план.",
+      "bytes": [
+        4714272,
+        4729824
+      ]
+    },
+    {
+      "n": 159,
+      "text_sv": "Elin tackade Kerstin och följde med henne till huset.",
+      "text_en": "Elin thanked Kerstin and went with her to the house.",
+      "text_uk": "Елін подякувала Керстін і пішла з нею до будинку.",
+      "bytes": [
+        4729824,
+        4754448
+      ]
+    },
+    {
+      "n": 160,
+      "text_sv": "Det låg bara några minuters promenad från hållplatsen.",
+      "text_en": "It was only a few minutes' walk from the stop.",
+      "text_uk": "Це було лише кілька хвилин пішки від зупинки.",
+      "bytes": [
+        4754448,
+        4783248
+      ]
+    },
+    {
+      "n": 161,
+      "text_sv": "Kerstin gav henne en handduk och sa: \"Du ser ut som om du har badat med kläderna på.\"",
+      "text_en": "Kerstin gave her a towel and said, \"You look like you've been swimming with your clothes on.\"",
+      "text_uk": "Керстін дала їй рушник і сказала: «Ти виглядаєш так, ніби купалася в одязі.»",
+      "bytes": [
+        4783248,
+        4823568
+      ]
+    },
+    {
+      "n": 162,
+      "text_sv": "Elin började skratta för första gången sedan bussen försvann.",
+      "text_en": "Elin started laughing for the first time since the bus disappeared.",
+      "text_uk": "Елін уперше почала сміятися відтоді, як зник автобус.",
+      "bytes": [
+        4823568,
+        4851216
+      ]
+    },
+    {
+      "n": 163,
+      "text_sv": "I köket var det varmt och ljust.",
+      "text_en": "In the kitchen it was warm and bright.",
+      "text_uk": "На кухні було тепло й світло.",
+      "bytes": [
+        4851216,
+        4871232
+      ]
+    },
+    {
+      "n": 164,
+      "text_sv": "Kerstin satte på vattenkokaren och frågade om Elin ville ha te.",
+      "text_en": "Kerstin put the kettle on and asked if Elin wanted tea.",
+      "text_uk": "Керстін поставила чайник і запитала, чи хоче Елін чаю.",
+      "bytes": [
+        4871232,
+        4903488
+      ]
+    },
+    {
+      "n": 165,
+      "text_sv": "Elin tackade ja och satte mobilen på laddning.",
+      "text_en": "Elin said yes and put her phone on to charge.",
+      "text_uk": "Елін сказала так і поставила телефон на зарядку.",
+      "bytes": [
+        4903488,
+        4928688
+      ]
+    },
+    {
+      "n": 166,
+      "text_sv": "De började prata.",
+      "text_en": "They started talking.",
+      "text_uk": "Вони почали розмовляти.",
+      "bytes": [
+        4928688,
+        4943520
+      ]
+    },
+    {
+      "n": 167,
+      "text_sv": "Kerstin hade bott i området i nästan fyrtio år.",
+      "text_en": "Kerstin had lived in the area for almost forty years.",
+      "text_uk": "Керстін жила в цій місцевості майже сорок років.",
+      "bytes": [
+        4943520,
+        4972320
+      ]
+    },
+    {
+      "n": 168,
+      "text_sv": "Hon berättade att bussarna var bra på morgonen och eftermiddagen, men mycket färre på kvällen.",
+      "text_en": "She said the buses were good in the morning and the afternoon, but much fewer in the evening.",
+      "text_uk": "Вона сказала, що вранці та вдень автобуси ходять добре, а ввечері їх значно менше.",
+      "bytes": [
+        4972320,
+        5017392
+      ]
+    },
+    {
+      "n": 169,
+      "text_sv": "\"Här måste man alltid veta när sista bussen går\", sa hon.",
+      "text_en": "\"Here you always have to know when the last bus leaves,\" she said.",
+      "text_uk": "«Тут завжди треба знати, коли йде останній автобус», — сказала вона.",
+      "bytes": [
+        5017392,
+        5045184
+      ]
+    },
+    {
+      "n": 170,
+      "text_sv": "\"Annars kan man få en väldigt lång kväll.\"",
+      "text_en": "\"Otherwise you can end up with a very long evening.\"",
+      "text_uk": "«Інакше вечір може стати дуже довгим.»",
+      "bytes": [
+        5045184,
+        5065344
+      ]
+    },
+    {
+      "n": 171,
+      "text_sv": "Elin log.",
+      "text_en": "Elin smiled.",
+      "text_uk": "Елін усміхнулася.",
+      "bytes": [
+        5065344,
+        5077296
+      ]
+    },
+    {
+      "n": 172,
+      "text_sv": "\"Det har jag förstått nu.\"",
+      "text_en": "\"I get that now.\"",
+      "text_uk": "«Тепер я це розумію.»",
+      "bytes": [
+        5077296,
+        5096736
+      ]
+    },
+    {
+      "n": 173,
+      "text_sv": "Kerstin berättade att hon själv inte körde så mycket på vintern längre.",
+      "text_en": "Kerstin said that she didn't drive that much in the winter anymore.",
+      "text_uk": "Керстін сказала, що взимку вона вже не так багато їздить.",
+      "bytes": [
+        5096736,
+        5129568
+      ]
+    },
+    {
+      "n": 174,
+      "text_sv": "Om det var mycket snö planerade hon resor efter bussarna.",
+      "text_en": "If there was a lot of snow, she planned her trips around the buses.",
+      "text_uk": "Якщо було багато снігу, вона планувала свої поїздки під автобуси.",
+      "bytes": [
+        5129568,
+        5157792
+      ]
+    },
+    {
+      "n": 175,
+      "text_sv": "Hon visade en pappersversion av tidtabellen som låg på kylskåpet.",
+      "text_en": "She showed a paper version of the timetable that was on the fridge.",
+      "text_uk": "Вона показала паперову версію розкладу, яка була на холодильнику.",
+      "bytes": [
+        5157792,
+        5195088
+      ]
+    },
+    {
+      "n": 176,
+      "text_sv": "Elin blev förvånad.",
+      "text_en": "Elin was surprised.",
+      "text_uk": "Елін здивувалася.",
+      "bytes": [
+        5195088,
+        5208768
+      ]
+    },
+    {
+      "n": 177,
+      "text_sv": "\"Använder du inte appen?\"",
+      "text_en": "\"Don't you use the app?\"",
+      "text_uk": "«Хіба ви не користуєтеся додатком?»",
+      "bytes": [
+        5208768,
+        5228352
+      ]
+    },
+    {
+      "n": 178,
+      "text_sv": "Kerstin tog en klunk te.",
+      "text_en": "Kerstin took a sip of tea.",
+      "text_uk": "Керстін зробила ковток чаю.",
+      "bytes": [
+        5228352,
+        5241024
+      ]
+    },
+    {
+      "n": 179,
+      "text_sv": "\"Jo, men papper behöver inget batteri.\"",
+      "text_en": "\"I do, but paper doesn't need a battery.\"",
+      "text_uk": "«Користуюся, але паперу не потрібна батарея.»",
+      "bytes": [
+        5241024,
+        5271696
+      ]
+    },
+    {
+      "n": 180,
+      "text_sv": "Elin skrattade igen.",
+      "text_en": "Elin laughed again.",
+      "text_uk": "Елін знову засміялася.",
+      "bytes": [
+        5271696,
+        5288400
+      ]
+    },
+    {
+      "n": 181,
+      "text_sv": "Det var svårt att säga emot.",
+      "text_en": "It was hard to argue with that.",
+      "text_uk": "З цим було важко сперечатися.",
+      "bytes": [
+        5288400,
+        5311584
+      ]
+    },
+    {
+      "n": 182,
+      "text_sv": "Medan de väntade började Elin tänka på hur beroende hon var av mobilen.",
+      "text_en": "While they waited, Elin started thinking about how dependent she was on her phone.",
+      "text_uk": "Поки вони чекали, Елін почала думати, наскільки вона залежить від телефону.",
+      "bytes": [
+        5311584,
+        5351184
+      ]
+    },
+    {
+      "n": 183,
+      "text_sv": "Biljett, karta, tidtabell, taxi, telefonnummer, kontakt med vänner.",
+      "text_en": "Ticket, map, timetable, taxi, phone numbers, contact with friends.",
+      "text_uk": "Квиток, карта, розклад, таксі, номери телефонів, зв'язок із друзями.",
+      "bytes": [
+        5351184,
+        5402016
+      ]
+    },
+    {
+      "n": 184,
+      "text_sv": "Nästan allt fanns i samma lilla apparat.",
+      "text_en": "Almost everything was in the same little device.",
+      "text_uk": "Майже все було в тому самому маленькому пристрої.",
+      "bytes": [
+        5402016,
+        5429376
+      ]
+    },
+    {
+      "n": 185,
+      "text_sv": "När batteriet blev lågt hade hon plötsligt blivit mycket mer sårbar.",
+      "text_en": "When the battery got low, she had suddenly become much more vulnerable.",
+      "text_uk": "Коли заряд став низьким, вона раптом стала набагато вразливішою.",
+      "bytes": [
+        5429376,
+        5471712
+      ]
+    },
+    {
+      "n": 186,
+      "text_sv": "Hon tänkte på bank-ID-problemet hon en gång hade haft och log för sig själv.",
+      "text_en": "She thought about the BankID problem she had once had and smiled to herself.",
+      "text_uk": "Вона подумала про проблему з BankID, яка в неї колись була, і всміхнулася до себе.",
+      "bytes": [
+        5471712,
+        5508432
+      ]
+    },
+    {
+      "n": 187,
+      "text_sv": "Teknik gjorde livet enkelt när den fungerade, men det var bra att ha en plan när den inte gjorde det.",
+      "text_en": "Technology made life easy when it worked, but it was good to have a plan when it didn't.",
+      "text_uk": "Технології робили життя легким, коли працювали, але добре було мати план, коли ні.",
+      "bytes": [
+        5508432,
+        5560416
+      ]
+    },
+    {
+      "n": 188,
+      "text_sv": "Samtalet gick sedan över till säkerhet.",
+      "text_en": "The conversation then turned to safety.",
+      "text_uk": "Потім розмова зайшла про безпеку.",
+      "bytes": [
+        5560416,
+        5580576
+      ]
+    },
+    {
+      "n": 189,
+      "text_sv": "Kerstin frågade varför Elin inte hade gått tillbaka till sin vän.",
+      "text_en": "Kerstin asked why Elin hadn't gone back to her friend.",
+      "text_uk": "Керстін запитала, чому Елін не пішла назад до подруги.",
+      "bytes": [
+        5580576,
+        5603904
+      ]
+    },
+    {
+      "n": 190,
+      "text_sv": "Elin förklarade att vägen var mörk och att hon inte ville gå flera kilometer längs en landsväg i regnet.",
+      "text_en": "Elin explained that the road was dark and that she didn't want to walk several kilometers along a country road in the rain.",
+      "text_uk": "Елін пояснила, що дорога була темна і що вона не хотіла йти кілька кілометрів заміською дорогою під дощем.",
+      "bytes": [
+        5603904,
+        5658912
+      ]
+    },
+    {
+      "n": 191,
+      "text_sv": "Kerstin nickade.",
+      "text_en": "Kerstin nodded.",
+      "text_uk": "Керстін кивнула.",
+      "bytes": [
+        5658912,
+        5669280
+      ]
+    },
+    {
+      "n": 192,
+      "text_sv": "\"Bra.",
+      "text_en": "\"Good.",
+      "text_uk": "«Добре.",
+      "bytes": [
+        5669280,
+        5672592
+      ]
+    },
+    {
+      "n": 193,
+      "text_sv": "Folk tänker ibland att de måste göra något direkt, men ibland är det bättre att stanna där man syns och ringa någon.\"",
+      "text_en": "People sometimes think they have to do something right away, but sometimes it's better to stay where you can be seen and call someone.\"",
+      "text_uk": "Люди іноді думають, що треба щось зробити одразу, але іноді краще лишитися там, де тебе видно, і комусь зателефонувати.»",
+      "bytes": [
+        5672592,
+        5729328
+      ]
+    },
+    {
+      "n": 194,
+      "text_sv": "Elin tänkte på det.",
+      "text_en": "Elin thought about that.",
+      "text_uk": "Елін подумала про це.",
+      "bytes": [
+        5729328,
+        5744592
+      ]
+    },
+    {
+      "n": 195,
+      "text_sv": "Hon hade känt sig passiv när hon satt i busskuren, men kanske hade det faktiskt varit ett klokt beslut.",
+      "text_en": "She had felt passive sitting in the bus shelter, but maybe it had actually been a wise decision.",
+      "text_uk": "Вона відчувала себе пасивною, сидячи в навісі зупинки, але, можливо, насправді це було мудре рішення.",
+      "bytes": [
+        5744592,
+        5793264
+      ]
+    },
+    {
+      "n": 196,
+      "text_sv": "Kerstin berättade också att om Elin hade blivit mycket kall, skadad eller känt sig i verklig fara, skulle hon förstås inte ha behövt tveka att söka akut hjälp.",
+      "text_en": "Kerstin also said that if Elin had gotten very cold, been injured, or felt she was in real danger, she of course shouldn't have hesitated to seek emergency help.",
+      "text_uk": "Керстін також сказала, що якби Елін дуже змерзла, травмувалася чи відчула, що їй справді загрожує небезпека, вона, звісно, не мала б вагатися звертатися по екстрену допомогу.",
+      "bytes": [
+        5793264,
+        5874912
+      ]
+    },
+    {
+      "n": 197,
+      "text_sv": "Men att missa en buss var inte automatiskt en nödsituation.",
+      "text_en": "But missing a bus wasn't automatically an emergency.",
+      "text_uk": "Але спізнитися на автобус — це ще не обов'язково екстрений випадок.",
+      "bytes": [
+        5874912,
+        5905296
+      ]
+    },
+    {
+      "n": 198,
+      "text_sv": "Det var en viktig skillnad.",
+      "text_en": "That was an important difference.",
+      "text_uk": "Це була важлива різниця.",
+      "bytes": [
+        5905296,
+        5921568
+      ]
+    },
+    {
+      "n": 199,
+      "text_sv": "När man blir stressad kan allt kännas akut, men det hjälper att fråga sig: \"Är jag i omedelbar fara?",
+      "text_en": "When you get stressed, everything can feel urgent, but it helps to ask yourself: \"Am I in immediate danger?",
+      "text_uk": "Коли нервуєш, усе може здаватися терміновим, але допомагає запитати себе: «Чи я в безпосередній небезпеці?",
+      "bytes": [
+        5921568,
+        5981184
+      ]
+    },
+    {
+      "n": 200,
+      "text_sv": "Är jag skadad?",
+      "text_en": "Am I injured?",
+      "text_uk": "Чи я травмована?",
+      "bytes": [
+        5981184,
+        5997456
+      ]
+    },
+    {
+      "n": 201,
+      "text_sv": "Behöver jag räddningstjänst eller sjukvård?",
+      "text_en": "Do I need emergency services or medical care?",
+      "text_uk": "Чи потрібні мені екстрені служби чи медична допомога?",
+      "bytes": [
+        5997456,
+        6018624
+      ]
+    },
+    {
+      "n": 202,
+      "text_sv": "Eller behöver jag bara hitta ett säkert sätt hem?\"",
+      "text_en": "Or do I just need to find a safe way home?\"",
+      "text_uk": "Чи мені просто треба знайти безпечний шлях додому?»",
+      "bytes": [
+        6018624,
+        6047280
+      ]
+    },
+    {
+      "n": 203,
+      "text_sv": "För Elin var svaret det sista.",
+      "text_en": "For Elin, the answer was the last one.",
+      "text_uk": "Для Елін відповіддю було останнє.",
+      "bytes": [
+        6047280,
+        6068448
+      ]
+    },
+    {
+      "n": 204,
+      "text_sv": "Hon var kall och blöt, men hon var säker, hade kontakt med en vän och satt nu i ett varmt hus.",
+      "text_en": "She was cold and wet, but she was safe, she was in contact with a friend, and she was now sitting in a warm house.",
+      "text_uk": "Їй було холодно й мокро, але вона була в безпеці, була на зв'язку з подругою й тепер сиділа в теплому будинку.",
+      "bytes": [
+        6068448,
+        6125328
+      ]
+    },
+    {
+      "n": 205,
+      "text_sv": "Problemet hade blivit mycket mindre bara genom att hon tog det steg för steg.",
+      "text_en": "The problem had become much smaller just because she took it step by step.",
+      "text_uk": "Проблема стала набагато меншою просто тому, що вона робила все крок за кроком.",
+      "bytes": [
+        6125328,
+        6162480
+      ]
+    },
+    {
+      "n": 206,
+      "text_sv": "Strax efter klockan nio såg de billyktor utanför huset.",
+      "text_en": "Just after nine they saw car headlights outside the house.",
+      "text_uk": "Одразу після дев'ятої вони побачили фари машини біля будинку.",
+      "bytes": [
+        6162480,
+        6193584
+      ]
+    },
+    {
+      "n": 207,
+      "text_sv": "Elins vän kom springande genom regnet med ett paraply.",
+      "text_en": "Elin's friend came running through the rain with an umbrella.",
+      "text_uk": "Подруга Елін прибігла крізь дощ з парасолькою.",
+      "bytes": [
+        6193584,
+        6223536
+      ]
+    },
+    {
+      "n": 208,
+      "text_sv": "\"Förlåt\", sa hon redan i dörren.",
+      "text_en": "\"Sorry,\" she said already in the doorway.",
+      "text_uk": "«Вибач», — сказала вона вже в дверях.",
+      "bytes": [
+        6223536,
+        6242832
+      ]
+    },
+    {
+      "n": 209,
+      "text_sv": "Elin reste sig och kramade henne.",
+      "text_en": "Elin stood up and hugged her.",
+      "text_uk": "Елін підвелася й обійняла її.",
+      "bytes": [
+        6242832,
+        6261840
+      ]
+    },
+    {
+      "n": 210,
+      "text_sv": "\"Det var inte ditt fel.",
+      "text_en": "\"It wasn't your fault.",
+      "text_uk": "«Це не твоя провина.",
+      "bytes": [
+        6261840,
+        6274944
+      ]
+    },
+    {
+      "n": 211,
+      "text_sv": "Jag missade bussen.\"",
+      "text_en": "I missed the bus.\"",
+      "text_uk": "Я спізнилася на автобус.»",
+      "bytes": [
+        6274944,
+        6284448
+      ]
+    },
+    {
+      "n": 212,
+      "text_sv": "Kerstin stod i köket och log.",
+      "text_en": "Kerstin stood in the kitchen and smiled.",
+      "text_uk": "Керстін стояла на кухні й усміхалася.",
+      "bytes": [
+        6284448,
+        6305040
+      ]
+    },
+    {
+      "n": 213,
+      "text_sv": "Vännen tackade henne flera gånger för hjälpen.",
+      "text_en": "The friend thanked her several times for the help.",
+      "text_uk": "Подруга кілька разів подякувала їй за допомогу.",
+      "bytes": [
+        6305040,
+        6324912
+      ]
+    },
+    {
+      "n": 214,
+      "text_sv": "Innan Elin gick skrev hon ner Kerstins namn och lovade att komma förbi med något nästa gång hon besökte området.",
+      "text_en": "Before Elin left, she wrote down Kerstin's name and promised to stop by with something the next time she visited the area.",
+      "text_uk": "Перед тим як піти, Елін записала ім'я Керстін і пообіцяла наступного разу, коли буде в цій місцевості, зайти з чимось.",
+      "bytes": [
+        6324912,
+        6380352
+      ]
+    },
+    {
+      "n": 215,
+      "text_sv": "\"Du behöver inte\", sa Kerstin.",
+      "text_en": "\"You don't have to,\" said Kerstin.",
+      "text_uk": "«Не треба», — сказала Керстін.",
+      "bytes": [
+        6380352,
+        6401232
+      ]
+    },
+    {
+      "n": 216,
+      "text_sv": "\"Nästa gång kommer du säkert bara komma ihåg bussen.\"",
+      "text_en": "\"Next time you'll surely just remember the bus.\"",
+      "text_uk": "«Наступного разу ти вже точно просто пам'ятатимеш про автобус.»",
+      "bytes": [
+        6401232,
+        6424128
+      ]
+    },
+    {
+      "n": 217,
+      "text_sv": "Elin skrattade.",
+      "text_en": "Elin laughed.",
+      "text_uk": "Елін засміялася.",
+      "bytes": [
+        6424128,
+        6437520
+      ]
+    },
+    {
+      "n": 218,
+      "text_sv": "\"Det kommer jag definitivt.\"",
+      "text_en": "\"I definitely will.\"",
+      "text_uk": "«Обов'язково.»",
+      "bytes": [
+        6437520,
+        6450624
+      ]
+    },
+    {
+      "n": 219,
+      "text_sv": "De satte sig i bilen och började köra mot Uppsala.",
+      "text_en": "They got in the car and started driving toward Uppsala.",
+      "text_uk": "Вони сіли в машину й поїхали в бік Уппсали.",
+      "bytes": [
+        6450624,
+        6485616
+      ]
+    },
+    {
+      "n": 220,
+      "text_sv": "Regnet slog fortfarande mot vindrutan, men nu lät det nästan lugnande.",
+      "text_en": "The rain was still beating against the windshield, but now it almost sounded soothing.",
+      "text_uk": "Дощ усе ще бив по лобовому склу, але тепер це майже звучало заспокійливо.",
+      "bytes": [
+        6485616,
+        6528240
+      ]
+    },
+    {
+      "n": 221,
+      "text_sv": "Elin satt med värmen på högsta nivå och tittade ut på den mörka skogen.",
+      "text_en": "Elin sat with the heat turned all the way up and looked out at the dark forest.",
+      "text_uk": "Елін сиділа з обігрівом на повну й дивилася на темний ліс.",
+      "bytes": [
+        6528240,
+        6571296
+      ]
+    },
+    {
+      "n": 222,
+      "text_sv": "För bara en timme sedan hade samma väg känts hotfull och tom.",
+      "text_en": "Just an hour ago, the same road had felt threatening and empty.",
+      "text_uk": "Ще годину тому та сама дорога здавалася загрозливою й порожньою.",
+      "bytes": [
+        6571296,
+        6602112
+      ]
+    },
+    {
+      "n": 223,
+      "text_sv": "Nu satt hon tryggt i bilen och kunde tänka tydligare.",
+      "text_en": "Now she sat safely in the car and could think more clearly.",
+      "text_uk": "Тепер вона сиділа в машині в безпеці й могла думати ясніше.",
+      "bytes": [
+        6602112,
+        6639408
+      ]
+    },
+    {
+      "n": 224,
+      "text_sv": "Hennes vän frågade vad som hade hänt från början och Elin berättade allt.",
+      "text_en": "Her friend asked what had happened from the beginning, and Elin told her everything.",
+      "text_uk": "Подруга запитала, що сталося від самого початку, і Елін розповіла їй усе.",
+      "bytes": [
+        6639408,
+        6679296
+      ]
+    },
+    {
+      "n": 225,
+      "text_sv": "Hur hon hade sett bussen köra, hur hon ringt kundservice, hur mobilen nästan dog och hur Kerstin till slut hade kommit.",
+      "text_en": "How she had watched the bus drive off, how she had called customer service, how her phone had almost died, and how Kerstin had finally shown up.",
+      "text_uk": "Як вона дивилася, як від'їжджає автобус, як дзвонила в службу підтримки, як телефон майже сів, і як нарешті з'явилася Керстін.",
+      "bytes": [
+        6679296,
+        6746256
+      ]
+    },
+    {
+      "n": 226,
+      "text_sv": "När hon berättade det lät situationen nästan som en liten film.",
+      "text_en": "When she told it, the situation almost sounded like a little movie.",
+      "text_uk": "Коли вона це розповідала, ситуація майже скидалася на маленький фільм.",
+      "bytes": [
+        6746256,
+        6779376
+      ]
+    },
+    {
+      "n": 227,
+      "text_sv": "\"Du kommer skratta åt det här imorgon\", sa vännen.",
+      "text_en": "\"You'll laugh about this tomorrow,\" her friend said.",
+      "text_uk": "«Завтра ти з цього сміятимешся», — сказала подруга.",
+      "bytes": [
+        6779376,
+        6804000
+      ]
+    },
+    {
+      "n": 228,
+      "text_sv": "Elin tittade på sina våta skor.",
+      "text_en": "Elin looked at her wet shoes.",
+      "text_uk": "Елін подивилася на мокрі черевики.",
+      "bytes": [
+        6804000,
+        6830496
+      ]
+    },
+    {
+      "n": 229,
+      "text_sv": "\"Inte riktigt än.\"",
+      "text_en": "\"Not quite yet.\"",
+      "text_uk": "«Ще не зовсім.»",
+      "bytes": [
+        6830496,
+        6840864
+      ]
+    },
+    {
+      "n": 230,
+      "text_sv": "När Elin kom hem var klockan nästan tio.",
+      "text_en": "When Elin got home, it was almost ten.",
+      "text_uk": "Коли Елін приїхала додому, була майже десята.",
+      "bytes": [
+        6840864,
+        6862320
+      ]
+    },
+    {
+      "n": 231,
+      "text_sv": "Hon hängde den blöta jackan i badrummet, tog en varm dusch och gjorde en smörgås.",
+      "text_en": "She hung the wet jacket in the bathroom, took a hot shower, and made a sandwich.",
+      "text_uk": "Вона повісила мокру куртку у ванній, прийняла гарячий душ і зробила бутерброд.",
+      "bytes": [
+        6862320,
+        6900192
+      ]
+    },
+    {
+      "n": 232,
+      "text_sv": "Sen satte hon sig i soffan med mobilen.",
+      "text_en": "Then she sat down on the couch with her phone.",
+      "text_uk": "Потім вона сіла на диван із телефоном.",
+      "bytes": [
+        6900192,
+        6920640
+      ]
+    },
+    {
+      "n": 233,
+      "text_sv": "Hon öppnade trafikappen igen och tittade på hållplatsen.",
+      "text_en": "She opened the transit app again and looked at the stop.",
+      "text_uk": "Вона знову відкрила транспортний додаток і подивилася на зупинку.",
+      "bytes": [
+        6920640,
+        6948144
+      ]
+    },
+    {
+      "n": 234,
+      "text_sv": "Björkebo Vägskäl.",
+      "text_en": "Björkebo Vägskäl.",
+      "text_uk": "Бйоркебу Вегшель.",
+      "bytes": [
+        6948144,
+        6966432
+      ]
+    },
+    {
+      "n": 235,
+      "text_sv": "Där stod fortfarande nästa avgång, 06:38.",
+      "text_en": "It still showed the next departure, 06:38.",
+      "text_uk": "Він усе ще показував наступне відправлення — 06:38.",
+      "bytes": [
+        6966432,
+        7005168
+      ]
+    },
+    {
+      "n": 236,
+      "text_sv": "Hon tänkte på hur annorlunda kvällen hade blivit på grund av några få minuter.",
+      "text_en": "She thought about how different the evening had become because of a few minutes.",
+      "text_uk": "Вона подумала, наскільки інакшим став вечір через кілька хвилин.",
+      "bytes": [
+        7005168,
+        7049232
+      ]
+    },
+    {
+      "n": 237,
+      "text_sv": "Om hon hade gått från vännen fem minuter tidigare hade hon varit hemma för länge sedan.",
+      "text_en": "If she had left her friend's five minutes earlier, she would have been home a long time ago.",
+      "text_uk": "Якби вона вийшла від подруги на п'ять хвилин раніше, уже давно була б удома.",
+      "bytes": [
+        7049232,
+        7088400
+      ]
+    },
+    {
+      "n": 238,
+      "text_sv": "Men samtidigt hade hon lärt sig mer under de här två timmarna än hon hade gjort under många vanliga bussresor.",
+      "text_en": "But at the same time, she had learned more during these two hours than she had on many ordinary bus rides.",
+      "text_uk": "Але водночас за ці дві години вона навчилася більшому, ніж за багато звичайних поїздок автобусом.",
+      "bytes": [
+        7088400,
+        7138080
+      ]
+    },
+    {
+      "n": 239,
+      "text_sv": "Hon hade lärt sig att läsa hela tidtabellen, inte bara nästa buss i appen.",
+      "text_en": "She had learned to read the whole timetable, not just the next bus in the app.",
+      "text_uk": "Вона навчилася дивитися весь розклад, а не лише наступний автобус у додатку.",
+      "bytes": [
+        7138080,
+        7180416
+      ]
+    },
+    {
+      "n": 240,
+      "text_sv": "Hon hade lärt sig att det kan finnas mycket få kvällsbussar utanför städerna.",
+      "text_en": "She had learned that there can be very few evening buses outside the cities.",
+      "text_uk": "Вона дізналася, що за містом вечірніх автобусів може бути дуже мало.",
+      "bytes": [
+        7180416,
+        7219440
+      ]
+    },
+    {
+      "n": 241,
+      "text_sv": "Hon hade lärt sig att mobilen behöver batteri när man är långt hemifrån.",
+      "text_en": "She had learned that your phone needs battery power when you're far from home.",
+      "text_uk": "Вона навчилася, що телефону потрібен заряд, коли ти далеко від дому.",
+      "bytes": [
+        7219440,
+        7254288
+      ]
+    },
+    {
+      "n": 242,
+      "text_sv": "Och framför allt hade hon lärt sig att panik inte hjälper när en plan går fel.",
+      "text_en": "And above all, she had learned that panic doesn't help when a plan goes wrong.",
+      "text_uk": "І головне — вона зрозуміла, що паніка не допомагає, коли план зривається.",
+      "bytes": [
+        7254288,
+        7295328
+      ]
+    },
+    {
+      "n": 243,
+      "text_sv": "Nästa dag skickade Elin ett meddelande till Kerstin och tackade igen.",
+      "text_en": "The next day Elin sent Kerstin a message and thanked her again.",
+      "text_uk": "Наступного дня Елін написала Керстін і ще раз подякувала.",
+      "bytes": [
+        7295328,
+        7327152
+      ]
+    },
+    {
+      "n": 244,
+      "text_sv": "Sen gick hon till en butik och köpte en liten powerbank.",
+      "text_en": "Then she went to a store and bought a small power bank.",
+      "text_uk": "Потім вона пішла в магазин і купила маленький павербанк.",
+      "bytes": [
+        7327152,
+        7353648
+      ]
+    },
+    {
+      "n": 245,
+      "text_sv": "Hon la den i väskan och skickade en bild till sin vän.",
+      "text_en": "She put it in her bag and sent a picture to her friend.",
+      "text_uk": "Вона поклала його в сумку й надіслала фото подрузі.",
+      "bytes": [
+        7353648,
+        7374960
+      ]
+    },
+    {
+      "n": 246,
+      "text_sv": "\"Min nya bästa vän.\"",
+      "text_en": "\"My new best friend.\"",
+      "text_uk": "«Мій новий найкращий друг.»",
+      "bytes": [
+        7374960,
+        7393824
+      ]
+    },
+    {
+      "n": 247,
+      "text_sv": "Vännen svarade med en skrattande emoji och skrev: \"Och nästa gång kör jag dig till hållplatsen.\"",
+      "text_en": "Her friend replied with a laughing emoji and wrote: \"And next time I'll drive you to the stop.\"",
+      "text_uk": "Подруга відповіла емодзі зі сміхом і написала: «А наступного разу я підвезу тебе до зупинки.»",
+      "bytes": [
+        7393824,
+        7440624
+      ]
+    },
+    {
+      "n": 248,
+      "text_sv": "Elin svarade: \"Ja, tack.\"",
+      "text_en": "Elin replied: \"Yes, please.\"",
+      "text_uk": "Елін відповіла: «Так, будь ласка.»",
+      "bytes": [
+        7440624,
+        7463232
+      ]
+    },
+    {
+      "n": 249,
+      "text_sv": "Några veckor senare besökte hon samma vän igen.",
+      "text_en": "A few weeks later she visited the same friend again.",
+      "text_uk": "За кілька тижнів вона знову завітала до тієї самої подруги.",
+      "bytes": [
+        7463232,
+        7490736
+      ]
+    },
+    {
+      "n": 250,
+      "text_sv": "Den här gången kontrollerade hon bussarna redan på morgonen.",
+      "text_en": "This time she checked the buses already in the morning.",
+      "text_uk": "Цього разу вона перевірила автобуси ще вранці.",
+      "bytes": [
+        7490736,
+        7518528
+      ]
+    },
+    {
+      "n": 251,
+      "text_sv": "Sista bussen gick 19:40.",
+      "text_en": "The last bus left at 19:40.",
+      "text_uk": "Останній автобус ішов о 19:40.",
+      "bytes": [
+        7518528,
+        7534512
+      ]
+    },
+    {
+      "n": 252,
+      "text_sv": "Hon ställde ett alarm på mobilen klockan 19:00.",
+      "text_en": "She set an alarm on her phone for 19:00.",
+      "text_uk": "Вона поставила будильник на телефоні на 19:00.",
+      "bytes": [
+        7534512,
+        7568928
+      ]
+    },
+    {
+      "n": 253,
+      "text_sv": "Vid halv sju började vännen skratta.",
+      "text_en": "At half past six her friend started laughing.",
+      "text_uk": "О пів на сьому подруга почала сміятися.",
+      "bytes": [
+        7568928,
+        7591680
+      ]
+    },
+    {
+      "n": 254,
+      "text_sv": "\"Du har blivit väldigt organiserad.\"",
+      "text_en": "\"You've become very organized.\"",
+      "text_uk": "«Ти стала дуже організованою.»",
+      "bytes": [
+        7591680,
+        7612128
+      ]
+    },
+    {
+      "n": 255,
+      "text_sv": "Elin tog på sig jackan.",
+      "text_en": "Elin put on her jacket.",
+      "text_uk": "Елін одягла куртку.",
+      "bytes": [
+        7612128,
+        7628400
+      ]
+    },
+    {
+      "n": 256,
+      "text_sv": "\"En höststorm kan förändra en människa.\"",
+      "text_en": "\"An autumn storm can change a person.\"",
+      "text_uk": "«Осіння буря може змінити людину.»",
+      "bytes": [
+        7628400,
+        7655040
+      ]
+    },
+    {
+      "n": 257,
+      "text_sv": "De gick tillsammans till hållplatsen.",
+      "text_en": "They walked together to the stop.",
+      "text_uk": "Вони разом пішли до зупинки.",
+      "bytes": [
+        7655040,
+        7672752
+      ]
+    },
+    {
+      "n": 258,
+      "text_sv": "Det var mörkt, men vädret var lugnt.",
+      "text_en": "It was dark, but the weather was calm.",
+      "text_uk": "Було темно, але погода була спокійна.",
+      "bytes": [
+        7672752,
+        7689168
+      ]
+    },
+    {
+      "n": 259,
+      "text_sv": "När bussen kom stod Elin redan där tio minuter för tidigt.",
+      "text_en": "When the bus came, Elin was already there ten minutes early.",
+      "text_uk": "Коли приїхав автобус, Елін уже була там: вона прийшла на десять хвилин раніше.",
+      "bytes": [
+        7689168,
+        7722576
+      ]
+    },
+    {
+      "n": 260,
+      "text_sv": "Chauffören öppnade dörren och hon gick ombord.",
+      "text_en": "The driver opened the door and she got on.",
+      "text_uk": "Водій відкрив двері, і вона зайшла.",
+      "bytes": [
+        7722576,
+        7752096
+      ]
+    },
+    {
+      "n": 261,
+      "text_sv": "Hon satte sig vid fönstret och såg hållplatsen försvinna bakom sig.",
+      "text_en": "She sat down by the window and saw the stop disappear behind her.",
+      "text_uk": "Вона сіла біля вікна й побачила, як зупинка зникає позаду.",
+      "bytes": [
+        7752096,
+        7786800
+      ]
+    },
+    {
+      "n": 262,
+      "text_sv": "Den såg liten och helt vanlig ut.",
+      "text_en": "It looked small and completely ordinary.",
+      "text_uk": "Вона виглядала маленькою й зовсім звичайною.",
+      "bytes": [
+        7786800,
+        7807104
+      ]
+    },
+    {
+      "n": 263,
+      "text_sv": "Ingen som körde förbi skulle veta att Elin en regnig kväll hade stått där och trott att hon kanske skulle bli kvar hela natten.",
+      "text_en": "No one driving by would know that Elin had stood there one rainy evening and thought she might be stuck there all night.",
+      "text_uk": "Ніхто з тих, хто проїжджав повз, не знав би, що одного дощового вечора Елін стояла там і думала, що може застрягти там на всю ніч.",
+      "bytes": [
+        7807104,
+        7870896
+      ]
+    },
+    {
+      "n": 264,
+      "text_sv": "På vägen hem tänkte hon på hur annorlunda vardagen kan vara beroende på var i Sverige man befinner sig.",
+      "text_en": "On the way home she thought about how different everyday life can be depending on where in Sweden you are.",
+      "text_uk": "По дорозі додому вона думала, яким різним може бути повсякденне життя залежно від того, де в Швеції ти є.",
+      "bytes": [
+        7870896,
+        7919712
+      ]
+    },
+    {
+      "n": 265,
+      "text_sv": "I en stor stad kanske nästa buss kommer om tio minuter.",
+      "text_en": "In a big city the next bus might come in ten minutes.",
+      "text_uk": "У великому місті наступний автобус може приїхати за десять хвилин.",
+      "bytes": [
+        7919712,
+        7954992
+      ]
+    },
+    {
+      "n": 266,
+      "text_sv": "Det finns tunnelbana, taxi, butiker och människor omkring dig.",
+      "text_en": "There's a subway, taxis, shops, and people around you.",
+      "text_uk": "Є метро, таксі, магазини й люди навколо тебе.",
+      "bytes": [
+        7954992,
+        7990272
+      ]
+    },
+    {
+      "n": 267,
+      "text_sv": "På landsbygden kan nästa buss komma flera timmar senare eller först nästa dag.",
+      "text_en": "In the countryside the next bus can come several hours later or not until the next day.",
+      "text_uk": "У сільській місцевості наступний автобус може приїхати через кілька годин або лише наступного дня.",
+      "bytes": [
+        7990272,
+        8039088
+      ]
+    },
+    {
+      "n": 268,
+      "text_sv": "Det betyder inte att livet där är sämre, men det kräver ibland mer planering.",
+      "text_en": "That doesn't mean life there is worse, but it sometimes requires more planning.",
+      "text_uk": "Це не означає, що життя там гірше, але іноді воно вимагає більше планування.",
+      "bytes": [
+        8039088,
+        8086464
+      ]
+    },
+    {
+      "n": 269,
+      "text_sv": "Man behöver känna till avstånden, tiderna och vilka alternativ som finns.",
+      "text_en": "You need to know the distances, the times, and what options there are.",
+      "text_uk": "Треба знати відстані, час і які є варіанти.",
+      "bytes": [
+        8086464,
+        8130816
+      ]
+    },
+    {
+      "n": 270,
+      "text_sv": "För någon som nyligen har flyttat till Sverige är det lätt att tro att kollektivtrafiken fungerar ungefär likadant överallt.",
+      "text_en": "For someone who has recently moved to Sweden, it's easy to think that public transport works more or less the same everywhere.",
+      "text_uk": "Тому, хто нещодавно переїхав до Швеції, легко подумати, що громадський транспорт працює скрізь більш-менш однаково.",
+      "bytes": [
+        8130816,
+        8195616
+      ]
+    },
+    {
+      "n": 271,
+      "text_sv": "Men en busshållplats mitt i Stockholm och en busshållplats bredvid en mörk skog är två väldigt olika platser efter klockan åtta på kvällen.",
+      "text_en": "But a bus stop in the middle of Stockholm and a bus stop next to a dark forest are two very different places after eight in the evening.",
+      "text_uk": "Але зупинка посеред Стокгольма і зупинка біля темного лісу — це два зовсім різні місця після восьмої вечора.",
+      "bytes": [
+        8195616,
+        8273520
+      ]
+    },
+    {
+      "n": 272,
+      "text_sv": "Elin hade också förstått något om svenska ord som hon tidigare bara hade sett i böcker.",
+      "text_en": "Elin had also understood something about Swedish words she had previously only seen in books.",
+      "text_uk": "Елін також зрозуміла дещо про шведські слова, які раніше бачила лише в книжках.",
+      "bytes": [
+        8273520,
+        8420832
+      ]
+    },
+    {
+      "n": 273,
+      "text_sv": "Sista bussen.",
+      "text_en": "The last bus.",
+      "text_uk": "Останній автобус.",
+      "bytes": [
+        8420832,
+        8420832
+      ]
+    },
+    {
+      "n": 274,
+      "text_sv": "Inställd.",
+      "text_en": "Cancelled.",
+      "text_uk": "Скасовано.",
+      "bytes": [
+        8420832,
+        8420832
+      ]
+    },
+    {
+      "n": 275,
+      "text_sv": "Försenad.",
+      "text_en": "Delayed.",
+      "text_uk": "Затримано.",
+      "bytes": [
+        8420832,
+        8420832
+      ]
+    },
+    {
+      "n": 276,
+      "text_sv": "Hållplats.",
+      "text_en": "Stop.",
+      "text_uk": "Зупинка.",
+      "bytes": [
+        8420832,
+        8420832
+      ]
+    },
+    {
+      "n": 277,
+      "text_sv": "Avgång.",
+      "text_en": "Departure.",
+      "text_uk": "Відправлення.",
+      "bytes": [
+        8420832,
+        8420832
+      ]
+    },
+    {
+      "n": 278,
+      "text_sv": "Tidtabell.",
+      "text_en": "Timetable.",
+      "text_uk": "Розклад.",
+      "bytes": [
+        8420832,
+        8420832
+      ]
+    },
+    {
+      "n": 279,
+      "text_sv": "Kundservice.",
+      "text_en": "Customer service.",
+      "text_uk": "Служба підтримки.",
+      "bytes": [
+        8420832,
+        8420832
+      ]
+    },
+    {
+      "n": 280,
+      "text_sv": "Täckning.",
+      "text_en": "Signal.",
+      "text_uk": "Сигнал.",
+      "bytes": [
+        8420832,
+        8420832
+      ]
+    },
+    {
+      "n": 281,
+      "text_sv": "Orden hade plötsligt fått en verklig situation.",
+      "text_en": "The words had suddenly been given a real situation.",
+      "text_uk": "Слова раптом опинилися в справжній ситуації.",
+      "bytes": [
+        8420832,
+        8453232
+      ]
+    },
+    {
+      "n": 282,
+      "text_sv": "När hon senare hörde någon säga: \"Jag måste gå nu, annars missar jag sista bussen\", förstod hon exakt varför personen reste sig så snabbt.",
+      "text_en": "When she later heard someone say: \"I have to go now, otherwise I'll miss the last bus,\" she understood exactly why that person stood up so quickly.",
+      "text_uk": "Коли вона пізніше почула, як хтось каже: «Мені треба йти, інакше я спізнюся на останній автобус», вона точно зрозуміла, чому ця людина так швидко встала.",
+      "bytes": [
+        8453232,
+        8523072
+      ]
+    },
+    {
+      "n": 283,
+      "text_sv": "Men det Elin mindes bäst var inte regnet, den tomma vägen eller den låga batterinivån.",
+      "text_en": "But what Elin remembered best wasn't the rain, the empty road, or the low battery.",
+      "text_uk": "Але найбільше Елін запам'ятала не дощ, не порожню дорогу й не низький заряд батареї.",
+      "bytes": [
+        8523072,
+        8573904
+      ]
+    },
+    {
+      "n": 284,
+      "text_sv": "Hon mindes ljuset från Kerstins bil.",
+      "text_en": "She remembered the light from Kerstin's car.",
+      "text_uk": "Вона пам'ятала світло від машини Керстін.",
+      "bytes": [
+        8573904,
+        8602128
+      ]
+    },
+    {
+      "n": 285,
+      "text_sv": "En person hade sett en främling stå ensam vid en hållplats och hade valt att fråga om allt var okej.",
+      "text_en": "A person had seen a stranger standing alone at a stop and had chosen to ask if everything was okay.",
+      "text_uk": "Людина побачила незнайомку, яка стояла сама на зупинці, і вирішила запитати, чи все гаразд.",
+      "bytes": [
+        8602128,
+        8656992
+      ]
+    },
+    {
+      "n": 286,
+      "text_sv": "Det lilla beslutet hade förändrat hela kvällen.",
+      "text_en": "That little decision had changed the whole evening.",
+      "text_uk": "Це маленьке рішення змінило весь вечір.",
+      "bytes": [
+        8656992,
+        8689680
+      ]
+    },
+    {
+      "n": 287,
+      "text_sv": "När något oväntat händer i ett nytt land kan det kännas extra svårt.",
+      "text_en": "When something unexpected happens in a new country, it can feel extra hard.",
+      "text_uk": "Коли в новій країні трапляється щось несподіване, це може бути особливо важко.",
+      "bytes": [
+        8689680,
+        8730144
+      ]
+    },
+    {
+      "n": 288,
+      "text_sv": "Man måste inte bara lösa problemet, man måste göra det på ett språk man fortfarande lär sig och i ett system man kanske inte känner.",
+      "text_en": "You don't just have to solve the problem, you have to do it in a language you're still learning and in a system you might not know.",
+      "text_uk": "Треба не лише розв'язати проблему — треба зробити це мовою, яку ти ще вчиш, і в системі, яку, можливо, не знаєш.",
+      "bytes": [
+        8730144,
+        8797968
+      ]
+    },
+    {
+      "n": 289,
+      "text_sv": "Men Elin hade klarat det.",
+      "text_en": "But Elin had managed it.",
+      "text_uk": "Але Елін із цим впоралася.",
+      "bytes": [
+        8797968,
+        8820288
+      ]
+    },
+    {
+      "n": 290,
+      "text_sv": "Hon hade ringt kundservice.",
+      "text_en": "She had called customer service.",
+      "text_uk": "Вона зателефонувала в службу підтримки.",
+      "bytes": [
+        8820288,
+        8833536
+      ]
+    },
+    {
+      "n": 291,
+      "text_sv": "Hon hade förklarat var hon var.",
+      "text_en": "She had explained where she was.",
+      "text_uk": "Вона пояснила, де вона є.",
+      "bytes": [
+        8833536,
+        8849088
+      ]
+    },
+    {
+      "n": 292,
+      "text_sv": "Hon hade förstått informationen.",
+      "text_en": "She had understood the information.",
+      "text_uk": "Вона зрозуміла інформацію.",
+      "bytes": [
+        8849088,
+        8865936
+      ]
+    },
+    {
+      "n": 293,
+      "text_sv": "Hon hade gjort en ny plan när den första inte fungerade och hon hade vågat be om hjälp.",
+      "text_en": "She had made a new plan when the first one didn't work, and she had dared to ask for help.",
+      "text_uk": "Вона склала новий план, коли перший не спрацював, і наважилася попросити допомоги.",
+      "bytes": [
+        8865936,
+        8915472
+      ]
+    },
+    {
+      "n": 294,
+      "text_sv": "Några månader senare berättade hon historien för en ny kollega som precis hade flyttat till Sverige.",
+      "text_en": "A few months later she told the story to a new colleague who had just moved to Sweden.",
+      "text_uk": "За кілька місяців вона розповіла цю історію новому колезі, який щойно переїхав до Швеції.",
+      "bytes": [
+        8915472,
+        8958528
+      ]
+    },
+    {
+      "n": 295,
+      "text_sv": "Kollegan frågade: \"Vad gjorde du när du förstod att det inte gick fler bussar?\"",
+      "text_en": "The colleague asked: \"What did you do when you realized there were no more buses?\"",
+      "text_uk": "Колега запитав: «Що ти зробила, коли зрозуміла, що автобусів більше немає?»",
+      "bytes": [
+        8958528,
+        8994240
+      ]
+    },
+    {
+      "n": 296,
+      "text_sv": "Elin tänkte efter.",
+      "text_en": "Elin thought it over.",
+      "text_uk": "Елін подумала над цим.",
+      "bytes": [
+        8994240,
+        9010368
+      ]
+    },
+    {
+      "n": 297,
+      "text_sv": "\"Först fick jag panik\", sa hon.",
+      "text_en": "\"First I panicked,\" she said.",
+      "text_uk": "«Спочатку я запанікувала», — сказала вона.",
+      "bytes": [
+        9010368,
+        9028944
+      ]
+    },
+    {
+      "n": 298,
+      "text_sv": "\"Sen gjorde jag en sak i taget.\"",
+      "text_en": "\"Then I did one thing at a time.\"",
+      "text_uk": "«Потім я робила одну річ за раз.»",
+      "bytes": [
+        9028944,
+        9053856
+      ]
+    },
+    {
+      "n": 299,
+      "text_sv": "Hon berättade om trafikappen, kundservice, batteriet och kvinnan som hjälpte henne.",
+      "text_en": "She talked about the transit app, customer service, the battery, and the woman who helped her.",
+      "text_uk": "Вона розповіла про транспортний додаток, службу підтримки, батарею й жінку, яка їй допомогла.",
+      "bytes": [
+        9053856,
+        9098496
+      ]
+    },
+    {
+      "n": 300,
+      "text_sv": "Kollegan skrattade och frågade om hon fortfarande åkte buss på landsbygden.",
+      "text_en": "The colleague laughed and asked if she still took the bus in the countryside.",
+      "text_uk": "Колега засміявся й запитав, чи вона досі їздить автобусом у сільській місцевості.",
+      "bytes": [
+        9098496,
+        9135360
+      ]
+    },
+    {
+      "n": 301,
+      "text_sv": "\"Självklart\", svarade Elin.",
+      "text_en": "\"Of course,\" Elin answered.",
+      "text_uk": "«Звісно», — відповіла Елін.",
+      "bytes": [
+        9135360,
+        9149328
+      ]
+    },
+    {
+      "n": 302,
+      "text_sv": "\"Men nu vet jag alltid när den sista går.\"",
+      "text_en": "\"But now I always know when the last one leaves.\"",
+      "text_uk": "«Але тепер я завжди знаю, коли йде останній.»",
+      "bytes": [
+        9149328,
+        9172224
+      ]
+    },
+    {
+      "n": 303,
+      "text_sv": "Och kanske var det hela lärdomen från den där kvällen.",
+      "text_en": "And maybe that was the whole lesson from that evening.",
+      "text_uk": "І, можливо, саме в цьому був увесь урок того вечора.",
+      "bytes": [
+        9172224,
+        9200016
+      ]
+    },
+    {
+      "n": 304,
+      "text_sv": "En dålig dag behöver inte bli en katastrof bara för att planen går sönder.",
+      "text_en": "A bad day doesn't have to become a disaster just because the plan falls apart.",
+      "text_uk": "Поганий день не обов'язково стає катастрофою лише тому, що план розвалюється.",
+      "bytes": [
+        9200016,
+        9237024
+      ]
+    },
+    {
+      "n": 305,
+      "text_sv": "Ibland måste man stå kvar en stund i regnet, läsa skylten en gång till och hitta nästa steg.",
+      "text_en": "Sometimes you have to stand there in the rain for a while, read the sign one more time, and find the next step.",
+      "text_uk": "Іноді треба трохи постояти під дощем, ще раз прочитати табличку й знайти наступний крок.",
+      "bytes": [
+        9237024,
+        9289872
+      ]
+    },
+    {
+      "n": 306,
+      "text_sv": "För i Sverige, precis som överallt annars, kommer inte alltid nästa buss när man vill.",
+      "text_en": "Because in Sweden, just like everywhere else, the next bus doesn't always come when you want it to.",
+      "text_uk": "Бо в Швеції, як і скрізь, наступний автобус не завжди приїжджає тоді, коли ти цього хочеш.",
+      "bytes": [
+        9289872,
+        9340128
+      ]
+    },
+    {
+      "n": 307,
+      "text_sv": "Och ibland kommer den inte förrän 06:38 nästa morgon.",
+      "text_en": "And sometimes it doesn't come until 06:38 the next morning.",
+      "text_uk": "А іноді він не приїжджає аж до 06:38 наступного ранку.",
+      "bytes": [
+        9340128,
+        9500832
+      ]
+    }
+  ],
+  "inserts": [
+    {
+      "word_key": "bakljusen",
+      "n": 1,
+      "form": "bakljusen",
+      "lemma": "bakljus",
+      "uk": "задній ліхтар",
+      "en": "taillight",
+      "sv_file": "tts/sv_bakljus.mp3",
+      "uk_file": "tts/uk_bakljus.mp3"
+    },
+    {
+      "word_key": "träden",
+      "n": 1,
+      "form": "träden",
+      "lemma": "träd",
+      "uk": "дерево",
+      "en": "tree",
+      "sv_file": "tts/sv_träd.mp3",
+      "uk_file": "tts/uk_träd.mp3"
+    },
+    {
+      "word_key": "armarna",
+      "n": 2,
+      "form": "armarna",
+      "lemma": "arm",
+      "uk": "рука",
+      "en": "arm",
+      "sv_file": "tts/sv_arm.mp3",
+      "uk_file": "tts/uk_arm.mp3"
+    },
+    {
+      "word_key": "vinkade",
+      "n": 2,
+      "form": "vinkade",
+      "lemma": "vinka",
+      "uk": "махати",
+      "en": "wave",
+      "sv_file": "tts/sv_vinka.mp3",
+      "uk_file": "tts/uk_vinka.mp3"
+    },
+    {
+      "word_key": "regnet",
+      "n": 3,
+      "form": "regnet",
+      "lemma": "regn",
+      "uk": "дощ",
+      "en": "rain",
+      "sv_file": "tts/sv_regn.mp3",
+      "uk_file": "tts/uk_regn.mp3"
+    },
+    {
+      "word_key": "landsvägen",
+      "n": 4,
+      "form": "landsvägen",
+      "lemma": "landsväg",
+      "uk": "заміська дорога",
+      "en": "country road",
+      "sv_file": "tts/sv_landsväg.mp3",
+      "uk_file": "tts/uk_landsväg.mp3"
+    }
+  ]
+}
