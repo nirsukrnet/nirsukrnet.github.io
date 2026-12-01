@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from local_server import LESSONS_DIR, SITE_ROOT, make_server  # noqa: E402
 
 BETA = "/voicetrain/beta/voicetrain.html"
+MAIN = "/voicetrain/voicetrain.html"
 
 
 class LocalServerTest(unittest.TestCase):
@@ -44,7 +45,7 @@ class LocalServerTest(unittest.TestCase):
             self.assertNotIn(word, body)
 
     def test_pages_stay_on_this_server_and_block_outside_requests(self) -> None:
-        for path in (BETA, "/voicetrain/voicetrain.html"):
+        for path in (BETA, MAIN):
             body, headers = self.get(path)
             self.assertIn('<base href="/voicetrain/" />', body)
             self.assertNotIn("nirsukrnet.github.io/voicetrain/\"", body)
@@ -73,6 +74,11 @@ class LocalServerTest(unittest.TestCase):
         with self.assertRaises(urllib.error.HTTPError) as err:
             urllib.request.urlopen(req)
         self.assertEqual(err.exception.code, 416)
+
+    def test_main_page_is_the_beta_player(self) -> None:
+        beta = (SITE_ROOT / BETA.lstrip("/")).read_text(encoding="utf-8")
+        main = (SITE_ROOT / MAIN.lstrip("/")).read_text(encoding="utf-8")
+        self.assertEqual(main, beta)
 
     def test_beta_page_is_the_published_player_with_its_own_storage(self) -> None:
         html = (SITE_ROOT / BETA.lstrip("/")).read_text(encoding="utf-8")
