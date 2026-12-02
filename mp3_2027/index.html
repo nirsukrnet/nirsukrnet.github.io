@@ -835,7 +835,7 @@ async function playInserts(index, run) {
     if (!alive(run)) return;
     try {
       const [svBuf, ukBuf] = await Promise.all([insertBuffer(ins.sv_file), insertBuffer(ins.uk_file)]);
-      elCurrent.textContent = `🔊 ${ins.lemma || ins.form} — ${ins.uk}`;
+      elCurrent.textContent = `🔊 ${ins.form || ins.lemma} — ${ins.uk}`;
       await waitMs(state.pauses[0] * 1000);
       if (!alive(run)) return;
       await playBuffer(svBuf);
