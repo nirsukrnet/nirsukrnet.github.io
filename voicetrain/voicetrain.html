@@ -6,10 +6,10 @@
 <base href="https://nirsukrnet.github.io/voicetrain/" />
 <title>VoiceTraining</title>
 <style>
-:root{color-scheme:light dark;--bg:#f6f7fb;--card:#fff;--fg:#14161c;--mut:#667085;--line:#e4e7ee;--acc:#2563eb;--acc2:#1d4ed8;--accfg:#fff;--soft:#eef2ff;--say:#fff6dc;--sayfg:#3d3424;--voi:#fff1e6;--voifg:#9a3f10;--hint:#f2f4f7;--hintfg:#5b6675;--skip:#2563eb;--focus:#ea580c;--r:16px}
-@media (prefers-color-scheme:dark){:root{--bg:#0e1117;--card:#171b23;--fg:#e8eaf0;--mut:#98a2b3;--line:#2a303c;--acc:#3b82f6;--acc2:#60a5fa;--soft:#1e2a44;--say:#2e2816;--sayfg:#f5e7bf;--voi:#33200f;--voifg:#ffb784;--hint:#1f242e;--hintfg:#a9b4c4}}
-html[data-theme=light],html[data-theme=light-big]{color-scheme:light;--bg:#f6f7fb;--card:#fff;--fg:#14161c;--mut:#667085;--line:#e4e7ee;--soft:#eef2ff;--say:#fff6dc;--sayfg:#3d3424;--voi:#fff1e6;--voifg:#9a3f10;--hint:#f2f4f7;--hintfg:#5b6675}
-html[data-theme=dark],html[data-theme=dark-big]{color-scheme:dark;--bg:#0e1117;--card:#171b23;--fg:#e8eaf0;--mut:#98a2b3;--line:#2a303c;--soft:#1e2a44;--say:#2e2816;--sayfg:#f5e7bf;--voi:#33200f;--voifg:#ffb784;--hint:#1f242e;--hintfg:#a9b4c4}
+:root{color-scheme:light dark;--bg:#f6f7fb;--card:#fff;--fg:#14161c;--mut:#667085;--line:#e4e7ee;--acc:#2563eb;--acc2:#1d4ed8;--accfg:#fff;--soft:#eef2ff;--say:#fff6dc;--sayfg:#3d3424;--voi:#fff1e6;--voifg:#9a3f10;--hint:#f2f4f7;--hintfg:#5b6675;--skip:#2563eb;--focus:#ea580c;--r:16px;--ctl:#b9c0cd;--ctlbg:#f1f3f8}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1117;--card:#171b23;--fg:#e8eaf0;--mut:#98a2b3;--line:#2a303c;--acc:#3b82f6;--acc2:#60a5fa;--soft:#1e2a44;--say:#2e2816;--sayfg:#f5e7bf;--voi:#33200f;--voifg:#ffb784;--hint:#1f242e;--hintfg:#a9b4c4;--ctl:#4a5468;--ctlbg:#10141b}}
+html[data-theme=light],html[data-theme=light-big]{color-scheme:light;--bg:#f6f7fb;--card:#fff;--fg:#14161c;--mut:#667085;--line:#e4e7ee;--soft:#eef2ff;--say:#fff6dc;--sayfg:#3d3424;--voi:#fff1e6;--voifg:#9a3f10;--hint:#f2f4f7;--hintfg:#5b6675;--ctl:#b9c0cd;--ctlbg:#f1f3f8}
+html[data-theme=dark],html[data-theme=dark-big]{color-scheme:dark;--bg:#0e1117;--card:#171b23;--fg:#e8eaf0;--mut:#98a2b3;--line:#2a303c;--soft:#1e2a44;--say:#2e2816;--sayfg:#f5e7bf;--voi:#33200f;--voifg:#ffb784;--hint:#1f242e;--hintfg:#a9b4c4;--ctl:#4a5468;--ctlbg:#10141b}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--fg);-webkit-tap-highlight-color:transparent}
 .dialog{max-width:640px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;padding:0 12px calc(96px + env(safe-area-inset-bottom))}
@@ -63,7 +63,7 @@ li[data-mark=focus]{border-left:5px solid var(--focus)}
 #btnPlayFromN:hover{background:var(--acc2)}
 #btnGoN{min-height:56px;border-radius:16px;font-weight:600}
 /* lesson picker */
-#dlgListMenu{width:min(560px,calc(100vw - 16px));height:min(760px,calc(100dvh - 16px));border:1px solid var(--line);border-radius:20px;padding:16px;background:var(--card);color:var(--fg)}
+#dlgListMenu{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;inset:0;border:0;border-radius:0;padding:16px 16px calc(12px + env(safe-area-inset-bottom));background:var(--card);color:var(--fg)}
 #dlgListMenu::backdrop{background:rgba(0,0,0,.45);backdrop-filter:blur(2px)}
 #dlgListMenu form{display:flex;flex-direction:column;height:100%;min-height:0}
 #btnListClose{position:absolute;top:10px;right:10px;width:44px;padding:0;font-size:22px;border-radius:50%}
@@ -72,6 +72,98 @@ li[data-mark=focus]{border-left:5px solid var(--focus)}
 #lessonList{flex:1;min-height:0}
 #lessonList li{width:100%}
 #lessonList li[data-selected="1"]{background:var(--soft);border-color:var(--acc)}
+#markChips{display:none;margin:44px 0 10px}
+#dlgListMenu[data-view=mark] #listMenuTagRow,#dlgListMenu[data-view=mark] #inFilter,#dlgListMenu[data-view=mark] #lessonList{display:none}
+#dlgListMenu[data-view=mark] #markChips{display:flex}
+#markList{display:none;flex:1;min-height:0}
+#dlgListMenu[data-view=mark] #markList{display:grid}
+#markList li{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;padding:4px 8px 4px 10px}
+#markList li::before{content:none}
+#markList li[data-known="1"]{background:var(--soft);border-color:var(--acc)}
+#markList .wd{flex:1;min-width:0;line-height:1.25}
+#markList .wd b,#markList .wd small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#markList .wd small{font-size:13px;color:var(--mut)}
+#markTr{margin-left:auto}
+#markList[data-no-tr="1"] .wd small{display:none}
+#markList .mk{flex:none;width:28px;text-align:center;font-size:20px;color:var(--acc2)}
+#settingsView{display:none;flex:1;min-height:0;overflow:auto;margin-top:44px;flex-direction:column;gap:18px}
+#dlgListMenu[data-view=settings] :is(#listMenuTagRow,#inFilter,#lessonList,#listStatus){display:none}
+#dlgListMenu[data-view=settings] #settingsView{display:flex}
+#glueView{display:none;flex:1;min-height:0;overflow:auto;margin-top:44px;flex-direction:column;gap:20px;-webkit-overflow-scrolling:touch}
+#dlgListMenu[data-view=glue] :is(#listMenuTagRow,#inFilter,#lessonList,#listStatus){display:none}
+#dlgListMenu[data-view=glue] #glueView{display:flex}
+#glueView [hidden]{display:none!important}
+#glueView .set-sec{display:flex;flex-direction:column;gap:12px}
+#glueView h4{margin:0;font-size:12px;font-weight:700;color:var(--fg);text-transform:uppercase;letter-spacing:.06em;opacity:.75}
+#glueView button{font:inherit;color:inherit;cursor:pointer}
+#glueView button:focus-visible{outline:3px solid color-mix(in srgb,var(--acc) 45%,transparent);outline-offset:2px}
+.glue-field{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px}
+.glue-field>span{font-size:15px;font-weight:600}
+.stepper{display:flex;align-items:stretch;border:1.5px solid var(--ctl);border-radius:12px;overflow:hidden;background:var(--ctlbg)}
+.stepper button{width:44px;border:0;background:transparent;font-size:20px;font-weight:700;color:var(--acc2)}
+.stepper button:active{background:var(--soft)}
+.segm{display:grid;grid-template-columns:1fr 1fr;padding:4px;gap:4px;border:1.5px solid var(--ctl);border-radius:14px;background:var(--ctlbg)}
+.segm button{min-height:44px;border:0;border-radius:10px;background:transparent;font-size:15px;font-weight:600;color:var(--mut)}
+.segm button[aria-pressed="true"]{background:var(--acc);color:var(--accfg);box-shadow:0 2px 6px color-mix(in srgb,var(--acc) 35%,transparent)}
+.glue-range{display:grid;grid-template-columns:auto 1fr auto 1fr;gap:10px;align-items:center}
+.glue-range span{font-size:15px;font-weight:600}
+.pick{width:100%;min-height:48px;border:1.5px solid var(--ctl);border-radius:12px;background:var(--ctlbg);font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;display:flex;align-items:center;justify-content:center;gap:6px}
+.pick::after{content:"▾";font-size:13px;color:var(--mut)}
+.stepper .pick{width:64px;min-height:46px;border:0;border-inline:1.5px solid var(--ctl);border-radius:0;background:var(--card)}
+.stepper .pick::after{content:none}
+.glue-hint{margin:0;font-size:13px;color:var(--mut)}
+#glueLessons,#glueHistory{display:flex;flex-direction:column;gap:8px;flex:none;overflow:visible;margin:0}
+#glueLessons li::before,#glueHistory li::before{content:none}
+#glueLessons li.glue-lesson{display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center;min-height:58px;padding:0 12px 0 0;border:2px solid transparent;border-radius:14px;background:var(--ctlbg);cursor:default;opacity:.5;overflow:hidden}
+.glue-lesson .id{align-self:stretch;display:grid;place-items:center;border:0;border-right:1.5px solid var(--ctl);border-radius:0;background:transparent;font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;min-height:58px}
+.glue-lesson .id:active{background:var(--soft)}
+.glue-lesson .nm{font-size:15px;line-height:1.3}
+.glue-lesson .cnt{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums;text-align:right}
+#glueLessons li.glue-lesson[data-in="1"]{opacity:1;border-color:var(--acc);background:var(--card);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.glue-lesson[data-in="1"] .id{background:var(--acc);color:var(--accfg);border-right-color:var(--acc)}
+.glue-lesson[data-in="1"] .cnt{color:var(--fg);font-weight:600}
+#glueLessons li.glue-lesson[data-off="1"]{opacity:.35;border:2px dashed var(--ctl)}
+.glue-lesson[data-off="1"] .id{cursor:not-allowed}
+.glue-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.glue-sum div{border:1.5px solid var(--ctl);border-radius:12px;padding:8px 10px;background:var(--ctlbg)}
+.glue-sum b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.glue-sum small{font-size:12px;color:var(--mut)}
+.glue-split{margin:0;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+#glueStatus{margin:0;padding:12px 14px;border-radius:12px;background:var(--ctlbg);border:1px dashed var(--ctl);font-size:14px}
+#glueHistory li{display:flex;gap:8px;align-items:center;justify-content:space-between;min-height:58px;padding:6px 10px;font-size:14px;cursor:default;background:var(--ctlbg);border:1.5px solid var(--ctl)}
+#glueHistory button{border:1.5px solid var(--ctl);background:var(--card);border-radius:10px;min-height:44px;padding:0 14px}
+.glue-go{position:sticky;bottom:0;padding:10px 0 2px;background:linear-gradient(transparent,var(--card) 30%)}
+#glueGo{width:100%;min-height:56px;border:0;border-radius:16px;background:var(--acc);color:var(--accfg);font-size:18px;font-weight:700;box-shadow:0 6px 18px color-mix(in srgb,var(--acc) 35%,transparent)}
+#glueGo:disabled{opacity:.45;box-shadow:none;cursor:not-allowed}
+#numSheet{position:fixed;inset:0;display:none;flex-direction:column;justify-content:flex-end;background:rgba(0,0,0,.45);z-index:10}
+#numSheet[data-open="1"]{display:flex}
+.num-box{background:var(--card);color:var(--fg);border-radius:20px 20px 0 0;max-height:72%;display:flex;flex-direction:column;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.num-hd{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line);font-weight:700}
+.num-hd button{border:1.5px solid var(--ctl);background:var(--ctlbg);border-radius:10px;min-height:40px;padding:0 14px;font:inherit;color:inherit}
+#numSheetList{margin:0;padding:8px 12px 16px;gap:6px;overscroll-behavior:contain}
+#numSheetList li{display:flex;align-items:center;gap:12px;min-height:54px;padding:0 14px;border-radius:12px;border:2px solid transparent;background:var(--ctlbg);cursor:pointer;font-size:15px}
+#numSheetList li::before{content:none}
+#numSheetList li b{min-width:34px;font-size:19px;font-variant-numeric:tabular-nums}
+#numSheetList li span{color:var(--mut);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#numSheetList li[aria-selected="true"]{border-color:var(--acc);background:var(--soft)}
+#numSheetList li[aria-disabled="true"]{opacity:.35;cursor:not-allowed}
+.set-sec h4{margin:0 0 8px;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+#settingsView .set-sec:has(> [hidden]){display:none}
+#settingsView .ico-wrap > button{display:none}
+#settingsView .pos-menu{position:static;display:flex;flex-wrap:wrap;gap:6px;width:auto;min-width:0;border:0;padding:0;box-shadow:none;background:none}
+#settingsView .pos-menu button{width:auto;flex:1 1 auto;border:1px solid var(--line);border-radius:10px;padding:6px 14px;text-align:center}
+#settingsView .pos-menu button[aria-checked=true]{border-color:var(--acc)}
+#settingsView #btnSkipKnown{width:100%;justify-content:flex-start;gap:10px;padding:6px 12px;font-size:15px}
+#btnSkipKnown span{display:none}#settingsView #btnSkipKnown span{display:inline}
+#lessonList li[data-selected="1"]::after{content:"✓";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--acc2);font-weight:700}
+#lessonList li[data-loading="1"]::after{content:"…";position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--acc2);font-weight:700}
+#lessonList li{position:relative;padding-right:32px}
+#btnToStart{flex:none;width:44px;padding:0;font-size:16px}
+#btnRestart{display:none!important}
+#modeBar{flex:none;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+#modeBar button{height:44px;min-height:44px;padding:0;display:flex;align-items:center;justify-content:center}
+#modeBar button:disabled{opacity:.4;cursor:default}
+#modeBar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <style id="compact">
 .dialog{padding:0 8px calc(60px + env(safe-area-inset-bottom))}
@@ -79,7 +171,6 @@ li[data-mark=focus]{border-left:5px solid var(--focus)}
 .top .ttl{display:flex;align-items:baseline;gap:8px;overflow:hidden}
 h1{font-size:16px;flex:none}
 .total{font-size:12px}
-#lessonHeading:empty{display:none}
 button{min-height:40px;padding:6px 10px;border-radius:10px}
 .icon{width:40px}
 .panel{flex-direction:row;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:4px 6px;border-radius:12px;position:relative}
@@ -111,7 +202,7 @@ ul#cardList{overflow:visible;margin:0;padding-bottom:calc(130px + env(safe-area-
 .dock{background:var(--bg);padding:3px 6px calc(4px + env(safe-area-inset-bottom))}
 .dock .in{flex-direction:column;gap:3px}
 .info{display:flex;align-items:baseline;gap:6px;min-width:0;white-space:nowrap;overflow:hidden;font-size:12px}
-.info h1{font-size:12px;font-weight:700;flex:none}
+.info h1{color:var(--acc2);font-size:12px;font-weight:700;flex:none}
 .info .current{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;margin:0;padding:0;background:none;border:0;font-size:12px;color:var(--fg)}
 .info .total{flex:none;font-size:11px}
 .progress{position:static;height:3px;margin:0}
@@ -119,6 +210,14 @@ ul#cardList{overflow:visible;margin:0;padding-bottom:calc(130px + env(safe-area-
 .bar .sp{flex:1}
 .bar .flag{min-width:40px}
 #btnListMenu{width:44px;padding:0;font-size:18px}
+#btnPause{flex:none;width:44px;min-width:44px;padding:0;white-space:nowrap}
+#btnShuffle{flex:none;width:40px;padding:0;font-size:18px}
+#btnPlayFromN{white-space:nowrap;padding:0 4px}
+#posOf{flex:none;white-space:nowrap}
+#btnSkipKnown{flex:none;width:40px;padding:0;display:flex;align-items:center;justify-content:center}
+#btnSkipKnown svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#btnSeq{flex:none;width:60px;padding:0;font-size:13px;white-space:nowrap}
+@media (max-width:374px){.bar{gap:2px}.bar .flag{min-width:36px;padding:4px 2px}.icon{width:36px}#btnListMenu{width:38px}#btnPause{width:40px;min-width:40px}#btnShuffle{width:36px}#btnSkipKnown{width:36px}#btnPlayFromN{font-size:13px}}
 #btnGoN{min-height:40px}
 #btnPlayFromN{flex:1;min-height:40px;font-size:15px;box-shadow:none}
 .pos-menu{top:auto;bottom:calc(100% + 6px)}
@@ -130,6 +229,7 @@ ul#cardList{overflow:visible;margin:0;padding-bottom:calc(130px + env(safe-area-
 .dialog{max-width:none;padding:2px 0 0}
 .dock .in{max-width:none}
 ul#cardList{gap:2px}
+ul#cardList li{touch-action:manipulation}
 li{padding:3px 4px 3px 4px;border-radius:6px;border-left-width:1px;border-right-width:1px}
 li::before{position:absolute;left:auto;right:3px;top:1px;width:auto;font-size:9px;opacity:.7;z-index:1}
 li[data-saved="1"]::after{right:auto;left:1px;top:-2px;font-size:9px}
@@ -139,7 +239,7 @@ li[data-saved="1"]::after{right:auto;left:1px;top:-2px;font-size:9px}
 </style>
 <style id="big">
 /* large-font themes: light-big / dark-big (colors come from light / dark) */
-html[data-theme$="-big"] ul#cardList{gap:4px;padding-bottom:calc(180px + env(safe-area-inset-bottom))}
+html[data-theme$="-big"] ul#cardList{gap:4px;padding-bottom:calc(280px + env(safe-area-inset-bottom))}
 html[data-theme$="-big"] li{padding:5px 6px}
 html[data-theme$="-big"] li::before{font-size:12px}
 html[data-theme$="-big"] li[data-saved="1"]::after{font-size:12px}
@@ -149,7 +249,11 @@ html[data-theme$="-big"] .info,html[data-theme$="-big"] .info h1,html[data-theme
 html[data-theme$="-big"] .info .total,html[data-theme$="-big"] .muted{font-size:15px}
 html[data-theme$="-big"] .progress{height:4px}
 html[data-theme$="-big"] .dock .in{gap:5px}
-html[data-theme$="-big"] .bar{gap:6px}
+html[data-theme$="-big"] .bar{gap:6px;flex-wrap:wrap}
+html[data-theme$="-big"] #btnPause{width:64px;min-width:64px}
+html[data-theme$="-big"] #btnShuffle{width:52px;min-width:52px;font-size:22px}
+html[data-theme$="-big"] #btnSkipKnown{width:52px;min-width:52px}
+html[data-theme$="-big"] #btnSeq{width:84px;min-width:84px;font-size:16px}
 html[data-theme$="-big"] button{min-height:48px;font-size:18px}
 html[data-theme$="-big"] .bar .flag{min-width:52px;font-size:17px}
 html[data-theme$="-big"] .icon,html[data-theme$="-big"] #btnListMenu{width:48px;font-size:20px}
@@ -158,6 +262,9 @@ html[data-theme$="-big"] #btnGoN,html[data-theme$="-big"] #btnRestart{min-height
 html[data-theme$="-big"] #btnRestart{font-size:16px;padding:6px 8px}
 html[data-theme$="-big"] #btnPlayFromN{min-height:52px;font-size:18px;padding:6px 10px;white-space:nowrap}
 html[data-theme$="-big"] .pos-menu button{min-height:48px;font-size:18px}
+html[data-theme$="-big"] #modeBar button{height:52px;min-height:52px}
+html[data-theme$="-big"] #markList .wd b{font-size:20px}
+html[data-theme$="-big"] #markList .wd small{font-size:17px}
 html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-size:18px}
 </style>
 </head>
@@ -169,7 +276,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 <nav class="dock"><div class="in">
   <div class="info">
     <h1 id="elMediaLog">VoiceTraining</h1>
-    <span id="lessonHeading" class="total"></span>
+    <span id="elChannel" class="total"></span>
     <span id="currentCard" class="current">Натисніть ▶ Play або оберіть крок.</span>
     <span id="elTotal" class="total"></span>
   </div>
@@ -185,56 +292,140 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
         <button type="button" role="menuitemradio" data-lang="off">немає</button>
       </div>
     </div>
-    <div class="ico-wrap" id="focusWrap" hidden>
-      <button type="button" id="btnTransFocus" class="flag" aria-haspopup="menu" aria-expanded="false" aria-label="Мітка на уроці">f1</button>
-      <div class="pos-menu" id="focusMenu" role="menu">
-        <button type="button" role="menuitemradio" data-focus="f1">f1</button>
-        <button type="button" role="menuitemradio" data-focus="f2">f2</button>
-        <button type="button" role="menuitemradio" data-focus="f3">f3</button>
-      </div>
-    </div>
-    <span class="sp"></span>
-    <div class="ico-wrap" id="themeWrap">
-      <button id="btnTheme" class="icon" type="button" aria-label="Theme" aria-haspopup="menu" aria-expanded="false">◐</button>
-      <div class="pos-menu" id="themeMenu" role="menu">
-        <button type="button" role="menuitemradio" data-theme-pick="light">Світла</button>
-        <button type="button" role="menuitemradio" data-theme-pick="dark">Темна</button>
-        <button type="button" role="menuitemradio" data-theme-pick="light-big">Світла, крупний шрифт</button>
-        <button type="button" role="menuitemradio" data-theme-pick="dark-big">Темна, крупний шрифт</button>
-      </div>
-    </div>
-    <button id="btnListMenu" type="button" aria-label="Lessons">☰</button>
+    <button id="btnPause" class="flag" type="button" title="Extra pause between steps" aria-label="Extra pause between steps">⏱+0</button>
+    <button id="btnShuffle" class="flag" type="button" title="Shuffle words" aria-label="Shuffle words" data-selected="0" aria-pressed="false" hidden>⇄</button>
   </div>
   <div class="bar">
-    <div class="pos-wrap" id="posWrap">
+    <button id="btnListMenu" type="button" aria-label="Lessons">☰</button>
+    <button id="btnToStart" type="button" title="На початок (1)" aria-label="На початок (1)">⏮</button>
+    <div class="pos-wrap" id="posWrap" hidden>
       <input id="inPos" type="number" min="1" step="1" value="1" autocomplete="off" inputmode="numeric" aria-label="Step N" />
       <div class="pos-menu" id="posMenu" role="menu">
         <button type="button" id="posGoStart" role="menuitem">На початок (1)</button>
       </div>
     </div>
-    <span class="muted" id="posOf"></span>
-    <button id="btnGoN" type="button">Go</button>
+    <span class="muted" id="posOf" hidden></span>
+    <button id="btnGoN" type="button" hidden>Go</button>
+    <button id="btnSeq" class="flag" type="button" title="Which language plays first" aria-label="Which language plays first" hidden>SV→UK</button>
     <button id="btnRestart" type="button" hidden>⟲ На початок</button>
-    <button id="btnPlayFromN" type="button">▶ Play from N</button>
+    <button id="btnPlayFromN" type="button">▶ 1</button>
   </div>
 </div></nav>
 <dialog id="dlgListMenu">
   <form method="dialog">
     <button id="btnListClose" value="cancel" type="submit" aria-label="Close">×</button>
     <div id="listMenuTagRow" class="row"></div>
+    <div id="markChips" class="row">
+      <button type="button" id="markAll" data-selected="1">All</button>
+      <button type="button" id="markKnown" data-selected="0">✓</button>
+      <button type="button" id="markTr" data-selected="1" aria-pressed="true" title="Show translation" aria-label="Show translation">UK</button>
+    </div>
     <input id="inFilter" placeholder="Пошук уроку…" autocomplete="off" />
     <p class="muted" id="listStatus" style="margin:10px 0 0;"></p>
     <ul id="lessonList"></ul>
+    <ul id="markList"></ul>
+    <div id="glueView">
+      <section class="set-sec">
+        <h4>1. Розмір склейки</h4>
+        <div class="glue-field">
+          <span>Слів у склейці</span>
+          <div class="stepper">
+            <button type="button" id="glueNMinus" aria-label="Менше на 1">−</button>
+            <button type="button" class="pick" id="glueN" aria-label="Слів у склейці">45</button>
+            <button type="button" id="glueNPlus" aria-label="Більше на 1">+</button>
+          </div>
+        </div>
+      </section>
+      <section class="set-sec">
+        <h4>2. Уроки</h4>
+        <div class="segm" role="group" aria-label="Як вибрати уроки">
+          <button type="button" id="glueModeRange" aria-pressed="true">Діапазон</button>
+          <button type="button" id="glueModeList" aria-pressed="false">Зі списку</button>
+        </div>
+        <div class="glue-range" id="glueRange">
+          <span>від</span><button type="button" class="pick" id="glueFrom" aria-label="Від уроку">–</button>
+          <span>до</span><button type="button" class="pick" id="glueTo" aria-label="До уроку">–</button>
+        </div>
+        <p class="glue-hint">Щоб вибрати урок, торкніться його номера. Гортати можна по назвах.</p>
+        <ul id="glueLessons"></ul>
+      </section>
+      <section class="set-sec">
+        <h4>3. Результат</h4>
+        <div class="glue-sum">
+          <div><b id="glueSumLessons">0</b><small>уроків</small></div>
+          <div><b id="glueSumWords">0</b><small>невивчених слів</small></div>
+          <div><b id="glueSumBatches">0</b><small>склейок</small></div>
+        </div>
+        <p class="glue-split" id="glueSplit"></p>
+        <p class="muted" id="glueStatus"></p>
+      </section>
+      <section class="set-sec">
+        <h4>Резерв · 5 останніх</h4>
+        <ul id="glueHistory"></ul>
+      </section>
+      <div class="glue-go"><button type="button" id="glueGo">Згенерувати</button></div>
+    </div>
+    <div id="numSheet" data-open="0">
+      <div class="num-box" role="dialog" aria-labelledby="numSheetTitle">
+        <div class="num-hd"><span id="numSheetTitle"></span><button type="button" id="numSheetClose">Закрити</button></div>
+        <ul id="numSheetList" role="listbox"></ul>
+      </div>
+    </div>
+    <div id="settingsView">
+      <section class="set-sec" id="setFocus">
+        <h4>Фокус</h4>
+        <div class="ico-wrap" id="focusWrap" hidden>
+          <button type="button" id="btnTransFocus" class="flag" aria-haspopup="menu" aria-expanded="false" aria-label="Мітка на уроці">f1</button>
+          <div class="pos-menu" id="focusMenu" role="menu">
+            <button type="button" role="menuitemradio" data-focus="f1">f1</button>
+            <button type="button" role="menuitemradio" data-focus="f2">f2</button>
+            <button type="button" role="menuitemradio" data-focus="f3">f3</button>
+          </div>
+        </div>
+      </section>
+      <section class="set-sec" id="setKnown">
+        <h4>Відомі слова</h4>
+        <button id="btnSkipKnown" class="flag" type="button" title="Do not play words I know" aria-label="Do not play words I know" data-selected="0" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4 4 10-10M4 20L20 4"/></svg><span>Не грати слова, які я знаю</span></button>
+      </section>
+      <section class="set-sec" id="setTheme">
+        <h4>Тема</h4>
+        <div class="ico-wrap" id="themeWrap">
+          <button id="btnTheme" class="icon" type="button" aria-label="Theme" aria-haspopup="menu" aria-expanded="false">◐</button>
+          <div class="pos-menu" id="themeMenu" role="menu">
+            <button type="button" role="menuitemradio" data-theme-pick="light">Світла</button>
+            <button type="button" role="menuitemradio" data-theme-pick="dark">Темна</button>
+            <button type="button" role="menuitemradio" data-theme-pick="light-big">Світла, крупний шрифт</button>
+            <button type="button" role="menuitemradio" data-theme-pick="dark-big">Темна, крупний шрифт</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <nav id="modeBar" aria-label="Modes">
+      <button type="button" id="btnModeListen" data-selected="1" aria-current="true" title="Listen" aria-label="Listen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></button>
+      <button type="button" id="btnModeMark" data-selected="0" title="Mark words I know" aria-label="Mark words I know"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l1.5 1.5L8 5M4 12l1.5 1.5L8 11M4 18l1.5 1.5L8 17M11 6.5h9M11 12.5h9M11 18.5h9"/></svg></button>
+      <button type="button" id="btnModeGlue" data-selected="0" title="Склейки" aria-label="Склейки"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.500-5-2-8-2v15c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v15"/></svg></button>
+      <button type="button" id="btnModeSettings" data-selected="0" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.700 1.700 0 0 0 .3 1.800l.1.1a2 2 0 1 1-2.800 2.800l-.1-.1a1.700 1.700 0 0 0-1.800-.3 1.700 1.700 0 0 0-1 1.500V21a2 2 0 1 1-4 0v-.1a1.700 1.700 0 0 0-1.100-1.500 1.700 1.700 0 0 0-1.800.3l-.1.1a2 2 0 1 1-2.800-2.800l.1-.1a1.700 1.700 0 0 0 .3-1.800 1.700 1.700 0 0 0-1.500-1H3a2 2 0 1 1 0-4h.1a1.700 1.700 0 0 0 1.500-1.100 1.700 1.700 0 0 0-.3-1.800l-.1-.1a2 2 0 1 1 2.800-2.800l.1.1a1.700 1.700 0 0 0 1.800.3H9a1.700 1.700 0 0 0 1-1.500V3a2 2 0 1 1 4 0v.1a1.700 1.700 0 0 0 1 1.500 1.700 1.700 0 0 0 1.800-.3l.1-.1a2 2 0 1 1 2.800 2.800l-.1.1a1.700 1.700 0 0 0-.3 1.800V9a1.700 1.700 0 0 0 1.500 1H21a2 2 0 1 1 0 4h-.1a1.700 1.700 0 0 0-1.500 1z"/></svg></button>
+    </nav>
   </form>
 </dialog>
 <script src="../yout_pl2/yu2_global_var.js"></script>
+<script src="beta/glue_batches.js?v=2026.11.14-8"></script>
   <script>
     'use strict';
 
+    const VT_VERSION = '2026.11.14-8';
+    const IS_LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
+    const IS_BETA = location.pathname.includes('/voicetrain/beta/');
+    const CHANNEL_SUFFIX = IS_BETA ? '_beta' : '';
+    const PAUSE_EXTRA_MAX = 5;
     let audioBase = 'audio/';
-    const LS_KEY = 'voicetrain_stepIndex';
-    const LS_MARKS_KEY = 'voicetrain_userMarks';
-    const LS_LESSON_KEY = 'voicetrain_lessonId';
+    const LS_KEY = `voicetrain_stepIndex${CHANNEL_SUFFIX}`;
+    const LS_MARKS_KEY = `voicetrain_userMarks${CHANNEL_SUFFIX}`;
+    const LS_LESSON_KEY = `voicetrain_lessonId${CHANNEL_SUFFIX}`;
+    const LS_PAUSE_KEY = `voicetrain_pauseExtra${CHANNEL_SUFFIX}`;
+    const LS_SHUFFLE_KEY = `voicetrain_shuffle${CHANNEL_SUFFIX}`;
+    const LS_TR_FIRST_KEY = `voicetrain_translationFirst${CHANNEL_SUFFIX}`;
+    const LS_SKIP_KNOWN_KEY = `voicetrain_skipKnown${CHANNEL_SUFFIX}`;
     const LESSONS_DB = '../db_youtube2/ref_voice_lessons';
     const TAGS_DB = '../db_youtube2/ref_voice_tags';
     const TAG_PAGE = 3;
@@ -242,7 +433,17 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
     const LS_UK_KEY = 'voicetrain_showUk';
     const LS_TRANS_LANG_KEY = 'voicetrain_translationLang';
     const LS_TRANS_FOCUS_KEY = 'voicetrain_translationFocus';
-    const DB_PATH = '../db_youtube2/ui_state/voicetrain';
+    const DB_PATH = `../db_youtube2/ui_state/voicetrain${CHANNEL_SUFFIX}`;
+    // Marks are the user's own data, so they stay when the beta becomes the working player.
+    const KNOWN_DB = '../db_youtube2/ui_state/known_words';
+    const LS_KNOWN_KEY = 'voicetrain_knownWords';
+    const LS_MARK_TR_KEY = 'voicetrain_markShowTranslation';
+    // Glue batches: unlearned words cut from many lessons, played by byte range (beta/glue_batches.js).
+    const { wordKey, shuffledApart } = window.GlueBatches;
+    const GLUE_TAG = '__glue__';
+    const GLUE_DB = '../db_youtube2/ui_state/glue_batches';
+    const LS_GLUE_KEY = 'voicetrain_glueBatches';
+    const CLIP_PREFETCH = 8;
 
     const DEFAULTS = {
       PLAYBACK_RATE: 1,
@@ -258,17 +459,25 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       marks: null,
       translationLang: 'uk',
       translationFocus: 'f1',
+      pauseExtra: 0,
+      shuffle: false,
+      translationFirst: false,
+      skipKnown: false,
+      queueKnown: '',
       playing: false,
       stopRequested: false,
       activeSources: [],
       nextTimer: null,
       currentIndex: -1,
       lastPlayedIndex: -1,
+      jumpTo: -1,
+      playingIndex: 0,
       savedIndex: -1,
       userMarks: {},
       showEn: false,
       showUk: false,
       lessonId: '',
+      clipCache: new Map(),
     };
 
     const elCurrent = document.getElementById('currentCard');
@@ -287,6 +496,10 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
     const focusMenu = document.getElementById('focusMenu');
     const LANG_LABEL = { uk: 'укр.', en: 'англ.', off: '—' };
     const FOCUS_LABEL = { f1: 'f1', f2: 'f2', f3: 'f3' };
+    const btnPause = document.getElementById('btnPause');
+    const btnShuffle = document.getElementById('btnShuffle');
+    const btnSeq = document.getElementById('btnSeq');
+    const btnSkipKnown = document.getElementById('btnSkipKnown');
     const btnGoN = document.getElementById('btnGoN');
     const btnPlayFromN = document.getElementById('btnPlayFromN');
     const btnRestart = document.getElementById('btnRestart');
@@ -309,7 +522,8 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
         minute: '2-digit',
         second: '2-digit',
       });
-      elMediaLog.textContent = note ? `${action} — ${note} · ${t}` : `${action} · ${t}`;
+      // The heading shows the lesson name; the media-key log moves into its tooltip.
+      elMediaLog.title = note ? `${action} — ${note} · ${t}` : `${action} · ${t}`;
     }
 
     function syncMediaPlaybackState() {
@@ -425,13 +639,8 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
         state.queue = null;
         return;
       }
-      const items = (state.marks.items || []).slice().sort((a, b) => {
-        const stage = (a.stage_index || 0) - (b.stage_index || 0);
-        if (stage) return stage;
-        const word = (a.word_n || 0) - (b.word_n || 0);
-        if (word) return word;
-        return (a.step || 0) - (b.step || 0);
-      });
+      const items = orderedItems(state.marks.items || []).filter((item) => !isKnownItem(item));
+      state.queueKnown = knownSignature();
       const queue = [];
       const playLang = state.translationLang;
       for (const item of items) {
@@ -443,35 +652,80 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
         if (state.showEn && item.en && !(plays && playLang === 'en')) {
           hints.push({ text: item.en });
         }
+        const pair = [];
         if (item.sv_start != null && item.sv_end != null) {
-          queue.push({
+          pair.push({
             lang: 'sv',
             role: 'sv',
             text: item.sv || '',
             start: item.sv_start,
             end: item.sv_end,
+            clip: item.sv_clip,
             pause_sec: item.pause_sec,
             step: item.step,
+            word: item.word,
             hints,
           });
         }
-        if (!plays) continue;
         const start = playLang === 'en' ? item.en_start : item.uk_start;
         const end = playLang === 'en' ? item.en_end : item.uk_end;
         const text = playLang === 'en' ? item.en : item.uk;
-        if (start == null || end == null || !text) continue;
-        queue.push({
-          lang: playLang,
-          role: 'tr',
-          text,
-          start,
-          end,
-          pause_sec: item.pause_sec,
-          step: item.step,
-          hints: [],
-        });
+        if (plays && start != null && end != null && text) {
+          pair.push({
+            lang: playLang,
+            role: 'tr',
+            text,
+            start,
+            end,
+            clip: item[`${playLang}_clip`],
+            pause_sec: item.pause_sec,
+            step: item.step,
+            word: item.word,
+            hints: [],
+          });
+        }
+        if (state.translationFirst) pair.reverse();
+        queue.push(...pair);
       }
       state.queue = queue;
+    }
+
+    function isKnownItem(item) {
+      return state.skipKnown && !!item.word && !!knownWords[wordKey(item.word)];
+    }
+
+    function knownSignature() {
+      return state.skipKnown ? Object.keys(knownWords).sort().join('|') : '';
+    }
+
+    function orderedItems(items) {
+      const sorted = items.slice().sort((a, b) => {
+        const stage = (a.stage_index || 0) - (b.stage_index || 0);
+        if (stage) return stage;
+        const word = (a.word_n || 0) - (b.word_n || 0);
+        if (word) return word;
+        return (a.step || 0) - (b.step || 0);
+      });
+      if (!state.shuffle) return sorted;
+      const stages = new Map();
+      for (const item of sorted) {
+        const stage = item.stage_index || 0;
+        if (!stages.has(stage)) stages.set(stage, new Map());
+        const words = stages.get(stage);
+        if (!words.has(item.word_n)) words.set(item.word_n, []);
+        words.get(item.word_n).push(item);
+      }
+      const result = [];
+      for (const [stage, words] of stages) {
+        const seed = `${state.lessonId || state.marks?.lesson_id || ''}:${stage}`;
+        for (const group of shuffledApart([...words.values()], seed)) result.push(...group);
+      }
+      return result;
+    }
+
+    function indexForStepId(stepId) {
+      if (!stepId) return -1;
+      return playList().findIndex((_, index) => stepIdForIndex(index) === stepId);
     }
 
     function clampIndex(index) {
@@ -520,9 +774,22 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       return stepIndex;
     }
 
+    let playLabelPlaying = false;
+    function renderPlayLabel() {
+      const total = playList().length;
+      if (playLabelPlaying) {
+        // While playing, the number is the step being played, not the value typed in the position field.
+        const now = state.playingIndex + 1;
+        btnPlayFromN.textContent = `Pause ${now}/${total}`;
+        return;
+      }
+      btnPlayFromN.textContent = `▶ ${inPos.value || '1'}/${total}`;
+    }
+
     function setPosInput(index) {
       if (!inPos || index < 0) return;
       inPos.value = String(index + 1);
+      renderPlayLabel();
     }
 
     function readPosIndex() {
@@ -548,6 +815,9 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       const auto = isAutoMode();
       if (langWrap) langWrap.hidden = !auto;
       if (focusWrap) focusWrap.hidden = !auto;
+      if (btnShuffle) btnShuffle.hidden = !auto;
+      if (btnSeq) btnSeq.hidden = !auto;
+      if (btnSkipKnown) btnSkipKnown.hidden = !auto;
     }
 
     function readStoredLang() {
@@ -581,6 +851,25 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       focusMenu?.querySelectorAll('[data-focus]').forEach((btn) => {
         btn.setAttribute('aria-checked', btn.dataset.focus === state.translationFocus ? 'true' : 'false');
       });
+      paintOrder();
+    }
+
+    function paintOrder() {
+      if (btnSkipKnown) {
+        btnSkipKnown.dataset.selected = state.skipKnown ? '1' : '0';
+        btnSkipKnown.setAttribute('aria-pressed', state.skipKnown ? 'true' : 'false');
+      }
+      if (btnShuffle) {
+        btnShuffle.dataset.selected = state.shuffle ? '1' : '0';
+        btnShuffle.setAttribute('aria-pressed', state.shuffle ? 'true' : 'false');
+      }
+      if (btnSeq) {
+        const lang = state.translationLang === 'off' ? '' : state.translationLang.toUpperCase();
+        btnSeq.disabled = !lang;
+        btnSeq.dataset.selected = lang && state.translationFirst ? '1' : '0';
+        if (!lang) btnSeq.textContent = 'SV';
+        else btnSeq.textContent = state.translationFirst ? `${lang}→SV` : `SV→${lang}`;
+      }
     }
 
     function initAutoPlaybackFromMarks() {
@@ -693,7 +982,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
           const after = Number.isFinite(pause) && pause >= 0
             ? pause
             : (marks.pause_sec ?? 0.6);
-          sum += speech / rate + after;
+          sum += speech / rate + after + state.pauseExtra;
         });
         return sum;
       }
@@ -709,7 +998,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
           ? pause
           : (marks.pause_sec ?? 0.6);
         const tail = index === lastOnTrack[item.lang] ? 0 : pad;
-        sum += (speech + tail) / rate + after;
+        sum += (speech + tail) / rate + after + state.pauseExtra;
       });
       return sum;
     }
@@ -742,7 +1031,8 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
     }
 
     function setPlayFromNLabel(playing) {
-      btnPlayFromN.textContent = playing ? 'Pause' : 'Play from N';
+      playLabelPlaying = playing;
+      renderPlayLabel();
     }
 
     function markSavedCard(index) {
@@ -784,7 +1074,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       });
     }
 
-    async function saveStateToDb(stepIndex, lessonId, marks) {
+    async function saveStateToDb(stepIndex, lessonId, marks, stepId) {
       const index = Number(stepIndex);
       if (!Number.isFinite(index) || index < 0) return;
       const id = lessonId || '';
@@ -794,6 +1084,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
           lessonId: id,
           marksFile: id ? `lessons/${id}/marks.json` : 'marks.json',
           stepIndex: index,
+          stepId: stepId || '',
           marks: marks || {},
           updatedAt: new Date().toISOString(),
         });
@@ -816,6 +1107,8 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
             // ignore
           }
         }
+        const byStep = indexForStepId(data && data.stepId);
+        if (byStep >= 0) return byStep;
         if (data && data.stepIndex != null) {
           return clampIndex(data.stepIndex);
         }
@@ -840,6 +1133,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       }
       persistQueued = {
         stepIndex,
+        stepId: stepIdForIndex(stepIndex),
         lessonId: state.lessonId,
         marks: { ...state.userMarks },
       };
@@ -848,7 +1142,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
           const toSave = persistQueued;
           persistQueued = null;
           if (toSave == null) return;
-          await saveStateToDb(toSave.stepIndex, toSave.lessonId, toSave.marks);
+          await saveStateToDb(toSave.stepIndex, toSave.lessonId, toSave.marks, toSave.stepId);
         })
         .catch((err) => console.error('Auto-save failed', err));
     }
@@ -910,6 +1204,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
     async function ensureAssetsLoaded() {
       await loadMarks();
       await ensureAudioContext();
+      if (isGlueId(state.lessonId)) return;
       if (!state.svBuffer) {
         state.svBuffer = await loadBuffer(`${audioBase}${state.marks.sv_file}`);
       }
@@ -918,6 +1213,27 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       }
       if (isAutoMode() && state.marks.en_file && !state.enBuffer) {
         state.enBuffer = await loadBuffer(`${audioBase}${state.marks.en_file}`);
+      }
+    }
+
+    function clipBuffer(clip) {
+      const key = `${clip.url}#${clip.bytes[0]}-${clip.bytes[1]}`;
+      if (!state.clipCache.has(key)) {
+        const job = (async () => {
+          const res = await fetch(clip.url, { headers: { Range: `bytes=${clip.bytes[0]}-${clip.bytes[1] - 1}` } });
+          if (res.status !== 206) throw new Error(`Range ${clip.url}: HTTP ${res.status}`);
+          return state.audioCtx.decodeAudioData(await res.arrayBuffer());
+        })();
+        job.catch(() => state.clipCache.delete(key));
+        state.clipCache.set(key, job);
+      }
+      return state.clipCache.get(key);
+    }
+
+    function prefetchClips(fromIndex) {
+      const list = playList();
+      for (let i = fromIndex; i < Math.min(list.length, fromIndex + CLIP_PREFETCH); i += 1) {
+        if (list[i].clip) clipBuffer(list[i].clip).catch(() => {});
       }
     }
 
@@ -951,9 +1267,12 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
     }
 
     function pausePlayback() {
-      if (state.lastPlayedIndex >= 0) {
-        persistState(state.lastPlayedIndex);
-        setPosInput(state.lastPlayedIndex);
+      // A double-clicked card waiting to be played next is where the resume starts.
+      const resumeAt = state.jumpTo >= 0 ? state.jumpTo : state.lastPlayedIndex;
+      state.jumpTo = -1;
+      if (resumeAt >= 0) {
+        persistState(resumeAt);
+        setPosInput(resumeAt);
       }
       state.stopRequested = true;
       state.playing = false;
@@ -1007,6 +1326,19 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       if (line) line.classList.add('on');
     }
 
+    // Double click: this card becomes the next step. Playing: it starts when the current step ends. Paused: the position moves here.
+    function makeNext(index) {
+      if (state.playing) {
+        state.jumpTo = index;
+        markSavedCard(index);
+        elCurrent.textContent = `Next: ${renderStepLabel(playList()[index], index)}`;
+        return;
+      }
+      setPosInput(index);
+      goToN();
+      persistState(index);
+    }
+
     function renderCardList() {
       elCardList.innerHTML = '';
       if (!state.marks?.items?.length) {
@@ -1028,6 +1360,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
           setPosInput(index);
           goToN();
         });
+        li.addEventListener('dblclick', () => makeNext(index));
         elCardList.appendChild(li);
       });
       if (state.savedIndex >= 0) {
@@ -1061,11 +1394,19 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
     async function playStep(index) {
       const item = playList()[index];
       if (!item) return;
+      // A word marked while the lesson plays is skipped without stopping playback.
+      if (isKnownItem(item)) return;
       if (isAutoMode()) setPlayingLine(index, item.lang);
-      const buffer = isAutoMode() ? bufferForLang(item.lang) : bufferForItem(item);
+      if (item.clip) prefetchClips(index + 1);
+      const buffer = item.clip
+        ? await clipBuffer(item.clip)
+        : (isAutoMode() ? bufferForLang(item.lang) : bufferForItem(item));
+      if (state.stopRequested) return;
+      // A clip buffer starts at clip.cut[0] of the lesson track, not at 0.
+      const shift = item.clip ? item.clip.cut[0] : 0;
       const pad = DEFAULTS.CLIP_TAIL_PAD_SEC;
       const rate = DEFAULTS.PLAYBACK_RATE;
-      const dur = clipSourceDuration(item.start, item.end, pad, buffer.duration);
+      const dur = clipSourceDuration(item.start - shift, item.end - shift, pad, buffer.duration);
       const pauseSec = Number(item.pause_sec);
       const afterSec = Number.isFinite(pauseSec) && pauseSec >= 0
         ? pauseSec
@@ -1080,7 +1421,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       const src = startClip(
         buffer,
         when,
-        item.start,
+        item.start - shift,
         dur,
         DEFAULTS.VOLUME,
         rate,
@@ -1091,7 +1432,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
         return;
       }
 
-      await waitMs(afterSec * 1000);
+      await waitMs((afterSec + state.pauseExtra) * 1000);
     }
 
     async function playFromIndex(startIndex) {
@@ -1102,6 +1443,9 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 
       state.stopRequested = false;
       state.playing = true;
+      // Reset before any await, so a double click made while the audio loads is kept.
+      state.jumpTo = -1;
+      state.playingIndex = startIndex;
       if (btnRestart) btnRestart.hidden = true;
       setPlayFromNLabel(true);
       const unlocked = unlockAudio();
@@ -1116,11 +1460,22 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 
         const endIndex = playList().length - 1;
 
-        for (let i = startIndex; i <= endIndex; i += 1) {
+        let i = state.jumpTo >= 0 ? state.jumpTo : startIndex;
+        state.jumpTo = -1;
+        while (i <= endIndex) {
           if (state.stopRequested) {
             break;
           }
+          state.playingIndex = i;
+          renderPlayLabel();
           await playStep(i);
+          // A double click on a card chose the next step; otherwise go on in order.
+          if (state.jumpTo >= 0) {
+            i = state.jumpTo;
+            state.jumpTo = -1;
+          } else {
+            i += 1;
+          }
         }
 
         if (!state.stopRequested) {
@@ -1259,6 +1614,13 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
     btnUk.addEventListener('click', () => toggleFlag('uk'));
 
     btnGoN.addEventListener('click', goToN);
+    document.getElementById('btnToStart').addEventListener('click', () => {
+      if (state.playing) return;
+      inPos.value = '1';
+      const index = goToN();
+      if (index >= 0) persistState(index);
+      renderPlayLabel();
+    });
     if (btnRestart) {
       btnRestart.addEventListener('click', () => {
         if (state.playing) return;
@@ -1325,7 +1687,6 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       }
     }
 
-    const elLessonHeading = document.getElementById('lessonHeading');
     const dlgList = document.getElementById('dlgListMenu');
     const elTagRow = document.getElementById('listMenuTagRow');
     const elLessonList = document.getElementById('lessonList');
@@ -1336,16 +1697,16 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
     let tagPage = 0;
     let listFilter = '';
 
+    // The dock heading is the lesson name.
     function paintLesson(lesson) {
-      if (!elLessonHeading) return;
+      if (!elMediaLog) return;
       if (!lesson) {
-        elLessonHeading.textContent = '';
+        elMediaLog.textContent = 'VoiceTraining';
         return;
       }
       const bits = [lesson.short || lesson.lesson_id];
       if (lesson.title && lesson.title !== lesson.short) bits.push(lesson.title);
-      if (lesson.tag) bits.push(`тег ${lesson.tag}`);
-      elLessonHeading.textContent = bits.join(' · ');
+      elMediaLog.textContent = bits.join(' · ');
     }
 
     function lessonRows(doc) {
@@ -1421,6 +1782,17 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
         renderLessonChoices();
       };
       elTagRow.appendChild(all);
+      const glue = document.createElement('button');
+      glue.type = 'button';
+      glue.textContent = 'Склейки';
+      glue.dataset.tag = GLUE_TAG;
+      glue.dataset.selected = selectedTag === GLUE_TAG ? '1' : '0';
+      glue.onclick = () => {
+        selectedTag = GLUE_TAG;
+        renderTags();
+        renderLessonChoices();
+      };
+      elTagRow.appendChild(glue);
       if (catalog.tags.length > TAG_PAGE) {
         const next = document.createElement('button');
         next.type = 'button';
@@ -1436,27 +1808,169 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       }
     }
 
+    function openRow(li, label, load) {
+      elLessonList.querySelectorAll('li').forEach((x) => { x.dataset.selected = '0'; x.dataset.loading = '0'; });
+      li.dataset.loading = '1';
+      elListStatus.textContent = 'Завантаження уроку…';
+      load().then(() => {
+        li.dataset.loading = '0';
+        li.dataset.selected = '1';
+        elListStatus.textContent = `Урок завантажено: ${label}`;
+      }).catch((err) => {
+        console.error(err);
+        li.dataset.loading = '0';
+        elListStatus.textContent = `Load error: ${err.message}`;
+        elCurrent.textContent = `Load error: ${err.message}`;
+      });
+    }
+
+    function renderGlueRows() {
+      const gen = glueDoc.current;
+      if (!gen) {
+        elListStatus.textContent = 'Склейок ще немає: кнопка з книжкою → «Згенерувати».';
+        return;
+      }
+      elListStatus.textContent = `${gen.batches.length} склейок від ${new Date(gen.created_at).toLocaleString('uk')}`;
+      gen.batches.forEach((batch) => {
+        const li = document.createElement('li');
+        const left = GlueBatches.remaining(batch, knownWords);
+        const label = `Склейка ${batch.idx}/${gen.batches.length}`;
+        li.dataset.selected = GlueBatches.batchLessonId(gen, batch) === state.lessonId ? '1' : '0';
+        li.textContent = `${label} · ${batch.words.length} слів · лишилось ${left}`;
+        li.onclick = () => openRow(li, label, () => useBatch(gen, batch));
+        elLessonList.appendChild(li);
+      });
+    }
+
     function renderLessonChoices() {
-      const rows = visibleLessons();
       elLessonList.innerHTML = '';
+      if (selectedTag === GLUE_TAG) {
+        renderGlueRows();
+        return;
+      }
+      const rows = visibleLessons();
       elListStatus.textContent = rows.length ? `${rows.length} уроків` : 'Немає уроків за цим фільтром.';
       rows.forEach((lesson) => {
         const li = document.createElement('li');
         li.dataset.selected = lesson.lesson_id === state.lessonId ? '1' : '0';
         li.textContent = lesson.short;
-        li.onclick = () => {
-          dlgList.close();
-          useLesson(lesson).catch((err) => {
-            console.error(err);
-            elCurrent.textContent = `Load error: ${err.message}`;
-          });
-        };
+        li.onclick = () => openRow(li, lesson.short, () => useLesson(lesson));
         elLessonList.appendChild(li);
       });
     }
 
+    function pauseKey() {
+      const lesson = state.lessonId || state.marks?.lesson_id || 'default';
+      return `${LS_PAUSE_KEY}_${lesson}`;
+    }
+
+    function readPauseExtra() {
+      try {
+        const value = Number.parseInt(localStorage.getItem(pauseKey()), 10);
+        return value >= 0 && value <= PAUSE_EXTRA_MAX ? value : 0;
+      } catch {
+        return 0;
+      }
+    }
+
+    function paintPause() {
+      if (btnPause) btnPause.textContent = `⏱+${state.pauseExtra}`;
+    }
+
+    function cyclePauseExtra() {
+      state.pauseExtra = (state.pauseExtra + 1) % (PAUSE_EXTRA_MAX + 1);
+      try {
+        localStorage.setItem(pauseKey(), String(state.pauseExtra));
+      } catch {
+        // ignore
+      }
+      paintPause();
+      showTotal();
+    }
+
+    if (btnPause) btnPause.addEventListener('click', cyclePauseExtra);
+
+    function lessonPrefKey(base) {
+      return `${base}_${state.lessonId || state.marks?.lesson_id || 'default'}`;
+    }
+
+    // fallback: value while the user has not toggled the flag for this lesson.
+    function readLessonFlag(base, fallback = false) {
+      try {
+        const value = localStorage.getItem(lessonPrefKey(base));
+        return value === null ? fallback : value === '1';
+      } catch {
+        return fallback;
+      }
+    }
+
+    function writeLessonFlag(base, on) {
+      try {
+        localStorage.setItem(lessonPrefKey(base), on ? '1' : '0');
+      } catch {
+        // ignore
+      }
+    }
+
+    // A new order changes step numbers, so the place is carried over by step, not by number.
+    function changeOrder(apply) {
+      const from = Math.max(readPosIndex(), 0);
+      const ahead = playList().map((_, index) => stepIdForIndex(index));
+      const anchors = [...ahead.slice(from), ...ahead.slice(0, from).reverse()];
+      if (state.playing) pausePlayback();
+      apply();
+      paintOrder();
+      rebuildQueue();
+      showTotal();
+      renderCardList();
+      const index = anchors.map(indexForStepId).find((found) => found >= 0) ?? (playList().length ? 0 : -1);
+      if (index < 0) {
+        elCurrent.textContent = 'All words are known.';
+        return;
+      }
+      setPosInput(index);
+      setActiveCard(index);
+      persistState(index);
+      elCurrent.textContent = renderStepLabel(playList()[index], index);
+    }
+
+    if (btnShuffle) {
+      btnShuffle.addEventListener('click', () => changeOrder(() => {
+        state.shuffle = !state.shuffle;
+        writeLessonFlag(LS_SHUFFLE_KEY, state.shuffle);
+      }));
+    }
+    if (btnSkipKnown) {
+      btnSkipKnown.addEventListener('click', () => changeOrder(() => {
+        state.skipKnown = !state.skipKnown;
+        writeLessonFlag(LS_SKIP_KNOWN_KEY, state.skipKnown);
+      }));
+    }
+    function refreshQueueForKnown() {
+      if (!state.skipKnown || state.playing || knownSignature() === state.queueKnown) return;
+      changeOrder(() => {});
+    }
+    if (btnSeq) {
+      btnSeq.addEventListener('click', () => changeOrder(() => {
+        state.translationFirst = !state.translationFirst;
+        writeLessonFlag(LS_TR_FIRST_KEY, state.translationFirst);
+      }));
+    }
+
+    const elChannel = document.getElementById('elChannel');
+    if (elChannel) {
+      const channel = IS_LOCAL ? 'ЛОКАЛЬНО ' : IS_BETA ? 'БЕТА ' : '';
+      elChannel.textContent = `${channel}v${VT_VERSION}`;
+    }
+
     function finishLoad() {
       state.userMarks = readLocalUserMarks();
+      state.pauseExtra = readPauseExtra();
+      state.shuffle = readLessonFlag(LS_SHUFFLE_KEY);
+      state.translationFirst = readLessonFlag(LS_TR_FIRST_KEY);
+      state.skipKnown = readLessonFlag(LS_SKIP_KNOWN_KEY, true);
+      knownWords = readLocalKnown();
+      paintPause();
       applyPlaybackUi();
       initAutoPlaybackFromMarks();
       state.showEn = readFlag(LS_EN_KEY);
@@ -1466,6 +1980,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       rebuildQueue();
       showTotal();
       renderCardList();
+      syncKnown().then(refreshQueueForKnown);
       inPos.max = String(playList().length);
       inPos.min = '1';
       const local = applySavedIndex(readLocalSavedIndex());
@@ -1492,7 +2007,10 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       const nextBase = `audio/lessons/${id}/`;
       const res = await fetch(`${nextBase}marks.json`);
       if (!res.ok) throw new Error(`marks ${res.status}`);
-      const marks = await res.json();
+      applyLesson(id, nextBase, await res.json(), lesson);
+    }
+
+    function applyLesson(id, nextBase, marks, lesson) {
       if (state.playing || state.lastPlayedIndex >= 0) pausePlayback();
       audioBase = nextBase;
       state.lessonId = id;
@@ -1500,6 +2018,7 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       state.svBuffer = null;
       state.ukBuffer = null;
       state.enBuffer = null;
+      state.clipCache = new Map();
       state.currentIndex = -1;
       state.lastPlayedIndex = -1;
       state.userMarks = {};
@@ -1512,12 +2031,375 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       finishLoad();
     }
 
+    // ---- Glue batches: storage, screen, playback ----
+    const marksCache = new Map();
+    let glueDoc = GlueBatches.normalizeDoc(null);
+    let glueLessons = [];
+
+    function isGlueId(id) {
+      return String(id || '').startsWith('glue:');
+    }
+
+    async function fetchLessonMarks(id) {
+      if (!marksCache.has(id)) {
+        const res = await fetch(`audio/lessons/${id}/marks.json`);
+        if (!res.ok) throw new Error(`marks ${id}: ${res.status}`);
+        marksCache.set(id, await res.json());
+      }
+      return marksCache.get(id);
+    }
+
+    function writeLocalGlue(doc) {
+      try {
+        localStorage.setItem(LS_GLUE_KEY, JSON.stringify(doc));
+      } catch {
+        // ignore
+      }
+    }
+
+    function readLocalGlue() {
+      try {
+        return GlueBatches.normalizeDoc(JSON.parse(localStorage.getItem(LS_GLUE_KEY)));
+      } catch {
+        return GlueBatches.normalizeDoc(null);
+      }
+    }
+
+    // The stored document wins over the local copy; offline the local copy is used.
+    async function loadGlue() {
+      glueDoc = readLocalGlue();
+      try {
+        await ensureSignedIn();
+        const stored = await requestByPath(GLUE_DB, 'GET', null);
+        if (stored) {
+          glueDoc = GlueBatches.normalizeDoc(stored);
+          writeLocalGlue(glueDoc);
+        }
+      } catch (err) {
+        console.error('Glue read failed', err);
+      }
+      return glueDoc;
+    }
+
+    // GET → change → PUT of the whole document, so a generation written by another device is not lost.
+    // The local state changes only after the PUT succeeded.
+    async function saveGlue(change) {
+      await ensureSignedIn();
+      const doc = change(GlueBatches.normalizeDoc(await requestByPath(GLUE_DB, 'GET', null)));
+      await requestByPath(GLUE_DB, 'PUT', doc);
+      glueDoc = doc;
+      writeLocalGlue(doc);
+    }
+
+    async function useBatch(generation, batch) {
+      const ids = [...new Set(batch.words.map((w) => w.lesson_id))];
+      const marksById = {};
+      await Promise.all(ids.map(async (id) => { marksById[id] = await fetchLessonMarks(id); }));
+      const marks = GlueBatches.buildBatchMarks(generation, batch, marksById);
+      if (!marks.items.length) throw new Error('у склейці немає кроків');
+      applyLesson(marks.lesson_id, audioBase, marks, {
+        lesson_id: marks.lesson_id,
+        short: `Склейка ${batch.idx}/${generation.batches.length}`,
+        title: `${batch.words.length} слів`,
+      });
+    }
+
+    const elGlueN = document.getElementById('glueN');
+    const elGlueFrom = document.getElementById('glueFrom');
+    const elGlueTo = document.getElementById('glueTo');
+    const elGlueLessons = document.getElementById('glueLessons');
+    const elGlueStatus = document.getElementById('glueStatus');
+    const elGlueHistory = document.getElementById('glueHistory');
+    const elGlueGo = document.getElementById('glueGo');
+    const elNumSheet = document.getElementById('numSheet');
+    const LS_GLUE_FORM = 'voicetrain_glueForm';
+    const glueState = { n: 45, mode: 'range', from: null, to: null, picked: new Set() };
+
+    function readGlueForm() {
+      try {
+        const form = JSON.parse(localStorage.getItem(LS_GLUE_FORM) || 'null');
+        if (!form) return;
+        const n = Number(form.n);
+        if (n >= GlueBatches.N_MIN && n <= GlueBatches.N_MAX) glueState.n = n;
+        if (form.mode === 'list' || form.mode === 'range') glueState.mode = form.mode;
+        if (Number.isFinite(form.from)) glueState.from = form.from;
+        if (Number.isFinite(form.to)) glueState.to = form.to;
+        glueState.picked = new Set((form.picked || []).map(String));
+      } catch {
+        // a broken saved form is ignored
+      }
+    }
+
+    function writeGlueForm() {
+      try {
+        const { n, mode, from, to, picked } = glueState;
+        localStorage.setItem(LS_GLUE_FORM, JSON.stringify({ n, mode, from, to, picked: [...picked] }));
+      } catch {
+        // storage is only a convenience of this device
+      }
+    }
+
+    function glueSelection() {
+      if (glueState.mode === 'list') {
+        const ids = [...glueState.picked].sort((a, b) => Number(a) - Number(b));
+        return { mode: 'list', ids };
+      }
+      return { mode: 'range', from: glueState.from, to: glueState.to };
+    }
+
+    function glueUsableIds() {
+      return glueLessons.filter((x) => x.ok).map((x) => x.id);
+    }
+
+    function glueIds() {
+      return GlueBatches.selectedIds(glueSelection(), glueUsableIds());
+    }
+
+    function glueDate(gen) {
+      return new Date(gen.created_at).toLocaleString('uk');
+    }
+
+    function glueUnlearned(id) {
+      return GlueBatches.unlearnedWords(id, marksCache.get(id), knownWords).length;
+    }
+
+    function paintGlueInfo() {
+      const ids = glueIds();
+      const pool = ids.reduce((sum, id) => sum + glueUnlearned(id), 0);
+      const n = glueState.n;
+      const full = Math.floor(pool / n);
+      const rest = pool % n;
+      document.getElementById('glueSumLessons').textContent = String(ids.length);
+      document.getElementById('glueSumWords').textContent = String(pool);
+      document.getElementById('glueSumBatches').textContent = String(full + (rest ? 1 : 0));
+      document.getElementById('glueSplit').textContent = !ids.length ? 'Не вибрано жодного уроку.'
+        : !pool ? 'У вибраних уроках немає невивчених слів.'
+          : `Розклад: ${full} × ${n}${rest ? ` + ${rest}` : ''} слів.`;
+      elGlueGo.disabled = !pool;
+    }
+
+    function paintGlueHistory() {
+      elGlueHistory.innerHTML = '';
+      if (!glueDoc.history.length) {
+        const li = document.createElement('li');
+        li.textContent = 'Резервів ще немає. Попередня черга потрапить сюди, коли згенеруєте нову.';
+        elGlueHistory.appendChild(li);
+      }
+      glueDoc.history.forEach((gen) => {
+        const li = document.createElement('li');
+        const text = document.createElement('span');
+        text.textContent = `${glueDate(gen)} · уроки ${gen.lessons.join(', ')} · N=${gen.n} · ${gen.batches.length} склейок`;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = 'Відновити';
+        btn.onclick = async () => {
+          try {
+            await saveGlue((doc) => GlueBatches.restoreGeneration(doc, gen.id));
+            elGlueStatus.textContent = 'Відновлено; попередня черга пішла в резерв.';
+          } catch (err) {
+            elGlueStatus.textContent = `Не збережено: ${err.message}`;
+          }
+          paintGlueHistory();
+        };
+        li.append(text, btn);
+        elGlueHistory.appendChild(li);
+      });
+    }
+
+    function paintGlueLessons() {
+      const chosen = new Set(glueIds());
+      elGlueLessons.innerHTML = '';
+      glueLessons.forEach((lesson) => {
+        const on = chosen.has(String(lesson.id));
+        const li = document.createElement('li');
+        li.className = 'glue-lesson';
+        li.dataset.in = on ? '1' : '0';
+        li.dataset.off = lesson.ok ? '0' : '1';
+        const id = document.createElement('button');
+        id.type = 'button';
+        id.className = 'id';
+        id.dataset.id = lesson.id;
+        id.disabled = !lesson.ok;
+        id.setAttribute('role', 'checkbox');
+        id.setAttribute('aria-checked', String(on));
+        id.setAttribute('aria-label', `Урок ${lesson.id}`);
+        id.textContent = lesson.id;
+        const name = document.createElement('span');
+        name.className = 'nm';
+        name.textContent = lesson.short;
+        const cnt = document.createElement('span');
+        cnt.className = 'cnt';
+        cnt.textContent = lesson.ok ? `${glueUnlearned(lesson.id)} сл.` : 'без меж';
+        li.append(id, name, cnt);
+        elGlueLessons.appendChild(li);
+      });
+    }
+
+    function paintGlueMode() {
+      const range = glueState.mode === 'range';
+      document.getElementById('glueModeRange').setAttribute('aria-pressed', String(range));
+      document.getElementById('glueModeList').setAttribute('aria-pressed', String(!range));
+      document.getElementById('glueRange').hidden = !range;
+      elGlueN.textContent = String(glueState.n);
+      elGlueFrom.textContent = glueState.from ?? '–';
+      elGlueTo.textContent = glueState.to ?? '–';
+      paintGlueLessons();
+      paintGlueInfo();
+      writeGlueForm();
+    }
+
+    function setGlueMode(mode) {
+      if (mode === 'list' && glueState.mode === 'range') glueState.picked = new Set(glueIds());
+      glueState.mode = mode;
+      paintGlueMode();
+    }
+
+    function openNumSheet(kind) {
+      const titles = { n: 'Слів у склейці', from: 'Від уроку', to: 'До уроку' };
+      const options = GlueBatches.numOptions(kind, glueState, glueUsableIds());
+      const names = new Map(glueLessons.map((x) => [Number(x.id), x.short]));
+      document.getElementById('numSheetTitle').textContent = titles[kind];
+      const list = document.getElementById('numSheetList');
+      list.innerHTML = '';
+      options.forEach((opt) => {
+        const li = document.createElement('li');
+        li.setAttribute('role', 'option');
+        li.dataset.v = String(opt.v);
+        li.setAttribute('aria-selected', String(opt.selected));
+        li.setAttribute('aria-disabled', String(opt.disabled));
+        const num = document.createElement('b');
+        num.textContent = String(opt.v);
+        const name = document.createElement('span');
+        name.textContent = kind === 'n' ? '' : names.get(opt.v) || '';
+        li.append(num, name);
+        list.appendChild(li);
+      });
+      list.onclick = (event) => {
+        const li = event.target.closest('li');
+        if (!li || li.getAttribute('aria-disabled') === 'true') return;
+        glueState[kind] = Number(li.dataset.v);
+        closeNumSheet();
+        paintGlueMode();
+      };
+      elNumSheet.dataset.open = '1';
+      list.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'center' });
+    }
+
+    function closeNumSheet() {
+      elNumSheet.dataset.open = '0';
+    }
+
+    async function paintGlueView() {
+      elGlueStatus.textContent = 'Читання уроків…';
+      try {
+        if (!catalog.lessons.length) catalog = await loadCatalog();
+        await loadGlue();
+        const autos = catalog.lessons.filter((row) => row.kind === 'auto')
+          .sort((a, b) => Number(a.lesson_id) - Number(b.lesson_id));
+        glueLessons = await Promise.all(autos.map(async (row) => {
+          try {
+            const marks = await fetchLessonMarks(row.lesson_id);
+            return { id: row.lesson_id, short: row.short, ok: !!marks.byte_marks };
+          } catch {
+            return { id: row.lesson_id, short: row.short, ok: false };
+          }
+        }));
+      } catch (err) {
+        console.error(err);
+        elGlueStatus.textContent = 'Список уроків не прочитано.';
+        return;
+      }
+      knownWords = readLocalKnown();
+      readGlueForm();
+      const usable = glueLessons.filter((x) => x.ok).map((x) => Number(x.id));
+      if (usable.length) {
+        if (!usable.includes(glueState.from)) glueState.from = Math.min(...usable);
+        if (!usable.includes(glueState.to)) glueState.to = Math.max(...usable);
+        if (glueState.from > glueState.to) [glueState.from, glueState.to] = [glueState.to, glueState.from];
+      }
+      elGlueStatus.textContent = glueDoc.current
+        ? `Поточна черга: ${glueDoc.current.batches.length} склейок від ${glueDate(glueDoc.current)}.`
+        : 'Черги склейок ще немає.';
+      paintGlueMode();
+      paintGlueHistory();
+    }
+
+    async function runGlue() {
+      const ids = glueIds();
+      if (!ids.length) {
+        elGlueStatus.textContent = 'Не обрано жодного уроку з байтовими межами.';
+        return;
+      }
+      await syncKnown();
+      const gen = GlueBatches.generate({
+        lessons: ids.map((id) => ({ id, marks: marksCache.get(id) })),
+        known: knownWords,
+        selection: glueSelection(),
+        n: glueState.n,
+        seed: crypto.getRandomValues(new Uint32Array(1))[0],
+      });
+      if (!gen.batches.length) {
+        elGlueStatus.textContent = 'У вибраних уроках немає невивчених слів.';
+        return;
+      }
+      const cur = glueDoc.current;
+      if (cur && !confirm(`Перезаписати поточну чергу склейок (${cur.batches.length} склейок від ${glueDate(cur)})?\nПопередня піде в резерв (зберігаються 5 останніх).`)) return;
+      try {
+        await saveGlue((doc) => GlueBatches.pushGeneration(doc, gen));
+        elGlueStatus.textContent = `Готово: ${gen.batches.length} склейок, ${gen.pool_size} слів. Вони в списку уроків, тег «Склейки».`;
+      } catch (err) {
+        console.error(err);
+        elGlueStatus.textContent = `Не збережено: ${err.message}`;
+      }
+      paintGlueHistory();
+    }
+
+    document.getElementById('glueModeRange').onclick = () => setGlueMode('range');
+    document.getElementById('glueModeList').onclick = () => setGlueMode('list');
+    document.getElementById('glueNMinus').onclick = () => {
+      glueState.n = Math.max(GlueBatches.N_MIN, glueState.n - GlueBatches.N_STEP);
+      paintGlueMode();
+    };
+    document.getElementById('glueNPlus').onclick = () => {
+      glueState.n = Math.min(GlueBatches.N_MAX, glueState.n + GlueBatches.N_STEP);
+      paintGlueMode();
+    };
+    elGlueN.onclick = () => openNumSheet('n');
+    elGlueFrom.onclick = () => openNumSheet('from');
+    elGlueTo.onclick = () => openNumSheet('to');
+    document.getElementById('numSheetClose').onclick = closeNumSheet;
+    elNumSheet.onclick = (event) => { if (event.target === elNumSheet) closeNumSheet(); };
+    elGlueLessons.onclick = (event) => {
+      const btn = event.target.closest('button.id');
+      if (!btn || btn.disabled) return;
+      if (glueState.mode === 'range') glueState.picked = new Set(glueIds());
+      glueState.mode = 'list';
+      const id = String(btn.dataset.id);
+      if (glueState.picked.has(id)) glueState.picked.delete(id);
+      else glueState.picked.add(id);
+      paintGlueMode();
+    };
+    document.getElementById('glueGo').onclick = runGlue;
+
     async function startPlayer() {
       let saved = '';
       try {
         saved = localStorage.getItem(LS_LESSON_KEY) || '';
       } catch {
         saved = '';
+      }
+      if (isGlueId(saved)) {
+        try {
+          knownWords = readLocalKnown();
+          await loadGlue();
+          const found = GlueBatches.findBatch(glueDoc, saved);
+          if (found) {
+            await useBatch(found.generation, found.batch);
+            return;
+          }
+        } catch (err) {
+          console.error(err);
+        }
       }
       if (/^\d+$/.test(saved)) {
         try {
@@ -1533,14 +2415,32 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
       }
       await loadMarks();
       finishLoad();
+      // The default lesson has no catalog row yet: look its name up, the page works without it.
+      try {
+        catalog = await loadCatalog();
+        const own = catalog.lessons.find((item) => item.lesson_id === String(state.marks?.lesson_id));
+        if (own) paintLesson(own);
+      } catch (err) {
+        console.error(err);
+      }
     }
 
     document.getElementById('btnListMenu').onclick = async () => {
+      dlgList.dataset.view = 'lessons';
+      btnModeListen.dataset.selected = '1';
+      btnModeMark.dataset.selected = '0';
+      btnModeSettings.dataset.selected = '0';
+      btnModeGlue.dataset.selected = '0';
+      btnModeGlue.removeAttribute('aria-current');
+      btnModeListen.setAttribute('aria-current', 'true');
+      btnModeMark.removeAttribute('aria-current');
+      btnModeSettings.removeAttribute('aria-current');
       dlgList.showModal();
       elListStatus.textContent = 'Завантаження…';
       elLessonList.innerHTML = '';
       try {
         catalog = await loadCatalog();
+        await loadGlue();
         tagPage = 0;
         renderTags();
         renderLessonChoices();
@@ -1548,6 +2448,201 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
         console.error(err);
         elListStatus.textContent = 'Список не прочитано.';
       }
+    };
+
+    const elMarkList = document.getElementById('markList');
+    const btnModeListen = document.getElementById('btnModeListen');
+    const btnModeMark = document.getElementById('btnModeMark');
+    const btnModeSettings = document.getElementById('btnModeSettings');
+    const btnModeGlue = document.getElementById('btnModeGlue');
+    const btnMarkAll = document.getElementById('markAll');
+    const btnMarkKnown = document.getElementById('markKnown');
+    const btnMarkTr = document.getElementById('markTr');
+    let knownWords = {};
+    let knownOps = {};
+    let knownOnly = false;
+    let knownChain = Promise.resolve();
+
+    function lessonWords() {
+      const words = new Map();
+      for (const item of state.marks?.items || []) {
+        if (!item.word) continue;
+        const key = wordKey(item.word);
+        if (!words.has(key) || item.band === 'word') {
+          words.set(key, { key, word: item.word, tr: item.uk || item.en || '' });
+        }
+      }
+      return [...words.values()];
+    }
+
+    function readLocalKnown() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(LS_KNOWN_KEY) || '{}');
+        return parsed && typeof parsed === 'object' ? parsed : {};
+      } catch {
+        return {};
+      }
+    }
+
+    function writeLocalKnown() {
+      try {
+        localStorage.setItem(LS_KNOWN_KEY, JSON.stringify(knownWords));
+      } catch {
+        // ignore
+      }
+    }
+
+    function paintMarkStatus(note) {
+      const words = lessonWords();
+      const known = words.filter((row) => knownWords[row.key]).length;
+      elListStatus.textContent = note || `${state.lessonId ? `Lesson ${state.lessonId} · ` : ''}${words.length} words · ✓ ${known}`;
+      btnMarkAll.textContent = `All ${words.length}`;
+      btnMarkKnown.textContent = `✓ ${known}`;
+      btnMarkAll.dataset.selected = knownOnly ? '0' : '1';
+      btnMarkKnown.dataset.selected = knownOnly ? '1' : '0';
+    }
+
+    function renderMarkList() {
+      elMarkList.innerHTML = '';
+      lessonWords()
+        .filter((row) => !knownOnly || knownWords[row.key])
+        .forEach((row) => {
+          const li = document.createElement('li');
+          const on = !!knownWords[row.key];
+          li.dataset.known = on ? '1' : '0';
+          li.setAttribute('role', 'button');
+          li.setAttribute('aria-pressed', on ? 'true' : 'false');
+          const text = document.createElement('span');
+          text.className = 'wd';
+          const word = document.createElement('b');
+          word.textContent = row.word;
+          const tr = document.createElement('small');
+          tr.textContent = row.tr;
+          text.append(word, tr);
+          const mark = document.createElement('span');
+          mark.className = 'mk';
+          mark.textContent = on ? '✓' : '';
+          li.append(text, mark);
+          li.onclick = () => toggleKnown(row.key);
+          elMarkList.appendChild(li);
+        });
+      paintMarkStatus();
+    }
+
+    function applyKnownOps(doc) {
+      const next = { ...(doc || {}) };
+      for (const [key, value] of Object.entries(knownOps)) {
+        if (value) next[key] = value;
+        else delete next[key];
+      }
+      return next;
+    }
+
+    // Always merges with the stored list, so marks from another device are not lost.
+    function syncKnown() {
+      knownChain = knownChain
+        .then(async () => {
+          await ensureSignedIn();
+          const stored = await requestByPath(KNOWN_DB, 'GET', null);
+          const sent = { ...knownOps };
+          const merged = applyKnownOps(stored);
+          if (Object.keys(sent).length) await requestByPath(KNOWN_DB, 'PUT', merged);
+          for (const [key, value] of Object.entries(sent)) {
+            if (knownOps[key] === value) delete knownOps[key];
+          }
+          knownWords = applyKnownOps(merged);
+          writeLocalKnown();
+          if (dlgList.dataset.view === 'mark') renderMarkList();
+        })
+        .catch((err) => {
+          console.error('Known words sync failed', err);
+          if (dlgList.dataset.view === 'mark') paintMarkStatus('Not saved. Will retry on the next tap.');
+        });
+      return knownChain;
+    }
+
+    function toggleKnown(key) {
+      const value = knownWords[key] ? null : new Date().toISOString();
+      if (value) knownWords[key] = value;
+      else delete knownWords[key];
+      knownOps[key] = value;
+      writeLocalKnown();
+      renderMarkList();
+      syncKnown();
+    }
+
+    function setDialogView(view) {
+      dlgList.dataset.view = view;
+      const mark = view === 'mark';
+      const settings = view === 'settings';
+      const glue = view === 'glue';
+      const listen = !mark && !settings && !glue;
+      btnModeListen.dataset.selected = listen ? '1' : '0';
+      btnModeMark.dataset.selected = mark ? '1' : '0';
+      btnModeSettings.dataset.selected = settings ? '1' : '0';
+      btnModeGlue.dataset.selected = glue ? '1' : '0';
+      btnModeGlue.toggleAttribute('aria-current', glue);
+      btnModeListen.toggleAttribute('aria-current', listen);
+      btnModeMark.toggleAttribute('aria-current', mark);
+      btnModeSettings.toggleAttribute('aria-current', settings);
+      if (settings) return;
+      if (glue) {
+        paintGlueView();
+        return;
+      }
+      if (mark) {
+        knownWords = readLocalKnown();
+        knownOnly = false;
+        renderMarkList();
+        syncKnown();
+      } else {
+        renderLessonChoices();
+      }
+    }
+
+    function readMarkTr() {
+      try {
+        return localStorage.getItem(LS_MARK_TR_KEY) !== '0';
+      } catch {
+        return true;
+      }
+    }
+
+    function paintMarkTr(on) {
+      elMarkList.dataset.noTr = on ? '0' : '1';
+      btnMarkTr.dataset.selected = on ? '1' : '0';
+      btnMarkTr.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+
+    btnMarkTr.onclick = () => {
+      const on = elMarkList.dataset.noTr === '1';
+      try {
+        localStorage.setItem(LS_MARK_TR_KEY, on ? '1' : '0');
+      } catch {
+        // ignore
+      }
+      paintMarkTr(on);
+    };
+    paintMarkTr(readMarkTr());
+
+    dlgList.addEventListener('close', refreshQueueForKnown);
+    btnModeListen.onclick = () => {
+      if (dlgList.dataset.view === 'lessons') {
+        dlgList.close();
+        return;
+      }
+      setDialogView('lessons');
+    };
+    btnModeSettings.onclick = () => setDialogView('settings');
+    btnModeMark.onclick = () => setDialogView('mark');
+    btnModeGlue.onclick = () => setDialogView('glue');
+    btnMarkAll.onclick = () => {
+      knownOnly = false;
+      renderMarkList();
+    };
+    btnMarkKnown.onclick = () => {
+      knownOnly = true;
+      renderMarkList();
     };
 
     elFilter.oninput = (event) => {
