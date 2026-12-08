@@ -53,18 +53,77 @@ function renderLessons() {
   byId('lessonList').replaceChildren(...buttons);
 }
 
+let knownOnly = false;
+let showWordUk = true;
+let vocabulary = [];
+
+function lessonVocabulary(marks) {
+  const rows = new Map((marks.vocabulary || []).map(row => [row.key, row]));
+  // Older exports carry translations only for words with audio inserts.
+  for (const insert of marks.inserts || []) {
+    if (!rows.has(insert.word_key)) rows.set(insert.word_key, { ...insert, key: insert.word_key });
+  }
+  if (!marks.vocabulary?.length) {
+    for (const sentence of marks.sentences) {
+      for (const key of itemWordKeys({text: sentence.text_sv})) {
+        if (!rows.has(key)) rows.set(key, {key, form:key, n:sentence.n});
+      }
+    }
+  }
+  return [...rows.values()].sort((a, b) => a.form.localeCompare(b.form, 'sv'));
+}
+
 function renderMarkedWords() {
-  const keys = new Set(state.items.flatMap(itemWordKeys));
-  const buttons = Object.keys(words).filter(key => keys.has(key)).sort().map(key => {
+  if (byId('wordsPanel').hidden) return;
+  const known = vocabulary.filter(row => words[row.key]?.status === 'known');
+  const list = byId('markedWords');
+  byId('wordAll').textContent = 'Усі ' + vocabulary.length;
+  byId('wordAll').setAttribute('aria-pressed', String(!knownOnly));
+  byId('wordKnown').textContent = '✓ ' + known.length;
+  byId('wordKnown').setAttribute('aria-pressed', String(knownOnly));
+  byId('wordSummary').textContent = [elMediaLog.textContent, vocabulary.length + ' слів', '✓ ' + known.length].join(' · ');
+  const buttons = (knownOnly ? known : vocabulary).map(row => {
     const button = document.createElement('button');
-    button.dataset.key = key;
-    button.dataset.form = key;
-    button.textContent = key + ' · ' + (words[key].status === 'known' ? 'знаю' : 'не знаю');
-    button.onclick = () => cycleWord(button);
+    const selected = words[row.key]?.status === 'known';
+    button.type = 'button';
+    button.dataset.key = row.key;
+    button.dataset.form = row.form;
+    button.dataset.n = row.n;
+    button.setAttribute('aria-pressed', String(selected));
+    const label = document.createElement('span');
+    label.className = 'wordText';
+    const form = document.createElement('b');
+    form.textContent = row.form;
+    const translation = document.createElement('small');
+    translation.textContent = row.uk || row.en || '';
+    label.append(form, translation);
+    const check = document.createElement('span');
+    check.className = 'wordCheck';
+    check.setAttribute('aria-hidden', 'true');
+    check.textContent = selected ? '✓' : '';
+    button.append(label, check);
     return button;
   });
-  byId('markedWords').replaceChildren(...(buttons.length ? buttons : ['У цьому уроці ще немає позначених слів.']));
+  const scroll = list.scrollTop;
+  list.replaceChildren(...(buttons.length ? buttons : [knownOnly ? 'Ще немає відомих слів.' : 'Словник уроку порожній.']));
+  list.scrollTop = scroll;
 }
+
+byId('markedWords').onclick = event => {
+  const button = event.target.closest('button[data-key]');
+  if (!button) return;
+  const index = [...button.parentElement.children].indexOf(button);
+  cycleWord(button, words[button.dataset.key]?.status === 'known' ? 'unknown' : 'known');
+  const list = byId('markedWords');
+  (list.children[Math.min(index, list.children.length - 1)] || byId('wordKnown')).focus({preventScroll:true});
+};
+byId('wordAll').onclick = () => { knownOnly = false; renderMarkedWords(); };
+byId('wordKnown').onclick = () => { knownOnly = true; renderMarkedWords(); };
+byId('wordUk').onclick = () => {
+  showWordUk = !showWordUk;
+  byId('wordUk').setAttribute('aria-pressed', String(showWordUk));
+  byId('markedWords').classList.toggle('hideTranslation', !showWordUk);
+};
 
 function reportError(text, action) {
   message = text;
@@ -110,6 +169,7 @@ async function loadLesson(row, historyMode) {
     videoId = id;
     lessonBase = base;
     state.marks = marks;
+    vocabulary = lessonVocabulary(marks);
     state.items = marks.sentences.map(s => ({ n: s.n, text: s.text_sv, en: s.text_en, uk: s.text_uk, bytes: s.bytes }));
     state.currentIndex = state.lastPlayedIndex = state.savedIndex = -1;
     btnRestart.hidden = true;

@@ -190,6 +190,15 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
 #menuStatus{margin:0;color:var(--mut)}
 .menuRows{display:grid;align-content:start;gap:6px;overflow:auto}
 .menuRows button{text-align:start;overflow-wrap:anywhere}
+#wordsPanel:not([hidden]){display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.wordFilters{display:flex;gap:6px}.wordFilters [aria-pressed=true]{color:var(--acc2);background:var(--soft);border-color:var(--acc)}
+#wordUk{margin-left:auto}#wordSummary,.wordText small{color:var(--mut)}
+#markedWords{min-height:0;gap:3px;scrollbar-gutter:stable}
+#markedWords button{width:100%;display:flex;align-items:center;gap:8px;min-height:48px;padding:3px 10px;border-radius:6px}
+#markedWords button[aria-pressed=true]{background:var(--soft);border-color:var(--acc)}
+.wordText{flex:1;min-width:0;line-height:1.2}.wordText b,.wordText small{display:block}
+.wordCheck{color:var(--acc2);width:24px;text-align:center;font-size:20px}
+#markedWords.hideTranslation small{display:none}
 #menuTabs{display:flex;gap:4px;padding-bottom:env(safe-area-inset-bottom)}
 #menuTabs button{flex:1;padding-inline:3px}
 #menuTabs [aria-pressed=true]{background:var(--soft);border-color:var(--acc);color:var(--acc2)}
@@ -247,7 +256,15 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
     <button id="menuRetry" type="button" hidden>Повторити</button>
     <div id="lessonList" class="menuRows"></div>
   </section>
-  <section id="wordsPanel" hidden><div id="markedWords" class="menuRows"></div></section>
+  <section id="wordsPanel" hidden>
+    <div class="wordFilters">
+      <button id="wordAll" type="button">Усі</button>
+      <button id="wordKnown" type="button" aria-label="Відомі слова">✓</button>
+      <button id="wordUk" type="button" aria-label="Показувати український переклад" aria-pressed="true">UK</button>
+    </div>
+    <small id="wordSummary"></small>
+    <div id="markedWords" class="menuRows"></div>
+  </section>
   <section id="settingsPanel" hidden>
     <label>Розмітка слів
       <button id="btnMarkup" type="button" aria-pressed="false">Вимкнено</button>
@@ -671,11 +688,11 @@ function markWord(span) {
   cycleWord(span);
 }
 
-function cycleWord(span) {
+function cycleWord(span, nextStatus) {
   const key = span.dataset.key;
   const form = (span.dataset.form || span.textContent).replace(/[^\p{L}\p{M}]/gu, '');
   const from = words[key] ? words[key].status : '';
-  const to = from === '' ? 'unknown' : from === 'unknown' ? 'known' : '';
+  const to = nextStatus ?? (from === '' ? 'unknown' : from === 'unknown' ? 'known' : '');
   const at = new Date().toISOString();
   if (to) words[key] = { status: to, at };
   else delete words[key];
@@ -690,7 +707,7 @@ function cycleWord(span) {
     at,
     page: 'mp3_2027',
     videoId,
-    sentence: li ? Number(li.dataset.n) : null,
+    sentence: li ? Number(li.dataset.n) : span.dataset.n ? Number(span.dataset.n) : null,
   };
   if (state.onlyUnknown) renderCardList();
   renderMarkedWords();

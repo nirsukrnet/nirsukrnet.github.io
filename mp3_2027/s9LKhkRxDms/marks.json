@@ -3263,5 +3263,4158 @@
       ]
     }
   ],
-  "inserts": []
+  "inserts": [],
+  "vocabulary": [
+    {
+      "key": "när",
+      "form": "När",
+      "n": 1,
+      "en": "When",
+      "uk": "Коли"
+    },
+    {
+      "key": "leila",
+      "form": "Leila",
+      "n": 1,
+      "en": "Leila",
+      "uk": "Лейла"
+    },
+    {
+      "key": "flyttade",
+      "form": "flyttade",
+      "n": 1,
+      "en": "moved",
+      "uk": "переїхала"
+    },
+    {
+      "key": "till",
+      "form": "till",
+      "n": 1,
+      "en": "to",
+      "uk": "до"
+    },
+    {
+      "key": "sverige",
+      "form": "Sverige",
+      "n": 1,
+      "en": "Sweden",
+      "uk": "Швеції"
+    },
+    {
+      "key": "visste",
+      "form": "visste",
+      "n": 1,
+      "en": "knew",
+      "uk": "знала"
+    },
+    {
+      "key": "hon",
+      "form": "hon",
+      "n": 1,
+      "en": "she",
+      "uk": "вона"
+    },
+    {
+      "key": "nästan",
+      "form": "nästan",
+      "n": 1,
+      "en": "almost",
+      "uk": "майже"
+    },
+    {
+      "key": "ingenting",
+      "form": "ingenting",
+      "n": 1,
+      "en": "nothing",
+      "uk": "нічого"
+    },
+    {
+      "key": "om",
+      "form": "om",
+      "n": 1,
+      "en": "about",
+      "uk": "про"
+    },
+    {
+      "key": "svenska",
+      "form": "svenska",
+      "n": 1,
+      "en": "Swedish",
+      "uk": "шведські"
+    },
+    {
+      "key": "jultraditioner",
+      "form": "jultraditioner",
+      "n": 1,
+      "en": "Christmas traditions",
+      "uk": "різдвяні традиції"
+    },
+    {
+      "key": "men",
+      "form": "Men",
+      "n": 2,
+      "en": "But",
+      "uk": "Але"
+    },
+    {
+      "key": "en",
+      "form": "en",
+      "n": 2,
+      "en": "a",
+      "uk": "одного"
+    },
+    {
+      "key": "kall",
+      "form": "kall",
+      "n": 2,
+      "en": "cold",
+      "uk": "холодного"
+    },
+    {
+      "key": "decemberdag",
+      "form": "decemberdag",
+      "n": 2,
+      "en": "December day",
+      "uk": "грудневого дня"
+    },
+    {
+      "key": "upptäckte",
+      "form": "upptäckte",
+      "n": 2,
+      "en": "discovered",
+      "uk": "виявила"
+    },
+    {
+      "key": "något",
+      "form": "något",
+      "n": 2,
+      "en": "something",
+      "uk": "щось"
+    },
+    {
+      "key": "som",
+      "form": "som",
+      "n": 2,
+      "en": "that",
+      "uk": "що"
+    },
+    {
+      "key": "väckte",
+      "form": "väckte",
+      "n": 2,
+      "en": "raised",
+      "uk": "викликало"
+    },
+    {
+      "key": "många",
+      "form": "många",
+      "n": 2,
+      "en": "many",
+      "uk": "багато"
+    },
+    {
+      "key": "frågor",
+      "form": "frågor",
+      "n": 2,
+      "en": "questions",
+      "uk": "запитань"
+    },
+    {
+      "key": "varför",
+      "form": "Varför",
+      "n": 3,
+      "en": "Why",
+      "uk": "Чому"
+    },
+    {
+      "key": "gick",
+      "form": "gick",
+      "n": 3,
+      "en": "walked",
+      "uk": "ходили"
+    },
+    {
+      "key": "människor",
+      "form": "människor",
+      "n": 3,
+      "en": "people",
+      "uk": "люди"
+    },
+    {
+      "key": "omkring",
+      "form": "omkring",
+      "n": 3,
+      "en": "around",
+      "uk": "навколо"
+    },
+    {
+      "key": "i",
+      "form": "i",
+      "n": 3,
+      "en": "in",
+      "uk": "у"
+    },
+    {
+      "key": "vita",
+      "form": "vita",
+      "n": 3,
+      "en": "white",
+      "uk": "білому"
+    },
+    {
+      "key": "kläder",
+      "form": "kläder",
+      "n": 3,
+      "en": "clothes",
+      "uk": "одязі"
+    },
+    {
+      "key": "och",
+      "form": "och",
+      "n": 3,
+      "en": "and",
+      "uk": "і"
+    },
+    {
+      "key": "sjöng",
+      "form": "sjöng",
+      "n": 3,
+      "en": "sang",
+      "uk": "співали"
+    },
+    {
+      "key": "hade",
+      "form": "hade",
+      "n": 4,
+      "en": "had",
+      "uk": "мала"
+    },
+    {
+      "key": "kvinna",
+      "form": "kvinna",
+      "n": 4,
+      "en": "woman",
+      "uk": "жінка"
+    },
+    {
+      "key": "ljus",
+      "form": "ljus",
+      "n": 4,
+      "en": "candles",
+      "uk": "свічки"
+    },
+    {
+      "key": "på",
+      "form": "på",
+      "n": 4,
+      "en": "on",
+      "uk": "на"
+    },
+    {
+      "key": "huvudet",
+      "form": "huvudet",
+      "n": 4,
+      "en": "the head",
+      "uk": "голові"
+    },
+    {
+      "key": "verkade",
+      "form": "verkade",
+      "n": 5,
+      "en": "seemed",
+      "uk": "здавалося"
+    },
+    {
+      "key": "den",
+      "form": "den",
+      "n": 5,
+      "en": "this",
+      "uk": "ця"
+    },
+    {
+      "key": "här",
+      "form": "här",
+      "n": 5,
+      "en": "near demonstrative",
+      "uk": "вказівна частка «цей»"
+    },
+    {
+      "key": "traditionen",
+      "form": "traditionen",
+      "n": 5,
+      "en": "tradition",
+      "uk": "традиція"
+    },
+    {
+      "key": "vara",
+      "form": "vara",
+      "n": 5,
+      "en": "to be",
+      "uk": "бути"
+    },
+    {
+      "key": "så",
+      "form": "så",
+      "n": 5,
+      "en": "so",
+      "uk": "такою"
+    },
+    {
+      "key": "viktig",
+      "form": "viktig",
+      "n": 5,
+      "en": "important",
+      "uk": "важливою"
+    },
+    {
+      "key": "fråga",
+      "form": "fråga",
+      "n": 6,
+      "en": "question",
+      "uk": "питання"
+    },
+    {
+      "key": "var",
+      "form": "var",
+      "n": 6,
+      "en": "was",
+      "uk": "було"
+    },
+    {
+      "key": "viktigare",
+      "form": "viktigare",
+      "n": 6,
+      "en": "more important",
+      "uk": "важливішим"
+    },
+    {
+      "key": "än",
+      "form": "än",
+      "n": 6,
+      "en": "than",
+      "uk": "ніж"
+    },
+    {
+      "key": "alla",
+      "form": "alla",
+      "n": 6,
+      "en": "all",
+      "uk": "усі"
+    },
+    {
+      "key": "andra",
+      "form": "andra",
+      "n": 6,
+      "en": "others",
+      "uk": "інші"
+    },
+    {
+      "key": "måste",
+      "form": "Måste",
+      "n": 7,
+      "en": "Must",
+      "uk": "Мусить"
+    },
+    {
+      "key": "man",
+      "form": "man",
+      "n": 7,
+      "en": "one",
+      "uk": "людина"
+    },
+    {
+      "key": "svensk",
+      "form": "svensk",
+      "n": 7,
+      "en": "Swedish (nationality)",
+      "uk": "шведкою"
+    },
+    {
+      "key": "för",
+      "form": "för",
+      "n": 7,
+      "en": "in order",
+      "uk": "для того"
+    },
+    {
+      "key": "att",
+      "form": "att",
+      "n": 7,
+      "en": "infinitive marker",
+      "uk": "маркер інфінітива"
+    },
+    {
+      "key": "lucia",
+      "form": "Lucia",
+      "n": 7,
+      "en": "Lucia",
+      "uk": "Люсією"
+    },
+    {
+      "key": "inte",
+      "form": "inte",
+      "n": 8,
+      "en": "not",
+      "uk": "не"
+    },
+    {
+      "key": "snart",
+      "form": "snart",
+      "n": 8,
+      "en": "soon",
+      "uk": "скоро"
+    },
+    {
+      "key": "skulle",
+      "form": "skulle",
+      "n": 8,
+      "en": "would",
+      "uk": "мала"
+    },
+    {
+      "key": "få",
+      "form": "få",
+      "n": 8,
+      "en": "get",
+      "uk": "отримати"
+    },
+    {
+      "key": "ett",
+      "form": "ett",
+      "n": 8,
+      "en": "a",
+      "uk": "неозначений артикль"
+    },
+    {
+      "key": "svar",
+      "form": "svar",
+      "n": 8,
+      "en": "answer",
+      "uk": "відповідь"
+    },
+    {
+      "key": "förändrade",
+      "form": "förändrade",
+      "n": 8,
+      "en": "changed",
+      "uk": "змінила"
+    },
+    {
+      "key": "hennes",
+      "form": "hennes",
+      "n": 8,
+      "en": "her",
+      "uk": "її"
+    },
+    {
+      "key": "första",
+      "form": "första",
+      "n": 8,
+      "en": "first",
+      "uk": "першу"
+    },
+    {
+      "key": "vinter",
+      "form": "vinter",
+      "n": 8,
+      "en": "winter",
+      "uk": "зиму"
+    },
+    {
+      "key": "det",
+      "form": "Det",
+      "n": 9,
+      "en": "It",
+      "uk": "Це"
+    },
+    {
+      "key": "början",
+      "form": "början",
+      "n": 9,
+      "en": "the beginning",
+      "uk": "початок"
+    },
+    {
+      "key": "av",
+      "form": "av",
+      "n": 9,
+      "en": "of",
+      "uk": "родовий зв’язок"
+    },
+    {
+      "key": "december",
+      "form": "december",
+      "n": 9,
+      "en": "December",
+      "uk": "грудня"
+    },
+    {
+      "key": "stod",
+      "form": "stod",
+      "n": 10,
+      "en": "stood",
+      "uk": "стояла"
+    },
+    {
+      "key": "vid",
+      "form": "vid",
+      "n": 10,
+      "en": "at",
+      "uk": "біля"
+    },
+    {
+      "key": "busshållplatsen",
+      "form": "busshållplatsen",
+      "n": 10,
+      "en": "the bus stop",
+      "uk": "автобусної зупинки"
+    },
+    {
+      "key": "uppsala",
+      "form": "Uppsala",
+      "n": 10,
+      "en": "Uppsala",
+      "uk": "Уппсалі"
+    },
+    {
+      "key": "drog",
+      "form": "drog",
+      "n": 11,
+      "en": "pulled",
+      "uk": "потягнула"
+    },
+    {
+      "key": "halsduken",
+      "form": "halsduken",
+      "n": 11,
+      "en": "her scarf",
+      "uk": "шарф"
+    },
+    {
+      "key": "närmare",
+      "form": "närmare",
+      "n": 11,
+      "en": "closer to",
+      "uk": "ближче до"
+    },
+    {
+      "key": "ansiktet",
+      "form": "ansiktet",
+      "n": 11,
+      "en": "her face",
+      "uk": "обличчя"
+    },
+    {
+      "key": "bara",
+      "form": "bara",
+      "n": 12,
+      "en": "only",
+      "uk": "лише"
+    },
+    {
+      "key": "tre",
+      "form": "tre",
+      "n": 12,
+      "en": "three",
+      "uk": "три"
+    },
+    {
+      "key": "eftermiddagen",
+      "form": "eftermiddagen",
+      "n": 12,
+      "en": "the afternoon",
+      "uk": "полудні"
+    },
+    {
+      "key": "himlen",
+      "form": "himlen",
+      "n": 12,
+      "en": "the sky",
+      "uk": "небо"
+    },
+    {
+      "key": "redan",
+      "form": "redan",
+      "n": 12,
+      "en": "already",
+      "uk": "вже"
+    },
+    {
+      "key": "mörk",
+      "form": "mörk",
+      "n": 12,
+      "en": "dark",
+      "uk": "темне"
+    },
+    {
+      "key": "några",
+      "form": "några",
+      "n": 13,
+      "en": "a few",
+      "uk": "кілька"
+    },
+    {
+      "key": "månader",
+      "form": "månader",
+      "n": 13,
+      "en": "months",
+      "uk": "місяців"
+    },
+    {
+      "key": "sedan",
+      "form": "sedan",
+      "n": 13,
+      "en": "ago",
+      "uk": "тому"
+    },
+    {
+      "key": "flyttat",
+      "form": "flyttat",
+      "n": 13,
+      "en": "moved",
+      "uk": "переїхала"
+    },
+    {
+      "key": "från",
+      "form": "från",
+      "n": 13,
+      "en": "from",
+      "uk": "з"
+    },
+    {
+      "key": "iran",
+      "form": "Iran",
+      "n": 13,
+      "en": "Iran",
+      "uk": "Ірану"
+    },
+    {
+      "key": "tjugofyra",
+      "form": "tjugofyra",
+      "n": 14,
+      "en": "twenty-four",
+      "uk": "двадцять чотири"
+    },
+    {
+      "key": "år",
+      "form": "år",
+      "n": 14,
+      "en": "years",
+      "uk": "роки"
+    },
+    {
+      "key": "studerade",
+      "form": "studerade",
+      "n": 14,
+      "en": "studied",
+      "uk": "вивчала"
+    },
+    {
+      "key": "sfi",
+      "form": "SFI",
+      "n": 14,
+      "en": "SFI (Swedish for immigrants)",
+      "uk": "курсах шведської для іммігрантів"
+    },
+    {
+      "key": "mesta",
+      "form": "mesta",
+      "n": 15,
+      "en": "most of it",
+      "uk": "більшість усього"
+    },
+    {
+      "key": "fortfarande",
+      "form": "fortfarande",
+      "n": 15,
+      "en": "still",
+      "uk": "все ще"
+    },
+    {
+      "key": "nytt",
+      "form": "nytt",
+      "n": 15,
+      "en": "new",
+      "uk": "новим"
+    },
+    {
+      "key": "bussarna",
+      "form": "Bussarna",
+      "n": 16,
+      "en": "The buses",
+      "uk": "Автобуси"
+    },
+    {
+      "key": "maten",
+      "form": "maten",
+      "n": 16,
+      "en": "the food",
+      "uk": "їжа"
+    },
+    {
+      "key": "kalla",
+      "form": "kalla",
+      "n": 16,
+      "en": "cold",
+      "uk": "холодна"
+    },
+    {
+      "key": "vädret",
+      "form": "vädret",
+      "n": 16,
+      "en": "the weather",
+      "uk": "погода"
+    },
+    {
+      "key": "veta",
+      "form": "veta",
+      "n": 16,
+      "en": "to know",
+      "uk": "знати"
+    },
+    {
+      "key": "exakt",
+      "form": "exakt",
+      "n": 16,
+      "en": "exactly",
+      "uk": "точно"
+    },
+    {
+      "key": "vad",
+      "form": "vad",
+      "n": 16,
+      "en": "what",
+      "uk": "що"
+    },
+    {
+      "key": "de",
+      "form": "de",
+      "n": 16,
+      "en": "they",
+      "uk": "вони"
+    },
+    {
+      "key": "göra",
+      "form": "göra",
+      "n": 16,
+      "en": "do",
+      "uk": "робити"
+    },
+    {
+      "key": "även",
+      "form": "även",
+      "n": 16,
+      "en": "even",
+      "uk": "навіть"
+    },
+    {
+      "key": "själv",
+      "form": "själv",
+      "n": 16,
+      "en": "herself",
+      "uk": "сама"
+    },
+    {
+      "key": "förstod",
+      "form": "förstod",
+      "n": 16,
+      "en": "understood",
+      "uk": "розуміла"
+    },
+    {
+      "key": "någonting",
+      "form": "någonting",
+      "n": 16,
+      "en": "anything",
+      "uk": "нічого"
+    },
+    {
+      "key": "dagen",
+      "form": "dagen",
+      "n": 17,
+      "en": "day",
+      "uk": "дня"
+    },
+    {
+      "key": "sett",
+      "form": "sett",
+      "n": 17,
+      "en": "seen",
+      "uk": "бачила"
+    },
+    {
+      "key": "märkligt",
+      "form": "märkligt",
+      "n": 17,
+      "en": "strange",
+      "uk": "дивне"
+    },
+    {
+      "key": "vägen",
+      "form": "vägen",
+      "n": 17,
+      "en": "the way",
+      "uk": "дорозі"
+    },
+    {
+      "key": "hem",
+      "form": "hem",
+      "n": 17,
+      "en": "home",
+      "uk": "додому"
+    },
+    {
+      "key": "skyltfönster",
+      "form": "skyltfönster",
+      "n": 18,
+      "en": "shop window",
+      "uk": "вітрині"
+    },
+    {
+      "key": "bild",
+      "form": "bild",
+      "n": 18,
+      "en": "picture",
+      "uk": "зображення"
+    },
+    {
+      "key": "ung",
+      "form": "ung",
+      "n": 18,
+      "en": "young",
+      "uk": "молодої"
+    },
+    {
+      "key": "vit",
+      "form": "vit",
+      "n": 19,
+      "en": "white",
+      "uk": "білу"
+    },
+    {
+      "key": "klänning",
+      "form": "klänning",
+      "n": 19,
+      "en": "dress",
+      "uk": "сукню"
+    },
+    {
+      "key": "krona",
+      "form": "krona",
+      "n": 19,
+      "en": "crown",
+      "uk": "корону"
+    },
+    {
+      "key": "med",
+      "form": "med",
+      "n": 19,
+      "en": "with",
+      "uk": "з"
+    },
+    {
+      "key": "under",
+      "form": "Under",
+      "n": 20,
+      "en": "Beneath",
+      "uk": "Під"
+    },
+    {
+      "key": "bilden",
+      "form": "bilden",
+      "n": 20,
+      "en": "the picture",
+      "uk": "зображенням"
+    },
+    {
+      "key": "trettonde",
+      "form": "trettonde",
+      "n": 20,
+      "en": "thirteenth",
+      "uk": "тринадцяте"
+    },
+    {
+      "key": "stannade",
+      "form": "stannade",
+      "n": 21,
+      "en": "stopped",
+      "uk": "зупинилася"
+    },
+    {
+      "key": "framför",
+      "form": "framför",
+      "n": 21,
+      "en": "in front of",
+      "uk": "перед"
+    },
+    {
+      "key": "fönstret",
+      "form": "fönstret",
+      "n": 21,
+      "en": "the window",
+      "uk": "вікном"
+    },
+    {
+      "key": "religiös",
+      "form": "religiös",
+      "n": 23,
+      "en": "religious",
+      "uk": "релігійне"
+    },
+    {
+      "key": "fest",
+      "form": "fest",
+      "n": 23,
+      "en": "festival",
+      "uk": "свято"
+    },
+    {
+      "key": "konsert",
+      "form": "konsert",
+      "n": 24,
+      "en": "concert",
+      "uk": "концерт"
+    },
+    {
+      "key": "eller",
+      "form": "Eller",
+      "n": 25,
+      "en": "Or",
+      "uk": "Або"
+    },
+    {
+      "key": "kanske",
+      "form": "kanske",
+      "n": 25,
+      "en": "maybe",
+      "uk": "можливо"
+    },
+    {
+      "key": "gammal",
+      "form": "gammal",
+      "n": 25,
+      "en": "long-standing",
+      "uk": "давня"
+    },
+    {
+      "key": "tradition",
+      "form": "tradition",
+      "n": 25,
+      "en": "tradition",
+      "uk": "традиція"
+    },
+    {
+      "key": "kvällen",
+      "form": "kvällen",
+      "n": 26,
+      "en": "the evening",
+      "uk": "вечір"
+    },
+    {
+      "key": "visade",
+      "form": "visade",
+      "n": 26,
+      "en": "showed",
+      "uk": "показала"
+    },
+    {
+      "key": "sin",
+      "form": "sin",
+      "n": 26,
+      "en": "her",
+      "uk": "своїй"
+    },
+    {
+      "key": "vän",
+      "form": "vän",
+      "n": 26,
+      "en": "friend",
+      "uk": "подрузі"
+    },
+    {
+      "key": "emma",
+      "form": "Emma",
+      "n": 26,
+      "en": "Emma",
+      "uk": "Еммі"
+    },
+    {
+      "key": "tittade",
+      "form": "tittade",
+      "n": 27,
+      "en": "looked",
+      "uk": "глянула"
+    },
+    {
+      "key": "mobilen",
+      "form": "mobilen",
+      "n": 27,
+      "en": "the phone",
+      "uk": "телефон"
+    },
+    {
+      "key": "åh",
+      "form": "Åh",
+      "n": 28,
+      "en": "Oh",
+      "uk": "О"
+    },
+    {
+      "key": "är",
+      "form": "är",
+      "n": 28,
+      "en": "is",
+      "uk": "є"
+    },
+    {
+      "key": "jag",
+      "form": "Jag",
+      "n": 29,
+      "en": "I",
+      "uk": "Я"
+    },
+    {
+      "key": "ser",
+      "form": "ser",
+      "n": 29,
+      "en": "see",
+      "uk": "бачу"
+    },
+    {
+      "key": "sa",
+      "form": "sa",
+      "n": 29,
+      "en": "said",
+      "uk": "сказала"
+    },
+    {
+      "key": "vem",
+      "form": "vem",
+      "n": 30,
+      "en": "who",
+      "uk": "хто"
+    },
+    {
+      "key": "log",
+      "form": "log",
+      "n": 31,
+      "en": "smiled",
+      "uk": "усміхнулася"
+    },
+    {
+      "key": "lite",
+      "form": "lite",
+      "n": 32,
+      "en": "a bit",
+      "uk": "трохи"
+    },
+    {
+      "key": "svårt",
+      "form": "svårt",
+      "n": 32,
+      "en": "hard",
+      "uk": "важко"
+    },
+    {
+      "key": "förklara",
+      "form": "förklara",
+      "n": 32,
+      "en": "to explain",
+      "uk": "пояснити"
+    },
+    {
+      "key": "vi",
+      "form": "vi",
+      "n": 32,
+      "en": "we",
+      "uk": "ми"
+    },
+    {
+      "key": "firar",
+      "form": "firar",
+      "n": 32,
+      "en": "celebrate",
+      "uk": "святкуємо"
+    },
+    {
+      "key": "varje",
+      "form": "varje",
+      "n": 32,
+      "en": "every",
+      "uk": "кожного"
+    },
+    {
+      "key": "handlar",
+      "form": "handlar",
+      "n": 34,
+      "en": "concerns",
+      "uk": "йдеться"
+    },
+    {
+      "key": "mycket",
+      "form": "mycket",
+      "n": 34,
+      "en": "largely",
+      "uk": "переважно"
+    },
+    {
+      "key": "sjunger",
+      "form": "sjunger",
+      "n": 35,
+      "en": "sing",
+      "uk": "співають"
+    },
+    {
+      "key": "tillsammans",
+      "form": "tillsammans",
+      "n": 35,
+      "en": "together",
+      "uk": "разом"
+    },
+    {
+      "key": "tänder",
+      "form": "tänder",
+      "n": 35,
+      "en": "light",
+      "uk": "запалюють"
+    },
+    {
+      "key": "har",
+      "form": "har",
+      "n": 36,
+      "en": "has",
+      "uk": "має"
+    },
+    {
+      "key": "kvinnan",
+      "form": "kvinnan",
+      "n": 36,
+      "en": "the woman",
+      "uk": "жінка"
+    },
+    {
+      "key": "hör",
+      "form": "hör",
+      "n": 37,
+      "en": "belongs",
+      "uk": "належить"
+    },
+    {
+      "key": "går",
+      "form": "går",
+      "n": 38,
+      "en": "goes",
+      "uk": "йде"
+    },
+    {
+      "key": "ofta",
+      "form": "ofta",
+      "n": 38,
+      "en": "often",
+      "uk": "часто"
+    },
+    {
+      "key": "först",
+      "form": "först",
+      "n": 38,
+      "en": "first",
+      "uk": "першою"
+    },
+    {
+      "key": "luciatåg",
+      "form": "Luciatåg",
+      "n": 38,
+      "en": "Lucia procession",
+      "uk": "процесії святої Люсії"
+    },
+    {
+      "key": "bakom",
+      "form": "Bakom",
+      "n": 39,
+      "en": "Behind",
+      "uk": "Позаду"
+    },
+    {
+      "key": "henne",
+      "form": "henne",
+      "n": 39,
+      "en": "her",
+      "uk": "неї"
+    },
+    {
+      "key": "kommer",
+      "form": "kommer",
+      "n": 39,
+      "en": "come",
+      "uk": "йдуть"
+    },
+    {
+      "key": "personer",
+      "form": "personer",
+      "n": 39,
+      "en": "people",
+      "uk": "особи"
+    },
+    {
+      "key": "igen",
+      "form": "igen",
+      "n": 40,
+      "en": "again",
+      "uk": "знову"
+    },
+    {
+      "key": "se",
+      "form": "se",
+      "n": 41,
+      "en": "look",
+      "uk": "виглядати"
+    },
+    {
+      "key": "ut",
+      "form": "ut",
+      "n": 41,
+      "en": "appearance particle",
+      "uk": "частка дієслова «виглядати»"
+    },
+    {
+      "key": "särskilt",
+      "form": "särskilt",
+      "n": 41,
+      "en": "particular",
+      "uk": "особливий"
+    },
+    {
+      "key": "sätt",
+      "form": "sätt",
+      "n": 41,
+      "en": "way",
+      "uk": "спосіб"
+    },
+    {
+      "key": "blev",
+      "form": "blev",
+      "n": 42,
+      "en": "became",
+      "uk": "стала"
+    },
+    {
+      "key": "tyst",
+      "form": "tyst",
+      "n": 42,
+      "en": "silent",
+      "uk": "мовчазною"
+    },
+    {
+      "key": "stund",
+      "form": "stund",
+      "n": 42,
+      "en": "while",
+      "uk": "мить"
+    },
+    {
+      "key": "menar",
+      "form": "menar",
+      "n": 43,
+      "en": "mean",
+      "uk": "маєш на увазі"
+    },
+    {
+      "key": "du",
+      "form": "du",
+      "n": 43,
+      "en": "you",
+      "uk": "ти"
+    },
+    {
+      "key": "skakade",
+      "form": "skakade",
+      "n": 45,
+      "en": "shook",
+      "uk": "похитала"
+    },
+    {
+      "key": "nej",
+      "form": "Nej",
+      "n": 46,
+      "en": "No",
+      "uk": "Ні"
+    },
+    {
+      "key": "allmän",
+      "form": "allmän",
+      "n": 46,
+      "en": "general",
+      "uk": "загальне"
+    },
+    {
+      "key": "regel",
+      "form": "regel",
+      "n": 46,
+      "en": "rule",
+      "uk": "правило"
+    },
+    {
+      "key": "olika",
+      "form": "olika",
+      "n": 47,
+      "en": "different",
+      "uk": "різні"
+    },
+    {
+      "key": "grupper",
+      "form": "grupper",
+      "n": 47,
+      "en": "groups",
+      "uk": "групи"
+    },
+    {
+      "key": "bestämmer",
+      "form": "bestämmer",
+      "n": 47,
+      "en": "decide",
+      "uk": "вирішують"
+    },
+    {
+      "key": "själva",
+      "form": "själva",
+      "n": 47,
+      "en": "themselves",
+      "uk": "самі"
+    },
+    {
+      "key": "hur",
+      "form": "hur",
+      "n": 47,
+      "en": "how",
+      "uk": "як"
+    },
+    {
+      "key": "ordnar",
+      "form": "ordnar",
+      "n": 47,
+      "en": "arrange",
+      "uk": "влаштовують"
+    },
+    {
+      "key": "sitt",
+      "form": "sitt",
+      "n": 47,
+      "en": "their",
+      "uk": "свій"
+    },
+    {
+      "key": "nickade",
+      "form": "nickade",
+      "n": 48,
+      "en": "nodded",
+      "uk": "кивнула"
+    },
+    {
+      "key": "ville",
+      "form": "ville",
+      "n": 49,
+      "en": "wanted",
+      "uk": "хотіла"
+    },
+    {
+      "key": "mer",
+      "form": "mer",
+      "n": 49,
+      "en": "more",
+      "uk": "більше"
+    },
+    {
+      "key": "plötsligt",
+      "form": "plötsligt",
+      "n": 49,
+      "en": "suddenly",
+      "uk": "раптом"
+    },
+    {
+      "key": "klockan",
+      "form": "klockan",
+      "n": 49,
+      "en": "the clock",
+      "uk": "годинник"
+    },
+    {
+      "key": "oj",
+      "form": "Oj",
+      "n": 50,
+      "en": "Oh",
+      "uk": "Ой"
+    },
+    {
+      "key": "gå",
+      "form": "gå",
+      "n": 50,
+      "en": "go",
+      "uk": "йти"
+    },
+    {
+      "key": "körövning",
+      "form": "körövning",
+      "n": 51,
+      "en": "choir practice",
+      "uk": "хорову репетицію"
+    },
+    {
+      "key": "kväll",
+      "form": "kväll",
+      "n": 51,
+      "en": "evening",
+      "uk": "увечері"
+    },
+    {
+      "key": "ja",
+      "form": "Ja",
+      "n": 53,
+      "en": "Yes",
+      "uk": "Так"
+    },
+    {
+      "key": "kör",
+      "form": "kör",
+      "n": 53,
+      "en": "choir",
+      "uk": "хорі"
+    },
+    {
+      "key": "kulturhuset",
+      "form": "Kulturhuset",
+      "n": 53,
+      "en": "the cultural centre",
+      "uk": "культурному центрі"
+    },
+    {
+      "key": "övar",
+      "form": "övar",
+      "n": 54,
+      "en": "practice",
+      "uk": "репетируємо"
+    },
+    {
+      "key": "inför",
+      "form": "inför",
+      "n": 54,
+      "en": "ahead of",
+      "uk": "перед"
+    },
+    {
+      "key": "tog",
+      "form": "tog",
+      "n": 55,
+      "en": "put",
+      "uk": "одягнула"
+    },
+    {
+      "key": "sig",
+      "form": "sig",
+      "n": 55,
+      "en": "reflexive particle",
+      "uk": "зворотна частка «-ся»"
+    },
+    {
+      "key": "jackan",
+      "form": "jackan",
+      "n": 55,
+      "en": "the jacket",
+      "uk": "куртку"
+    },
+    {
+      "key": "kan",
+      "form": "kan",
+      "n": 56,
+      "en": "can",
+      "uk": "можеш"
+    },
+    {
+      "key": "följa",
+      "form": "följa",
+      "n": 56,
+      "en": "come",
+      "uk": "піти"
+    },
+    {
+      "key": "vill",
+      "form": "vill",
+      "n": 56,
+      "en": "want",
+      "uk": "хочеш"
+    },
+    {
+      "key": "skrattade",
+      "form": "skrattade",
+      "n": 57,
+      "en": "laughed",
+      "uk": "засміялася"
+    },
+    {
+      "key": "nervöst",
+      "form": "nervöst",
+      "n": 57,
+      "en": "nervously",
+      "uk": "нервово"
+    },
+    {
+      "key": "sjunga",
+      "form": "Sjunga",
+      "n": 59,
+      "en": "Sing",
+      "uk": "Співати"
+    },
+    {
+      "key": "ju",
+      "form": "ju",
+      "n": 61,
+      "en": "after all",
+      "uk": "ж"
+    },
+    {
+      "key": "tycker",
+      "form": "tycker",
+      "n": 61,
+      "en": "like",
+      "uk": "любиш"
+    },
+    {
+      "key": "sångerna",
+      "form": "sångerna",
+      "n": 62,
+      "en": "the songs",
+      "uk": "пісні"
+    },
+    {
+      "key": "lära",
+      "form": "lära",
+      "n": 63,
+      "en": "learn",
+      "uk": "навчити"
+    },
+    {
+      "key": "dig",
+      "form": "dig",
+      "n": 63,
+      "en": "reflexive particle",
+      "uk": "зворотна частка «-ся»"
+    },
+    {
+      "key": "länge",
+      "form": "länge",
+      "n": 65,
+      "en": "long",
+      "uk": "давно"
+    },
+    {
+      "key": "sjungit",
+      "form": "sjungit",
+      "n": 65,
+      "en": "sung",
+      "uk": "співала"
+    },
+    {
+      "key": "hemma",
+      "form": "Hemma",
+      "n": 66,
+      "en": "At home",
+      "uk": "Вдома"
+    },
+    {
+      "key": "brukade",
+      "form": "brukade",
+      "n": 66,
+      "en": "used to",
+      "uk": "бувало"
+    },
+    {
+      "key": "syster",
+      "form": "syster",
+      "n": 66,
+      "en": "sister",
+      "uk": "сестрою"
+    },
+    {
+      "key": "lagade",
+      "form": "lagade",
+      "n": 66,
+      "en": "prepared",
+      "uk": "готували"
+    },
+    {
+      "key": "mat",
+      "form": "mat",
+      "n": 66,
+      "en": "food",
+      "uk": "їжу"
+    },
+    {
+      "key": "aldrig",
+      "form": "aldrig",
+      "n": 67,
+      "en": "never",
+      "uk": "ніколи"
+    },
+    {
+      "key": "slut",
+      "form": "slut",
+      "n": 68,
+      "en": "last (in the end)",
+      "uk": "кінець"
+    },
+    {
+      "key": "okej",
+      "form": "Okej",
+      "n": 68,
+      "en": "Okay",
+      "uk": "Окей"
+    },
+    {
+      "key": "titta",
+      "form": "titta",
+      "n": 68,
+      "en": "to watch",
+      "uk": "подивитися"
+    },
+    {
+      "key": "låg",
+      "form": "låg",
+      "n": 69,
+      "en": "was located",
+      "uk": "розташовувався"
+    },
+    {
+      "key": "nära",
+      "form": "nära",
+      "n": 69,
+      "en": "near",
+      "uk": "близько"
+    },
+    {
+      "key": "centrum",
+      "form": "centrum",
+      "n": 69,
+      "en": "the center",
+      "uk": "центру"
+    },
+    {
+      "key": "kom",
+      "form": "kom",
+      "n": 70,
+      "en": "came",
+      "uk": "прийшли"
+    },
+    {
+      "key": "dit",
+      "form": "dit",
+      "n": 70,
+      "en": "there",
+      "uk": "туди"
+    },
+    {
+      "key": "hördes",
+      "form": "hördes",
+      "n": 70,
+      "en": "could be heard",
+      "uk": "лунала"
+    },
+    {
+      "key": "musik",
+      "form": "musik",
+      "n": 70,
+      "en": "music",
+      "uk": "музика"
+    },
+    {
+      "key": "stort",
+      "form": "stort",
+      "n": 70,
+      "en": "large",
+      "uk": "великої"
+    },
+    {
+      "key": "rum",
+      "form": "rum",
+      "n": 70,
+      "en": "room",
+      "uk": "кімнати"
+    },
+    {
+      "key": "ungefär",
+      "form": "Ungefär",
+      "n": 71,
+      "en": "More or less",
+      "uk": "Приблизно"
+    },
+    {
+      "key": "femton",
+      "form": "femton",
+      "n": 71,
+      "en": "fifteen",
+      "uk": "п'ятнадцять"
+    },
+    {
+      "key": "halvcirkel",
+      "form": "halvcirkel",
+      "n": 71,
+      "en": "semicircle",
+      "uk": "півколі"
+    },
+    {
+      "key": "höll",
+      "form": "höll",
+      "n": 72,
+      "en": "held",
+      "uk": "тримав"
+    },
+    {
+      "key": "papper",
+      "form": "papper",
+      "n": 72,
+      "en": "sheets",
+      "uk": "аркуші"
+    },
+    {
+      "key": "sångtexter",
+      "form": "sångtexter",
+      "n": 72,
+      "en": "song lyrics",
+      "uk": "текстами пісень"
+    },
+    {
+      "key": "satt",
+      "form": "satt",
+      "n": 73,
+      "en": "sat",
+      "uk": "сиділа"
+    },
+    {
+      "key": "piano",
+      "form": "piano",
+      "n": 73,
+      "en": "piano",
+      "uk": "піаніно"
+    },
+    {
+      "key": "hej",
+      "form": "Hej",
+      "n": 74,
+      "en": "Hi",
+      "uk": "Привіт"
+    },
+    {
+      "key": "min",
+      "form": "min",
+      "n": 76,
+      "en": "my",
+      "uk": "моя"
+    },
+    {
+      "key": "välkommen",
+      "form": "Välkommen",
+      "n": 77,
+      "en": "Welcome",
+      "uk": "Ласкаво просимо"
+    },
+    {
+      "key": "heter",
+      "form": "heter",
+      "n": 78,
+      "en": "am called",
+      "uk": "називаюся"
+    },
+    {
+      "key": "karin",
+      "form": "Karin",
+      "n": 78,
+      "en": "Karin",
+      "uk": "Карін"
+    },
+    {
+      "key": "oss",
+      "form": "oss",
+      "n": 79,
+      "en": "us",
+      "uk": "нами"
+    },
+    {
+      "key": "kände",
+      "form": "kände",
+      "n": 80,
+      "en": "felt",
+      "uk": "відчула"
+    },
+    {
+      "key": "varmt",
+      "form": "varmt",
+      "n": 80,
+      "en": "warm",
+      "uk": "теплим"
+    },
+    {
+      "key": "bra",
+      "form": "bra",
+      "n": 81,
+      "en": "well",
+      "uk": "добре"
+    },
+    {
+      "key": "gör",
+      "form": "gör",
+      "n": 82,
+      "en": "matters (in this expression)",
+      "uk": "важить"
+    },
+    {
+      "key": "börja",
+      "form": "börja",
+      "n": 83,
+      "en": "begin",
+      "uk": "почати"
+    },
+    {
+      "key": "gav",
+      "form": "gav",
+      "n": 84,
+      "en": "gave",
+      "uk": "дала"
+    },
+    {
+      "key": "ställde",
+      "form": "ställde",
+      "n": 85,
+      "en": "positioned",
+      "uk": "поставила"
+    },
+    {
+      "key": "bredvid",
+      "form": "bredvid",
+      "n": 85,
+      "en": "beside",
+      "uk": "поруч з"
+    },
+    {
+      "key": "pianot",
+      "form": "Pianot",
+      "n": 86,
+      "en": "The piano",
+      "uk": "Піаніно"
+    },
+    {
+      "key": "började",
+      "form": "började",
+      "n": 86,
+      "en": "began",
+      "uk": "почало"
+    },
+    {
+      "key": "spela",
+      "form": "spela",
+      "n": 86,
+      "en": "to play",
+      "uk": "грати"
+    },
+    {
+      "key": "direkt",
+      "form": "direkt",
+      "n": 87,
+      "en": "at once",
+      "uk": "одразу"
+    },
+    {
+      "key": "försökte",
+      "form": "försökte",
+      "n": 88,
+      "en": "tried",
+      "uk": "спробувала"
+    },
+    {
+      "key": "orden",
+      "form": "orden",
+      "n": 88,
+      "en": "the words",
+      "uk": "слова"
+    },
+    {
+      "key": "snabbt",
+      "form": "snabbt",
+      "n": 88,
+      "en": "fast",
+      "uk": "швидко"
+    },
+    {
+      "key": "hörde",
+      "form": "hörde",
+      "n": 89,
+      "en": "heard",
+      "uk": "чула"
+    },
+    {
+      "key": "ord",
+      "form": "ord",
+      "n": 89,
+      "en": "words",
+      "uk": "слова"
+    },
+    {
+      "key": "natt",
+      "form": "Natt",
+      "n": 90,
+      "en": "Night",
+      "uk": "Ніч"
+    },
+    {
+      "key": "mörker",
+      "form": "mörker",
+      "n": 90,
+      "en": "darkness",
+      "uk": "темрява"
+    },
+    {
+      "key": "helt",
+      "form": "helt",
+      "n": 91,
+      "en": "completely",
+      "uk": "зовсім"
+    },
+    {
+      "key": "nya",
+      "form": "nya",
+      "n": 91,
+      "en": "new",
+      "uk": "новими"
+    },
+    {
+      "key": "sången",
+      "form": "sången",
+      "n": 92,
+      "en": "the song",
+      "uk": "пісня"
+    },
+    {
+      "key": "böjde",
+      "form": "böjde",
+      "n": 92,
+      "en": "leaned",
+      "uk": "нахилила"
+    },
+    {
+      "key": "mot",
+      "form": "mot",
+      "n": 92,
+      "en": "toward",
+      "uk": "до"
+    },
+    {
+      "key": "gången",
+      "form": "gången",
+      "n": 94,
+      "en": "time",
+      "uk": "раз"
+    },
+    {
+      "key": "allt",
+      "form": "allt",
+      "n": 95,
+      "en": "everything",
+      "uk": "все"
+    },
+    {
+      "key": "flesta",
+      "form": "flesta",
+      "n": 96,
+      "en": "most",
+      "uk": "більшість"
+    },
+    {
+      "key": "barn",
+      "form": "barn",
+      "n": 96,
+      "en": "children",
+      "uk": "дітьми"
+    },
+    {
+      "key": "gjorde",
+      "form": "gjorde",
+      "n": 97,
+      "en": "made",
+      "uk": "зробило"
+    },
+    {
+      "key": "lugnare",
+      "form": "lugnare",
+      "n": 97,
+      "en": "calmer",
+      "uk": "спокійнішою"
+    },
+    {
+      "key": "nästa",
+      "form": "nästa",
+      "n": 98,
+      "en": "the next",
+      "uk": "наступної"
+    },
+    {
+      "key": "sång",
+      "form": "sång",
+      "n": 98,
+      "en": "song",
+      "uk": "пісні"
+    },
+    {
+      "key": "uttalade",
+      "form": "uttalade",
+      "n": 98,
+      "en": "pronounced",
+      "uk": "вимовила"
+    },
+    {
+      "key": "flera",
+      "form": "flera",
+      "n": 98,
+      "en": "several",
+      "uk": "кілька"
+    },
+    {
+      "key": "fel",
+      "form": "fel",
+      "n": 98,
+      "en": "wrong",
+      "uk": "неправильно"
+    },
+    {
+      "key": "tappade",
+      "form": "tappade",
+      "n": 99,
+      "en": "lost",
+      "uk": "втратила"
+    },
+    {
+      "key": "bort",
+      "form": "bort",
+      "n": 99,
+      "en": "track (in tappa bort sig)",
+      "uk": "орієнтир"
+    },
+    {
+      "key": "tysta",
+      "form": "tysta",
+      "n": 99,
+      "en": "silent",
+      "uk": "тихими"
+    },
+    {
+      "key": "vände",
+      "form": "vände",
+      "n": 100,
+      "en": "turned",
+      "uk": "повернув"
+    },
+    {
+      "key": "slutade",
+      "form": "slutade",
+      "n": 101,
+      "en": "stopped singing",
+      "uk": "замовкла"
+    },
+    {
+      "key": "genast",
+      "form": "genast",
+      "n": 101,
+      "en": "at once",
+      "uk": "одразу"
+    },
+    {
+      "key": "stört",
+      "form": "stört",
+      "n": 102,
+      "en": "disturbed",
+      "uk": "потурбувала"
+    },
+    {
+      "key": "honom",
+      "form": "honom",
+      "n": 102,
+      "en": "him",
+      "uk": "його"
+    },
+    {
+      "key": "övningen",
+      "form": "övningen",
+      "n": 103,
+      "en": "the practice",
+      "uk": "репетиція"
+    },
+    {
+      "key": "jacka",
+      "form": "jacka",
+      "n": 103,
+      "en": "jacket",
+      "uk": "куртку"
+    },
+    {
+      "key": "tror",
+      "form": "tror",
+      "n": 104,
+      "en": "think",
+      "uk": "думаю"
+    },
+    {
+      "key": "tillbaka",
+      "form": "tillbaka",
+      "n": 104,
+      "en": "back",
+      "uk": "назад"
+    },
+    {
+      "key": "viskade",
+      "form": "viskade",
+      "n": 104,
+      "en": "whispered",
+      "uk": "прошепотіла"
+    },
+    {
+      "key": "passar",
+      "form": "passar",
+      "n": 106,
+      "en": "fit in",
+      "uk": "вписуюся"
+    },
+    {
+      "key": "såg",
+      "form": "såg",
+      "n": 107,
+      "en": "looked",
+      "uk": "виглядала"
+    },
+    {
+      "key": "förvånad",
+      "form": "förvånad",
+      "n": 107,
+      "en": "surprised",
+      "uk": "здивованою"
+    },
+    {
+      "key": "varit",
+      "form": "varit",
+      "n": 108,
+      "en": "been",
+      "uk": "була"
+    },
+    {
+      "key": "gång",
+      "form": "gång",
+      "n": 108,
+      "en": "time",
+      "uk": "раз"
+    },
+    {
+      "key": "precis",
+      "form": "Precis",
+      "n": 109,
+      "en": "Exactly",
+      "uk": "Саме так"
+    },
+    {
+      "key": "då",
+      "form": "Då",
+      "n": 111,
+      "en": "Then",
+      "uk": "Тоді"
+    },
+    {
+      "key": "någon",
+      "form": "någon",
+      "n": 111,
+      "en": "someone",
+      "uk": "когось"
+    },
+    {
+      "key": "mannen",
+      "form": "mannen",
+      "n": 113,
+      "en": "the man",
+      "uk": "чоловік"
+    },
+    {
+      "key": "vänt",
+      "form": "vänt",
+      "n": 113,
+      "en": "turned",
+      "uk": "повернув"
+    },
+    {
+      "key": "förlåt",
+      "form": "Förlåt",
+      "n": 114,
+      "en": "Sorry",
+      "uk": "Вибач"
+    },
+    {
+      "key": "störde",
+      "form": "störde",
+      "n": 114,
+      "en": "disturbed",
+      "uk": "завадив"
+    },
+    {
+      "key": "tidigare",
+      "form": "tidigare",
+      "n": 114,
+      "en": "earlier",
+      "uk": "раніше"
+    },
+    {
+      "key": "han",
+      "form": "han",
+      "n": 114,
+      "en": "he",
+      "uk": "він"
+    },
+    {
+      "key": "letade",
+      "form": "letade",
+      "n": 115,
+      "en": "looked",
+      "uk": "шукав"
+    },
+    {
+      "key": "efter",
+      "form": "efter",
+      "n": 115,
+      "en": "for (what is sought)",
+      "uk": "прийменник при «шукати»"
+    },
+    {
+      "key": "rätt",
+      "form": "rätt",
+      "n": 115,
+      "en": "correct",
+      "uk": "потрібну"
+    },
+    {
+      "key": "sida",
+      "form": "sida",
+      "n": 115,
+      "en": "page",
+      "uk": "сторінку"
+    },
+    {
+      "key": "mitt",
+      "form": "mitt",
+      "n": 115,
+      "en": "my",
+      "uk": "моєму"
+    },
+    {
+      "key": "hittat",
+      "form": "hittat",
+      "n": 116,
+      "en": "found",
+      "uk": "знайшла"
+    },
+    {
+      "key": "stirrade",
+      "form": "stirrade",
+      "n": 117,
+      "en": "stared",
+      "uk": "витріщилася"
+    },
+    {
+      "key": "därför",
+      "form": "därför",
+      "n": 118,
+      "en": "why",
+      "uk": "через це"
+    },
+    {
+      "key": "ny",
+      "form": "ny",
+      "n": 119,
+      "en": "new",
+      "uk": "новий"
+    },
+    {
+      "key": "kören",
+      "form": "kören",
+      "n": 119,
+      "en": "the choir",
+      "uk": "хорі"
+    },
+    {
+      "key": "tappar",
+      "form": "tappar",
+      "n": 119,
+      "en": "lose",
+      "uk": "втрачаю"
+    },
+    {
+      "key": "också",
+      "form": "också",
+      "n": 119,
+      "en": "also",
+      "uk": "також"
+    },
+    {
+      "key": "mig",
+      "form": "mig",
+      "n": 119,
+      "en": "reflexive particle",
+      "uk": "зворотна частка «-ся»"
+    },
+    {
+      "key": "ibland",
+      "form": "ibland",
+      "n": 119,
+      "en": "sometimes",
+      "uk": "іноді"
+    },
+    {
+      "key": "oskar",
+      "form": "Oskar",
+      "n": 121,
+      "en": "Oskar",
+      "uk": "Оскар"
+    },
+    {
+      "key": "förresten",
+      "form": "förresten",
+      "n": 121,
+      "en": "by the way",
+      "uk": "до речі"
+    },
+    {
+      "key": "gått",
+      "form": "gått",
+      "n": 122,
+      "en": "gone",
+      "uk": "пішов"
+    },
+    {
+      "key": "le",
+      "form": "le",
+      "n": 122,
+      "en": "to smile",
+      "uk": "усміхатися"
+    },
+    {
+      "key": "trott",
+      "form": "trott",
+      "n": 125,
+      "en": "thought",
+      "uk": "думала"
+    },
+    {
+      "key": "irriterad",
+      "form": "irriterad",
+      "n": 125,
+      "en": "irritated",
+      "uk": "роздратований"
+    },
+    {
+      "key": "behövt",
+      "form": "behövt",
+      "n": 125,
+      "en": "needed",
+      "uk": "потребував"
+    },
+    {
+      "key": "hjälp",
+      "form": "hjälp",
+      "n": 125,
+      "en": "help",
+      "uk": "допомоги"
+    },
+    {
+      "key": "följande",
+      "form": "följande",
+      "n": 127,
+      "en": "following",
+      "uk": "наступні"
+    },
+    {
+      "key": "dagarna",
+      "form": "dagarna",
+      "n": 127,
+      "en": "days",
+      "uk": "дні"
+    },
+    {
+      "key": "övade",
+      "form": "övade",
+      "n": 127,
+      "en": "practiced",
+      "uk": "репетирувала"
+    },
+    {
+      "key": "lyssnade",
+      "form": "lyssnade",
+      "n": 128,
+      "en": "listened",
+      "uk": "слухала"
+    },
+    {
+      "key": "fick",
+      "form": "fick",
+      "n": 130,
+      "en": "had to",
+      "uk": "мусила"
+    },
+    {
+      "key": "fem",
+      "form": "fem",
+      "n": 130,
+      "en": "five",
+      "uk": "п'ять"
+    },
+    {
+      "key": "gånger",
+      "form": "gånger",
+      "n": 130,
+      "en": "times",
+      "uk": "разів"
+    },
+    {
+      "key": "samma",
+      "form": "samma",
+      "n": 130,
+      "en": "the same",
+      "uk": "тому самому"
+    },
+    {
+      "key": "mening",
+      "form": "mening",
+      "n": 130,
+      "en": "line",
+      "uk": "рядку"
+    },
+    {
+      "key": "ringde",
+      "form": "ringde",
+      "n": 131,
+      "en": "called",
+      "uk": "зателефонувала"
+    },
+    {
+      "key": "frågade",
+      "form": "Frågade",
+      "n": 133,
+      "en": "Asked",
+      "uk": "Запитала"
+    },
+    {
+      "key": "systern",
+      "form": "systern",
+      "n": 133,
+      "en": "the sister",
+      "uk": "сестра"
+    },
+    {
+      "key": "tränar",
+      "form": "tränar",
+      "n": 134,
+      "en": "practice",
+      "uk": "розучую"
+    },
+    {
+      "key": "sånger",
+      "form": "sånger",
+      "n": 134,
+      "en": "songs",
+      "uk": "пісні"
+    },
+    {
+      "key": "ska",
+      "form": "ska",
+      "n": 140,
+      "en": "will",
+      "uk": "будемо"
+    },
+    {
+      "key": "berättade",
+      "form": "berättade",
+      "n": 143,
+      "en": "told",
+      "uk": "розповіла"
+    },
+    {
+      "key": "ljusen",
+      "form": "ljusen",
+      "n": 143,
+      "en": "the candles",
+      "uk": "свічки"
+    },
+    {
+      "key": "människorna",
+      "form": "människorna",
+      "n": 143,
+      "en": "the people",
+      "uk": "людей"
+    },
+    {
+      "key": "låter",
+      "form": "låter",
+      "n": 144,
+      "en": "sounds",
+      "uk": "звучить"
+    },
+    {
+      "key": "fint",
+      "form": "fint",
+      "n": 144,
+      "en": "nice",
+      "uk": "гарно"
+    },
+    {
+      "key": "nervös",
+      "form": "nervös",
+      "n": 145,
+      "en": "nervous",
+      "uk": "нервова"
+    },
+    {
+      "key": "alltid",
+      "form": "alltid",
+      "n": 146,
+      "en": "always",
+      "uk": "завжди"
+    },
+    {
+      "key": "före",
+      "form": "före",
+      "n": 146,
+      "en": "before",
+      "uk": "перед"
+    },
+    {
+      "key": "våra",
+      "form": "våra",
+      "n": 146,
+      "en": "our",
+      "uk": "нашими"
+    },
+    {
+      "key": "konserter",
+      "form": "konserter",
+      "n": 146,
+      "en": "concerts",
+      "uk": "концертами"
+    },
+    {
+      "key": "skolan",
+      "form": "skolan",
+      "n": 146,
+      "en": "school",
+      "uk": "школі"
+    },
+    {
+      "key": "ändå",
+      "form": "ändå",
+      "n": 149,
+      "en": "still",
+      "uk": "все ж"
+    },
+    {
+      "key": "fortsatte",
+      "form": "fortsatte",
+      "n": 149,
+      "en": "continued",
+      "uk": "продовжила"
+    },
+    {
+      "key": "samtalet",
+      "form": "samtalet",
+      "n": 150,
+      "en": "the conversation",
+      "uk": "розмови"
+    },
+    {
+      "key": "öva",
+      "form": "öva",
+      "n": 150,
+      "en": "to practice",
+      "uk": "репетирувати"
+    },
+    {
+      "key": "bättre",
+      "form": "bättre",
+      "n": 151,
+      "en": "better",
+      "uk": "краще"
+    },
+    {
+      "key": "fler",
+      "form": "fler",
+      "n": 152,
+      "en": "more",
+      "uk": "більше"
+    },
+    {
+      "key": "vågade",
+      "form": "vågade",
+      "n": 153,
+      "en": "dared",
+      "uk": "наважувалася"
+    },
+    {
+      "key": "utan",
+      "form": "utan",
+      "n": 153,
+      "en": "without",
+      "uk": "без"
+    },
+    {
+      "key": "fram",
+      "form": "fram",
+      "n": 154,
+      "en": "approach particle",
+      "uk": "частка наближення"
+    },
+    {
+      "key": "fin",
+      "form": "fin",
+      "n": 155,
+      "en": "fine",
+      "uk": "гарний"
+    },
+    {
+      "key": "röst",
+      "form": "röst",
+      "n": 155,
+      "en": "voice",
+      "uk": "голос"
+    },
+    {
+      "key": "tack",
+      "form": "Tack",
+      "n": 156,
+      "en": "Thanks",
+      "uk": "Дякую"
+    },
+    {
+      "key": "riktig",
+      "form": "riktig",
+      "n": 158,
+      "en": "real",
+      "uk": "справжньому"
+    },
+    {
+      "key": "bodde",
+      "form": "bodde",
+      "n": 159,
+      "en": "lived",
+      "uk": "жила"
+    },
+    {
+      "key": "hörs",
+      "form": "hörs",
+      "n": 160,
+      "en": "is audible",
+      "uk": "чути"
+    },
+    {
+      "key": "leende",
+      "form": "leende",
+      "n": 161,
+      "en": "smile",
+      "uk": "усмішкою"
+    },
+    {
+      "key": "plats",
+      "form": "plats",
+      "n": 162,
+      "en": "place",
+      "uk": "місце"
+    },
+    {
+      "key": "där",
+      "form": "där",
+      "n": 162,
+      "en": "where",
+      "uk": "де"
+    },
+    {
+      "key": "behövde",
+      "form": "behövde",
+      "n": 162,
+      "en": "needed to",
+      "uk": "мусила"
+    },
+    {
+      "key": "kunde",
+      "form": "kunde",
+      "n": 163,
+      "en": "could",
+      "uk": "могла"
+    },
+    {
+      "key": "vecka",
+      "form": "vecka",
+      "n": 164,
+      "en": "week",
+      "uk": "тиждень"
+    },
+    {
+      "key": "hände",
+      "form": "hände",
+      "n": 164,
+      "en": "happened",
+      "uk": "сталося"
+    },
+    {
+      "key": "oväntat",
+      "form": "oväntat",
+      "n": 164,
+      "en": "unexpected",
+      "uk": "неочікуване"
+    },
+    {
+      "key": "bekymrat",
+      "form": "bekymrat",
+      "n": 165,
+      "en": "worried",
+      "uk": "стурбованим"
+    },
+    {
+      "key": "ansikte",
+      "form": "ansikte",
+      "n": 165,
+      "en": "face",
+      "uk": "обличчям"
+    },
+    {
+      "key": "behöver",
+      "form": "behöver",
+      "n": 166,
+      "en": "need to",
+      "uk": "мушу"
+    },
+    {
+      "key": "berätta",
+      "form": "berätta",
+      "n": 166,
+      "en": "to tell",
+      "uk": "розповісти"
+    },
+    {
+      "key": "sak",
+      "form": "sak",
+      "n": 166,
+      "en": "thing",
+      "uk": "річ"
+    },
+    {
+      "key": "prata",
+      "form": "prata",
+      "n": 167,
+      "en": "talking",
+      "uk": "говорити"
+    },
+    {
+      "key": "sofia",
+      "form": "Sofia",
+      "n": 168,
+      "en": "Sofia",
+      "uk": "Софія"
+    },
+    {
+      "key": "vår",
+      "form": "vår",
+      "n": 168,
+      "en": "our",
+      "uk": "нашою"
+    },
+    {
+      "key": "blivit",
+      "form": "blivit",
+      "n": 168,
+      "en": "become",
+      "uk": "стала"
+    },
+    {
+      "key": "sjuk",
+      "form": "sjuk",
+      "n": 168,
+      "en": "sick",
+      "uk": "хворою"
+    },
+    {
+      "key": "tyvärr",
+      "form": "tyvärr",
+      "n": 169,
+      "en": "unfortunately",
+      "uk": "на жаль"
+    },
+    {
+      "key": "kunna",
+      "form": "kunna",
+      "n": 169,
+      "en": "be able",
+      "uk": "змогти"
+    },
+    {
+      "key": "söndag",
+      "form": "söndag",
+      "n": 169,
+      "en": "Sunday",
+      "uk": "неділю"
+    },
+    {
+      "key": "besvikna",
+      "form": "besvikna",
+      "n": 170,
+      "en": "disappointed",
+      "uk": "розчарованими"
+    },
+    {
+      "key": "nu",
+      "form": "nu",
+      "n": 171,
+      "en": "now",
+      "uk": "тепер"
+    },
+    {
+      "key": "hitta",
+      "form": "hitta",
+      "n": 173,
+      "en": "to find",
+      "uk": "знайти"
+    },
+    {
+      "key": "annan",
+      "form": "annan",
+      "n": 173,
+      "en": "else",
+      "uk": "іншого"
+    },
+    {
+      "key": "er",
+      "form": "er",
+      "n": 174,
+      "en": "you",
+      "uk": "вас"
+    },
+    {
+      "key": "tänkte",
+      "form": "tänkte",
+      "n": 176,
+      "en": "thought",
+      "uk": "думала"
+    },
+    {
+      "key": "skyltfönstret",
+      "form": "skyltfönstret",
+      "n": 176,
+      "en": "the shop window",
+      "uk": "вітрині"
+    },
+    {
+      "key": "klänningen",
+      "form": "klänningen",
+      "n": 177,
+      "en": "dress",
+      "uk": "сукня"
+    },
+    {
+      "key": "tänkt",
+      "form": "tänkt",
+      "n": 178,
+      "en": "thought",
+      "uk": "думала"
+    },
+    {
+      "key": "rollen",
+      "form": "rollen",
+      "n": 178,
+      "en": "role",
+      "uk": "ролі"
+    },
+    {
+      "key": "veckor",
+      "form": "veckor",
+      "n": 179,
+      "en": "weeks",
+      "uk": "тижнів"
+    },
+    {
+      "key": "ovanligt",
+      "form": "ovanligt",
+      "n": 180,
+      "en": "unusually",
+      "uk": "незвичайно"
+    },
+    {
+      "key": "bad",
+      "form": "bad",
+      "n": 181,
+      "en": "asked",
+      "uk": "попросила"
+    },
+    {
+      "key": "gruppen",
+      "form": "gruppen",
+      "n": 181,
+      "en": "the group",
+      "uk": "групу"
+    },
+    {
+      "key": "klara",
+      "form": "klara",
+      "n": 182,
+      "en": "finished",
+      "uk": "готові"
+    },
+    {
+      "key": "börjar",
+      "form": "börjar",
+      "n": 184,
+      "en": "begins",
+      "uk": "починає"
+    },
+    {
+      "key": "låta",
+      "form": "låta",
+      "n": 184,
+      "en": "to sound",
+      "uk": "звучати"
+    },
+    {
+      "key": "riktigt",
+      "form": "riktigt",
+      "n": 184,
+      "en": "really",
+      "uk": "справді"
+    },
+    {
+      "key": "stanna",
+      "form": "stanna",
+      "n": 186,
+      "en": "stay",
+      "uk": "залишитися"
+    },
+    {
+      "key": "liten",
+      "form": "liten",
+      "n": 186,
+      "en": "little",
+      "uk": "малу"
+    },
+    {
+      "key": "efteråt",
+      "form": "efteråt",
+      "n": 186,
+      "en": "afterwards",
+      "uk": "потім"
+    },
+    {
+      "key": "leilas",
+      "form": "Leilas",
+      "n": 187,
+      "en": "Leila’s",
+      "uk": "Лейли"
+    },
+    {
+      "key": "hjärta",
+      "form": "hjärta",
+      "n": 187,
+      "en": "heart",
+      "uk": "серце"
+    },
+    {
+      "key": "slå",
+      "form": "slå",
+      "n": 187,
+      "en": "beat",
+      "uk": "битися"
+    },
+    {
+      "key": "snabbare",
+      "form": "snabbare",
+      "n": 187,
+      "en": "faster",
+      "uk": "швидше"
+    },
+    {
+      "key": "självklart",
+      "form": "självklart",
+      "n": 188,
+      "en": "of course",
+      "uk": "звісно"
+    },
+    {
+      "key": "tänka",
+      "form": "tänka",
+      "n": 189,
+      "en": "to think",
+      "uk": "думати"
+    },
+    {
+      "key": "frågan",
+      "form": "frågan",
+      "n": 189,
+      "en": "the question",
+      "uk": "запитання"
+    },
+    {
+      "key": "gjort",
+      "form": "gjort",
+      "n": 191,
+      "en": "done",
+      "uk": "зробила"
+    },
+    {
+      "key": "dörren",
+      "form": "dörren",
+      "n": 192,
+      "en": "the door",
+      "uk": "дверей"
+    },
+    {
+      "key": "väntade",
+      "form": "väntade",
+      "n": 193,
+      "en": "waited",
+      "uk": "чекала"
+    },
+    {
+      "key": "ute",
+      "form": "ute",
+      "n": 193,
+      "en": "out",
+      "uk": "назовні"
+    },
+    {
+      "key": "korridoren",
+      "form": "korridoren",
+      "n": 193,
+      "en": "the corridor",
+      "uk": "коридорі"
+    },
+    {
+      "key": "stängde",
+      "form": "stängde",
+      "n": 194,
+      "en": "closed",
+      "uk": "закрила"
+    },
+    {
+      "key": "känns",
+      "form": "känns",
+      "n": 195,
+      "en": "feels",
+      "uk": "відчувається"
+    },
+    {
+      "key": "lärt",
+      "form": "lärt",
+      "n": 197,
+      "en": "learned",
+      "uk": "вивчила"
+    },
+    {
+      "key": "väldigt",
+      "form": "väldigt",
+      "n": 197,
+      "en": "very",
+      "uk": "дуже"
+    },
+    {
+      "key": "övat",
+      "form": "övat",
+      "n": 198,
+      "en": "practiced",
+      "uk": "репетирувала"
+    },
+    {
+      "key": "märks",
+      "form": "märks",
+      "n": 200,
+      "en": "shows",
+      "uk": "помітно"
+    },
+    {
+      "key": "allvarlig",
+      "form": "allvarlig",
+      "n": 201,
+      "en": "serious",
+      "uk": "серйозною"
+    },
+    {
+      "key": "pratat",
+      "form": "pratat",
+      "n": 202,
+      "en": "talked",
+      "uk": "говорила"
+    },
+    {
+      "key": "händerna",
+      "form": "händerna",
+      "n": 204,
+      "en": "the hands",
+      "uk": "руки"
+    },
+    {
+      "key": "steg",
+      "form": "steg",
+      "n": 207,
+      "en": "step",
+      "uk": "крок"
+    },
+    {
+      "key": "vilja",
+      "form": "vilja",
+      "n": 208,
+      "en": "like (would like)",
+      "uk": "хотіла"
+    },
+    {
+      "key": "svarade",
+      "form": "svarade",
+      "n": 209,
+      "en": "answered",
+      "uk": "відповіла"
+    },
+    {
+      "key": "vet",
+      "form": "vet",
+      "n": 214,
+      "en": "know",
+      "uk": "знаю"
+    },
+    {
+      "key": "tillräckligt",
+      "form": "tillräckligt",
+      "n": 216,
+      "en": "sufficiently",
+      "uk": "досить"
+    },
+    {
+      "key": "arbetat",
+      "form": "arbetat",
+      "n": 216,
+      "en": "worked",
+      "uk": "працювала"
+    },
+    {
+      "key": "hårt",
+      "form": "hårt",
+      "n": 216,
+      "en": "hard",
+      "uk": "наполегливо"
+    },
+    {
+      "key": "långsamt",
+      "form": "långsamt",
+      "n": 217,
+      "en": "slowly",
+      "uk": "повільно"
+    },
+    {
+      "key": "trodde",
+      "form": "trodde",
+      "n": 218,
+      "en": "thought",
+      "uk": "думала"
+    },
+    {
+      "key": "satte",
+      "form": "satte",
+      "n": 219,
+      "en": "sat",
+      "uk": "сіла"
+    },
+    {
+      "key": "stol",
+      "form": "stol",
+      "n": 219,
+      "en": "chair",
+      "uk": "стілець"
+    },
+    {
+      "key": "betyder",
+      "form": "betyder",
+      "n": 220,
+      "en": "means",
+      "uk": "означає"
+    },
+    {
+      "key": "födda",
+      "form": "födda",
+      "n": 220,
+      "en": "born",
+      "uk": "народжені"
+    },
+    {
+      "key": "delta",
+      "form": "delta",
+      "n": 220,
+      "en": "take part",
+      "uk": "брати участь"
+    },
+    {
+      "key": "leder",
+      "form": "leder",
+      "n": 221,
+      "en": "leads",
+      "uk": "веде"
+    },
+    {
+      "key": "tåget",
+      "form": "tåget",
+      "n": 221,
+      "en": "the procession",
+      "uk": "процесію"
+    },
+    {
+      "key": "känna",
+      "form": "känna",
+      "n": 221,
+      "en": "feel",
+      "uk": "відчувати"
+    },
+    {
+      "key": "trygg",
+      "form": "trygg",
+      "n": 221,
+      "en": "confident",
+      "uk": "впевнено"
+    },
+    {
+      "key": "emot",
+      "form": "emot",
+      "n": 222,
+      "en": "opposite",
+      "uk": "навпроти"
+    },
+    {
+      "key": "frågar",
+      "form": "frågar",
+      "n": 223,
+      "en": "ask",
+      "uk": "питаєте"
+    },
+    {
+      "key": "ni",
+      "form": "ni",
+      "n": 223,
+      "en": "you (plural)",
+      "uk": "ви"
+    },
+    {
+      "key": "lugn",
+      "form": "lugn",
+      "n": 224,
+      "en": "calm",
+      "uk": "спокійний"
+    },
+    {
+      "key": "passa",
+      "form": "passa",
+      "n": 224,
+      "en": "fit",
+      "uk": "пасувала"
+    },
+    {
+      "key": "både",
+      "form": "både",
+      "n": 225,
+      "en": "both",
+      "uk": "і"
+    },
+    {
+      "key": "glädje",
+      "form": "glädje",
+      "n": 225,
+      "en": "joy",
+      "uk": "радість"
+    },
+    {
+      "key": "rädsla",
+      "form": "rädsla",
+      "n": 225,
+      "en": "fear",
+      "uk": "страх"
+    },
+    {
+      "key": "säga",
+      "form": "säga",
+      "n": 226,
+      "en": "to say",
+      "uk": "сказати"
+    },
+    {
+      "key": "tänk",
+      "form": "tänk",
+      "n": 226,
+      "en": "imagine",
+      "uk": "уяви"
+    },
+    {
+      "key": "svara",
+      "form": "svara",
+      "n": 229,
+      "en": "answer",
+      "uk": "відповісти"
+    },
+    {
+      "key": "imorgon",
+      "form": "imorgon",
+      "n": 229,
+      "en": "tomorrow",
+      "uk": "завтра"
+    },
+    {
+      "key": "sagt",
+      "form": "sagt",
+      "n": 230,
+      "en": "said",
+      "uk": "сказала"
+    },
+    {
+      "key": "trottoaren",
+      "form": "trottoaren",
+      "n": 232,
+      "en": "the sidewalk",
+      "uk": "тротуарі"
+    },
+    {
+      "key": "roligt",
+      "form": "roligt",
+      "n": 233,
+      "en": "lovely",
+      "uk": "чудово"
+    },
+    {
+      "key": "vågar",
+      "form": "vågar",
+      "n": 234,
+      "en": "dare",
+      "uk": "наважуюся"
+    },
+    {
+      "key": "bestämma",
+      "form": "bestämma",
+      "n": 235,
+      "en": "decide",
+      "uk": "вирішувати"
+    },
+    {
+      "key": "skull",
+      "form": "skull",
+      "n": 235,
+      "en": "sake",
+      "uk": "частина виразу «заради»"
+    },
+    {
+      "key": "folk",
+      "form": "folk",
+      "n": 236,
+      "en": "people",
+      "uk": "люди"
+    },
+    {
+      "key": "funderade",
+      "form": "funderade",
+      "n": 237,
+      "en": "pondered",
+      "uk": "розмірковувала"
+    },
+    {
+      "key": "likadant",
+      "form": "likadant",
+      "n": 238,
+      "en": "the same",
+      "uk": "однаково"
+    },
+    {
+      "key": "traditioner",
+      "form": "traditioner",
+      "n": 238,
+      "en": "traditions",
+      "uk": "традиції"
+    },
+    {
+      "key": "ha",
+      "form": "ha",
+      "n": 238,
+      "en": "to have",
+      "uk": "мати"
+    },
+    {
+      "key": "ner",
+      "form": "ner",
+      "n": 239,
+      "en": "down",
+      "uk": "донизу"
+    },
+    {
+      "key": "marken",
+      "form": "marken",
+      "n": 239,
+      "en": "the ground",
+      "uk": "землю"
+    },
+    {
+      "key": "svåraste",
+      "form": "svåraste",
+      "n": 240,
+      "en": "hardest",
+      "uk": "найважче"
+    },
+    {
+      "key": "köksbordet",
+      "form": "köksbordet",
+      "n": 241,
+      "en": "the kitchen table",
+      "uk": "кухонного столу"
+    },
+    {
+      "key": "sina",
+      "form": "sina",
+      "n": 242,
+      "en": "her",
+      "uk": "свої"
+    },
+    {
+      "key": "förstått",
+      "form": "förstått",
+      "n": 243,
+      "en": "understood",
+      "uk": "зрозуміла"
+    },
+    {
+      "key": "rädd",
+      "form": "rädd",
+      "n": 244,
+      "en": "afraid",
+      "uk": "налякана"
+    },
+    {
+      "key": "grupp",
+      "form": "grupp",
+      "n": 245,
+      "en": "group",
+      "uk": "група"
+    },
+    {
+      "key": "stå",
+      "form": "stå",
+      "n": 245,
+      "en": "stand",
+      "uk": "стояти"
+    },
+    {
+      "key": "längst",
+      "form": "längst",
+      "n": 245,
+      "en": "right at the",
+      "uk": "у самому"
+    },
+    {
+      "key": "mamma",
+      "form": "mamma",
+      "n": 246,
+      "en": "mom",
+      "uk": "мамі"
+    },
+    {
+      "key": "älskling",
+      "form": "älskling",
+      "n": 248,
+      "en": "darling",
+      "uk": "люба"
+    },
+    {
+      "key": "karins",
+      "form": "Karins",
+      "n": 250,
+      "en": "Karin’s",
+      "uk": "Карін"
+    },
+    {
+      "key": "tvekar",
+      "form": "tvekar",
+      "n": 255,
+      "en": "hesitate",
+      "uk": "вагаєшся"
+    },
+    {
+      "key": "ihåg",
+      "form": "ihåg",
+      "n": 257,
+      "en": "recall particle",
+      "uk": "частка дієслова «пам’ятати»"
+    },
+    {
+      "key": "skolavslutningen",
+      "form": "skolavslutningen",
+      "n": 257,
+      "en": "the end-of-term ceremony",
+      "uk": "святі закінчення навчального року"
+    },
+    {
+      "key": "upp",
+      "form": "upp",
+      "n": 259,
+      "en": "up",
+      "uk": "вгору"
+    },
+    {
+      "key": "scenen",
+      "form": "scenen",
+      "n": 259,
+      "en": "the stage",
+      "uk": "сцену"
+    },
+    {
+      "key": "åt",
+      "form": "åt",
+      "n": 262,
+      "en": "at (prompted by)",
+      "uk": "згадуючи"
+    },
+    {
+      "key": "minnet",
+      "form": "minnet",
+      "n": 262,
+      "en": "the memory",
+      "uk": "той спогад"
+    },
+    {
+      "key": "land",
+      "form": "land",
+      "n": 263,
+      "en": "country",
+      "uk": "країни"
+    },
+    {
+      "key": "språk",
+      "form": "språk",
+      "n": 264,
+      "en": "language",
+      "uk": "мову"
+    },
+    {
+      "key": "börjat",
+      "form": "börjat",
+      "n": 264,
+      "en": "begun",
+      "uk": "почала"
+    },
+    {
+      "key": "liv",
+      "form": "liv",
+      "n": 264,
+      "en": "life",
+      "uk": "життя"
+    },
+    {
+      "key": "välja",
+      "form": "välja",
+      "n": 265,
+      "en": "choose",
+      "uk": "вибрати"
+    },
+    {
+      "key": "öppnade",
+      "form": "öppnade",
+      "n": 266,
+      "en": "opened",
+      "uk": "відкрила"
+    },
+    {
+      "key": "meddelandet",
+      "form": "meddelandet",
+      "n": 266,
+      "en": "the message",
+      "uk": "повідомлення"
+    },
+    {
+      "key": "skrev",
+      "form": "skrev",
+      "n": 267,
+      "en": "wrote",
+      "uk": "написала"
+    },
+    {
+      "key": "läste",
+      "form": "läste",
+      "n": 268,
+      "en": "read",
+      "uk": "прочитала"
+    },
+    {
+      "key": "tryckte",
+      "form": "tryckte",
+      "n": 269,
+      "en": "pressed",
+      "uk": "натиснула"
+    },
+    {
+      "key": "skicka",
+      "form": "skicka",
+      "n": 269,
+      "en": "send (button)",
+      "uk": "«Надіслати»"
+    },
+    {
+      "key": "söndagen",
+      "form": "Söndagen",
+      "n": 270,
+      "en": "Sunday",
+      "uk": "Неділя"
+    },
+    {
+      "key": "utanför",
+      "form": "Utanför",
+      "n": 271,
+      "en": "Outside",
+      "uk": "Перед"
+    },
+    {
+      "key": "luften",
+      "form": "luften",
+      "n": 271,
+      "en": "the air",
+      "uk": "повітря"
+    },
+    {
+      "key": "inne",
+      "form": "Inne",
+      "n": 272,
+      "en": "Inside",
+      "uk": "Всередині"
+    },
+    {
+      "key": "stora",
+      "form": "stora",
+      "n": 272,
+      "en": "large",
+      "uk": "великій"
+    },
+    {
+      "key": "salen",
+      "form": "salen",
+      "n": 272,
+      "en": "hall",
+      "uk": "залі"
+    },
+    {
+      "key": "stolar",
+      "form": "stolar",
+      "n": 272,
+      "en": "chairs",
+      "uk": "стільцях"
+    },
+    {
+      "key": "långa",
+      "form": "långa",
+      "n": 272,
+      "en": "long",
+      "uk": "довгих"
+    },
+    {
+      "key": "rader",
+      "form": "rader",
+      "n": 272,
+      "en": "rows",
+      "uk": "рядах"
+    },
+    {
+      "key": "pratade",
+      "form": "pratade",
+      "n": 273,
+      "en": "talked",
+      "uk": "говорили"
+    },
+    {
+      "key": "vinterjackor",
+      "form": "vinterjackor",
+      "n": 274,
+      "en": "winter jackets",
+      "uk": "зимові куртки"
+    },
+    {
+      "key": "närmade",
+      "form": "närmade",
+      "n": 276,
+      "en": "approached",
+      "uk": "наближав"
+    },
+    {
+      "key": "sex",
+      "form": "sex",
+      "n": 276,
+      "en": "six o’clock",
+      "uk": "шостої"
+    },
+    {
+      "key": "släcktes",
+      "form": "släcktes",
+      "n": 277,
+      "en": "were switched off",
+      "uk": "були вимкнені"
+    },
+    {
+      "key": "lamporna",
+      "form": "lamporna",
+      "n": 277,
+      "en": "the lamps",
+      "uk": "лампи"
+    },
+    {
+      "key": "hostade",
+      "form": "hostade",
+      "n": 279,
+      "en": "coughed",
+      "uk": "кашлянув"
+    },
+    {
+      "key": "dörr",
+      "form": "dörr",
+      "n": 280,
+      "en": "door",
+      "uk": "двері"
+    },
+    {
+      "key": "öppnades",
+      "form": "öppnades",
+      "n": 280,
+      "en": "was opened",
+      "uk": "відкрилися"
+    },
+    {
+      "key": "bak",
+      "form": "bak",
+      "n": 280,
+      "en": "back",
+      "uk": "кінці зали"
+    },
+    {
+      "key": "tonerna",
+      "form": "tonerna",
+      "n": 281,
+      "en": "the notes",
+      "uk": "ноти"
+    },
+    {
+      "key": "långsamma",
+      "form": "Långsamma",
+      "n": 282,
+      "en": "Slow",
+      "uk": "Повільні"
+    },
+    {
+      "key": "syntes",
+      "form": "syntes",
+      "n": 283,
+      "en": "was seen",
+      "uk": "було видно"
+    },
+    {
+      "key": "mörkret",
+      "form": "mörkret",
+      "n": 283,
+      "en": "the dark",
+      "uk": "темряві"
+    },
+    {
+      "key": "in",
+      "form": "in",
+      "n": 284,
+      "en": "in",
+      "uk": "всередину"
+    },
+    {
+      "key": "klädda",
+      "form": "klädda",
+      "n": 284,
+      "en": "dressed",
+      "uk": "одягнені"
+    },
+    {
+      "key": "vitt",
+      "form": "vitt",
+      "n": 284,
+      "en": "white",
+      "uk": "біле"
+    },
+    {
+      "key": "bar",
+      "form": "bar",
+      "n": 285,
+      "en": "carried",
+      "uk": "несли"
+    },
+    {
+      "key": "små",
+      "form": "små",
+      "n": 285,
+      "en": "small",
+      "uk": "малі"
+    },
+    {
+      "key": "elektriska",
+      "form": "elektriska",
+      "n": 285,
+      "en": "electric",
+      "uk": "електричні"
+    },
+    {
+      "key": "stilla",
+      "form": "stilla",
+      "n": 288,
+      "en": "still",
+      "uk": "нерухомо"
+    },
+    {
+      "key": "slog",
+      "form": "slog",
+      "n": 289,
+      "en": "beat",
+      "uk": "билося"
+    },
+    {
+      "key": "försiktigt",
+      "form": "försiktigt",
+      "n": 291,
+      "en": "tentatively",
+      "uk": "несміливо"
+    },
+    {
+      "key": "tydligare",
+      "form": "tydligare",
+      "n": 291,
+      "en": "more clearly",
+      "uk": "чіткіше"
+    },
+    {
+      "key": "längre",
+      "form": "Längre",
+      "n": 294,
+      "en": "Farther",
+      "uk": "Далі"
+    },
+    {
+      "key": "oscar",
+      "form": "Oscar",
+      "n": 294,
+      "en": "Oscar",
+      "uk": "Оскар"
+    },
+    {
+      "key": "sidan",
+      "form": "sidan",
+      "n": 294,
+      "en": "side",
+      "uk": "боку"
+    },
+    {
+      "key": "sångarna",
+      "form": "sångarna",
+      "n": 294,
+      "en": "singers",
+      "uk": "співаків"
+    },
+    {
+      "key": "uppmuntrande",
+      "form": "uppmuntrande",
+      "n": 295,
+      "en": "encouragingly",
+      "uk": "підбадьорливо"
+    },
+    {
+      "key": "lika",
+      "form": "lika",
+      "n": 296,
+      "en": "as",
+      "uk": "настільки"
+    },
+    {
+      "key": "perfekt",
+      "form": "perfekt",
+      "n": 297,
+      "en": "perfect",
+      "uk": "досконала"
+    },
+    {
+      "key": "musiken",
+      "form": "musiken",
+      "n": 298,
+      "en": "the music",
+      "uk": "музику"
+    },
+    {
+      "key": "sista",
+      "form": "sista",
+      "n": 299,
+      "en": "last",
+      "uk": "остання"
+    },
+    {
+      "key": "ögonblick",
+      "form": "ögonblick",
+      "n": 299,
+      "en": "moment",
+      "uk": "мить"
+    },
+    {
+      "key": "publiken",
+      "form": "publiken",
+      "n": 300,
+      "en": "the audience",
+      "uk": "публіка"
+    },
+    {
+      "key": "applådera",
+      "form": "applådera",
+      "n": 300,
+      "en": "to applaud",
+      "uk": "аплодувати"
+    },
+    {
+      "key": "ögonen",
+      "form": "ögonen",
+      "n": 301,
+      "en": "the eyes",
+      "uk": "очі"
+    },
+    {
+      "key": "våta",
+      "form": "våta",
+      "n": 301,
+      "en": "wet",
+      "uk": "мокрими"
+    },
+    {
+      "key": "konserten",
+      "form": "konserten",
+      "n": 302,
+      "en": "the concert",
+      "uk": "концерту"
+    },
+    {
+      "key": "varm",
+      "form": "varm",
+      "n": 302,
+      "en": "warm",
+      "uk": "теплі"
+    },
+    {
+      "key": "kram",
+      "form": "kram",
+      "n": 302,
+      "en": "hug",
+      "uk": "обійми"
+    },
+    {
+      "key": "bordet",
+      "form": "bordet",
+      "n": 305,
+      "en": "the table",
+      "uk": "столу"
+    },
+    {
+      "key": "kaffe",
+      "form": "kaffe",
+      "n": 305,
+      "en": "coffee",
+      "uk": "кава"
+    },
+    {
+      "key": "glögg",
+      "form": "glögg",
+      "n": 305,
+      "en": "Swedish mulled wine",
+      "uk": "ґлеґ"
+    },
+    {
+      "key": "gula",
+      "form": "gula",
+      "n": 305,
+      "en": "yellow",
+      "uk": "жовті"
+    },
+    {
+      "key": "saffransbullar",
+      "form": "saffransbullar",
+      "n": 305,
+      "en": "saffron buns",
+      "uk": "шафранові булочки"
+    },
+    {
+      "key": "kallades",
+      "form": "kallades",
+      "n": 305,
+      "en": "were called",
+      "uk": "називалися"
+    },
+    {
+      "key": "lussekatter",
+      "form": "lussekatter",
+      "n": 305,
+      "en": "Lucia buns",
+      "uk": "люсекаттер (шафранові булочки)"
+    },
+    {
+      "key": "bulle",
+      "form": "bulle",
+      "n": 306,
+      "en": "bun",
+      "uk": "булочку"
+    },
+    {
+      "key": "nå",
+      "form": "Nå",
+      "n": 308,
+      "en": "Well",
+      "uk": "Ну"
+    },
+    {
+      "key": "stått",
+      "form": "stått",
+      "n": 314,
+      "en": "stood",
+      "uk": "стояла"
+    },
+    {
+      "key": "ensam",
+      "form": "ensam",
+      "n": 314,
+      "en": "alone",
+      "uk": "одна"
+    },
+    {
+      "key": "tittat",
+      "form": "tittat",
+      "n": 314,
+      "en": "looked",
+      "uk": "дивилася"
+    },
+    {
+      "key": "undrat",
+      "form": "undrat",
+      "n": 315,
+      "en": "wondered",
+      "uk": "замислювалася"
+    },
+    {
+      "key": "del",
+      "form": "del",
+      "n": 315,
+      "en": "part",
+      "uk": "частиною"
+    },
+    {
+      "key": "möjligt",
+      "form": "möjligt",
+      "n": 316,
+      "en": "possible",
+      "uk": "можливо"
+    },
+    {
+      "key": "kvar",
+      "form": "kvar",
+      "n": 318,
+      "en": "left",
+      "uk": "попереду"
+    },
+    {
+      "key": "fått",
+      "form": "fått",
+      "n": 319,
+      "en": "gotten",
+      "uk": "отримала"
+    },
+    {
+      "key": "erfarenhet",
+      "form": "erfarenhet",
+      "n": 319,
+      "en": "experience",
+      "uk": "досвід"
+    },
+    {
+      "key": "vänner",
+      "form": "vänner",
+      "n": 319,
+      "en": "friends",
+      "uk": "друзів"
+    },
+    {
+      "key": "minne",
+      "form": "minne",
+      "n": 319,
+      "en": "memory",
+      "uk": "спогад"
+    },
+    {
+      "key": "bära",
+      "form": "bära",
+      "n": 319,
+      "en": "carry",
+      "uk": "нести"
+    },
+    {
+      "key": "pekade",
+      "form": "pekade",
+      "n": 320,
+      "en": "pointed",
+      "uk": "вказала"
+    },
+    {
+      "key": "väl",
+      "form": "väl",
+      "n": 321,
+      "en": "seeking agreement",
+      "uk": "частка «адже»"
+    },
+    {
+      "key": "får",
+      "form": "får",
+      "n": 321,
+      "en": "may",
+      "uk": "можна"
+    },
+    {
+      "key": "ta",
+      "form": "ta",
+      "n": 321,
+      "en": "take",
+      "uk": "взяти"
+    },
+    {
+      "key": "två",
+      "form": "två",
+      "n": 321,
+      "en": "two",
+      "uk": "дві"
+    },
+    {
+      "key": "goda",
+      "form": "goda",
+      "n": 325,
+      "en": "tasty",
+      "uk": "смачні"
+    },
+    {
+      "key": "kändes",
+      "form": "kändes",
+      "n": 326,
+      "en": "felt",
+      "uk": "здавався"
+    },
+    {
+      "key": "mörka",
+      "form": "mörka",
+      "n": 326,
+      "en": "dark",
+      "uk": "темний"
+    },
+    {
+      "key": "decemberkvällen",
+      "form": "decemberkvällen",
+      "n": 326,
+      "en": "December evening",
+      "uk": "грудневий вечір"
+    }
+  ]
 }
