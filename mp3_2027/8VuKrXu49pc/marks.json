@@ -3081,8 +3081,8 @@
       "lemma": "bakljus",
       "uk": "задній ліхтар",
       "en": "taillight",
-      "sv_file": "tts/sv_bakljus.mp3",
-      "uk_file": "tts/uk_bakljus.mp3"
+      "sv_file": "tts/sv_bakljusen.mp3",
+      "uk_file": "tts/uk_bakljusen.mp3"
     },
     {
       "word_key": "träden",
@@ -3091,8 +3091,8 @@
       "lemma": "träd",
       "uk": "дерево",
       "en": "tree",
-      "sv_file": "tts/sv_träd.mp3",
-      "uk_file": "tts/uk_träd.mp3"
+      "sv_file": "tts/sv_träden.mp3",
+      "uk_file": "tts/uk_träden.mp3"
     },
     {
       "word_key": "armarna",
@@ -3101,8 +3101,8 @@
       "lemma": "arm",
       "uk": "рука",
       "en": "arm",
-      "sv_file": "tts/sv_arm.mp3",
-      "uk_file": "tts/uk_arm.mp3"
+      "sv_file": "tts/sv_armarna.mp3",
+      "uk_file": "tts/uk_armarna.mp3"
     },
     {
       "word_key": "vinkade",
@@ -3111,8 +3111,8 @@
       "lemma": "vinka",
       "uk": "махати",
       "en": "wave",
-      "sv_file": "tts/sv_vinka.mp3",
-      "uk_file": "tts/uk_vinka.mp3"
+      "sv_file": "tts/sv_vinkade.mp3",
+      "uk_file": "tts/uk_vinkade.mp3"
     },
     {
       "word_key": "regnet",
@@ -3121,8 +3121,8 @@
       "lemma": "regn",
       "uk": "дощ",
       "en": "rain",
-      "sv_file": "tts/sv_regn.mp3",
-      "uk_file": "tts/uk_regn.mp3"
+      "sv_file": "tts/sv_regnet.mp3",
+      "uk_file": "tts/uk_regnet.mp3"
     },
     {
       "word_key": "landsvägen",
@@ -3131,8 +3131,8 @@
       "lemma": "landsväg",
       "uk": "заміська дорога",
       "en": "country road",
-      "sv_file": "tts/sv_landsväg.mp3",
-      "uk_file": "tts/uk_landsväg.mp3"
+      "sv_file": "tts/sv_landsvägen.mp3",
+      "uk_file": "tts/uk_landsvägen.mp3"
     }
   ]
 }

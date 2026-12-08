@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<link rel="icon" href="data:," />
 <title>mp3_2027</title>
 <style>
 :root{color-scheme:light dark;--bg:#f6f7fb;--card:#fff;--fg:#14161c;--mut:#667085;--line:#e4e7ee;--acc:#2563eb;--acc2:#1d4ed8;--accfg:#fff;--soft:#eef2ff;--say:#fff6dc;--sayfg:#3d3424;--voi:#fff1e6;--voifg:#9a3f10;--hint:#f2f4f7;--hintfg:#5b6675;--skip:#2563eb;--focus:#ea580c;--r:16px}
@@ -703,7 +704,13 @@ function unlockAudio() {
   return Promise.all([resumePromise, startSilentKeeper()]);
 }
 
+function clipHasAudio(clip) {
+  const bytes = clip && clip.bytes;
+  return Array.isArray(bytes) && Number.isFinite(bytes[0]) && Number.isFinite(bytes[1]) && bytes[1] > bytes[0];
+}
+
 function clipBuffer(clip) {
+  if (!clipHasAudio(clip)) return Promise.resolve(null);
   const key = `${clip.url}#${clip.bytes[0]}-${clip.bytes[1]}`;
   if (!state.clipCache.has(key)) {
     const job = (async () => {
@@ -726,6 +733,7 @@ function prefetchClips(fromIndex) {
   const keep = new Set();
   for (let i = Math.max(0, fromIndex - 2); i < Math.min(list.length, fromIndex + CLIP_PREFETCH); i += 1) {
     const clip = sentenceClip(list[i]);
+    if (!clipHasAudio(clip)) continue;
     keep.add(`${clip.url}#${clip.bytes[0]}-${clip.bytes[1]}`);
     if (i >= fromIndex) clipBuffer(clip).catch(() => {});
   }
@@ -821,9 +829,18 @@ async function playSentence(index, run) {
   persistState(index);
   elCurrent.textContent = renderStepLabel(item, index);
   prefetchClips(index + 1);
-  const buffer = await clipBuffer(sentenceClip(item));
-  if (!alive(run)) return;
-  await playBuffer(buffer);
+  const clip = sentenceClip(item);
+  if (!clipHasAudio(clip)) {
+    await waitMs(400);
+    return;
+  }
+  try {
+    const buffer = await clipBuffer(clip);
+    if (!alive(run) || !buffer) return;
+    await playBuffer(buffer);
+  } catch (err) {
+    console.warn('clip skipped', item.n, err);
+  }
 }
 
 // Після речення: для кожного незнайомого слова з готовою вставкою —
