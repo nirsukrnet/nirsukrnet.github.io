@@ -3079,10 +3079,10 @@
       "n": 1,
       "form": "bakljusen",
       "lemma": "bakljus",
-      "uk": "задній ліхтар",
-      "en": "taillight",
-      "sv_file": "tts/sv_bakljusen.mp3",
-      "uk_file": "tts/uk_bakljusen.mp3"
+      "en": "the taillights",
+      "uk": "задні ліхтарі",
+      "sv_file": "tts/sv_f9f584cb6d46fbd645e05ef2.mp3",
+      "uk_file": "tts/uk_3afb26f72550eaa17790ebf0.mp3"
     },
     {
       "word_key": "träden",
@@ -3099,30 +3099,50 @@
       "n": 2,
       "form": "armarna",
       "lemma": "arm",
-      "uk": "рука",
-      "en": "arm",
-      "sv_file": "tts/sv_armarna.mp3",
-      "uk_file": "tts/uk_armarna.mp3"
+      "en": "her arms",
+      "uk": "руками",
+      "sv_file": "tts/sv_25be7e8aae707fc3aaee54c3.mp3",
+      "uk_file": "tts/uk_17b75560461bc04db7cc54ac.mp3"
+    },
+    {
+      "word_key": "båda",
+      "n": 2,
+      "form": "båda",
+      "lemma": "båda (vardgl. bägge)",
+      "en": "both",
+      "uk": "обома",
+      "sv_file": "tts/sv_8823e0a6795f552fc1b5bac4.mp3",
+      "uk_file": "tts/uk_c720bc8a6771dca4e2fc3cb9.mp3"
+    },
+    {
+      "word_key": "sent",
+      "n": 2,
+      "form": "sent",
+      "lemma": "sen",
+      "en": "late",
+      "uk": "пізно",
+      "sv_file": "tts/sv_32cc0e1c8428a8293d8e9db3.mp3",
+      "uk_file": "tts/uk_979129a99be4b07aa8789a4e.mp3"
     },
     {
       "word_key": "vinkade",
       "n": 2,
       "form": "vinkade",
       "lemma": "vinka",
-      "uk": "махати",
-      "en": "wave",
-      "sv_file": "tts/sv_vinkade.mp3",
-      "uk_file": "tts/uk_vinkade.mp3"
+      "en": "waved",
+      "uk": "махала",
+      "sv_file": "tts/sv_60ca6af92830d2a965b251c2.mp3",
+      "uk_file": "tts/uk_ccae586fb298a7e85639cee7.mp3"
     },
     {
       "word_key": "regnet",
       "n": 3,
       "form": "regnet",
       "lemma": "regn",
+      "en": "the rain",
       "uk": "дощ",
-      "en": "rain",
-      "sv_file": "tts/sv_regnet.mp3",
-      "uk_file": "tts/uk_regnet.mp3"
+      "sv_file": "tts/sv_2fc912822dd60836292a2312.mp3",
+      "uk_file": "tts/uk_4877a91e7a9edac8006ba1d9.mp3"
     },
     {
       "word_key": "landsvägen",
@@ -3133,6 +3153,1256 @@
       "en": "country road",
       "sv_file": "tts/sv_landsvägen.mp3",
       "uk_file": "tts/uk_landsvägen.mp3"
+    },
+    {
+      "word_key": "tomma",
+      "n": 4,
+      "form": "tomma",
+      "lemma": "",
+      "en": "empty",
+      "uk": "порожній",
+      "sv_file": "tts/sv_87a48d14e08998a00269fbb9.mp3",
+      "uk_file": "tts/uk_93269f76e70692ed780d8544.mp3"
+    },
+    {
+      "word_key": "busskur",
+      "n": 7,
+      "form": "busskur",
+      "lemma": "busskur",
+      "en": "bus shelter",
+      "uk": "павільйон зупинки",
+      "sv_file": "tts/sv_9db7709c200acd3d8add12cb.mp3",
+      "uk_file": "tts/uk_8c6a3c77d0d7e077e389fcb7.mp3"
+    },
+    {
+      "word_key": "glänste",
+      "n": 7,
+      "form": "glänste",
+      "lemma": "glänsa",
+      "en": "gleamed",
+      "uk": "блищала",
+      "sv_file": "tts/sv_c19a1b5d4389aa9980f643bc.mp3",
+      "uk_file": "tts/uk_cd0ee737cacc02b5dd3a25ef.mp3"
+    },
+    {
+      "word_key": "runt",
+      "n": 7,
+      "form": "Runt",
+      "lemma": "runt",
+      "en": "Around",
+      "uk": "Навколо",
+      "sv_file": "tts/sv_8465919064d9795efbc19523.mp3",
+      "uk_file": "tts/uk_fa52e6b5826551a8c506d9cd.mp3"
+    },
+    {
+      "word_key": "föll",
+      "n": 8,
+      "form": "föll",
+      "lemma": "falla",
+      "en": "fell",
+      "uk": "падав",
+      "sv_file": "tts/sv_c036e1fab31c7e1dfc642c8c.mp3",
+      "uk_file": "tts/uk_0d33a72be310f37d0dee6dd7.mp3"
+    },
+    {
+      "word_key": "hårdare",
+      "n": 8,
+      "form": "hårdare",
+      "lemma": "hård",
+      "en": "harder",
+      "uk": "сильніше",
+      "sv_file": "tts/sv_4854bd5f49193aea5c54a737.mp3",
+      "uk_file": "tts/uk_7b43a43fe46eb30dcfb6b5f6.mp3"
+    },
+    {
+      "word_key": "aning",
+      "n": 13,
+      "form": "aning",
+      "lemma": "aning",
+      "en": "idea",
+      "uk": "уявлення",
+      "sv_file": "tts/sv_4b979b8ae310a927c9341ecb.mp3",
+      "uk_file": "tts/uk_2743af4448d8bdb978c4b3ae.mp3"
+    },
+    {
+      "word_key": "ungefär",
+      "n": 14,
+      "form": "ungefär",
+      "lemma": "",
+      "en": "about",
+      "uk": "приблизно",
+      "sv_file": "tts/sv_ac51814b12f6c0f58bc603e1.mp3",
+      "uk_file": "tts/uk_4443fb68f2e11f7982f8403e.mp3"
+    },
+    {
+      "word_key": "nyligen",
+      "n": 15,
+      "form": "nyligen",
+      "lemma": "nyligen",
+      "en": "recently",
+      "uk": "нещодавно",
+      "sv_file": "tts/sv_b33d3aa8d9d65fe75d8f0e1f.mp3",
+      "uk_file": "tts/uk_10defc6ea319a078e324193a.mp3"
+    },
+    {
+      "word_key": "erbjudit",
+      "n": 19,
+      "form": "erbjudit",
+      "lemma": "erbjuda",
+      "en": "offered",
+      "uk": "запропонувала",
+      "sv_file": "tts/sv_1cc93f166068bdc31d54ed40.mp3",
+      "uk_file": "tts/uk_30fa02a84f0e771aa26dfe1f.mp3"
+    },
+    {
+      "word_key": "grått",
+      "n": 21,
+      "form": "grått",
+      "lemma": "grå",
+      "en": "grey",
+      "uk": "похмуро",
+      "sv_file": "tts/sv_3bfb61374fd412bd5fe0c4aa.mp3",
+      "uk_file": "tts/uk_4c012e553f2308badc1bea59.mp3"
+    },
+    {
+      "word_key": "sen",
+      "n": 23,
+      "form": "Sen",
+      "lemma": "sen",
+      "en": "Then",
+      "uk": "Потім",
+      "sv_file": "tts/sv_e045bb9c11c1e29ce1af137b.mp3",
+      "uk_file": "tts/uk_e3f73cdd7fbeabcdafd6d02e.mp3"
+    },
+    {
+      "word_key": "satte",
+      "n": 30,
+      "form": "satte",
+      "lemma": "sätta",
+      "en": "placed",
+      "uk": "поклала",
+      "sv_file": "tts/sv_80b22faa1800f68807194943.mp3",
+      "uk_file": "tts/uk_4c2e8c7ac3b17549fbeaabb4.mp3"
+    },
+    {
+      "word_key": "våta",
+      "n": 30,
+      "form": "våta",
+      "lemma": "",
+      "en": "wet",
+      "uk": "мокрій",
+      "sv_file": "tts/sv_592c4aa13ff47045722e7a78.mp3",
+      "uk_file": "tts/uk_3faea8af7becc5b2d56ef9f4.mp3"
+    },
+    {
+      "word_key": "axlarna",
+      "n": 31,
+      "form": "axlarna",
+      "lemma": "",
+      "en": "the shoulders",
+      "uk": "плечах",
+      "sv_file": "tts/sv_83b4053f1e77ee6420832b82.mp3",
+      "uk_file": "tts/uk_f2d9cbd513cbcecfe649fe2c.mp3"
+    },
+    {
+      "word_key": "genomblöt",
+      "n": 31,
+      "form": "genomblöt",
+      "lemma": "genomblöt",
+      "en": "soaking wet",
+      "uk": "промокла наскрізь",
+      "sv_file": "tts/sv_1afe2463417575e8fd838e04.mp3",
+      "uk_file": "tts/uk_d740fee4f29d4f4196013d15.mp3"
+    },
+    {
+      "word_key": "laddade",
+      "n": 33,
+      "form": "laddade",
+      "lemma": "ladda",
+      "en": "was loading",
+      "uk": "завантажувався",
+      "sv_file": "tts/sv_78a08668293be49d97b9ed87.mp3",
+      "uk_file": "tts/uk_6b97c3391268440d7665440d.mp3"
+    },
+    {
+      "word_key": "skärmen",
+      "n": 33,
+      "form": "Skärmen",
+      "lemma": "skärm",
+      "en": "The screen",
+      "uk": "Екран",
+      "sv_file": "tts/sv_82d724bb405b0e9a33fe9039.mp3",
+      "uk_file": "tts/uk_149d6d69b9d0cbeb6331eaa9.mp3"
+    },
+    {
+      "word_key": "stirrade",
+      "n": 36,
+      "form": "stirrade",
+      "lemma": "stirra",
+      "en": "stared",
+      "uk": "втупилася",
+      "sv_file": "tts/sv_226059ac9528629cd2b798bf.mp3",
+      "uk_file": "tts/uk_4436625f2bb8a939a384cfe9.mp3"
+    },
+    {
+      "word_key": "sant",
+      "n": 37,
+      "form": "sant",
+      "lemma": "",
+      "en": "true",
+      "uk": "правдою",
+      "sv_file": "tts/sv_7c67772fd10b130ff036536f.mp3",
+      "uk_file": "tts/uk_c953398c93b1bda1ec4b2d76.mp3"
+    },
+    {
+      "word_key": "fält",
+      "n": 41,
+      "form": "fält",
+      "lemma": "fält",
+      "en": "field",
+      "uk": "поле",
+      "sv_file": "tts/sv_5bdf522dcae44721ed7b1864.mp3",
+      "uk_file": "tts/uk_4259697865d728d8624cd325.mp3"
+    },
+    {
+      "word_key": "visste",
+      "n": 41,
+      "form": "visste",
+      "lemma": "",
+      "en": "knew",
+      "uk": "знала",
+      "sv_file": "tts/sv_96501bc45a0682d2fab537e2.mp3",
+      "uk_file": "tts/uk_6e271099d2f12edc6dba25b5.mp3"
+    },
+    {
+      "word_key": "ordentligt",
+      "n": 42,
+      "form": "ordentligt",
+      "lemma": "ordentlig",
+      "en": "properly",
+      "uk": "як слід",
+      "sv_file": "tts/sv_39e979c69f029c2e127f024e.mp3",
+      "uk_file": "tts/uk_5af6548a50cc48f4885a59d1.mp3"
+    },
+    {
+      "word_key": "kraftigt",
+      "n": 43,
+      "form": "kraftigt",
+      "lemma": "",
+      "en": "heavy",
+      "uk": "сильному",
+      "sv_file": "tts/sv_5bf579ac580daedd9a3e31f8.mp3",
+      "uk_file": "tts/uk_7fabe8efdfb8c8244c1df579.mp3"
+    },
+    {
+      "word_key": "kändes",
+      "n": 43,
+      "form": "kändes",
+      "lemma": "känd",
+      "en": "seemed",
+      "uk": "здавалося",
+      "sv_file": "tts/sv_94b0835f5655188e52ffe3e8.mp3",
+      "uk_file": "tts/uk_d1b112a8a1725a7295d08201.mp3"
+    },
+    {
+      "word_key": "dessutom",
+      "n": 44,
+      "form": "Dessutom",
+      "lemma": "dessutom",
+      "en": "Besides",
+      "uk": "До того ж",
+      "sv_file": "tts/sv_8432759e9df9e0c74e48951a.mp3",
+      "uk_file": "tts/uk_c80083eb3b612429dc68b964.mp3"
+    },
+    {
+      "word_key": "skylten",
+      "n": 47,
+      "form": "skylten",
+      "lemma": "",
+      "en": "the sign",
+      "uk": "табличці",
+      "sv_file": "tts/sv_45f8a97bdd8bb536d9f4289f.mp3",
+      "uk_file": "tts/uk_a2d96fb92b59c64658b9f42b.mp3"
+    },
+    {
+      "word_key": "lyste",
+      "n": 49,
+      "form": "lyste",
+      "lemma": "lysa",
+      "en": "shone a light",
+      "uk": "посвітила",
+      "sv_file": "tts/sv_855d421d4308cd318a142e79.mp3",
+      "uk_file": "tts/uk_45f434d109c38d804ebf33d5.mp3"
+    },
+    {
+      "word_key": "flesta",
+      "n": 50,
+      "form": "flesta",
+      "lemma": "",
+      "en": "most",
+      "uk": "більшість",
+      "sv_file": "tts/sv_55f57370363dd4ab461eee3a.mp3",
+      "uk_file": "tts/uk_dc47f4c8383254bd6381788b.mp3"
+    },
+    {
+      "word_key": "gällde",
+      "n": 50,
+      "form": "gällde",
+      "lemma": "gälla",
+      "en": "applied to",
+      "uk": "стосувалися",
+      "sv_file": "tts/sv_f7ffec66c0a2eade75531284.mp3",
+      "uk_file": "tts/uk_eacb0fe9c185f2ff38ae307a.mp3"
+    },
+    {
+      "word_key": "tiderna",
+      "n": 50,
+      "form": "tiderna",
+      "lemma": "",
+      "en": "the times",
+      "uk": "часів відправлення",
+      "sv_file": "tts/sv_10758fb3793acf2ce22d41f4.mp3",
+      "uk_file": "tts/uk_e173bdc816ec4ee50cd60201.mp3"
+    },
+    {
+      "word_key": "vardagar",
+      "n": 50,
+      "form": "vardagar",
+      "lemma": "",
+      "en": "weekdays",
+      "uk": "буднів",
+      "sv_file": "tts/sv_e1e93c67f03837e04090287b.mp3",
+      "uk_file": "tts/uk_217d2694c47d45ecce1a5378.mp3"
+    },
+    {
+      "word_key": "bröt",
+      "n": 54,
+      "form": "bröt",
+      "lemma": "bryta",
+      "en": "broke off",
+      "uk": "обірвався",
+      "sv_file": "tts/sv_fdb56316274bcc3fbb0e7692.mp3",
+      "uk_file": "tts/uk_2c7feeefbfdec775b817bea3.mp3"
+    },
+    {
+      "word_key": "höll",
+      "n": 56,
+      "form": "höll",
+      "lemma": "hålla",
+      "en": "held",
+      "uk": "тримала",
+      "sv_file": "tts/sv_fb8c37e0d5c4a784dec44cdc.mp3",
+      "uk_file": "tts/uk_e35d1916ced976e327df16da.mp3"
+    },
+    {
+      "word_key": "ur",
+      "n": 56,
+      "form": "ur",
+      "lemma": "",
+      "en": "out of",
+      "uk": "із",
+      "sv_file": "tts/sv_c4552950abbfff090f5de303.mp3",
+      "uk_file": "tts/uk_98d70f7d45414f4601267f12.mp3"
+    },
+    {
+      "word_key": "stapel",
+      "n": 57,
+      "form": "stapel",
+      "lemma": "",
+      "en": "bar of signal",
+      "uk": "поділка сигналу",
+      "sv_file": "tts/sv_cb4ae0bf81908b7cbe5eb355.mp3",
+      "uk_file": "tts/uk_2a2dec508a2f10d97703e3dd.mp3"
+    },
+    {
+      "word_key": "stund",
+      "n": 59,
+      "form": "stund",
+      "lemma": "",
+      "en": "while",
+      "uk": "миті",
+      "sv_file": "tts/sv_da287b241ea957139b2b47e1.mp3",
+      "uk_file": "tts/uk_d1a066d3864359cce5b2b9ff.mp3"
+    },
+    {
+      "word_key": "trots",
+      "n": 62,
+      "form": "trots",
+      "lemma": "",
+      "en": "despite",
+      "uk": "попри",
+      "sv_file": "tts/sv_2410544518209eb10ce81a40.mp3",
+      "uk_file": "tts/uk_c6ebbfe45dbfe2caf02109e2.mp3"
+    },
+    {
+      "word_key": "tydligt",
+      "n": 62,
+      "form": "tydligt",
+      "lemma": "",
+      "en": "clearly",
+      "uk": "чітко",
+      "sv_file": "tts/sv_b817faa29183457ae42ce7d1.mp3",
+      "uk_file": "tts/uk_0fe7ed1c5edcd6b5582b205c.mp3"
+    },
+    {
+      "word_key": "missat",
+      "n": 63,
+      "form": "missat",
+      "lemma": "missa",
+      "en": "missed",
+      "uk": "пропустила",
+      "sv_file": "tts/sv_3467710fe9fdb908028906cf.mp3",
+      "uk_file": "tts/uk_93e74483941947a49f000519.mp3"
+    },
+    {
+      "word_key": "tangentbord",
+      "n": 67,
+      "form": "tangentbord",
+      "lemma": "",
+      "en": "keyboard",
+      "uk": "клавіатуру",
+      "sv_file": "tts/sv_9855091c744d2b1cef99c49f.mp3",
+      "uk_file": "tts/uk_4abc909d2947448f80222ef7.mp3"
+    },
+    {
+      "word_key": "tyvärr",
+      "n": 68,
+      "form": "Tyvärr",
+      "lemma": "",
+      "en": "Unfortunately",
+      "uk": "На жаль",
+      "sv_file": "tts/sv_2656f24be84aafb17e50ec72.mp3",
+      "uk_file": "tts/uk_5272bf7c8f08e12af212ab2b.mp3"
+    },
+    {
+      "word_key": "verkar",
+      "n": 69,
+      "form": "verkar",
+      "lemma": "",
+      "en": "seems",
+      "uk": "схоже",
+      "sv_file": "tts/sv_dc252d565b02187dc22d9f32.mp3",
+      "uk_file": "tts/uk_ed447fc1ee1b7dd4537cd4a5.mp3"
+    },
+    {
+      "word_key": "fots",
+      "n": 73,
+      "form": "fots",
+      "lemma": "",
+      "en": "foot (on foot)",
+      "uk": "пішки",
+      "sv_file": "tts/sv_ca5eb161dedb6683bc32f2e6.mp3",
+      "uk_file": "tts/uk_95b21096f1b4d09b34a13129.mp3"
+    },
+    {
+      "word_key": "hinna",
+      "n": 73,
+      "form": "hinna",
+      "lemma": "hinna",
+      "en": "make it in time",
+      "uk": "встигнути",
+      "sv_file": "tts/sv_6f0f1b47543e9b86ea275ca8.mp3",
+      "uk_file": "tts/uk_acb4e90a6b03a01729dab869.mp3"
+    },
+    {
+      "word_key": "ordna",
+      "n": 76,
+      "form": "ordna",
+      "lemma": "ordna",
+      "en": "arrange",
+      "uk": "організувати",
+      "sv_file": "tts/sv_22a685f517bc11ac5bb15b71.mp3",
+      "uk_file": "tts/uk_e7a7d076bbbd9e4c1ab92077.mp3"
+    },
+    {
+      "word_key": "vanlig",
+      "n": 76,
+      "form": "vanlig",
+      "lemma": "",
+      "en": "ordinary",
+      "uk": "звичайне",
+      "sv_file": "tts/sv_817f4e6cbb48e2889a6be4cc.mp3",
+      "uk_file": "tts/uk_c5db0a9dd1cffd2eb32cea85.mp3"
+    },
+    {
+      "word_key": "enligt",
+      "n": 77,
+      "form": "enligt",
+      "lemma": "enligt",
+      "en": "according to",
+      "uk": "згідно з",
+      "sv_file": "tts/sv_fb6b4b9915cc9b7e56811d7f.mp3",
+      "uk_file": "tts/uk_7fd29483f976132aed33692a.mp3"
+    },
+    {
+      "word_key": "fallet",
+      "n": 77,
+      "form": "fallet",
+      "lemma": "",
+      "en": "the case",
+      "uk": "випадку",
+      "sv_file": "tts/sv_ac22ae96bd8ea752273f6af7.mp3",
+      "uk_file": "tts/uk_fb8d091ca113b07c1dd44f7b.mp3"
+    },
+    {
+      "word_key": "gälla",
+      "n": 77,
+      "form": "gälla",
+      "lemma": "gälla",
+      "en": "apply",
+      "uk": "діяти",
+      "sv_file": "tts/sv_4a053d05931e70675cee0ff3.mp3",
+      "uk_file": "tts/uk_01f1657b4e95f41463fa64c3.mp3"
+    },
+    {
+      "word_key": "inställd",
+      "n": 77,
+      "form": "inställd",
+      "lemma": "inställa",
+      "en": "cancelled",
+      "uk": "скасований",
+      "sv_file": "tts/sv_a0000a416de088f1aea5ae32.mp3",
+      "uk_file": "tts/uk_f5e1f2b9ade922e2486d002a.mp3"
+    },
+    {
+      "word_key": "hoppats",
+      "n": 79,
+      "form": "hoppats",
+      "lemma": "hoppas",
+      "en": "hoped",
+      "uk": "сподівалася",
+      "sv_file": "tts/sv_50a090338af7f9ab81d76bef.mp3",
+      "uk_file": "tts/uk_f78b85497a5fc6a7c45b6568.mp3"
+    },
+    {
+      "word_key": "lösning",
+      "n": 79,
+      "form": "lösning",
+      "lemma": "lösning",
+      "en": "solution",
+      "uk": "рішення",
+      "sv_file": "tts/sv_fc78489cdd6f92bf7cd6e109.mp3",
+      "uk_file": "tts/uk_3dd831b6bdee0ca35a4d975f.mp3"
+    },
+    {
+      "word_key": "avslutade",
+      "n": 82,
+      "form": "avslutade",
+      "lemma": "avsluta",
+      "en": "finished",
+      "uk": "закінчили",
+      "sv_file": "tts/sv_6656c0e0386ae95a8e637cda.mp3",
+      "uk_file": "tts/uk_2966a6ecaf4f764070601503.mp3"
+    },
+    {
+      "word_key": "skadad",
+      "n": 83,
+      "form": "skadad",
+      "lemma": "skadad",
+      "en": "injured",
+      "uk": "травмована",
+      "sv_file": "tts/sv_f6cf0f52b89e5b17461f7b57.mp3",
+      "uk_file": "tts/uk_a5f7f1a8c70e15bc7a8808c4.mp3"
+    },
+    {
+      "word_key": "akut",
+      "n": 84,
+      "form": "akut",
+      "lemma": "akut",
+      "en": "urgent",
+      "uk": "невідкладною",
+      "sv_file": "tts/sv_d711ed6ba163c6519cc4326a.mp3",
+      "uk_file": "tts/uk_4b8001117ba53b6f5680cb19.mp3"
+    },
+    {
+      "word_key": "farlig",
+      "n": 84,
+      "form": "farlig",
+      "lemma": "farlig",
+      "en": "dangerous",
+      "uk": "небезпечною",
+      "sv_file": "tts/sv_6e4ab380c1ba2bd27064ff87.mp3",
+      "uk_file": "tts/uk_522c873dfc9955f566a795fe.mp3"
+    },
+    {
+      "word_key": "annars",
+      "n": 85,
+      "form": "annars",
+      "lemma": "annars",
+      "en": "otherwise",
+      "uk": "інакше",
+      "sv_file": "tts/sv_660f2322ec9d352547cf1b90.mp3",
+      "uk_file": "tts/uk_c836918321a32e1c0110b8c7.mp3"
+    },
+    {
+      "word_key": "åtminstone",
+      "n": 87,
+      "form": "åtminstone",
+      "lemma": "",
+      "en": "at least",
+      "uk": "принаймні",
+      "sv_file": "tts/sv_72e3a2d36e19ce59f7facfb5.mp3",
+      "uk_file": "tts/uk_15011e96a1fb43ea5f25cdab.mp3"
+    },
+    {
+      "word_key": "rullade",
+      "n": 105,
+      "form": "rullade",
+      "lemma": "rulla",
+      "en": "rolled",
+      "uk": "покотилася",
+      "sv_file": "tts/sv_edf48d0a7af7963a9b57256d.mp3",
+      "uk_file": "tts/uk_e9ae3b19178c35535c5c9bf2.mp3"
+    },
+    {
+      "word_key": "slog",
+      "n": 105,
+      "form": "slog",
+      "lemma": "slå",
+      "en": "beat",
+      "uk": "бив",
+      "sv_file": "tts/sv_e81c556e4b1dd3182790566a.mp3",
+      "uk_file": "tts/uk_4e9338054e266247d06de72f.mp3"
+    },
+    {
+      "word_key": "snett",
+      "n": 105,
+      "form": "snett",
+      "lemma": "sned",
+      "en": "at an angle",
+      "uk": "навскіс",
+      "sv_file": "tts/sv_477a3e1b604c8ee5a62fe19f.mp3",
+      "uk_file": "tts/uk_6594dd4329271aae79093534.mp3"
+    },
+    {
+      "word_key": "böjde",
+      "n": 106,
+      "form": "böjde",
+      "lemma": "böja",
+      "en": "bent",
+      "uk": "згинали",
+      "sv_file": "tts/sv_6624806a61820a9adcc1f233.mp3",
+      "uk_file": "tts/uk_038a66358525c63e4d8dad24.mp3"
+    },
+    {
+      "word_key": "omkring",
+      "n": 107,
+      "form": "omkring",
+      "lemma": "omkring",
+      "en": "around",
+      "uk": "навколо",
+      "sv_file": "tts/sv_da2c3022f7334f9d31df4227.mp3",
+      "uk_file": "tts/uk_fdfe78bbf4483db353e31f14.mp3"
+    },
+    {
+      "word_key": "tätare",
+      "n": 107,
+      "form": "tätare",
+      "lemma": "",
+      "en": "tighter",
+      "uk": "щільніше",
+      "sv_file": "tts/sv_6b031a4fa5dc2650faf165a7.mp3",
+      "uk_file": "tts/uk_bda129060b2f050f1ac23f6e.mp3"
+    },
+    {
+      "word_key": "sak",
+      "n": 110,
+      "form": "sak",
+      "lemma": "sak",
+      "en": "thing",
+      "uk": "річ",
+      "sv_file": "tts/sv_440142f4f18eef82bb809243.mp3",
+      "uk_file": "tts/uk_8a16a6f5b4575f4b5b1da0f4.mp3"
+    },
+    {
+      "word_key": "taget",
+      "n": 110,
+      "form": "taget",
+      "lemma": "",
+      "en": "a time",
+      "uk": "один раз",
+      "sv_file": "tts/sv_2cfec8af7eccaf8dc05abbaa.mp3",
+      "uk_file": "tts/uk_8b9436731a4420e3cae3873b.mp3"
+    },
+    {
+      "word_key": "torrare",
+      "n": 111,
+      "form": "torrare",
+      "lemma": "",
+      "en": "drier",
+      "uk": "сухіше",
+      "sv_file": "tts/sv_76ba2f74a7710e466f8564a5.mp3",
+      "uk_file": "tts/uk_c999ee516f8326ab72a7186b.mp3"
+    },
+    {
+      "word_key": "tunn",
+      "n": 112,
+      "form": "tunn",
+      "lemma": "",
+      "en": "thin",
+      "uk": "тонкий",
+      "sv_file": "tts/sv_14a1222ca184067a8e874583.mp3",
+      "uk_file": "tts/uk_3505986eb9a1b576770422c4.mp3"
+    },
+    {
+      "word_key": "sänkte",
+      "n": 113,
+      "form": "sänkte",
+      "lemma": "sänka",
+      "en": "lowered",
+      "uk": "зменшила",
+      "sv_file": "tts/sv_c638ac77ffb5b577044a6ec2.mp3",
+      "uk_file": "tts/uk_15139a4ececd3726ad796c5c.mp3"
+    },
+    {
+      "word_key": "dött",
+      "n": 114,
+      "form": "dött",
+      "lemma": "",
+      "en": "died",
+      "uk": "розрядився",
+      "sv_file": "tts/sv_0c01dab8c97291f486755506.mp3",
+      "uk_file": "tts/uk_934ef1b14973bc2388a98bfb.mp3"
+    },
+    {
+      "word_key": "mycket",
+      "n": 115,
+      "form": "mycket",
+      "lemma": "mycket",
+      "en": "much",
+      "uk": "набагато",
+      "sv_file": "tts/sv_2a75b9ff23501a24192e0f52.mp3",
+      "uk_file": "tts/uk_c9813d2fb87694a96d696896.mp3"
+    },
+    {
+      "word_key": "plötsligt",
+      "n": 115,
+      "form": "plötsligt",
+      "lemma": "plötslig",
+      "en": "suddenly",
+      "uk": "раптом",
+      "sv_file": "tts/sv_f422f3a3b0cb4ffba57357d5.mp3",
+      "uk_file": "tts/uk_185496a1632e3f972c3a1351.mp3"
+    },
+    {
+      "word_key": "hunnit",
+      "n": 116,
+      "form": "hunnit",
+      "lemma": "",
+      "en": "had time",
+      "uk": "встигла",
+      "sv_file": "tts/sv_075d3db4eb2356460fd3f178.mp3",
+      "uk_file": "tts/uk_e89a76e140f6283cf708debe.mp3"
+    },
+    {
+      "word_key": "tidigare",
+      "n": 116,
+      "form": "tidigare",
+      "lemma": "",
+      "en": "earlier",
+      "uk": "раніше",
+      "sv_file": "tts/sv_d0628ad87c5abe1513b87736.mp3",
+      "uk_file": "tts/uk_ba3a0bcc83d46afe9f038ef3.mp3"
+    },
+    {
+      "word_key": "funderade",
+      "n": 119,
+      "form": "funderade",
+      "lemma": "fundera",
+      "en": "considered",
+      "uk": "роздумувала",
+      "sv_file": "tts/sv_7b3619c7a655531bca95d199.mp3",
+      "uk_file": "tts/uk_b6fa947313a9c3ec8ec67158.mp3"
+    },
+    {
+      "word_key": "området",
+      "n": 119,
+      "form": "området",
+      "lemma": "område",
+      "en": "the area",
+      "uk": "місцевість",
+      "sv_file": "tts/sv_6382692fc84eade1760c386a.mp3",
+      "uk_file": "tts/uk_4f37c09823d9e38bf5c28a34.mp3"
+    },
+    {
+      "word_key": "sikten",
+      "n": 120,
+      "form": "sikten",
+      "lemma": "sikt",
+      "en": "the visibility",
+      "uk": "видимість",
+      "sv_file": "tts/sv_e31282e8c9dcf1c008d19717.mp3",
+      "uk_file": "tts/uk_b83c58374a62628992484f9f.mp3"
+    },
+    {
+      "word_key": "säkrast",
+      "n": 121,
+      "form": "säkrast",
+      "lemma": "säker",
+      "en": "safest",
+      "uk": "найбезпечніше",
+      "sv_file": "tts/sv_bdf5edd95cf288c96c8699d1.mp3",
+      "uk_file": "tts/uk_35237dfc85297a84964f29c2.mp3"
+    },
+    {
+      "word_key": "upplyst",
+      "n": 122,
+      "form": "upplyst",
+      "lemma": "",
+      "en": "lit",
+      "uk": "освітленому",
+      "sv_file": "tts/sv_a9f1c52bd22f0c7f67a89da2.mp3",
+      "uk_file": "tts/uk_19474ddce81097011a5ea6f5.mp3"
+    },
+    {
+      "word_key": "reste",
+      "n": 126,
+      "form": "reste",
+      "lemma": "resa",
+      "en": "rose",
+      "uk": "підвела",
+      "sv_file": "tts/sv_c3c0d145648341b535076a12.mp3",
+      "uk_file": "tts/uk_faba0e6374e622f6777d32ea.mp3"
+    },
+    {
+      "word_key": "erbjöd",
+      "n": 130,
+      "form": "erbjöd",
+      "lemma": "erbjuda",
+      "en": "offered",
+      "uk": "запропонувала",
+      "sv_file": "tts/sv_0bc5de2e0b7afea63996e6af.mp3",
+      "uk_file": "tts/uk_30fa02a84f0e771aa26dfe1f.mp3"
+    },
+    {
+      "word_key": "skjuts",
+      "n": 130,
+      "form": "skjuts",
+      "lemma": "skjuts",
+      "en": "a ride",
+      "uk": "підвезення",
+      "sv_file": "tts/sv_d51c33a55913ece451c5c702.mp3",
+      "uk_file": "tts/uk_dd25cae8f599fbe92e52c8d8.mp3"
+    },
+    {
+      "word_key": "lösa",
+      "n": 134,
+      "form": "lösa",
+      "lemma": "lösa",
+      "en": "resolve",
+      "uk": "розв’язати",
+      "sv_file": "tts/sv_8590150506bf550f6290140a.mp3",
+      "uk_file": "tts/uk_824c48124d21b0282a247b8d.mp3"
+    },
+    {
+      "word_key": "osäker",
+      "n": 137,
+      "form": "osäker",
+      "lemma": "osäker",
+      "en": "uncertain",
+      "uk": "невпевненою",
+      "sv_file": "tts/sv_8ae13fbe8b398ea53fb63414.mp3",
+      "uk_file": "tts/uk_e7ffe90ecbdd819a8fdbc86d.mp3"
+    },
+    {
+      "word_key": "äldre",
+      "n": 138,
+      "form": "äldre",
+      "lemma": "",
+      "en": "older",
+      "uk": "старша",
+      "sv_file": "tts/sv_9ca0b44973b74ddb5a3a7574.mp3",
+      "uk_file": "tts/uk_82677db4d9851282895f6704.mp3"
+    },
+    {
+      "word_key": "få",
+      "n": 148,
+      "form": "få",
+      "lemma": "få",
+      "en": "get",
+      "uk": "отримати",
+      "sv_file": "tts/sv_e6f6d6c119880aa7ce8c4cc9.mp3",
+      "uk_file": "tts/uk_fc04b6823e6f4faa23b396f3.mp3"
+    },
+    {
+      "word_key": "tills",
+      "n": 148,
+      "form": "tills",
+      "lemma": "",
+      "en": "until",
+      "uk": "доки",
+      "sv_file": "tts/sv_35cfce531f179ade5b8a09c3.mp3",
+      "uk_file": "tts/uk_e9b0526a14a950f9ca158c58.mp3"
+    },
+    {
+      "word_key": "lättnad",
+      "n": 149,
+      "form": "lättnad",
+      "lemma": "lättnad",
+      "en": "relief",
+      "uk": "полегшення",
+      "sv_file": "tts/sv_78ddb4817ee6dd25fde4ed91.mp3",
+      "uk_file": "tts/uk_61d97836153c234b7a57c514.mp3"
+    },
+    {
+      "word_key": "handduk",
+      "n": 161,
+      "form": "handduk",
+      "lemma": "handduk",
+      "en": "towel",
+      "uk": "рушник",
+      "sv_file": "tts/sv_0b407bf725c4c426c059ecaf.mp3",
+      "uk_file": "tts/uk_19182aeb1eb85d78f08be0bc.mp3"
+    },
+    {
+      "word_key": "vattenkokaren",
+      "n": 164,
+      "form": "vattenkokaren",
+      "lemma": "",
+      "en": "the kettle",
+      "uk": "чайник",
+      "sv_file": "tts/sv_9569485c3b3706d59c3dac1b.mp3",
+      "uk_file": "tts/uk_e7f9988f35bc7a270190304b.mp3"
+    },
+    {
+      "word_key": "laddning",
+      "n": 165,
+      "form": "laddning",
+      "lemma": "laddning",
+      "en": "charging",
+      "uk": "заряджання",
+      "sv_file": "tts/sv_db5503b836e0d62eb76e39b1.mp3",
+      "uk_file": "tts/uk_9b79ad126aaf86ca78fe2ac2.mp3"
+    },
+    {
+      "word_key": "färre",
+      "n": 168,
+      "form": "färre",
+      "lemma": "få",
+      "en": "fewer",
+      "uk": "менше",
+      "sv_file": "tts/sv_86e2101d63c484d9442b90cb.mp3",
+      "uk_file": "tts/uk_717a73a33b19500a39ada782.mp3"
+    },
+    {
+      "word_key": "körde",
+      "n": 173,
+      "form": "körde",
+      "lemma": "köra",
+      "en": "drove",
+      "uk": "водила",
+      "sv_file": "tts/sv_a13fa8dda0b1ca723b05d5cf.mp3",
+      "uk_file": "tts/uk_e146d44238071e0d15c3b018.mp3"
+    },
+    {
+      "word_key": "förvånad",
+      "n": 176,
+      "form": "förvånad",
+      "lemma": "förvånad",
+      "en": "surprised",
+      "uk": "здивованою",
+      "sv_file": "tts/sv_b762824959c7857aecfc458a.mp3",
+      "uk_file": "tts/uk_aad250d39eea4de2fb224673.mp3"
+    },
+    {
+      "word_key": "beroende",
+      "n": 182,
+      "form": "beroende",
+      "lemma": "beroende",
+      "en": "dependent",
+      "uk": "залежна",
+      "sv_file": "tts/sv_6562b3d5fba0c6593ca501e3.mp3",
+      "uk_file": "tts/uk_27f767682295085d1984653b.mp3"
+    },
+    {
+      "word_key": "lågt",
+      "n": 185,
+      "form": "lågt",
+      "lemma": "",
+      "en": "low",
+      "uk": "низьким",
+      "sv_file": "tts/sv_967ecf05cc12239363c11690.mp3",
+      "uk_file": "tts/uk_699ef41fea2c238ffded861b.mp3"
+    },
+    {
+      "word_key": "sårbar",
+      "n": 185,
+      "form": "sårbar",
+      "lemma": "",
+      "en": "vulnerable",
+      "uk": "вразливою",
+      "sv_file": "tts/sv_32b46ce467ef9685ada1ac84.mp3",
+      "uk_file": "tts/uk_0cbfbdc7081e5491616df77f.mp3"
+    },
+    {
+      "word_key": "haft",
+      "n": 186,
+      "form": "haft",
+      "lemma": "ha",
+      "en": "had",
+      "uk": "мала",
+      "sv_file": "tts/sv_7a3a4221aab307247e7d864c.mp3",
+      "uk_file": "tts/uk_a8665bbe589574b55eea801d.mp3"
+    },
+    {
+      "word_key": "syns",
+      "n": 193,
+      "form": "syns",
+      "lemma": "synas",
+      "en": "is visible",
+      "uk": "видно",
+      "sv_file": "tts/sv_1dcbf77977673ccc151ef1c4.mp3",
+      "uk_file": "tts/uk_d6c69df46e5bb688499dca85.mp3"
+    },
+    {
+      "word_key": "klokt",
+      "n": 195,
+      "form": "klokt",
+      "lemma": "klok",
+      "en": "wise",
+      "uk": "мудре",
+      "sv_file": "tts/sv_3ad31ed5314a9e7b147a7bbd.mp3",
+      "uk_file": "tts/uk_f9efea3b2fce8ba30cba3947.mp3"
+    },
+    {
+      "word_key": "tveka",
+      "n": 196,
+      "form": "tveka",
+      "lemma": "",
+      "en": "hesitate",
+      "uk": "вагатися",
+      "sv_file": "tts/sv_761c839d4b5538be813c90bd.mp3",
+      "uk_file": "tts/uk_7eac2353ce18c607b7917911.mp3"
+    },
+    {
+      "word_key": "nödsituation",
+      "n": 197,
+      "form": "nödsituation",
+      "lemma": "",
+      "en": "emergency",
+      "uk": "надзвичайною ситуацією",
+      "sv_file": "tts/sv_dd0acc5a42228ad806d16d8b.mp3",
+      "uk_file": "tts/uk_d02eabc71460095b4ef92be3.mp3"
+    },
+    {
+      "word_key": "skillnad",
+      "n": 198,
+      "form": "skillnad",
+      "lemma": "skillnad",
+      "en": "difference",
+      "uk": "відмінність",
+      "sv_file": "tts/sv_e61dc48a2a71190d6ccf9e54.mp3",
+      "uk_file": "tts/uk_5a3c146c2dc1bf29e8606887.mp3"
+    },
+    {
+      "word_key": "omedelbar",
+      "n": 199,
+      "form": "omedelbar",
+      "lemma": "omedelbar",
+      "en": "immediate",
+      "uk": "безпосередній",
+      "sv_file": "tts/sv_251ffb0ccc598548b889877b.mp3",
+      "uk_file": "tts/uk_ebae88762ce8db9e4a6d0887.mp3"
+    },
+    {
+      "word_key": "räddningstjänst",
+      "n": 201,
+      "form": "räddningstjänst",
+      "lemma": "",
+      "en": "rescue services",
+      "uk": "рятувальної служби",
+      "sv_file": "tts/sv_16c6d3156e8ba0058f6f427d.mp3",
+      "uk_file": "tts/uk_a03334312ec1306a343c1846.mp3"
+    },
+    {
+      "word_key": "sjukvård",
+      "n": 201,
+      "form": "sjukvård",
+      "lemma": "",
+      "en": "medical care",
+      "uk": "медичної допомоги",
+      "sv_file": "tts/sv_954475344abecdef43aff216.mp3",
+      "uk_file": "tts/uk_da383467cd061dd1c8fa7df2.mp3"
+    },
+    {
+      "word_key": "sätt",
+      "n": 202,
+      "form": "sätt",
+      "lemma": "",
+      "en": "way",
+      "uk": "спосіб",
+      "sv_file": "tts/sv_8268e299b1b374b5a954eeb4.mp3",
+      "uk_file": "tts/uk_349f75859f344beaea2612ce.mp3"
+    },
+    {
+      "word_key": "blöt",
+      "n": 204,
+      "form": "blöt",
+      "lemma": "blöt",
+      "en": "wet",
+      "uk": "мокра",
+      "sv_file": "tts/sv_bf425c68c6a28f9a53cde3a6.mp3",
+      "uk_file": "tts/uk_fd59e87bc778ebc24bbe926e.mp3"
+    },
+    {
+      "word_key": "billyktor",
+      "n": 206,
+      "form": "billyktor",
+      "lemma": "billykta",
+      "en": "car headlights",
+      "uk": "автомобільні фари",
+      "sv_file": "tts/sv_711af0f658b57bf02b1de0c0.mp3",
+      "uk_file": "tts/uk_9762d4c5fa2a84e33a0d9675.mp3"
+    },
+    {
+      "word_key": "paraply",
+      "n": 207,
+      "form": "paraply",
+      "lemma": "paraply",
+      "en": "umbrella",
+      "uk": "парасолькою",
+      "sv_file": "tts/sv_39e71abb3fb64b36e3c30f6d.mp3",
+      "uk_file": "tts/uk_b8a537c768d1a3f396031ae9.mp3"
+    },
+    {
+      "word_key": "vindrutan",
+      "n": 220,
+      "form": "vindrutan",
+      "lemma": "",
+      "en": "the windscreen",
+      "uk": "лобове скло",
+      "sv_file": "tts/sv_05b13a4b008439bac714996f.mp3",
+      "uk_file": "tts/uk_5ba0069697209b759b37692f.mp3"
+    },
+    {
+      "word_key": "hotfull",
+      "n": 222,
+      "form": "hotfull",
+      "lemma": "hotfull",
+      "en": "threatening",
+      "uk": "загрозливою",
+      "sv_file": "tts/sv_c8fba2e61c05977caf7da133.mp3",
+      "uk_file": "tts/uk_c0ff796cf09f12203c467461.mp3"
+    },
+    {
+      "word_key": "tryggt",
+      "n": 223,
+      "form": "tryggt",
+      "lemma": "",
+      "en": "safely",
+      "uk": "у безпеці",
+      "sv_file": "tts/sv_5d9cc70ffd5d324a7277422e.mp3",
+      "uk_file": "tts/uk_e604358cb7a12c98ac5a1d3d.mp3"
+    },
+    {
+      "word_key": "tydligare",
+      "n": 223,
+      "form": "tydligare",
+      "lemma": "",
+      "en": "more clearly",
+      "uk": "ясніше",
+      "sv_file": "tts/sv_4786ea7e5bf0990a5532cd47.mp3",
+      "uk_file": "tts/uk_355040996460775507b39596.mp3"
+    },
+    {
+      "word_key": "skor",
+      "n": 228,
+      "form": "skor",
+      "lemma": "sko",
+      "en": "shoes",
+      "uk": "черевики",
+      "sv_file": "tts/sv_cddce5a5b5e277cd4dc84b1d.mp3",
+      "uk_file": "tts/uk_0d5527debf6b10e96f399d34.mp3"
+    },
+    {
+      "word_key": "hängde",
+      "n": 231,
+      "form": "hängde",
+      "lemma": "hänga",
+      "en": "hung",
+      "uk": "повісила",
+      "sv_file": "tts/sv_75cf619c3a1f106b9807d297.mp3",
+      "uk_file": "tts/uk_b588ff98d815a0798426a7e7.mp3"
+    },
+    {
+      "word_key": "avgång",
+      "n": 235,
+      "form": "avgång",
+      "lemma": "avgång",
+      "en": "departure",
+      "uk": "відправлення",
+      "sv_file": "tts/sv_4c7358b1b0570cf663f05b32.mp3",
+      "uk_file": "tts/uk_a319a718a1aada6142010fd4.mp3"
+    },
+    {
+      "word_key": "annorlunda",
+      "n": 236,
+      "form": "annorlunda",
+      "lemma": "annorlunda",
+      "en": "different",
+      "uk": "іншим",
+      "sv_file": "tts/sv_bb146b8e74688162d847b331.mp3",
+      "uk_file": "tts/uk_7972e724b655851e6fe95e16.mp3"
+    },
+    {
+      "word_key": "grund",
+      "n": 236,
+      "form": "grund",
+      "lemma": "",
+      "en": "account (in på grund av)",
+      "uk": "причині",
+      "sv_file": "tts/sv_86d4aaec4625f624ab333b43.mp3",
+      "uk_file": "tts/uk_1ade1dc67b19f26d4ace5fc5.mp3"
+    },
+    {
+      "word_key": "vanliga",
+      "n": 238,
+      "form": "vanliga",
+      "lemma": "",
+      "en": "ordinary",
+      "uk": "звичайних",
+      "sv_file": "tts/sv_795b9768f9103802e2a14674.mp3",
+      "uk_file": "tts/uk_ef72d9a1dc77030d7daede3b.mp3"
+    },
+    {
+      "word_key": "förändra",
+      "n": 256,
+      "form": "förändra",
+      "lemma": "förändra",
+      "en": "change",
+      "uk": "змінити",
+      "sv_file": "tts/sv_1fd0c44ed7a463b359eccc59.mp3",
+      "uk_file": "tts/uk_57e09593ea16483293dd7b49.mp3"
+    },
+    {
+      "word_key": "höststorm",
+      "n": 256,
+      "form": "höststorm",
+      "lemma": "höststorm",
+      "en": "autumn storm",
+      "uk": "осінній шторм",
+      "sv_file": "tts/sv_8c5ca3d11c351357bb85d222.mp3",
+      "uk_file": "tts/uk_22bc083861436d1ab62f51a8.mp3"
+    },
+    {
+      "word_key": "ombord",
+      "n": 260,
+      "form": "ombord",
+      "lemma": "ombord",
+      "en": "aboard",
+      "uk": "на борт",
+      "sv_file": "tts/sv_5b15c1dd151e06cbdee6ed86.mp3",
+      "uk_file": "tts/uk_139e0046a09c68081928493e.mp3"
+    },
+    {
+      "word_key": "försenad",
+      "n": 275,
+      "form": "Försenad",
+      "lemma": "försenad",
+      "en": "Delayed",
+      "uk": "Затриманий",
+      "sv_file": "tts/sv_d5364c45b999e107d3efa497.mp3",
+      "uk_file": "tts/uk_c033497d041111fab4383205.mp3"
     }
   ],
   "vocabulary": [
