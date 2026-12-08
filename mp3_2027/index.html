@@ -180,6 +180,21 @@ li.empty{cursor:default;color:var(--mut);text-align:center;padding:12px}
 li.empty::before{content:none}
 ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
 </style>
+<style>
+#dlgSettings{box-sizing:border-box;width:min(100%,680px);height:100dvh;max-height:100%;max-width:100%;margin:auto;padding:14px;border-radius:12px}
+#dlgSettings[open]{display:flex;flex-direction:column;gap:12px}
+#dlgSettings header{min-height:40px;display:flex;align-items:center}
+#dlgSettings section{min-height:0;flex:1;overflow:auto}
+#lessonsPanel:not([hidden]){display:flex;flex-direction:column;gap:6px}
+#inFilter{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+#menuStatus{margin:0;color:var(--mut)}
+.menuRows{display:grid;align-content:start;gap:6px;overflow:auto}
+.menuRows button{text-align:start;overflow-wrap:anywhere}
+#menuTabs{display:flex;gap:4px;padding-bottom:env(safe-area-inset-bottom)}
+#menuTabs button{flex:1;padding-inline:3px}
+#menuTabs [aria-pressed=true]{background:var(--soft);border-color:var(--acc);color:var(--acc2)}
+@media(max-width:680px){#dlgSettings{border:0;border-radius:0}}
+</style>
 </head>
 <body>
 <div class="dialog">
@@ -194,6 +209,7 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
   </div>
   <div class="progress" aria-hidden="true"><i id="progBar"></i></div>
   <div class="bar" id="rowLegacyFlags">
+    <button id="btnListMenu" class="icon" type="button" aria-label="Меню уроків">☰</button>
     <button id="btnEn" class="flag" type="button" data-selected="0" aria-pressed="false">EN</button>
     <button id="btnUk" class="flag" type="button" data-selected="0" aria-pressed="false">UK</button>
     <span class="sp"></span>
@@ -221,10 +237,18 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
     <button id="btnPlayFromN" type="button">▶ Play from N</button>
   </div>
 </div></nav>
-<dialog id="dlgSettings">
-  <form method="dialog">
-    <button id="btnSettingsClose" value="cancel" type="submit" aria-label="Close">×</button>
-    <h2>Налаштування</h2>
+<dialog id="dlgSettings" aria-labelledby="menuHeading">
+  <header><h2 id="menuHeading">Уроки</h2>
+    <button id="btnSettingsClose" type="button" aria-label="Закрити">×</button>
+  </header>
+  <section id="lessonsPanel">
+    <input id="inFilter" type="search" aria-label="Пошук уроку" placeholder="Назва або ID уроку">
+    <p id="menuStatus" role="status"></p>
+    <button id="menuRetry" type="button" hidden>Повторити</button>
+    <div id="lessonList" class="menuRows"></div>
+  </section>
+  <section id="wordsPanel" hidden><div id="markedWords" class="menuRows"></div></section>
+  <section id="settingsPanel" hidden>
     <label>Розмітка слів
       <button id="btnMarkup" type="button" aria-pressed="false">Вимкнено</button>
     </label>
@@ -241,17 +265,21 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
     <label>Пауза 1 (оригінал → слово)<input id="inPause1" type="number" min="0" max="10" step="0.1" /></label>
     <label>Пауза 2 (слово → переклад)<input id="inPause2" type="number" min="0" max="10" step="0.1" /></label>
     <label>Пауза 3 (переклад → оригінал)<input id="inPause3" type="number" min="0" max="10" step="0.1" /></label>
-  </form>
+  </section>
+  <nav id="menuTabs" aria-label="Розділи меню">
+    <button data-panel="lessonsPanel">☰ Уроки</button>
+    <button data-panel="wordsPanel">☆ Позначки</button>
+    <button data-panel="settingsPanel">⚙ Налаштування</button>
+  </nav>
 </dialog>
 <script src="../yout_pl2/yu2_global_var.js"></script>
 <script>
 'use strict';
 
 // Ролик і його файли — відносно mp3_2027/ (сторінка живе в mp3_2027/index.html).
-const VIDEO_ID = '8VuKrXu49pc';
-const BASE = `${VIDEO_ID}/`;
-const MARKS_URL = `${BASE}marks.json`;
-
+let videoId = '';
+let lessonBase = '';
+let audioRequests = new AbortController();
 const LS_STEP_KEY = 'mp3_2027_stepIndex';
 const LS_EN_KEY = 'mp3_2027_showEn';
 const LS_UK_KEY = 'mp3_2027_showUk';
@@ -335,7 +363,9 @@ function bindMediaHandlers() {
     mediaSessionReady = true;
     return false;
   }
-  navigator.mediaSession.metadata = new MediaMetadata({ title: 'mp3_2027', artist: VIDEO_ID });
+  if (typeof MediaMetadata === 'function') {
+    navigator.mediaSession.metadata = new MediaMetadata({ title: elMediaLog.textContent, artist: videoId });
+  }
   for (const action of ['play', 'pause']) {
     try {
       navigator.mediaSession.setActionHandler(action, () => onMediaAction(action));
@@ -385,7 +415,12 @@ function clampIndex(index) {
 
 function readLocalSavedIndex() {
   try {
-    const raw = localStorage.getItem(LS_STEP_KEY);
+    const key = LS_STEP_KEY + '_' + videoId;
+    if (videoId === '8VuKrXu49pc' && localStorage.getItem(LS_STEP_KEY) !== null) {
+      if (localStorage.getItem(key) === null) localStorage.setItem(key, localStorage.getItem(LS_STEP_KEY));
+      localStorage.removeItem(LS_STEP_KEY);
+    }
+    const raw = localStorage.getItem(key);
     if (raw == null || raw === '') return -1;
     return clampIndex(raw);
   } catch {
@@ -411,7 +446,7 @@ function persistState(index) {
   if (stepIndex < 0) return;
   markSavedCard(stepIndex);
   try {
-    localStorage.setItem(LS_STEP_KEY, String(stepIndex));
+    localStorage.setItem(LS_STEP_KEY + '_' + videoId, String(stepIndex));
   } catch {
     // ignore
   }
@@ -446,6 +481,8 @@ function goToN() {
     return -1;
   }
   setPosInput(index);
+  persistState(index);
+  state.lastPlayedIndex = index;
   scrollCardIntoView(index);
   elCurrent.textContent = renderStepLabel(playList()[index], index);
   return index;
@@ -636,7 +673,7 @@ function markWord(span) {
 
 function cycleWord(span) {
   const key = span.dataset.key;
-  const form = span.textContent.replace(/[^\p{L}\p{M}]/gu, '');
+  const form = (span.dataset.form || span.textContent).replace(/[^\p{L}\p{M}]/gu, '');
   const from = words[key] ? words[key].status : '';
   const to = from === '' ? 'unknown' : from === 'unknown' ? 'known' : '';
   const at = new Date().toISOString();
@@ -652,9 +689,11 @@ function cycleWord(span) {
     to: to || 'none',
     at,
     page: 'mp3_2027',
-    videoId: VIDEO_ID,
+    videoId,
     sentence: li ? Number(li.dataset.n) : null,
   };
+  if (state.onlyUnknown) renderCardList();
+  renderMarkedWords();
   queueDb(async () => {
     await ensureSignedIn();
     const path = `${DB_WORDS}/${encodeURIComponent(key)}`;
@@ -677,6 +716,7 @@ async function syncWordsFromDb() {
     }
     writeLocalWords();
     renderCardList();
+    renderMarkedWords();
   } catch (err) {
     console.error('Load words failed', err);
   }
@@ -714,18 +754,18 @@ function clipBuffer(clip) {
   const key = `${clip.url}#${clip.bytes[0]}-${clip.bytes[1]}`;
   if (!state.clipCache.has(key)) {
     const job = (async () => {
-      const res = await fetch(clip.url, { headers: { Range: `bytes=${clip.bytes[0]}-${clip.bytes[1] - 1}` } });
+      const res = await fetch(clip.url, { signal: audioRequests.signal, headers: { Range: `bytes=${clip.bytes[0]}-${clip.bytes[1] - 1}` } });
       if (res.status !== 206) throw new Error(`Range ${clip.url}: HTTP ${res.status}`);
       return state.audioCtx.decodeAudioData(await res.arrayBuffer());
     })();
-    job.catch(() => state.clipCache.delete(key));
+    job.catch(() => { if (state.clipCache.get(key) === job) state.clipCache.delete(key); });
     state.clipCache.set(key, job);
   }
   return state.clipCache.get(key);
 }
 
 function sentenceClip(item) {
-  return { url: `${BASE}${state.marks.audio}`, bytes: item.bytes };
+  return { url: `${lessonBase}${state.marks.audio}`, bytes: item.bytes };
 }
 
 function prefetchClips(fromIndex) {
@@ -744,14 +784,14 @@ function prefetchClips(fromIndex) {
 }
 
 function insertBuffer(file) {
-  const url = `${BASE}${encodeURI(file)}`;
+  const url = `${lessonBase}${encodeURI(file)}`;
   if (!state.insertCache.has(url)) {
     const job = (async () => {
-      const res = await fetch(url);
+      const res = await fetch(url, { signal: audioRequests.signal });
       if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status}`);
       return state.audioCtx.decodeAudioData(await res.arrayBuffer());
     })();
-    job.catch(() => state.insertCache.delete(url));
+    job.catch(() => { if (state.insertCache.get(url) === job) state.insertCache.delete(url); });
     state.insertCache.set(url, job);
   }
   return state.insertCache.get(url);
@@ -852,6 +892,7 @@ async function playInserts(index, run) {
     if (!alive(run)) return;
     try {
       const [svBuf, ukBuf] = await Promise.all([insertBuffer(ins.sv_file), insertBuffer(ins.uk_file)]);
+      if (!alive(run)) return;
       elCurrent.textContent = `🔊 ${ins.form || ins.lemma} — ${ins.uk}`;
       await waitMs(state.pauses[0] * 1000);
       if (!alive(run)) return;
@@ -1013,12 +1054,6 @@ pauseInputs.forEach((input, i) => {
   });
 });
 
-document.getElementById('btnSettings').addEventListener('click', () => {
-  pauseInputs.forEach((input, i) => {
-    input.value = String(state.pauses[i]);
-  });
-  dlgSettings.showModal();
-});
 btnMarkup.addEventListener('click', () => applyMarkup(!state.markup));
 btnInserts.addEventListener('click', () => {
   applySetting('showInserts', btnInserts, LS_INSERTS_KEY, !state.showInserts);
@@ -1074,17 +1109,7 @@ window.addEventListener('pagehide', () => {
 });
 
 // ---- старт ----
-async function start() {
-  const res = await fetch(MARKS_URL);
-  if (!res.ok) throw new Error(`marks ${res.status}`);
-  state.marks = await res.json();
-  state.items = (state.marks.sentences || []).map((s) => ({
-    n: s.n,
-    text: s.text_sv,
-    en: s.text_en,
-    uk: s.text_uk,
-    bytes: s.bytes,
-  }));
+function initializePreferences() {
   words = readLocalWords();
   state.showEn = readFlag(LS_EN_KEY);
   state.showUk = readFlag(LS_UK_KEY);
@@ -1094,6 +1119,9 @@ async function start() {
   applyMarkup(readFlag(LS_MARKUP_KEY));
   applySetting('showInserts', btnInserts, LS_INSERTS_KEY, readFlag(LS_INSERTS_KEY));
   applySetting('onlyUnknown', btnOnlyUnknown, LS_ONLY_UNKNOWN_KEY, readFlag(LS_ONLY_UNKNOWN_KEY));
+}
+
+function showLesson() {
   document.getElementById('elTotal').textContent = `${state.items.length} речень · ${(state.marks.inserts || []).length} вставок`;
   renderCardList();
   inPos.min = '1';
@@ -1108,14 +1136,9 @@ async function start() {
     setPosInput(0);
     elCurrent.textContent = 'Ready.';
   }
-  syncWordsFromDb();
 }
-
-start().catch((err) => {
-  console.error(err);
-  elCurrent.textContent = `Load error: ${err.message}.`;
-});
 </script>
+<script src="lesson-menu.js"></script>
 <script>
 // UI-only additions: theme toggle + progress bar (no changes to original logic)
 (function(){
