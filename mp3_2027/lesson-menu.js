@@ -75,14 +75,18 @@ function lessonVocabulary(marks) {
 
 function renderMarkedWords() {
   if (byId('wordsPanel').hidden) return;
-  const known = vocabulary.filter(row => words[row.key]?.status === 'known');
+  const marked = vocabulary.filter(row => {
+    const status = words[row.key]?.status;
+    return status === 'known' || status === 'unknown';
+  });
+  const known = marked.filter(row => words[row.key]?.status === 'known');
   const list = byId('markedWords');
-  byId('wordAll').textContent = 'Усі ' + vocabulary.length;
+  byId('wordAll').textContent = 'Усі ' + marked.length;
   byId('wordAll').setAttribute('aria-pressed', String(!knownOnly));
   byId('wordKnown').textContent = '✓ ' + known.length;
   byId('wordKnown').setAttribute('aria-pressed', String(knownOnly));
-  byId('wordSummary').textContent = [elMediaLog.textContent, vocabulary.length + ' слів', '✓ ' + known.length].join(' · ');
-  const buttons = (knownOnly ? known : vocabulary).map(row => {
+  byId('wordSummary').textContent = [elMediaLog.textContent, 'Позначено: ' + marked.length, '✓ ' + known.length].join(' · ');
+  const buttons = (knownOnly ? known : marked).map(row => {
     const button = document.createElement('button');
     const selected = words[row.key]?.status === 'known';
     button.type = 'button';
@@ -105,7 +109,7 @@ function renderMarkedWords() {
     return button;
   });
   const scroll = list.scrollTop;
-  list.replaceChildren(...(buttons.length ? buttons : [knownOnly ? 'Ще немає відомих слів.' : 'Словник уроку порожній.']));
+  list.replaceChildren(...(buttons.length ? buttons : [knownOnly ? 'Ще немає відомих слів.' : 'У цьому уроці ще немає позначених слів.']));
   list.scrollTop = scroll;
 }
 
