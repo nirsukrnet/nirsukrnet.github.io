@@ -5,8 +5,8 @@
     {
       "n": 1,
       "text_sv": "När Leila flyttade till Sverige visste hon nästan ingenting om svenska jultraditioner.",
-      "text_en": "When Leila moved to Sweden, she knew almost nothing about Swedish Christmas traditions.",
-      "text_uk": "Коли Лейла переїхала до Швеції, вона майже нічого не знала про шведські різдвяні традиції.",
+      "text_en": "When Leila moved to Sweden knew she almost nothing about Swedish Christmas traditions.",
+      "text_uk": "Коли Leila переїхала до Швеції знала вона майже нічого про шведські різдвяні традиції.",
       "bytes": [
         0,
         37584
@@ -15,8 +15,8 @@
     {
       "n": 2,
       "text_sv": "Men en kall decemberdag upptäckte hon något som väckte många frågor.",
-      "text_en": "But one cold December day, she discovered something that raised many questions.",
-      "text_uk": "Але одного холодного грудневого дня вона виявила щось, що викликало багато запитань.",
+      "text_en": "But a cold December day discovered she something that awakened many questions.",
+      "text_uk": "Але одного холодного грудневого дня відкрила вона щось що збудило багато питань.",
       "bytes": [
         37584,
         72144
@@ -25,8 +25,8 @@
     {
       "n": 3,
       "text_sv": "Varför gick människor omkring i vita kläder och sjöng?",
-      "text_en": "Why were people walking around in white clothes and singing?",
-      "text_uk": "Чому люди ходили в білому одязі й співали?",
+      "text_en": "Why walked people around in white clothes and sang?",
+      "text_uk": "Чому ходили люди навколо у білому одязі і співали?",
       "bytes": [
         72144,
         96912
@@ -35,8 +35,8 @@
     {
       "n": 4,
       "text_sv": "Varför hade en kvinna ljus på huvudet?",
-      "text_en": "Why did a woman have candles on her head?",
-      "text_uk": "Чому в жінки на голові були свічки?",
+      "text_en": "Why had a woman candles on the head?",
+      "text_uk": "Чому мала одна жінка свічки на голові?",
       "bytes": [
         96912,
         115776
@@ -45,8 +45,8 @@
     {
       "n": 5,
       "text_sv": "Och varför verkade den här traditionen vara så viktig?",
-      "text_en": "And why did this tradition seem so important?",
-      "text_uk": "І чому ця традиція здавалася такою важливою?",
+      "text_en": "And why seemed this here tradition to be so important?",
+      "text_uk": "І чому здавалося ця ось традиція бути такою важливою?",
       "bytes": [
         115776,
         141264
@@ -55,8 +55,8 @@
     {
       "n": 6,
       "text_sv": "Men en fråga var viktigare än alla andra.",
-      "text_en": "But one question was more important than all the others.",
-      "text_uk": "Але одне запитання було важливішим за всі інші.",
+      "text_en": "But one question was more important than all others.",
+      "text_uk": "Але одне питання було важливішим ніж усі інші.",
       "bytes": [
         141264,
         164304
@@ -65,8 +65,8 @@
     {
       "n": 7,
       "text_sv": "Måste man vara svensk för att vara Lucia?",
-      "text_en": "Do you have to be Swedish to be Lucia?",
-      "text_uk": "Чи треба бути шведкою, щоб бути Люсією?",
+      "text_en": "Must one be Swedish in order infinitive marker to be Lucia?",
+      "text_uk": "Мусить людина бути шведкою для того маркер інфінітива бути Lucia?",
       "bytes": [
         164304,
         187776
@@ -75,8 +75,8 @@
     {
       "n": 8,
       "text_sv": "Leila visste inte att hon snart skulle få ett svar som förändrade hennes första vinter i Sverige.",
-      "text_en": "Leila didn't know that she would soon get an answer that would change her first winter in Sweden.",
-      "text_uk": "Лейла не знала, що незабаром отримає відповідь, яка змінить її першу зиму в Швеції.",
+      "text_en": "Leila knew not that she soon would get an answer that changed her first winter in Sweden.",
+      "text_uk": "Leila знала не що вона скоро мала б отримати одну відповідь яка змінила її першу зиму у Швеції.",
       "bytes": [
         187776,
         232704
@@ -86,7 +86,7 @@
       "n": 9,
       "text_sv": "Det var början av december.",
       "text_en": "It was the beginning of December.",
-      "text_uk": "Був початок грудня.",
+      "text_uk": "Це був початок від грудня.",
       "bytes": [
         232704,
         246384
@@ -96,7 +96,7 @@
       "n": 10,
       "text_sv": "Leila stod vid busshållplatsen i Uppsala.",
       "text_en": "Leila stood at the bus stop in Uppsala.",
-      "text_uk": "Лейла стояла на автобусній зупинці в Уппсалі.",
+      "text_uk": "Leila стояла біля автобусної зупинки в Uppsala.",
       "bytes": [
         246384,
         266832
@@ -105,8 +105,8 @@
     {
       "n": 11,
       "text_sv": "Hon drog halsduken närmare ansiktet.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She pulled the scarf closer to the face.",
+      "text_uk": "Вона потягнула шарф ближче до обличчя.",
       "bytes": [
         266832,
         288576
@@ -116,7 +116,7 @@
       "n": 12,
       "text_sv": "Det var bara tre på eftermiddagen, men himlen var redan mörk.",
       "text_en": "It was only three in the afternoon, but the sky was already dark.",
-      "text_uk": "Була лише третя година дня, але небо вже було темним.",
+      "text_uk": "Це було лише три по полудні, але небо було вже темне.",
       "bytes": [
         288576,
         316512
@@ -125,8 +125,8 @@
     {
       "n": 13,
       "text_sv": "För några månader sedan hade hon flyttat från Iran till Sverige.",
-      "text_en": "A few months earlier, she had moved from Iran to Sweden.",
-      "text_uk": "Кілька місяців тому вона переїхала з Ірану до Швеції.",
+      "text_en": "temporal marker a few months ago had she moved from Iran to Sweden.",
+      "text_uk": "часовий маркер кілька місяців тому була вона переїхала з Ірану до Швеції.",
       "bytes": [
         316512,
         341424
@@ -135,8 +135,8 @@
     {
       "n": 14,
       "text_sv": "Hon var tjugofyra år och studerade svenska på SFI.",
-      "text_en": "She was twenty-four and studying Swedish at SFI.",
-      "text_uk": "Їй було двадцять чотири роки, і вона вивчала шведську на SFI.",
+      "text_en": "She was twenty-four years and studied Swedish at SFI.",
+      "text_uk": "Вона була двадцятичотирьох років і вивчала шведську на SFI.",
       "bytes": [
         341424,
         370080
@@ -145,8 +145,8 @@
     {
       "n": 15,
       "text_sv": "Det mesta var fortfarande nytt.",
-      "text_en": "Most things were still new.",
-      "text_uk": "Майже все було ще новим.",
+      "text_en": "The most was still new.",
+      "text_uk": "Те більшість було все ще новим.",
       "bytes": [
         370080,
         386496
@@ -155,8 +155,8 @@
     {
       "n": 16,
       "text_sv": "Bussarna, maten, det kalla vädret och alla människor som verkade veta exakt vad de skulle göra, även när Leila själv inte förstod någonting.",
-      "text_en": "The buses, the food, the cold weather, and all the people who seemed to know exactly what to do, even when Leila herself didn't understand a thing.",
-      "text_uk": "Автобуси, їжа, холодна погода й усі ті люди, які, здавалося, точно знали, що робити, навіть коли сама Лейла нічого не розуміла.",
+      "text_en": "The buses, the food, the cold weather and all people who seemed to know exactly what they should do, even when Leila herself not understood anything.",
+      "text_uk": "Автобуси, їжа, та холодна погода і всі люди які здавалося знати точно що вони мали робити, навіть коли Leila сама не розуміла нічого.",
       "bytes": [
         386496,
         462816
@@ -165,8 +165,8 @@
     {
       "n": 17,
       "text_sv": "Den här dagen hade hon sett något märkligt på vägen hem.",
-      "text_en": "That day she had seen something strange on the way home.",
-      "text_uk": "Того дня по дорозі додому вона побачила щось дивне.",
+      "text_en": "This here day had she seen something strange on the way home.",
+      "text_uk": "Цього ось дня була вона бачила щось дивне на дорозі додому.",
       "bytes": [
         462816,
         488016
@@ -175,8 +175,8 @@
     {
       "n": 18,
       "text_sv": "I ett skyltfönster stod en bild av en ung kvinna.",
-      "text_en": "In a shop window there was a picture of a young woman.",
-      "text_uk": "У вітрині магазину була світлина молодої жінки.",
+      "text_en": "In a shop window stood a picture of a young woman.",
+      "text_uk": "У одній вітрині стояла одна картина від однієї молодої жінки.",
       "bytes": [
         488016,
         513360
@@ -185,8 +185,8 @@
     {
       "n": 19,
       "text_sv": "Hon hade en vit klänning och en krona med ljus på huvudet.",
-      "text_en": "She was wearing a white dress and a crown with candles on her head.",
-      "text_uk": "На ній була біла сукня і корона зі свічками на голові.",
+      "text_en": "She had a white dress and a crown with candles on the head.",
+      "text_uk": "Вона мала одну білу сукню і одну корону з свічками на голові.",
       "bytes": [
         513360,
         540576
@@ -195,8 +195,8 @@
     {
       "n": 20,
       "text_sv": "Under bilden stod det: \"Lucia, trettonde december\".",
-      "text_en": "Under the picture it said: \"Lucia, December thirteenth\".",
-      "text_uk": "Під світлиною було написано: «Люсія, тринадцяте грудня».",
+      "text_en": "Under the picture stood it: \" Lucia, thirteenth December \".",
+      "text_uk": "Під картиною стояло це: \" Lucia, тринадцяте грудня \".",
       "bytes": [
         540576,
         572832
@@ -206,7 +206,7 @@
       "n": 21,
       "text_sv": "Leila stannade framför fönstret.",
       "text_en": "Leila stopped in front of the window.",
-      "text_uk": "Лейла зупинилася перед вітриною.",
+      "text_uk": "Leila зупинилася перед вікном.",
       "bytes": [
         572832,
         589536
@@ -215,8 +215,8 @@
     {
       "n": 22,
       "text_sv": "Hon förstod inte.",
-      "text_en": "She didn't understand.",
-      "text_uk": "Вона не розуміла.",
+      "text_en": "She understood not.",
+      "text_uk": "Вона зрозуміла не.",
       "bytes": [
         589536,
         599616
@@ -226,7 +226,7 @@
       "n": 23,
       "text_sv": "Var det en religiös fest?",
       "text_en": "Was it a religious festival?",
-      "text_uk": "Це було релігійне свято?",
+      "text_uk": "Було це одне релігійне свято?",
       "bytes": [
         599616,
         613584
@@ -236,7 +236,7 @@
       "n": 24,
       "text_sv": "En konsert?",
       "text_en": "A concert?",
-      "text_uk": "Концерт?",
+      "text_uk": "Один концерт?",
       "bytes": [
         613584,
         619344
@@ -246,7 +246,7 @@
       "n": 25,
       "text_sv": "Eller kanske en gammal svensk tradition?",
       "text_en": "Or maybe an old Swedish tradition?",
-      "text_uk": "Чи, може, стара шведська традиція?",
+      "text_uk": "Або можливо одна стара шведська традиція?",
       "bytes": [
         619344,
         642240
@@ -255,8 +255,8 @@
     {
       "n": 26,
       "text_sv": "På kvällen visade hon bilden för sin vän Emma.",
-      "text_en": "That evening she showed the picture to her friend Emma.",
-      "text_uk": "Того вечора вона показала світлину своїй подрузі Еммі.",
+      "text_en": "In the evening showed she the picture to her friend Emma.",
+      "text_uk": "У вечір показала вона картину для своєї подруги Emma.",
       "bytes": [
         642240,
         665856
@@ -266,7 +266,7 @@
       "n": 27,
       "text_sv": "Emma tittade på mobilen.",
       "text_en": "Emma looked at the phone.",
-      "text_uk": "Емма подивилася на телефон.",
+      "text_uk": "Emma глянула на телефон.",
       "bytes": [
         665856,
         678528
@@ -275,8 +275,8 @@
     {
       "n": 28,
       "text_sv": "Åh, det är Lucia!",
-      "text_en": "Oh, that's Lucia!",
-      "text_uk": "О, це Люсія!",
+      "text_en": "Oh, it is Lucia!",
+      "text_uk": "О, це є Lucia!",
       "bytes": [
         678528,
         693216
@@ -285,8 +285,8 @@
     {
       "n": 29,
       "text_sv": "\"Jag ser det\", sa Leila.",
-      "text_en": "\"I can see that,\" said Leila.",
-      "text_uk": "«Це я бачу», — сказала Лейла.",
+      "text_en": "\" I see it \", said Leila.",
+      "text_uk": "\" Я бачу це \", сказала Leila.",
       "bytes": [
         693216,
         706176
@@ -295,8 +295,8 @@
     {
       "n": 30,
       "text_sv": "\"Men vem är hon?\"",
-      "text_en": "\"But who is she?\"",
-      "text_uk": "«Але хто вона?»",
+      "text_en": "\" But who is she? \"",
+      "text_uk": "\" Але хто є вона? \"",
       "bytes": [
         706176,
         719136
@@ -306,7 +306,7 @@
       "n": 31,
       "text_sv": "Emma log.",
       "text_en": "Emma smiled.",
-      "text_uk": "Емма посміхнулася.",
+      "text_uk": "Emma усміхнулася.",
       "bytes": [
         719136,
         727920
@@ -315,8 +315,8 @@
     {
       "n": 32,
       "text_sv": "Det är lite svårt att förklara, men vi firar Lucia varje år den trettonde december.",
-      "text_en": "It's a bit hard to explain, but we celebrate Lucia every year on the thirteenth of December.",
-      "text_uk": "Це трохи важко пояснити, але ми святкуємо Люсію щороку тринадцятого грудня.",
+      "text_en": "It is a bit hard infinitive marker to explain, but we celebrate Lucia every year the thirteenth December.",
+      "text_uk": "Це є трохи важко маркер інфінітива пояснити, але ми святкуємо Lucia кожного року того тринадцятого грудня.",
       "bytes": [
         727920,
         766800
@@ -335,8 +335,8 @@
     {
       "n": 34,
       "text_sv": "Det handlar mycket om ljus.",
-      "text_en": "It's a lot about light.",
-      "text_uk": "Це багато в чому про світло.",
+      "text_en": "It deals a lot about light.",
+      "text_uk": "Це стосується багато про світло.",
       "bytes": [
         775728,
         786528
@@ -345,8 +345,8 @@
     {
       "n": 35,
       "text_sv": "December är så mörk här och under Lucia sjunger människor tillsammans och tänder ljus.",
-      "text_en": "December is so dark here, and during Lucia people sing together and light candles.",
-      "text_uk": "Грудень тут такий темний, і на Люсію люди співають разом і запалюють свічки.",
+      "text_en": "December is so dark here and during Lucia sing people together and light candles.",
+      "text_uk": "Грудень є такий темний тут і під час Lucia співають люди разом і запалюють свічки.",
       "bytes": [
         786528,
         828000
@@ -355,8 +355,8 @@
     {
       "n": 36,
       "text_sv": "Men varför har kvinnan ljus på huvudet?",
-      "text_en": "But why does the woman have candles on her head?",
-      "text_uk": "Але чому в жінки на голові свічки?",
+      "text_en": "But why has the woman candles on the head?",
+      "text_uk": "Але чому має жінка свічки на голові?",
       "bytes": [
         828000,
         848736
@@ -365,8 +365,8 @@
     {
       "n": 37,
       "text_sv": "Det hör till traditionen.",
-      "text_en": "It's part of the tradition.",
-      "text_uk": "Це частина традиції.",
+      "text_en": "It belongs to the tradition.",
+      "text_uk": "Це належить до традиції.",
       "bytes": [
         848736,
         860112
@@ -375,8 +375,8 @@
     {
       "n": 38,
       "text_sv": "Lucia går ofta först i ett Luciatåg.",
-      "text_en": "Lucia often walks first in a Lucia procession.",
-      "text_uk": "Люсія часто йде першою в процесії Люсії.",
+      "text_en": "Lucia goes often first in a Lucia procession.",
+      "text_uk": "Lucia йде часто першою у одному люційному ході.",
       "bytes": [
         860112,
         877248
@@ -386,7 +386,7 @@
       "n": 39,
       "text_sv": "Bakom henne kommer andra personer som sjunger.",
       "text_en": "Behind her come other people who sing.",
-      "text_uk": "Позаду неї йдуть інші люди, які співають.",
+      "text_uk": "Позаду неї йдуть інші особи які співають.",
       "bytes": [
         877248,
         898128
@@ -396,7 +396,7 @@
       "n": 40,
       "text_sv": "Leila tittade på bilden igen.",
       "text_en": "Leila looked at the picture again.",
-      "text_uk": "Лейла знову подивилася на світлину.",
+      "text_uk": "Leila глянула на картину знову.",
       "bytes": [
         898128,
         915840
@@ -405,8 +405,8 @@
     {
       "n": 41,
       "text_sv": "Måste hon se ut på ett särskilt sätt?",
-      "text_en": "Does she have to look a certain way?",
-      "text_uk": "Чи вона має виглядати певним чином?",
+      "text_en": "Must she look out in a particular way?",
+      "text_uk": "Мусить вона виглядати назовні на один особливий спосіб?",
       "bytes": [
         915840,
         937440
@@ -415,8 +415,8 @@
     {
       "n": 42,
       "text_sv": "Emma blev tyst en stund.",
-      "text_en": "Emma went quiet for a moment.",
-      "text_uk": "Емма на мить замовкла.",
+      "text_en": "Emma became silent a while.",
+      "text_uk": "Emma стала тихою одну мить.",
       "bytes": [
         937440,
         950544
@@ -425,8 +425,8 @@
     {
       "n": 43,
       "text_sv": "Vad menar du?",
-      "text_en": "What do you mean?",
-      "text_uk": "Що ти маєш на увазі?",
+      "text_en": "What mean you?",
+      "text_uk": "Що маєш на увазі ти?",
       "bytes": [
         950544,
         958320
@@ -435,8 +435,8 @@
     {
       "n": 44,
       "text_sv": "Jag menar, måste man vara svensk för att vara Lucia?",
-      "text_en": "I mean, do you have to be Swedish to be Lucia?",
-      "text_uk": "Тобто чи треба бути шведкою, щоб бути Люсією?",
+      "text_en": "I mean, must one be Swedish in order infinitive marker to be Lucia?",
+      "text_uk": "Я маю на увазі, мусить людина бути шведкою для того маркер інфінітива бути Lucia?",
       "bytes": [
         958320,
         991008
@@ -445,8 +445,8 @@
     {
       "n": 45,
       "text_sv": "Emma skakade på huvudet.",
-      "text_en": "Emma shook her head.",
-      "text_uk": "Емма похитала головою.",
+      "text_en": "Emma shook on the head.",
+      "text_uk": "Emma похитала на голові.",
       "bytes": [
         991008,
         1005120
@@ -455,8 +455,8 @@
     {
       "n": 46,
       "text_sv": "Nej, inte som en allmän regel.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "No, not as a general rule.",
+      "text_uk": "Ні, не як одне загальне правило.",
       "bytes": [
         1005120,
         1023408
@@ -465,8 +465,8 @@
     {
       "n": 47,
       "text_sv": "Men olika grupper bestämmer själva hur de ordnar sitt Luciatåg.",
-      "text_en": "But different groups decide for themselves how they organize their Lucia procession.",
-      "text_uk": "Але різні групи самі вирішують, як організувати свою процесію Люсії.",
+      "text_en": "But different groups decide themselves how they arrange their Lucia procession.",
+      "text_uk": "Але різні групи вирішують самі як вони влаштовують свій люційний хід.",
       "bytes": [
         1023408,
         1050336
@@ -476,7 +476,7 @@
       "n": 48,
       "text_sv": "Leila nickade.",
       "text_en": "Leila nodded.",
-      "text_uk": "Лейла кивнула.",
+      "text_uk": "Leila кивнула.",
       "bytes": [
         1050336,
         1061280
@@ -485,8 +485,8 @@
     {
       "n": 49,
       "text_sv": "Hon ville fråga mer, men Emma tittade plötsligt på klockan.",
-      "text_en": "She wanted to ask more, but Emma suddenly looked at the clock.",
-      "text_uk": "Вона хотіла запитати ще, але Емма раптом подивилася на годинник.",
+      "text_en": "She wanted to ask more, but Emma looked suddenly at the clock.",
+      "text_uk": "Вона хотіла запитати більше, але Emma глянула раптом на годинник.",
       "bytes": [
         1061280,
         1087200
@@ -495,8 +495,8 @@
     {
       "n": 50,
       "text_sv": "Oj, jag måste gå.",
-      "text_en": "Oh, I have to go.",
-      "text_uk": "О, мені треба йти.",
+      "text_en": "Oh, I must go.",
+      "text_uk": "Ой, я мушу йти.",
       "bytes": [
         1087200,
         1099728
@@ -505,8 +505,8 @@
     {
       "n": 51,
       "text_sv": "Vi har körövning i kväll.",
-      "text_en": "We have choir practice tonight.",
-      "text_uk": "Сьогодні ввечері в нас репетиція хору.",
+      "text_en": "We have choir practice this evening.",
+      "text_uk": "Ми маємо хорову репетицію цього вечора.",
       "bytes": [
         1099728,
         1113552
@@ -516,7 +516,7 @@
       "n": 52,
       "text_sv": "Körövning?",
       "text_en": "Choir practice?",
-      "text_uk": "Репетиція хору?",
+      "text_uk": "Хорова репетиція?",
       "bytes": [
         1113552,
         1122768
@@ -525,8 +525,8 @@
     {
       "n": 53,
       "text_sv": "Ja, jag sjunger i en kör på Kulturhuset.",
-      "text_en": "Yes, I sing in a choir at Kulturhuset.",
-      "text_uk": "Так, я співаю в хорі в Kulturhuset.",
+      "text_en": "Yes, I sing in a choir at the Culture House.",
+      "text_uk": "Так, я співаю у одному хорі в Kulturhuset.",
       "bytes": [
         1122768,
         1142496
@@ -535,8 +535,8 @@
     {
       "n": 54,
       "text_sv": "Vi övar inför Lucia.",
-      "text_en": "We're practicing for Lucia.",
-      "text_uk": "Ми репетируємо до Люсії.",
+      "text_en": "We practice ahead of Lucia.",
+      "text_uk": "Ми репетируємо перед Lucia.",
       "bytes": [
         1142496,
         1155456
@@ -545,8 +545,8 @@
     {
       "n": 55,
       "text_sv": "Hon tog på sig jackan.",
-      "text_en": "She put on her jacket.",
-      "text_uk": "Вона вдягнула куртку.",
+      "text_en": "She put on herself the jacket.",
+      "text_uk": "Вона одягнула на себе куртку.",
       "bytes": [
         1155456,
         1167408
@@ -556,7 +556,7 @@
       "n": 56,
       "text_sv": "Du kan följa med om du vill.",
       "text_en": "You can come along if you want.",
-      "text_uk": "Можеш піти зі мною, якщо хочеш.",
+      "text_uk": "Ти можеш піти з якщо ти хочеш.",
       "bytes": [
         1167408,
         1178928
@@ -566,7 +566,7 @@
       "n": 57,
       "text_sv": "Leila skrattade nervöst.",
       "text_en": "Leila laughed nervously.",
-      "text_uk": "Лейла нервово засміялася.",
+      "text_uk": "Leila засміялася нервово.",
       "bytes": [
         1178928,
         1193616
@@ -575,7 +575,7 @@
     {
       "n": 58,
       "text_sv": "Jag?",
-      "text_en": "Me?",
+      "text_en": "I?",
       "text_uk": "Я?",
       "bytes": [
         1193616,
@@ -586,7 +586,7 @@
       "n": 59,
       "text_sv": "Sjunga på svenska?",
       "text_en": "Sing in Swedish?",
-      "text_uk": "Співати шведською?",
+      "text_uk": "Співати на шведській?",
       "bytes": [
         1199088,
         1212624
@@ -596,7 +596,7 @@
       "n": 60,
       "text_sv": "Varför inte?",
       "text_en": "Why not?",
-      "text_uk": "Чому б ні?",
+      "text_uk": "Чому ні?",
       "bytes": [
         1212624,
         1220256
@@ -605,8 +605,8 @@
     {
       "n": 61,
       "text_sv": "Du sa ju att du tycker om att sjunga.",
-      "text_en": "You did say you like to sing.",
-      "text_uk": "Ти ж казала, що любиш співати.",
+      "text_en": "You said after all that you like about infinitive marker to sing.",
+      "text_uk": "Ти сказала ж що ти любиш про маркер інфінітива співати.",
       "bytes": [
         1220256,
         1233648
@@ -615,8 +615,8 @@
     {
       "n": 62,
       "text_sv": "Ja, men jag kan inte sångerna.",
-      "text_en": "Yes, but I don't know the songs.",
-      "text_uk": "Так, але я не знаю пісень.",
+      "text_en": "Yes, but I know not the songs.",
+      "text_uk": "Так, але я знаю не пісні.",
       "bytes": [
         1233648,
         1251936
@@ -625,8 +625,8 @@
     {
       "n": 63,
       "text_sv": "Det kan du lära dig.",
-      "text_en": "You can learn them.",
-      "text_uk": "Ти можеш їх вивчити.",
+      "text_en": "That can you learn yourself.",
+      "text_uk": "Це можеш ти навчитися себе.",
       "bytes": [
         1251936,
         1263456
@@ -636,7 +636,7 @@
       "n": 64,
       "text_sv": "Leila tittade på Emma.",
       "text_en": "Leila looked at Emma.",
-      "text_uk": "Лейла подивилася на Емму.",
+      "text_uk": "Leila глянула на Emma.",
       "bytes": [
         1263456,
         1275408
@@ -645,8 +645,8 @@
     {
       "n": 65,
       "text_sv": "Det var länge sedan hon hade sjungit tillsammans med andra människor.",
-      "text_en": "It had been a long time since she had sung together with other people.",
-      "text_uk": "Вона вже давно не співала разом з іншими людьми.",
+      "text_en": "It was long since she had sung together with other people.",
+      "text_uk": "Це було давно відтоді вона була співала разом з іншими людьми.",
       "bytes": [
         1275408,
         1298880
@@ -655,8 +655,8 @@
     {
       "n": 66,
       "text_sv": "Hemma i Iran brukade hon sjunga med sin syster när de lagade mat.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "At home in Iran used to she sing with her sister when they cooked food.",
+      "text_uk": "Вдома в Ірані бувало вона співати з своєю сестрою коли вони готували їжу.",
       "bytes": [
         1298880,
         1327248
@@ -665,8 +665,8 @@
     {
       "n": 67,
       "text_sv": "I Sverige sjöng hon nästan aldrig.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "In Sweden sang she almost never.",
+      "text_uk": "У Швеції співала вона майже ніколи.",
       "bytes": [
         1327248,
         1344096
@@ -675,8 +675,8 @@
     {
       "n": 68,
       "text_sv": "Till slut sa hon: \"Okej, men bara för att titta.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "At last said she: \" Okay, but only in order infinitive marker to watch. \"",
+      "text_uk": "До кінець сказала вона: \" Окей, але лише для того маркер інфінітива подивитися. \"",
       "bytes": [
         1344096,
         1370880
@@ -685,8 +685,8 @@
     {
       "n": 69,
       "text_sv": "Kulturhuset låg nära centrum.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The Culture House lay near the center.",
+      "text_uk": "Kulturhuset лежав близько центру.",
       "bytes": [
         1370880,
         1392048
@@ -695,8 +695,8 @@
     {
       "n": 70,
       "text_sv": "När Leila och Emma kom dit hördes musik från ett stort rum.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "When Leila and Emma came there was heard music from a large room.",
+      "text_uk": "Коли Leila і Emma прийшли туди чулася музика з однієї великої кімнати.",
       "bytes": [
         1392048,
         1419408
@@ -705,8 +705,8 @@
     {
       "n": 71,
       "text_sv": "Ungefär femton personer stod i en halvcirkel.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "More or less fifteen people stood in a semicircle.",
+      "text_uk": "Приблизно п'ятнадцять осіб стояли у одному півколі.",
       "bytes": [
         1419408,
         1439424
@@ -715,8 +715,8 @@
     {
       "n": 72,
       "text_sv": "Några höll papper med sångtexter.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Some held papers with song lyrics.",
+      "text_uk": "Дехто тримав папір з текстами пісень.",
       "bytes": [
         1439424,
         1459296
@@ -725,8 +725,8 @@
     {
       "n": 73,
       "text_sv": "En kvinna satt vid ett piano.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "A woman sat at a piano.",
+      "text_uk": "Одна жінка сиділа біля одного піаніно.",
       "bytes": [
         1459296,
         1472256
@@ -735,8 +735,8 @@
     {
       "n": 74,
       "text_sv": "\"Hej Emma\", sa kvinnan.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Hi Emma \", said the woman.",
+      "text_uk": "\" Привіт Emma \", сказала жінка.",
       "bytes": [
         1472256,
         1486080
@@ -745,8 +745,8 @@
     {
       "n": 75,
       "text_sv": "\"Och vem har du med dig?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" And who have you with you? \"",
+      "text_uk": "\" І кого маєш ти з собою? \"",
       "bytes": [
         1486080,
         1497168
@@ -755,8 +755,8 @@
     {
       "n": 76,
       "text_sv": "\"Det här är Leila, min vän.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" This here is Leila, my friend. \"",
+      "text_uk": "\" Це ось є Leila, моя подруга. \"",
       "bytes": [
         1497168,
         1512000
@@ -765,8 +765,8 @@
     {
       "n": 77,
       "text_sv": "\"Välkommen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Welcome.",
+      "text_uk": "\" Ласкаво просимо.",
       "bytes": [
         1512000,
         1519344
@@ -775,8 +775,8 @@
     {
       "n": 78,
       "text_sv": "Jag heter Karin.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "I am called Karin.",
+      "text_uk": "Я називаюся Karin.",
       "bytes": [
         1519344,
         1527552
@@ -785,8 +785,8 @@
     {
       "n": 79,
       "text_sv": "Vill du sjunga med oss?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Want you to sing with us? \"",
+      "text_uk": "Хочеш ти співати з нами? \"",
       "bytes": [
         1527552,
         1537920
@@ -795,8 +795,8 @@
     {
       "n": 80,
       "text_sv": "Leila kände hur ansiktet blev varmt.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila felt how the face became warm.",
+      "text_uk": "Leila відчула як обличчя стало теплим.",
       "bytes": [
         1537920,
         1557216
@@ -805,8 +805,8 @@
     {
       "n": 81,
       "text_sv": "\"Jag kan inte svenska så bra.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I can not Swedish so well. \"",
+      "text_uk": "\" Я вмію не шведську так добре. \"",
       "bytes": [
         1557216,
         1572192
@@ -815,8 +815,8 @@
     {
       "n": 82,
       "text_sv": "\"Det gör ingenting.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" It does nothing.",
+      "text_uk": "\" Це робить нічого.",
       "bytes": [
         1572192,
         1581120
@@ -825,8 +825,8 @@
     {
       "n": 83,
       "text_sv": "Vi kan börja tillsammans.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "We can begin together. \"",
+      "text_uk": "Ми можемо почати разом. \"",
       "bytes": [
         1581120,
         1594080
@@ -835,8 +835,8 @@
     {
       "n": 84,
       "text_sv": "Karin gav henne ett papper.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Karin gave her a paper.",
+      "text_uk": "Karin дала їй один папір.",
       "bytes": [
         1594080,
         1606608
@@ -845,8 +845,8 @@
     {
       "n": 85,
       "text_sv": "Leila ställde sig bredvid Emma.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila placed herself beside Emma.",
+      "text_uk": "Leila поставила себе поруч Emma.",
       "bytes": [
         1606608,
         1621728
@@ -855,8 +855,8 @@
     {
       "n": 86,
       "text_sv": "Pianot började spela.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The piano began to play.",
+      "text_uk": "Піаніно почало грати.",
       "bytes": [
         1621728,
         1635264
@@ -865,8 +865,8 @@
     {
       "n": 87,
       "text_sv": "Alla andra sjöng direkt.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "All others sang at once.",
+      "text_uk": "Усі інші співали одразу.",
       "bytes": [
         1635264,
         1648800
@@ -875,8 +875,8 @@
     {
       "n": 88,
       "text_sv": "Leila försökte följa med, men orden kom för snabbt.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila tried to follow along, but the words came too fast.",
+      "text_uk": "Leila спробувала слідувати з, але слова йшли надто швидко.",
       "bytes": [
         1648800,
         1672848
@@ -885,8 +885,8 @@
     {
       "n": 89,
       "text_sv": "Hon hörde ord som hon kände igen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She heard words that she knew again.",
+      "text_uk": "Вона чула слова які вона знала знову.",
       "bytes": [
         1672848,
         1688400
@@ -895,8 +895,8 @@
     {
       "n": 90,
       "text_sv": "Natt, ljus, mörker.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Night, light, darkness.",
+      "text_uk": "Ніч, світло, темрява.",
       "bytes": [
         1688400,
         1711296
@@ -905,8 +905,8 @@
     {
       "n": 91,
       "text_sv": "Men andra ord var helt nya.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "But other words were completely new.",
+      "text_uk": "Але інші слова були зовсім новими.",
       "bytes": [
         1711296,
         1728144
@@ -915,8 +915,8 @@
     {
       "n": 92,
       "text_sv": "När sången var slut böjde hon sig mot Emma.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "When the song was over bent she herself toward Emma.",
+      "text_uk": "Коли пісня була скінчена нахилила вона себе до Emma.",
       "bytes": [
         1728144,
         1746432
@@ -925,8 +925,8 @@
     {
       "n": 93,
       "text_sv": "\"Det här är svårt.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" This here is hard. \"",
+      "text_uk": "\" Це ось є важко. \"",
       "bytes": [
         1746432,
         1753344
@@ -935,8 +935,8 @@
     {
       "n": 94,
       "text_sv": "\"Ja, första gången är det svårt.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Yes, first time is it hard. \"",
+      "text_uk": "\" Так, перший раз є це важко. \"",
       "bytes": [
         1753344,
         1771344
@@ -945,8 +945,8 @@
     {
       "n": 95,
       "text_sv": "\"Alla andra kan redan allt.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" All others know already everything. \"",
+      "text_uk": "\" Усі інші знають вже все. \"",
       "bytes": [
         1771344,
         1789056
@@ -955,8 +955,8 @@
     {
       "n": 96,
       "text_sv": "\"De flesta har sjungit sångerna sedan de var barn.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" The most have sung the songs since they were children. \"",
+      "text_uk": "\" Ті більшість мають співали пісні відтоді вони були дітьми. \"",
       "bytes": [
         1789056,
         1811232
@@ -965,8 +965,8 @@
     {
       "n": 97,
       "text_sv": "Det gjorde inte Leila lugnare.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "That made not Leila calmer.",
+      "text_uk": "Це зробило не Leila спокійнішою.",
       "bytes": [
         1811232,
         1827072
@@ -975,8 +975,8 @@
     {
       "n": 98,
       "text_sv": "Under nästa sång uttalade hon flera ord fel.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "During the next song pronounced she several words wrong.",
+      "text_uk": "Під час наступної пісні вимовила вона кілька слів неправильно.",
       "bytes": [
         1827072,
         1850256
@@ -985,8 +985,8 @@
     {
       "n": 99,
       "text_sv": "Hon tappade bort sig och började sjunga när de andra var tysta.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She lost away herself and began to sing when the others were silent.",
+      "text_uk": "Вона загубила геть себе і почала співати коли ті інші були тихими.",
       "bytes": [
         1850256,
         1876896
@@ -995,8 +995,8 @@
     {
       "n": 100,
       "text_sv": "En man framför henne vände sig om.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "A man in front of her turned himself around.",
+      "text_uk": "Один чоловік перед нею повернув себе навколо.",
       "bytes": [
         1876896,
         1893312
@@ -1005,8 +1005,8 @@
     {
       "n": 101,
       "text_sv": "Leila slutade genast.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila stopped at once.",
+      "text_uk": "Leila припинила одразу.",
       "bytes": [
         1893312,
         1907136
@@ -1015,8 +1015,8 @@
     {
       "n": 102,
       "text_sv": "Hade hon stört honom?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Had she disturbed him?",
+      "text_uk": "Чи була вона потурбувала його?",
       "bytes": [
         1907136,
         1920240
@@ -1025,8 +1025,8 @@
     {
       "n": 103,
       "text_sv": "När övningen var slut tog hon sin jacka.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "When the practice was over took she her jacket.",
+      "text_uk": "Коли репетиція була скінчена взяла вона свою куртку.",
       "bytes": [
         1920240,
         1936800
@@ -1035,8 +1035,8 @@
     {
       "n": 104,
       "text_sv": "\"Jag tror inte att jag kommer tillbaka\", viskade hon till Emma.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I think not that I come back \", whispered she to Emma.",
+      "text_uk": "\" Я думаю не що я прийду назад \", прошепотіла вона до Emma.",
       "bytes": [
         1936800,
         1964880
@@ -1045,8 +1045,8 @@
     {
       "n": 105,
       "text_sv": "\"Varför inte?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Why not? \"",
+      "text_uk": "\" Чому ні? \"",
       "bytes": [
         1964880,
         1973952
@@ -1055,8 +1055,8 @@
     {
       "n": 106,
       "text_sv": "\"Jag passar inte här.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I fit not here. \"",
+      "text_uk": "\" Я пасую не тут. \"",
       "bytes": [
         1973952,
         1987488
@@ -1065,8 +1065,8 @@
     {
       "n": 107,
       "text_sv": "Emma såg förvånad ut.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Emma looked surprised out.",
+      "text_uk": "Emma виглядала здивованою назовні.",
       "bytes": [
         1987488,
         2000448
@@ -1075,8 +1075,8 @@
     {
       "n": 108,
       "text_sv": "\"Men du har bara varit här en gång.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" But you have only been here one time. \"",
+      "text_uk": "\" Але ти маєш лише була тут один раз. \"",
       "bytes": [
         2000448,
         2015280
@@ -1085,8 +1085,8 @@
     {
       "n": 109,
       "text_sv": "\"Precis.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Exactly.",
+      "text_uk": "\" Саме так.",
       "bytes": [
         2015280,
         2022768
@@ -1095,8 +1095,8 @@
     {
       "n": 110,
       "text_sv": "Och jag gjorde redan fel.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "And I did already wrong. \"",
+      "text_uk": "І я зробила вже помилку. \"",
       "bytes": [
         2022768,
         2036880
@@ -1105,8 +1105,8 @@
     {
       "n": 111,
       "text_sv": "Då hörde de någon bakom sig.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Then heard they someone behind themselves.",
+      "text_uk": "Тоді почули вони когось позаду себе.",
       "bytes": [
         2036880,
         2051712
@@ -1115,8 +1115,8 @@
     {
       "n": 112,
       "text_sv": "\"Leila?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Leila? \"",
+      "text_uk": "\" Leila? \"",
       "bytes": [
         2051712,
         2059776
@@ -1125,8 +1125,8 @@
     {
       "n": 113,
       "text_sv": "Det var mannen som hade vänt sig om under sången.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "It was the man who had turned himself around during the song.",
+      "text_uk": "Це був чоловік який був повернув себе навколо під час пісні.",
       "bytes": [
         2059776,
         2079504
@@ -1135,8 +1135,8 @@
     {
       "n": 114,
       "text_sv": "\"Förlåt om jag störde dig tidigare\", sa han.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Sorry if I disturbed you earlier \", said he.",
+      "text_uk": "\" Вибач якщо я потурбував тебе раніше \", сказав він.",
       "bytes": [
         2079504,
         2097792
@@ -1145,8 +1145,8 @@
     {
       "n": 115,
       "text_sv": "\"Jag letade efter rätt sida i mitt papper.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I looked for right page in my paper.",
+      "text_uk": "\" Я шукав за правильною сторінкою у моєму папері.",
       "bytes": [
         2097792,
         2114928
@@ -1155,8 +1155,8 @@
     {
       "n": 116,
       "text_sv": "Jag såg att du hade hittat den.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "I saw that you had found it. \"",
+      "text_uk": "Я бачив що ти була знайшла її. \"",
       "bytes": [
         2114928,
         2130480
@@ -1165,8 +1165,8 @@
     {
       "n": 117,
       "text_sv": "Leila stirrade på honom.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila stared at him.",
+      "text_uk": "Leila витріщилася на нього.",
       "bytes": [
         2130480,
         2142288
@@ -1175,8 +1175,8 @@
     {
       "n": 118,
       "text_sv": "\"Var det därför du vände dig om?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Was it for that reason you turned yourself around? \"",
+      "text_uk": "\" Було це тому ти повернула себе навколо? \"",
       "bytes": [
         2142288,
         2155680
@@ -1185,8 +1185,8 @@
     {
       "n": 119,
       "text_sv": "\"Ja, jag är ny i kören och tappar också bort mig ibland.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Yes, I am new in the choir and lose also away myself sometimes. \"",
+      "text_uk": "\" Так, я є новий у хорі і гублю також геть себе іноді. \"",
       "bytes": [
         2155680,
         2182032
@@ -1195,8 +1195,8 @@
     {
       "n": 120,
       "text_sv": "Han skrattade.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "He laughed.",
+      "text_uk": "Він засміявся.",
       "bytes": [
         2182032,
         2189232
@@ -1205,8 +1205,8 @@
     {
       "n": 121,
       "text_sv": "\"Jag heter Oskar, förresten.\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I am called Oskar, by the way. \"",
+      "text_uk": "\" Я називаюся Oskar, до речі. \"",
       "bytes": [
         2189232,
         2205792
@@ -1215,8 +1215,8 @@
     {
       "n": 122,
       "text_sv": "När han hade gått började Emma le.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "When he had gone began Emma to smile.",
+      "text_uk": "Коли він був пішов почала Emma усміхатися.",
       "bytes": [
         2205792,
         2221920
@@ -1225,8 +1225,8 @@
     {
       "n": 123,
       "text_sv": "Ser du?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "See you?",
+      "text_uk": "Бачиш ти?",
       "bytes": [
         2221920,
         2231136
@@ -1235,8 +1235,8 @@
     {
       "n": 124,
       "text_sv": "Leila skrattade lite.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila laughed a little.",
+      "text_uk": "Leila засміялася трохи.",
       "bytes": [
         2231136,
         2240640
@@ -1245,8 +1245,8 @@
     {
       "n": 125,
       "text_sv": "Hon hade trott att mannen var irriterad, men han hade bara behövt hjälp.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She had thought that the man was irritated, but he had only needed help.",
+      "text_uk": "Вона була думала що чоловік був роздратований, але він був лише потребував допомоги.",
       "bytes": [
         2240640,
         2273040
@@ -1255,8 +1255,8 @@
     {
       "n": 126,
       "text_sv": "På vägen hem sa hon: \"Kanske kommer jag nästa gång också\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "On the way home said she: \" Maybe come I next time also \".",
+      "text_uk": "На дорозі додому сказала вона: \" Можливо прийду я наступного разу теж \".",
       "bytes": [
         2273040,
         2302560
@@ -1265,8 +1265,8 @@
     {
       "n": 127,
       "text_sv": "De följande dagarna övade Leila hemma.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The following days practiced Leila at home.",
+      "text_uk": "Ті наступні дні репетирувала Leila вдома.",
       "bytes": [
         2302560,
         2319984
@@ -1275,8 +1275,8 @@
     {
       "n": 128,
       "text_sv": "Hon lyssnade på sångerna i mobilen och försökte sjunga med.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She listened to the songs in the phone and tried to sing along.",
+      "text_uk": "Вона слухала на пісні у телефоні і спробувала співати з.",
       "bytes": [
         2319984,
         2347632
@@ -1285,8 +1285,8 @@
     {
       "n": 129,
       "text_sv": "Ibland gick det bra.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Sometimes went it well.",
+      "text_uk": "Іноді йшло це добре.",
       "bytes": [
         2347632,
         2354976
@@ -1295,8 +1295,8 @@
     {
       "n": 130,
       "text_sv": "Ibland fick hon börja om fem gånger på samma mening.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Sometimes had to she begin again five times on the same sentence.",
+      "text_uk": "Іноді мусила вона починати знову п'ять разів на тому самому реченні.",
       "bytes": [
         2354976,
         2382480
@@ -1305,8 +1305,8 @@
     {
       "n": 131,
       "text_sv": "En kväll ringde hennes syster från Iran.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "One evening called her sister from Iran.",
+      "text_uk": "Одного вечора зателефонувала її сестра з Ірану.",
       "bytes": [
         2382480,
         2403072
@@ -1315,8 +1315,8 @@
     {
       "n": 132,
       "text_sv": "\"Vad gör du?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" What do you? \"",
+      "text_uk": "\" Що робиш ти? \"",
       "bytes": [
         2403072,
         2408976
@@ -1325,8 +1325,8 @@
     {
       "n": 133,
       "text_sv": "Frågade systern.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Asked the sister.",
+      "text_uk": "Запитала сестра.",
       "bytes": [
         2408976,
         2417328
@@ -1335,8 +1335,8 @@
     {
       "n": 134,
       "text_sv": "\"Jag tränar svenska sånger\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I practice Swedish songs \".",
+      "text_uk": "\" Я треную шведські пісні \".",
       "bytes": [
         2417328,
         2429280
@@ -1345,8 +1345,8 @@
     {
       "n": 135,
       "text_sv": "\"Sedan när?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Since when? \"",
+      "text_uk": "\" Відтоді коли? \"",
       "bytes": [
         2429280,
         2437200
@@ -1355,8 +1355,8 @@
     {
       "n": 136,
       "text_sv": "\"Sedan jag började sjunga i en kör\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Since I began to sing in a choir \".",
+      "text_uk": "\" Відтоді я почала співати у одному хорі \".",
       "bytes": [
         2437200,
         2451600
@@ -1365,8 +1365,8 @@
     {
       "n": 137,
       "text_sv": "Systern skrattade.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The sister laughed.",
+      "text_uk": "Сестра засміялася.",
       "bytes": [
         2451600,
         2464704
@@ -1375,8 +1375,8 @@
     {
       "n": 138,
       "text_sv": "\"Du?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" You?",
+      "text_uk": "\" Ти?",
       "bytes": [
         2464704,
         2469600
@@ -1385,8 +1385,8 @@
     {
       "n": 139,
       "text_sv": "I en svensk kör?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "In a Swedish choir? \"",
+      "text_uk": "У одному шведському хорі? \"",
       "bytes": [
         2469600,
         2479680
@@ -1395,8 +1395,8 @@
     {
       "n": 140,
       "text_sv": "\"Ja, vi ska sjunga på Lucia\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Yes, we will sing on Lucia \".",
+      "text_uk": "\" Так, ми будемо співати на Lucia \".",
       "bytes": [
         2479680,
         2496096
@@ -1405,8 +1405,8 @@
     {
       "n": 141,
       "text_sv": "\"Vad är Lucia?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" What is Lucia? \"",
+      "text_uk": "\" Що є Lucia? \"",
       "bytes": [
         2496096,
         2510496
@@ -1415,8 +1415,8 @@
     {
       "n": 142,
       "text_sv": "Leila försökte förklara.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila tried to explain.",
+      "text_uk": "Leila спробувала пояснити.",
       "bytes": [
         2510496,
         2520288
@@ -1425,8 +1425,8 @@
     {
       "n": 143,
       "text_sv": "Hon berättade om den trettonde december, ljusen och människorna som sjöng tillsammans.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She told about the thirteenth December, the candles and the people who sang together.",
+      "text_uk": "Вона розповіла про того тринадцятого грудня, свічки і людей які співали разом.",
       "bytes": [
         2520288,
         2560032
@@ -1435,8 +1435,8 @@
     {
       "n": 144,
       "text_sv": "\"Det låter fint\", sa systern.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" It sounds nice \", said the sister.",
+      "text_uk": "\" Це звучить гарно \", сказала сестра.",
       "bytes": [
         2560032,
         2574288
@@ -1445,8 +1445,8 @@
     {
       "n": 145,
       "text_sv": "\"Ja, men jag är lite nervös\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Yes, but I am a bit nervous \".",
+      "text_uk": "\" Так, але я є трохи нервова \".",
       "bytes": [
         2574288,
         2588832
@@ -1455,8 +1455,8 @@
     {
       "n": 146,
       "text_sv": "\"Du var alltid nervös före våra konserter i skolan också\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" You were always nervous before our concerts in school also \".",
+      "text_uk": "\" Ти була завжди нервова перед нашими концертами у школі теж \".",
       "bytes": [
         2588832,
         2612880
@@ -1465,8 +1465,8 @@
     {
       "n": 147,
       "text_sv": "Leila log.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila smiled.",
+      "text_uk": "Leila усміхнулася.",
       "bytes": [
         2612880,
         2622672
@@ -1475,8 +1475,8 @@
     {
       "n": 148,
       "text_sv": "Det hade hennes syster rätt i.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "That had her sister right in.",
+      "text_uk": "Це мала її сестра рацію в.",
       "bytes": [
         2622672,
         2636352
@@ -1485,8 +1485,8 @@
     {
       "n": 149,
       "text_sv": "\"Och ändå sjöng du\", fortsatte systern.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" And still sang you \", continued the sister.",
+      "text_uk": "\" І все ж співала ти \", продовжила сестра.",
       "bytes": [
         2636352,
         2659536
@@ -1495,8 +1495,8 @@
     {
       "n": 150,
       "text_sv": "Efter samtalet fortsatte Leila att öva.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "After the conversation continued Leila infinitive marker to practice.",
+      "text_uk": "Після розмови продовжила Leila маркер інфінітива репетирувати.",
       "bytes": [
         2659536,
         2681856
@@ -1505,8 +1505,8 @@
     {
       "n": 151,
       "text_sv": "Nästa gång i kören gick det bättre.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Next time in the choir went it better.",
+      "text_uk": "Наступного разу у хорі йшло це краще.",
       "bytes": [
         2681856,
         2700144
@@ -1515,8 +1515,8 @@
     {
       "n": 152,
       "text_sv": "Hon förstod fler ord.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She understood more words.",
+      "text_uk": "Вона розуміла більше слів.",
       "bytes": [
         2700144,
         2713392
@@ -1525,8 +1525,8 @@
     {
       "n": 153,
       "text_sv": "Hon visste när hon skulle börja sjunga och hon vågade ibland sjunga utan att titta på Emma.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She knew when she should begin to sing and she dared sometimes to sing without infinitive marker to look at Emma.",
+      "text_uk": "Вона знала коли вона мала почати співати і вона наважувалася іноді співати без маркер інфінітива дивитися на Emma.",
       "bytes": [
         2713392,
         2755728
@@ -1535,8 +1535,8 @@
     {
       "n": 154,
       "text_sv": "Efter övningen kom Karin fram.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "After the practice came Karin forward.",
+      "text_uk": "Після репетиції підійшла Karin вперед.",
       "bytes": [
         2755728,
         2772144
@@ -1545,8 +1545,8 @@
     {
       "n": 155,
       "text_sv": "\"Du har en fin röst, Leila\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" You have a fine voice, Leila \".",
+      "text_uk": "\" Ти маєш один гарний голос, Leila \".",
       "bytes": [
         2772144,
         2784960
@@ -1555,8 +1555,8 @@
     {
       "n": 156,
       "text_sv": "\"Tack\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Thanks \".",
+      "text_uk": "\" Дякую \".",
       "bytes": [
         2784960,
         2794176
@@ -1565,8 +1565,8 @@
     {
       "n": 157,
       "text_sv": "\"Har du sjungit i kör tidigare?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Have you sung in choir earlier? \"",
+      "text_uk": "\" Чи маєш ти співала у хорі раніше? \"",
       "bytes": [
         2794176,
         2808288
@@ -1575,8 +1575,8 @@
     {
       "n": 158,
       "text_sv": "\"Inte i en riktig kör.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Not in a real choir.",
+      "text_uk": "\" Не у одному справжньому хорі.",
       "bytes": [
         2808288,
         2820816
@@ -1585,8 +1585,8 @@
     {
       "n": 159,
       "text_sv": "Men jag sjöng mycket när jag bodde i Iran\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "But I sang a lot when I lived in Iran \".",
+      "text_uk": "Але я співала багато коли я жила в Ірані \".",
       "bytes": [
         2820816,
         2836512
@@ -1595,8 +1595,8 @@
     {
       "n": 160,
       "text_sv": "\"Det hörs att du tycker om musik\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" It is heard that you like about music \".",
+      "text_uk": "\" Це чується що ти любиш про музику \".",
       "bytes": [
         2836512,
         2852352
@@ -1605,8 +1605,8 @@
     {
       "n": 161,
       "text_sv": "Leila gick hem med ett leende.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila went home with a smile.",
+      "text_uk": "Leila пішла додому з однією усмішкою.",
       "bytes": [
         2852352,
         2870496
@@ -1615,8 +1615,8 @@
     {
       "n": 162,
       "text_sv": "För första gången sedan hon flyttade till Sverige kände hon att hon hade hittat en plats där hon inte behövde förklara så mycket.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "For first time since she moved to Sweden felt she that she had found a place where she not needed to explain so much.",
+      "text_uk": "Вперше перший раз відтоді вона переїхала до Швеції відчула вона що вона була знайшла одне місце де вона не потрібно було пояснювати так багато.",
       "bytes": [
         2870496,
         2922048
@@ -1625,8 +1625,8 @@
     {
       "n": 163,
       "text_sv": "Hon kunde bara vara där och sjunga.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She could just be there and sing.",
+      "text_uk": "Вона могла просто бути там і співати.",
       "bytes": [
         2922048,
         2949552
@@ -1635,8 +1635,8 @@
     {
       "n": 164,
       "text_sv": "En vecka före Lucia hände något oväntat.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "One week before Lucia happened something unexpected.",
+      "text_uk": "Одного тижня перед Lucia сталося щось неочікуване.",
       "bytes": [
         2949552,
         2972736
@@ -1645,8 +1645,8 @@
     {
       "n": 165,
       "text_sv": "Karin stod framför kören med ett bekymrat ansikte.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Karin stood in front of the choir with a worried face.",
+      "text_uk": "Karin стояла перед хором з одним занепокоєним обличчям.",
       "bytes": [
         2972736,
         2998080
@@ -1655,8 +1655,8 @@
     {
       "n": 166,
       "text_sv": "\"Jag behöver berätta en sak\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I need to tell a thing \".",
+      "text_uk": "\" Я потрібно розповісти одну річ \".",
       "bytes": [
         2998080,
         3012624
@@ -1665,8 +1665,8 @@
     {
       "n": 167,
       "text_sv": "Alla slutade prata.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Everyone stopped talking.",
+      "text_uk": "Усі припинили говорити.",
       "bytes": [
         3012624,
         3026160
@@ -1675,8 +1675,8 @@
     {
       "n": 168,
       "text_sv": "\"Sofia, som skulle vara vår Lucia, har blivit sjuk.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Sofia, who would be our Lucia, has become sick.",
+      "text_uk": "\" Sofia, яка мала бути нашою Lucia, має стала хворою.",
       "bytes": [
         3026160,
         3053952
@@ -1685,8 +1685,8 @@
     {
       "n": 169,
       "text_sv": "Hon kommer tyvärr inte att kunna vara med på söndag\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She will unfortunately not infinitive marker be able to be with on Sunday \".",
+      "text_uk": "Вона буде на жаль не маркер інфінітива змогти бути з у неділю \".",
       "bytes": [
         3053952,
         3075984
@@ -1695,8 +1695,8 @@
     {
       "n": 170,
       "text_sv": "Några personer såg besvikna ut.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Some people looked disappointed out.",
+      "text_uk": "Деякі особи виглядали розчарованими назовні.",
       "bytes": [
         3075984,
         3091968
@@ -1705,8 +1705,8 @@
     {
       "n": 171,
       "text_sv": "\"Vad gör vi nu?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" What do we now? \"",
+      "text_uk": "\" Що робимо ми тепер? \"",
       "bytes": [
         3091968,
         3100896
@@ -1715,8 +1715,8 @@
     {
       "n": 172,
       "text_sv": "Frågade Oskar.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Asked Oskar.",
+      "text_uk": "Запитав Oskar.",
       "bytes": [
         3100896,
         3110976
@@ -1725,8 +1725,8 @@
     {
       "n": 173,
       "text_sv": "\"Vi behöver hitta någon annan\", sa Karin.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" We need to find someone else \", said Karin.",
+      "text_uk": "\" Ми потрібно знайти когось іншого \", сказала Karin.",
       "bytes": [
         3110976,
         3131280
@@ -1735,8 +1735,8 @@
     {
       "n": 174,
       "text_sv": "\"Jag ska prata med några av er efter övningen\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I will talk with some of you after the practice \".",
+      "text_uk": "\" Я буду говорити з деким з вас після репетиції \".",
       "bytes": [
         3131280,
         3149568
@@ -1745,8 +1745,8 @@
     {
       "n": 175,
       "text_sv": "Leila lyssnade tyst.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila listened quietly.",
+      "text_uk": "Leila слухала тихо.",
       "bytes": [
         3149568,
         3165264
@@ -1755,8 +1755,8 @@
     {
       "n": 176,
       "text_sv": "Hon tänkte på bilden i skyltfönstret.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She thought about the picture in the shop window.",
+      "text_uk": "Вона думала про картину у вітрині.",
       "bytes": [
         3165264,
         3184128
@@ -1765,8 +1765,8 @@
     {
       "n": 177,
       "text_sv": "Den vita klänningen, ljusen, kvinnan som gick först.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The white dress, the candles, the woman who went first.",
+      "text_uk": "Та біла сукня, свічки, жінка яка йшла першою.",
       "bytes": [
         3184128,
         3216672
@@ -1775,8 +1775,8 @@
     {
       "n": 178,
       "text_sv": "Hon hade aldrig tänkt på sig själv i den rollen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She had never thought about herself self in that role.",
+      "text_uk": "Вона була ніколи думала про себе саму у тій ролі.",
       "bytes": [
         3216672,
         3237840
@@ -1785,8 +1785,8 @@
     {
       "n": 179,
       "text_sv": "Hon var ju fortfarande ny i Sverige och hon hade bara varit med i kören i några veckor.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She was after all still new in Sweden and she had only been with in the choir for a few weeks.",
+      "text_uk": "Вона була ж все ще нова у Швеції і вона була лише була з у хорі у кілька тижнів.",
       "bytes": [
         3237840,
         3274704
@@ -1795,8 +1795,8 @@
     {
       "n": 180,
       "text_sv": "De fortsatte öva, men den här kvällen var Leila ovanligt nervös.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "They continued to practice, but this here evening was Leila unusually nervous.",
+      "text_uk": "Вони продовжили репетирувати, але цього ось вечора була Leila незвичайно нервова.",
       "bytes": [
         3274704,
         3312288
@@ -1805,8 +1805,8 @@
     {
       "n": 181,
       "text_sv": "Karin bad gruppen att sjunga en sång en gång till.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Karin asked the group infinitive marker to sing a song one time more.",
+      "text_uk": "Karin попросила групу маркер інфінітива співати одну пісню один раз ще.",
       "bytes": [
         3312288,
         3338640
@@ -1815,8 +1815,8 @@
     {
       "n": 182,
       "text_sv": "När de var klara nickade hon.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "When they were done nodded she.",
+      "text_uk": "Коли вони були готові кивнула вона.",
       "bytes": [
         3338640,
         3354768
@@ -1825,8 +1825,8 @@
     {
       "n": 183,
       "text_sv": "\"Bra!",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Good!",
+      "text_uk": "\" Добре!",
       "bytes": [
         3354768,
         3361392
@@ -1835,8 +1835,8 @@
     {
       "n": 184,
       "text_sv": "Nu börjar det låta riktigt fint\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Now begins it to sound really fine \".",
+      "text_uk": "Тепер починає це звучати справді гарно \".",
       "bytes": [
         3361392,
         3378384
@@ -1845,8 +1845,8 @@
     {
       "n": 185,
       "text_sv": "Sedan tittade hon mot Leila.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Then looked she toward Leila.",
+      "text_uk": "Потім глянула вона до Leila.",
       "bytes": [
         3378384,
         3393072
@@ -1855,8 +1855,8 @@
     {
       "n": 186,
       "text_sv": "\"Kan du stanna en liten stund efteråt?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Can you stay a little while afterwards? \"",
+      "text_uk": "\" Можеш ти залишитися одну малу мить після? \"",
       "bytes": [
         3393072,
         3410640
@@ -1865,8 +1865,8 @@
     {
       "n": 187,
       "text_sv": "Leilas hjärta började slå snabbare.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila's heart began to beat faster.",
+      "text_uk": "Leilas серце почало бити швидше.",
       "bytes": [
         3410640,
         3430368
@@ -1875,8 +1875,8 @@
     {
       "n": 188,
       "text_sv": "\"Ja, självklart\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Yes, of course \".",
+      "text_uk": "\" Так, звісно \".",
       "bytes": [
         3430368,
         3444192
@@ -1885,8 +1885,8 @@
     {
       "n": 189,
       "text_sv": "Hon försökte tänka på sångerna, men frågan stannade i huvudet.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She tried to think about the songs, but the question stayed in the head.",
+      "text_uk": "Вона спробувала думати про пісні, але питання залишилося у голові.",
       "bytes": [
         3444192,
         3472416
@@ -1895,8 +1895,8 @@
     {
       "n": 190,
       "text_sv": "Varför ville Karin prata med henne?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Why wanted Karin to talk with her?",
+      "text_uk": "Чому хотіла Karin говорити з нею?",
       "bytes": [
         3472416,
         3488832
@@ -1905,8 +1905,8 @@
     {
       "n": 191,
       "text_sv": "Hade hon gjort något fel?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Had she done something wrong?",
+      "text_uk": "Чи була вона зробила щось неправильно?",
       "bytes": [
         3488832,
         3502656
@@ -1915,8 +1915,8 @@
     {
       "n": 192,
       "text_sv": "Efter övningen gick de andra mot dörren.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "After the practice went the others toward the door.",
+      "text_uk": "Після репетиції пішли ті інші до дверей.",
       "bytes": [
         3502656,
         3527136
@@ -1925,8 +1925,8 @@
     {
       "n": 193,
       "text_sv": "Emma väntade på Leila ute i korridoren.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Emma waited for Leila out in the corridor.",
+      "text_uk": "Emma чекала на Leila зовні у коридорі.",
       "bytes": [
         3527136,
         3547872
@@ -1935,8 +1935,8 @@
     {
       "n": 194,
       "text_sv": "Karin stängde pianot och vände sig mot henne.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Karin closed the piano and turned herself toward her.",
+      "text_uk": "Karin закрила піаніно і повернула себе до неї.",
       "bytes": [
         3547872,
         3570768
@@ -1945,8 +1945,8 @@
     {
       "n": 195,
       "text_sv": "\"Hur känns det i kören nu?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" How feels it in the choir now? \"",
+      "text_uk": "\" Як відчувається це у хорі тепер? \"",
       "bytes": [
         3570768,
         3583728
@@ -1955,8 +1955,8 @@
     {
       "n": 196,
       "text_sv": "\"Bra, tror jag\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Good, think I \".",
+      "text_uk": "\" Добре, думаю я \".",
       "bytes": [
         3583728,
         3599280
@@ -1965,8 +1965,8 @@
     {
       "n": 197,
       "text_sv": "\"Du har lärt dig sångerna väldigt snabbt\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" You have learned yourself the songs very quickly \".",
+      "text_uk": "\" Ти маєш навчила себе пісні дуже швидко \".",
       "bytes": [
         3599280,
         3618432
@@ -1975,8 +1975,8 @@
     {
       "n": 198,
       "text_sv": "\"Jag har övat mycket hemma\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I have practiced a lot at home \".",
+      "text_uk": "\" Я маю репетирувала багато вдома \".",
       "bytes": [
         3618432,
         3634704
@@ -1985,8 +1985,8 @@
     {
       "n": 199,
       "text_sv": "Karin log.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Karin smiled.",
+      "text_uk": "Karin усміхнулася.",
       "bytes": [
         3634704,
         3643488
@@ -1995,8 +1995,8 @@
     {
       "n": 200,
       "text_sv": "\"Det märks\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" It shows \".",
+      "text_uk": "\" Це помітно \".",
       "bytes": [
         3643488,
         3653424
@@ -2005,8 +2005,8 @@
     {
       "n": 201,
       "text_sv": "Sedan blev hon allvarlig.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Then became she serious.",
+      "text_uk": "Потім стала вона серйозною.",
       "bytes": [
         3653424,
         3669840
@@ -2015,8 +2015,8 @@
     {
       "n": 202,
       "text_sv": "\"Jag har pratat med de andra i gruppen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I have talked with the others in the group.",
+      "text_uk": "\" Я маю говорила з тими іншими у групі.",
       "bytes": [
         3669840,
         3686976
@@ -2025,8 +2025,8 @@
     {
       "n": 203,
       "text_sv": "Vi har en fråga till dig\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "We have a question to you \".",
+      "text_uk": "Ми маємо одне питання до тебе \".",
       "bytes": [
         3686976,
         3698640
@@ -2035,8 +2035,8 @@
     {
       "n": 204,
       "text_sv": "Leila kände hur händerna blev kalla.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila felt how the hands became cold.",
+      "text_uk": "Leila відчула як руки стали холодними.",
       "bytes": [
         3698640,
         3720240
@@ -2045,8 +2045,8 @@
     {
       "n": 205,
       "text_sv": "\"Till mig?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" To me? \"",
+      "text_uk": "\" До мене? \"",
       "bytes": [
         3720240,
         3727872
@@ -2055,8 +2055,8 @@
     {
       "n": 206,
       "text_sv": "\"Ja\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Yes \".",
+      "text_uk": "\" Так \".",
       "bytes": [
         3727872,
         3735936
@@ -2065,8 +2065,8 @@
     {
       "n": 207,
       "text_sv": "Karin tog ett steg närmare.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Karin took a step closer.",
+      "text_uk": "Karin зробила один крок ближче.",
       "bytes": [
         3735936,
         3751344
@@ -2075,8 +2075,8 @@
     {
       "n": 208,
       "text_sv": "\"Skulle du vilja vara vår Lucia i år?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Would you want to be our Lucia this year? \"",
+      "text_uk": "\" Чи хотіла б ти хотіти бути нашою Lucia у році? \"",
       "bytes": [
         3751344,
         3773376
@@ -2085,8 +2085,8 @@
     {
       "n": 209,
       "text_sv": "Leila svarade inte.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila answered not.",
+      "text_uk": "Leila відповіла не.",
       "bytes": [
         3773376,
         3791232
@@ -2095,8 +2095,8 @@
     {
       "n": 210,
       "text_sv": "Hon tittade bara på Karin.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She looked only at Karin.",
+      "text_uk": "Вона дивилася лише на Karin.",
       "bytes": [
         3791232,
         3805632
@@ -2105,8 +2105,8 @@
     {
       "n": 211,
       "text_sv": "\"Men jag?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" But I? \"",
+      "text_uk": "\" Але я? \"",
       "bytes": [
         3805632,
         3820464
@@ -2115,8 +2115,8 @@
     {
       "n": 212,
       "text_sv": "\"Ja, du\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Yes, you \".",
+      "text_uk": "\" Так, ти \".",
       "bytes": [
         3820464,
         3833424
@@ -2125,8 +2125,8 @@
     {
       "n": 213,
       "text_sv": "\"Jag har ju precis flyttat till Sverige\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I have after all just moved to Sweden \".",
+      "text_uk": "\" Я маю ж щойно переїхала до Швеції \".",
       "bytes": [
         3833424,
         3851280
@@ -2135,8 +2135,8 @@
     {
       "n": 214,
       "text_sv": "\"Det vet jag\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" That know I \".",
+      "text_uk": "\" Це знаю я \".",
       "bytes": [
         3851280,
         3861936
@@ -2145,8 +2145,8 @@
     {
       "n": 215,
       "text_sv": "\"Och jag kan inte alla svenska ord\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" And I know not all Swedish words \".",
+      "text_uk": "\" І я знаю не всі шведські слова \".",
       "bytes": [
         3861936,
         3880080
@@ -2155,8 +2155,8 @@
     {
       "n": 216,
       "text_sv": "\"Du kan sångerna tillräckligt bra och du har arbetat hårt\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" You know the songs enough well and you have worked hard \".",
+      "text_uk": "\" Ти знаєш пісні достатньо добре і ти маєш працювала наполегливо \".",
       "bytes": [
         3880080,
         3907296
@@ -2165,8 +2165,8 @@
     {
       "n": 217,
       "text_sv": "Leila skakade långsamt på huvudet.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila shook slowly on the head.",
+      "text_uk": "Leila похитала повільно на головою.",
       "bytes": [
         3907296,
         3929328
@@ -2175,8 +2175,8 @@
     {
       "n": 218,
       "text_sv": "\"Jag trodde att Lucia måste vara svensk\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I thought that Lucia must be Swedish \".",
+      "text_uk": "\" Я думала що Lucia мусить бути шведкою \".",
       "bytes": [
         3929328,
         3949632
@@ -2185,8 +2185,8 @@
     {
       "n": 219,
       "text_sv": "Karin satte sig på en stol.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Karin sat herself on a chair.",
+      "text_uk": "Karin посадила себе на один стілець.",
       "bytes": [
         3949632,
         3968352
@@ -2195,8 +2195,8 @@
     {
       "n": 220,
       "text_sv": "\"Nej, Lucia är en svensk tradition, men det betyder inte att bara personer som är födda här kan delta.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" No, Lucia is a Swedish tradition, but it means not that only people who are born here can take part.",
+      "text_uk": "\" Ні, Lucia є однією шведською традицією, але це означає не що лише особи які є народжені тут можуть брати участь.",
       "bytes": [
         3968352,
         4017168
@@ -2205,8 +2205,8 @@
     {
       "n": 221,
       "text_sv": "Vår kör vill att den som leder tåget ska känna sig trygg med sångerna och vilja göra det\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Our choir wants that the one who leads the procession shall feel herself secure with the songs and want to do it \".",
+      "text_uk": "Наш хор хоче що та яка веде процесію має відчувати себе впевнено з піснями і хотіти робити це \".",
       "bytes": [
         4017168,
         4054176
@@ -2215,8 +2215,8 @@
     {
       "n": 222,
       "text_sv": "Leila satte sig mitt emot henne.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila sat herself right opposite her.",
+      "text_uk": "Leila посадила себе прямо навпроти неї.",
       "bytes": [
         4054176,
         4073328
@@ -2225,8 +2225,8 @@
     {
       "n": 223,
       "text_sv": "\"Men varför frågar ni mig?\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" But why ask you me? \"",
+      "text_uk": "\" Але чому питаєте ви мене? \"",
       "bytes": [
         4073328,
         4088304
@@ -2235,8 +2235,8 @@
     {
       "n": 224,
       "text_sv": "\"För att du har en fin, lugn röst och för att flera i gruppen tycker att du skulle passa bra\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Because that you have a fine, calm voice and because that several in the group think that you would fit well \".",
+      "text_uk": "\" Бо що ти маєш один гарний, спокійний голос і бо що кілька у групі думають що ти б пасувала добре \".",
       "bytes": [
         4088304,
         4135392
@@ -2245,8 +2245,8 @@
     {
       "n": 225,
       "text_sv": "Leila kände både glädje och rädsla.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila felt both joy and fear.",
+      "text_uk": "Leila відчула і радість і страх.",
       "bytes": [
         4135392,
         4157856
@@ -2255,8 +2255,8 @@
     {
       "n": 226,
       "text_sv": "Hon ville säga ja, men tänk om hon gjorde fel framför alla människor.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She wanted to say yes, but think if she did wrong in front of all people.",
+      "text_uk": "Вона хотіла сказати так, але подумай якщо вона зробила помилку перед усіма людьми.",
       "bytes": [
         4157856,
         4191984
@@ -2265,8 +2265,8 @@
     {
       "n": 227,
       "text_sv": "\"Jag måste tänka\", sa hon.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I must think \", said she.",
+      "text_uk": "\" Я мушу думати \", сказала вона.",
       "bytes": [
         4191984,
         4209264
@@ -2275,8 +2275,8 @@
     {
       "n": 228,
       "text_sv": "\"Självklart.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Of course.",
+      "text_uk": "\" Звісно.",
       "bytes": [
         4209264,
         4220208
@@ -2285,8 +2285,8 @@
     {
       "n": 229,
       "text_sv": "Du kan svara imorgon\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "You can answer tomorrow \".",
+      "text_uk": "Ти можеш відповісти завтра \".",
       "bytes": [
         4220208,
         4232592
@@ -2295,8 +2295,8 @@
     {
       "n": 230,
       "text_sv": "På vägen hem frågade Emma vad Karin hade sagt.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "On the way home asked Emma what Karin had said.",
+      "text_uk": "На шляху додому запитала Emma що Karin була сказала.",
       "bytes": [
         4232592,
         4256784
@@ -2305,8 +2305,8 @@
     {
       "n": 231,
       "text_sv": "Leila berättade.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila told.",
+      "text_uk": "Leila розповіла.",
       "bytes": [
         4256784,
         4269024
@@ -2315,8 +2315,8 @@
     {
       "n": 232,
       "text_sv": "Emma stannade mitt på trottoaren.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Emma stopped in the middle on the sidewalk.",
+      "text_uk": "Emma зупинилася посередині на тротуарі.",
       "bytes": [
         4269024,
         4283136
@@ -2325,8 +2325,8 @@
     {
       "n": 233,
       "text_sv": "\"Men Leila, vad roligt!\"",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" But Leila, how fun! \"",
+      "text_uk": "\" Але Leila, яке весело! \"",
       "bytes": [
         4283136,
         4304736
@@ -2335,8 +2335,8 @@
     {
       "n": 234,
       "text_sv": "\"Jag vet inte om jag vågar\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" I know not if I dare \".",
+      "text_uk": "\" Я знаю не чи я наважуюся \".",
       "bytes": [
         4304736,
         4321872
@@ -2345,8 +2345,8 @@
     {
       "n": 235,
       "text_sv": "\"Du behöver inte bestämma dig för min skull\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" You need not decide yourself for my sake \".",
+      "text_uk": "\" Ти потрібно не вирішувати себе заради моєї ради \".",
       "bytes": [
         4321872,
         4336992
@@ -2355,8 +2355,8 @@
     {
       "n": 236,
       "text_sv": "\"Tänk om folk tycker att jag inte passar\".",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Think if people think that I not fit \".",
+      "text_uk": "\" Подумай якщо люди думають що я не пасую \".",
       "bytes": [
         4336992,
         4361184
@@ -2365,8 +2365,8 @@
     {
       "n": 237,
       "text_sv": "Emma funderade en stund.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Emma pondered a while.",
+      "text_uk": "Emma розмірковувала одну мить.",
       "bytes": [
         4361184,
         4375008
@@ -2375,8 +2375,8 @@
     {
       "n": 238,
       "text_sv": "\"Alla tycker inte likadant om traditioner, men vi i kören vill ha dig där.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "\" Everyone thinks not the same about traditions, but we in the choir want to have you there.",
+      "text_uk": "\" Усі думають не однаково про традиції, але ми у хорі хочемо мати тебе там.",
       "bytes": [
         4375008,
         4406832
@@ -2385,8 +2385,8 @@
     {
       "n": 239,
       "text_sv": "Frågan är om du själv vill Leila tittade ner på marken.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The question is if you yourself want Leila looked down at the ground.",
+      "text_uk": "Питання є чи ти сама хочеш Leila глянула вниз на землю.",
       "bytes": [
         4406832,
         4440960
@@ -2395,8 +2395,8 @@
     {
       "n": 240,
       "text_sv": "Det var kanske den svåraste frågan.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "It was maybe the hardest question.",
+      "text_uk": "Це було можливо те найважче питання.",
       "bytes": [
         4440960,
         4464576
@@ -2405,8 +2405,8 @@
     {
       "n": 241,
       "text_sv": "Hemma satt Leila länge vid köksbordet.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "At home sat Leila a long time at the kitchen table.",
+      "text_uk": "Вдома сиділа Leila довго біля кухонного столу.",
       "bytes": [
         4464576,
         4485744
@@ -2415,8 +2415,8 @@
     {
       "n": 242,
       "text_sv": "Hon tänkte på sina första månader i Sverige.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She thought about her first months in Sweden.",
+      "text_uk": "Вона думала про свої перші місяці у Швеції.",
       "bytes": [
         4485744,
         4510512
@@ -2425,8 +2425,8 @@
     {
       "n": 243,
       "text_sv": "Alla gånger hon inte hade förstått vad någon sa.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "All times she not had understood what someone said.",
+      "text_uk": "Усі рази вона не була зрозуміла що хтось сказав.",
       "bytes": [
         4510512,
         4533984
@@ -2435,8 +2435,8 @@
     {
       "n": 244,
       "text_sv": "Alla gånger hon hade varit rädd för att prata svenska.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "All times she had been afraid of infinitive marker speak Swedish.",
+      "text_uk": "Усі рази вона була була налякана від маркер інфінітива говорити шведською.",
       "bytes": [
         4533984,
         4559328
@@ -2445,8 +2445,8 @@
     {
       "n": 245,
       "text_sv": "Och nu ville en grupp människor att hon skulle stå längst fram och sjunga.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "And now wanted a group people that she should stand farthest forward and sing.",
+      "text_uk": "І тепер хотіла одна група людей що вона мала стояти найдалі вперед і співати.",
       "bytes": [
         4559328,
         4592304
@@ -2455,8 +2455,8 @@
     {
       "n": 246,
       "text_sv": "Hon ringde sin mamma.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She called her mom.",
+      "text_uk": "Вона зателефонувала своїй мамі.",
       "bytes": [
         4592304,
         4605408
@@ -2465,8 +2465,8 @@
     {
       "n": 247,
       "text_sv": "Jag behöver fråga dig en sak.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "I need to ask you a thing.",
+      "text_uk": "Я потрібно запитати тебе одну річ.",
       "bytes": [
         4605408,
         4620672
@@ -2475,8 +2475,8 @@
     {
       "n": 248,
       "text_sv": "Vad är det, min älskling?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "What is it, my darling?",
+      "text_uk": "Що є це, моя люба?",
       "bytes": [
         4620672,
         4635504
@@ -2485,8 +2485,8 @@
     {
       "n": 249,
       "text_sv": "Leila berättade om kören och traditionen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila told about the choir and the tradition.",
+      "text_uk": "Leila розповіла про хор і традицію.",
       "bytes": [
         4635504,
         4656096
@@ -2495,8 +2495,8 @@
     {
       "n": 250,
       "text_sv": "Sedan berättade hon om Karins fråga.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Then told she about Karin's question.",
+      "text_uk": "Потім розповіла вона про Karins питання.",
       "bytes": [
         4656096,
         4677840
@@ -2505,8 +2505,8 @@
     {
       "n": 251,
       "text_sv": "Vad tycker du att jag ska göra?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "What think you that I shall do?",
+      "text_uk": "Що думаєш ти що я маю робити?",
       "bytes": [
         4677840,
         4693536
@@ -2515,8 +2515,8 @@
     {
       "n": 252,
       "text_sv": "Hennes mamma var tyst en stund.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Her mom was silent a while.",
+      "text_uk": "Її мама була тиха одну мить.",
       "bytes": [
         4693536,
         4710096
@@ -2525,8 +2525,8 @@
     {
       "n": 253,
       "text_sv": "Är det något du vill göra?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Is it something you want to do?",
+      "text_uk": "Є це щось ти хочеш робити?",
       "bytes": [
         4710096,
         4720896
@@ -2535,8 +2535,8 @@
     {
       "n": 254,
       "text_sv": "Ja, jag tror det.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Yes, I think so.",
+      "text_uk": "Так, я думаю це.",
       "bytes": [
         4720896,
         4736592
@@ -2545,8 +2545,8 @@
     {
       "n": 255,
       "text_sv": "Varför tvekar du då?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Why hesitate you then?",
+      "text_uk": "Чому вагаєшся ти тоді?",
       "bytes": [
         4736592,
         4753152
@@ -2555,8 +2555,8 @@
     {
       "n": 256,
       "text_sv": "Jag är rädd att göra fel.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "I am afraid infinitive marker to do wrong.",
+      "text_uk": "Я є налякана маркер інфінітива робити помилку.",
       "bytes": [
         4753152,
         4767120
@@ -2565,8 +2565,8 @@
     {
       "n": 257,
       "text_sv": "Kommer du ihåg när du var liten och skulle sjunga på skolavslutningen?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Come you to mind when you were little and were going to sing at the school leaving ceremony?",
+      "text_uk": "Пам'ятаєш ти у пам'яті коли ти була маленька і мала співати на шкільному випуску?",
       "bytes": [
         4767120,
         4795344
@@ -2575,8 +2575,8 @@
     {
       "n": 258,
       "text_sv": "Leila skrattade.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila laughed.",
+      "text_uk": "Leila засміялася.",
       "bytes": [
         4795344,
         4807728
@@ -2585,8 +2585,8 @@
     {
       "n": 259,
       "text_sv": "Ja, jag ville inte gå upp på scenen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Yes, I wanted not to go up on the stage.",
+      "text_uk": "Так, я хотіла не йти вгору на сцену.",
       "bytes": [
         4807728,
         4831344
@@ -2595,8 +2595,8 @@
     {
       "n": 260,
       "text_sv": "Men du gjorde det.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "But you did it.",
+      "text_uk": "Але ти зробила це.",
       "bytes": [
         4831344,
         4840416
@@ -2605,8 +2605,8 @@
     {
       "n": 261,
       "text_sv": "Och efteråt ville du sjunga igen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "And afterwards wanted you to sing again.",
+      "text_uk": "І після хотіла ти співати знову.",
       "bytes": [
         4840416,
         4858848
@@ -2615,8 +2615,8 @@
     {
       "n": 262,
       "text_sv": "Leila log åt minnet.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila smiled at the memory.",
+      "text_uk": "Leila усміхнулася до спогаду.",
       "bytes": [
         4858848,
         4874544
@@ -2625,8 +2625,8 @@
     {
       "n": 263,
       "text_sv": "Du har redan flyttat till ett nytt land, sa hennes mamma.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "You have already moved to a new country, said her mom.",
+      "text_uk": "Ти маєш вже переїхала до однієї нової країни, сказала її мама.",
       "bytes": [
         4874544,
         4898592
@@ -2635,8 +2635,8 @@
     {
       "n": 264,
       "text_sv": "Du har lärt dig ett nytt språk och börjat ett nytt liv.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "You have learned yourself a new language and begun a new life.",
+      "text_uk": "Ти маєш навчила себе одну нову мову і почала одне нове життя.",
       "bytes": [
         4898592,
         4924080
@@ -2645,8 +2645,8 @@
     {
       "n": 265,
       "text_sv": "Du kan själv välja om du vill göra det här.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "You can yourself choose if you want to do this here.",
+      "text_uk": "Ти можеш сама вибрати чи ти хочеш робити це ось.",
       "bytes": [
         4924080,
         4946112
@@ -2655,8 +2655,8 @@
     {
       "n": 266,
       "text_sv": "När samtalet var slut öppnade Leila meddelandet från Karin.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "When the conversation was over opened Leila the message from Karin.",
+      "text_uk": "Коли розмова була кінець відкрила Leila повідомлення від Karin.",
       "bytes": [
         4946112,
         4974912
@@ -2665,8 +2665,8 @@
     {
       "n": 267,
       "text_sv": "Hon skrev ett svar.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She wrote an answer.",
+      "text_uk": "Вона написала одну відповідь.",
       "bytes": [
         4974912,
         4987008
@@ -2675,8 +2675,8 @@
     {
       "n": 268,
       "text_sv": "Sedan läste hon det flera gånger.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Then read she it several times.",
+      "text_uk": "Потім прочитала вона це кілька разів.",
       "bytes": [
         4987008,
         5002848
@@ -2685,8 +2685,8 @@
     {
       "n": 269,
       "text_sv": "Till slut tryckte hon på skicka.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "At last pressed she on send.",
+      "text_uk": "До кінець натиснула вона на надіслати.",
       "bytes": [
         5002848,
         5026752
@@ -2695,8 +2695,8 @@
     {
       "n": 270,
       "text_sv": "Söndagen den trettonde december kom.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The Sunday the thirteenth December came.",
+      "text_uk": "Неділя того тринадцятого грудня прийшла.",
       "bytes": [
         5026752,
         5044320
@@ -2705,8 +2705,8 @@
     {
       "n": 271,
       "text_sv": "Utanför Kulturhuset var luften kall.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Outside the Culture House was the air cold.",
+      "text_uk": "Зовні Kulturhuset було повітря холодне.",
       "bytes": [
         5044320,
         5068080
@@ -2715,8 +2715,8 @@
     {
       "n": 272,
       "text_sv": "Inne i den stora salen satt människor på stolar i långa rader.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Inside in the large hall sat people on chairs in long rows.",
+      "text_uk": "Всередині у тій великій залі сиділи люди на стільцях у довгих рядах.",
       "bytes": [
         5068080,
         5100192
@@ -2725,8 +2725,8 @@
     {
       "n": 273,
       "text_sv": "Några pratade tyst.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Some talked quietly.",
+      "text_uk": "Деякі говорили тихо.",
       "bytes": [
         5100192,
         5112432
@@ -2735,8 +2735,8 @@
     {
       "n": 274,
       "text_sv": "Andra tog av sig sina vinterjackor.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Others took off themselves their winter jackets.",
+      "text_uk": "Інші зняли з себе свої зимові куртки.",
       "bytes": [
         5112432,
         5131584
@@ -2745,8 +2745,8 @@
     {
       "n": 275,
       "text_sv": "Längst fram stod ett piano.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Farthest forward stood a piano.",
+      "text_uk": "Найдалі вперед стояло одне піаніно.",
       "bytes": [
         5131584,
         5149152
@@ -2755,8 +2755,8 @@
     {
       "n": 276,
       "text_sv": "Klockan närmade sig sex på kvällen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The clock approached itself six in the evening.",
+      "text_uk": "Година наближалася себе шість у вечорі.",
       "bytes": [
         5149152,
         5168736
@@ -2765,8 +2765,8 @@
     {
       "n": 277,
       "text_sv": "Plötsligt släcktes lamporna.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Suddenly were turned off the lamps.",
+      "text_uk": "Раптом погасли лампи.",
       "bytes": [
         5168736,
         5186016
@@ -2775,8 +2775,8 @@
     {
       "n": 278,
       "text_sv": "Salen blev nästan helt mörk.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "The hall became almost completely dark.",
+      "text_uk": "Зала стала майже зовсім темна.",
       "bytes": [
         5186016,
         5203440
@@ -2785,8 +2785,8 @@
     {
       "n": 279,
       "text_sv": "Någon hostade.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Someone coughed.",
+      "text_uk": "Хтось закашляв.",
       "bytes": [
         5203440,
         5217264
@@ -2795,8 +2795,8 @@
     {
       "n": 280,
       "text_sv": "En dörr öppnades längst bak.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "A door was opened farthest back.",
+      "text_uk": "Одні двері відкрилися найдалі ззаду.",
       "bytes": [
         5217264,
         5231664
@@ -2805,8 +2805,8 @@
     {
       "n": 281,
       "text_sv": "Sedan hördes de första tonerna av sång.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Then were heard the first tones of song.",
+      "text_uk": "Потім почулися ті перші тони від співу.",
       "bytes": [
         5231664,
         5256288
@@ -2815,8 +2815,8 @@
     {
       "n": 282,
       "text_sv": "Långsamma steg närmade sig.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Slow steps approached themselves.",
+      "text_uk": "Повільні кроки наближалися себе.",
       "bytes": [
         5256288,
         5274288
@@ -2825,8 +2825,8 @@
     {
       "n": 283,
       "text_sv": "Ett varmt ljus syntes i mörkret.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "A warm light was seen in the dark.",
+      "text_uk": "Одне тепле світло було видно у темряві.",
       "bytes": [
         5274288,
         5296608
@@ -2835,8 +2835,8 @@
     {
       "n": 284,
       "text_sv": "En grupp människor kom in, klädda i vitt.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "A group people came in, dressed in white.",
+      "text_uk": "Одна група людей прийшла всередину, одягнені у біле.",
       "bytes": [
         5296608,
         5318064
@@ -2845,8 +2845,8 @@
     {
       "n": 285,
       "text_sv": "De sjöng tillsammans och bar små elektriska ljus.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "They sang together and carried small electric lights.",
+      "text_uk": "Вони співали разом і несли малі електричні свічки.",
       "bytes": [
         5318064,
         5340816
@@ -2855,8 +2855,8 @@
     {
       "n": 286,
       "text_sv": "Längst fram gick en ung kvinna med en krona av ljus på huvudet.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Farthest forward walked a young woman with a crown of candles on the head.",
+      "text_uk": "Найдалі вперед йшла одна молода жінка з однією короною від свічок на голові.",
       "bytes": [
         5340816,
         5371344
@@ -2865,8 +2865,8 @@
     {
       "n": 287,
       "text_sv": "Det var Leila.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "It was Leila.",
+      "text_uk": "Це була Leila.",
       "bytes": [
         5371344,
         5380992
@@ -2875,8 +2875,8 @@
     {
       "n": 288,
       "text_sv": "Hon höll händerna stilla framför sig.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She held the hands still in front of herself.",
+      "text_uk": "Вона тримала руки нерухомо перед собою.",
       "bytes": [
         5380992,
         5402592
@@ -2885,8 +2885,8 @@
     {
       "n": 289,
       "text_sv": "Hennes hjärta slog hårt.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Her heart beat hard.",
+      "text_uk": "Її серце билося сильно.",
       "bytes": [
         5402592,
         5418000
@@ -2895,8 +2895,8 @@
     {
       "n": 290,
       "text_sv": "Men när hon började sjunga kom orden.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "But when she began to sing came the words.",
+      "text_uk": "Але коли вона почала співати прийшли слова.",
       "bytes": [
         5418000,
         5440032
@@ -2905,8 +2905,8 @@
     {
       "n": 291,
       "text_sv": "Först försiktigt, sedan tydligare.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "First carefully, then more clearly.",
+      "text_uk": "Спочатку обережно, потім чіткіше.",
       "bytes": [
         5440032,
         5466384
@@ -2915,8 +2915,8 @@
     {
       "n": 292,
       "text_sv": "Hon såg Emma bakom sig.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She saw Emma behind herself.",
+      "text_uk": "Вона бачила Emma позаду себе.",
       "bytes": [
         5466384,
         5485968
@@ -2925,8 +2925,8 @@
     {
       "n": 293,
       "text_sv": "Emma log.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Emma smiled.",
+      "text_uk": "Emma усміхнулася.",
       "bytes": [
         5485968,
         5495040
@@ -2935,8 +2935,8 @@
     {
       "n": 294,
       "text_sv": "Längre fram satt Oscar vid sidan av de andra sångarna.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Farther forward sat Oscar at the side of the other singers.",
+      "text_uk": "Далі вперед сидів Oscar біля боку від тих інших співаків.",
       "bytes": [
         5495040,
         5522976
@@ -2945,8 +2945,8 @@
     {
       "n": 295,
       "text_sv": "Han nickade uppmuntrande.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "He nodded encouragingly.",
+      "text_uk": "Він кивнув підбадьорливо.",
       "bytes": [
         5522976,
         5537520
@@ -2955,8 +2955,8 @@
     {
       "n": 296,
       "text_sv": "Och plötsligt var Leila inte lika rädd längre.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "And suddenly was Leila not equally afraid anymore.",
+      "text_uk": "І раптом була Leila не так само налякана більше.",
       "bytes": [
         5537520,
         5561568
@@ -2965,8 +2965,8 @@
     {
       "n": 297,
       "text_sv": "Hon tänkte inte på om hennes svenska var perfekt.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She thought not about if her Swedish was perfect.",
+      "text_uk": "Вона думала не про чи її шведська була досконала.",
       "bytes": [
         5561568,
         5583600
@@ -2975,8 +2975,8 @@
     {
       "n": 298,
       "text_sv": "Hon tänkte bara på musiken.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She thought only about the music.",
+      "text_uk": "Вона думала лише про музику.",
       "bytes": [
         5583600,
         5600736
@@ -2985,8 +2985,8 @@
     {
       "n": 299,
       "text_sv": "När den sista sången var slut blev det tyst ett ögonblick.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "When the last song was over became it silent a moment.",
+      "text_uk": "Коли та остання пісня була кінець стало це тихо одну мить.",
       "bytes": [
         5600736,
         5630400
@@ -2995,8 +2995,8 @@
     {
       "n": 300,
       "text_sv": "Sedan började publiken applådera.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Then began the audience to applaud.",
+      "text_uk": "Потім почала публіка аплодувати.",
       "bytes": [
         5630400,
         5650704
@@ -3005,8 +3005,8 @@
     {
       "n": 301,
       "text_sv": "Leila kände hur ögonen blev våta.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila felt how the eyes became wet.",
+      "text_uk": "Leila відчула як очі стали мокрими.",
       "bytes": [
         5650704,
         5677920
@@ -3015,8 +3015,8 @@
     {
       "n": 302,
       "text_sv": "Efter konserten kom Karin fram och gav henne en varm kram.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "After the concert came Karin forward and gave her a warm hug.",
+      "text_uk": "Після концерту підійшла Karin вперед і дала їй одну теплу обійму.",
       "bytes": [
         5677920,
         5709312
@@ -3025,8 +3025,8 @@
     {
       "n": 303,
       "text_sv": "Tack Leila, det var väldigt fint.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Thanks Leila, it was very fine.",
+      "text_uk": "Дякую Leila, це було дуже гарно.",
       "bytes": [
         5709312,
         5730480
@@ -3035,8 +3035,8 @@
     {
       "n": 304,
       "text_sv": "Tack för att ni frågade mig, svarade hon.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Thanks because that you asked me, answered she.",
+      "text_uk": "Дякую за що ви запитали мене, відповіла вона.",
       "bytes": [
         5730480,
         5754384
@@ -3045,8 +3045,8 @@
     {
       "n": 305,
       "text_sv": "Vid bordet i korridoren stod kaffe, glögg och gula saffransbullar som kallades lussekatter.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "At the table in the corridor stood coffee, mulled wine and yellow saffron buns that were called lussekatter.",
+      "text_uk": "Біля столу у коридорі стояли кава, гльоґ і жовті шафранові булочки які називалися lussekatter.",
       "bytes": [
         5754384,
         5804496
@@ -3055,8 +3055,8 @@
     {
       "n": 306,
       "text_sv": "Leila tog en bulle.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila took a bun.",
+      "text_uk": "Leila взяла одну булочку.",
       "bytes": [
         5804496,
         5819328
@@ -3065,8 +3065,8 @@
     {
       "n": 307,
       "text_sv": "Emma kom fram bredvid henne.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Emma came forward beside her.",
+      "text_uk": "Emma підійшла вперед поруч неї.",
       "bytes": [
         5819328,
         5832288
@@ -3075,8 +3075,8 @@
     {
       "n": 308,
       "text_sv": "Nå, hur känns det att ha varit Lucia?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Well, how feels it infinitive marker to have been Lucia?",
+      "text_uk": "Ну, як відчувається це маркер інфінітива мати була Lucia?",
       "bytes": [
         5832288,
         5854176
@@ -3085,8 +3085,8 @@
     {
       "n": 309,
       "text_sv": "Leila tittade på henne och skrattade.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila looked at her and laughed.",
+      "text_uk": "Leila глянула на неї і засміялася.",
       "bytes": [
         5854176,
         5874336
@@ -3095,8 +3095,8 @@
     {
       "n": 310,
       "text_sv": "Jag är fortfarande lite nervös.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "I am still a bit nervous.",
+      "text_uk": "Я є все ще трохи нервова.",
       "bytes": [
         5874336,
         5892624
@@ -3105,8 +3105,8 @@
     {
       "n": 311,
       "text_sv": "Men du gjorde det?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "But you did it?",
+      "text_uk": "Але ти зробила це?",
       "bytes": [
         5892624,
         5903136
@@ -3115,8 +3115,8 @@
     {
       "n": 312,
       "text_sv": "Ja.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Yes.",
+      "text_uk": "Так.",
       "bytes": [
         5903136,
         5914224
@@ -3125,8 +3125,8 @@
     {
       "n": 313,
       "text_sv": "Leila såg tillbaka mot den stora salen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila looked back toward the large hall.",
+      "text_uk": "Leila глянула назад до тієї великої зали.",
       "bytes": [
         5914224,
         5933520
@@ -3135,8 +3135,8 @@
     {
       "n": 314,
       "text_sv": "För några veckor sedan hade hon stått ensam framför ett skyltfönster och tittat på bilden av en kvinna med ljus på huvudet.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "temporal marker a few weeks ago had she stood alone in front of a shop window and looked at the picture of a woman with candles on the head.",
+      "text_uk": "часовий маркер кілька тижнів тому була вона стояла одна перед однією вітриною і дивилася на картину від однієї жінки з свічками на голові.",
       "bytes": [
         5933520,
         5988672
@@ -3145,8 +3145,8 @@
     {
       "n": 315,
       "text_sv": "Då hade hon undrat om någon som hon kunde vara en del av den här traditionen.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Then had she wondered if someone like her could be a part of this here tradition.",
+      "text_uk": "Тоді була вона дивувалася чи хтось як вона могла бути однією частиною від цієї ось традиції.",
       "bytes": [
         5988672,
         6025104
@@ -3155,8 +3155,8 @@
     {
       "n": 316,
       "text_sv": "Nu visste hon att det var möjligt.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Now knew she that it was possible.",
+      "text_uk": "Тепер знала вона що це було можливо.",
       "bytes": [
         6025104,
         6044832
@@ -3165,8 +3165,8 @@
     {
       "n": 317,
       "text_sv": "Hon var fortfarande Leila från Iran.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She was still Leila from Iran.",
+      "text_uk": "Вона була все ще Leila з Ірану.",
       "bytes": [
         6044832,
         6066576
@@ -3175,8 +3175,8 @@
     {
       "n": 318,
       "text_sv": "Hon hade fortfarande mycket kvar att lära sig om Sverige.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "She had still much left infinitive marker to learn herself about Sweden.",
+      "text_uk": "Вона мала все ще багато залишилося маркер інфінітива вчитися себе про Швецію.",
       "bytes": [
         6066576,
         6090336
@@ -3185,8 +3185,8 @@
     {
       "n": 319,
       "text_sv": "Men den här kvällen hade hon fått en ny erfarenhet, nya vänner och ett minne som hon skulle bära med sig länge.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "But this here evening had she gotten a new experience, new friends and a memory that she would carry with herself a long time.",
+      "text_uk": "Але цей ось вечір була вона отримала один новий досвід, нових друзів і один спогад який вона мала нести з собою довго.",
       "bytes": [
         6090336,
         6146640
@@ -3195,8 +3195,8 @@
     {
       "n": 320,
       "text_sv": "Emma pekade på hennes bulle.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Emma pointed at her bun.",
+      "text_uk": "Emma вказала на її булочку.",
       "bytes": [
         6146640,
         6163776
@@ -3205,8 +3205,8 @@
     {
       "n": 321,
       "text_sv": "Du vet väl att man får ta två?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "You know surely that one may take two?",
+      "text_uk": "Ти знаєш ж що людина може взяти дві?",
       "bytes": [
         6163776,
         6177888
@@ -3215,8 +3215,8 @@
     {
       "n": 322,
       "text_sv": "Leila log.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Leila smiled.",
+      "text_uk": "Leila усміхнулася.",
       "bytes": [
         6177888,
         6187968
@@ -3225,8 +3225,8 @@
     {
       "n": 323,
       "text_sv": "Är det också en svensk tradition?",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "Is it also a Swedish tradition?",
+      "text_uk": "Є це теж однією шведською традицією?",
       "bytes": [
         6187968,
         6202800
@@ -3235,8 +3235,8 @@
     {
       "n": 324,
       "text_sv": "Nej, sa Emma och skrattade.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "No, said Emma and laughed.",
+      "text_uk": "Ні, сказала Emma і засміялася.",
       "bytes": [
         6202800,
         6219072
@@ -3245,8 +3245,8 @@
     {
       "n": 325,
       "text_sv": "Det är bara jag som tycker att de är väldigt goda.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "It is only I who think that they are very tasty.",
+      "text_uk": "Це є лише я яка думає що вони є дуже смачні.",
       "bytes": [
         6219072,
         6243264
@@ -3255,8 +3255,8 @@
     {
       "n": 326,
       "text_sv": "Och för första gången på länge kändes den mörka decemberkvällen inte särskilt kall.",
-      "text_en": "",
-      "text_uk": "",
+      "text_en": "And for first time in a long while felt the dark December evening not especially cold.",
+      "text_uk": "І вперше перший раз протягом довго відчувався той темний грудневий вечір не особливо холодним.",
       "bytes": [
         6243264,
         6339312
