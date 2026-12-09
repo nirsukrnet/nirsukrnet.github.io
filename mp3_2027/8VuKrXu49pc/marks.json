@@ -6,7 +6,7 @@
       "n": 1,
       "text_sv": "Klockan var nitton fyrtiosex när Elin såg bakljusen från bussen försvinna bakom träden.",
       "text_en": "The time was nineteen forty-six when Elin saw the taillights of the bus disappear behind the trees.",
-      "text_uk": "На годиннику було дев’ятнадцять сорок шість, коли Елін побачила, як задні ліхтарі автобуса зникли за деревами.",
+      "text_uk": "Час var дев’ятнадцять сорок шість när Елін побачила задні ліхтарі från автобуса зникати за деревами.",
       "bytes": [
         0,
         43200
@@ -16,7 +16,7 @@
       "n": 2,
       "text_sv": "Hon sprang några meter längs vägen och vinkade med båda armarna, men det var för sent.",
       "text_en": "She ran a few metres along the road and waved with both arms, but it was too late.",
-      "text_uk": "Вона пробігла кілька метрів уздовж дороги й помахала обома руками, але було вже надто пізно.",
+      "text_uk": "Hon побігла några метрів вздовж дороги och помахала med обома руками, men det var надто пізно.",
       "bytes": [
         43200,
         84960
@@ -36,7 +36,7 @@
       "n": 4,
       "text_sv": "Elin stannade mitt på den tomma landsvägen och försökte förstå vad som just hade hänt.",
       "text_en": "Elin stopped right on the empty country road and tried to understand what had just happened.",
-      "text_uk": "Елін зупинилася посеред порожньої заміської дороги й намагалася зрозуміти, що щойно сталося.",
+      "text_uk": "Елін зупинилася посеред den порожньої заміської дороги och намагалася зрозуміти, що som щойно hade сталося.",
       "bytes": [
         111024,
         156528
@@ -46,7 +46,7 @@
       "n": 5,
       "text_sv": "Det här var den sista bussen hem.",
       "text_en": "This was the last bus home.",
-      "text_uk": "Це був останній автобус додому.",
+      "text_uk": "Det här var den останній автобус додому.",
       "bytes": [
         156528,
         181728
@@ -56,7 +56,7 @@
       "n": 6,
       "text_sv": "Nästa buss skulle gå nästa morgon.",
       "text_en": "The next bus was due to leave the next morning.",
-      "text_uk": "Наступний автобус мав вирушити наступного ранку.",
+      "text_uk": "Nästa автобус skulle вирушити nästa ранку.",
       "bytes": [
         181728,
         208800
@@ -66,7 +66,7 @@
       "n": 7,
       "text_sv": "Runt henne fanns bara mörk skog, ett litet busskur och en smal väg som glänste av vatten.",
       "text_en": "Around her there was only dark forest, a small bus shelter and a narrow road that glistened with water.",
-      "text_uk": "Навколо неї були лише темний ліс, маленький павільйон зупинки й вузька дорога, що блищала від води.",
+      "text_uk": "Навколо henne fanns bara темний ліс, ett маленький павільйон зупинки och en вузька дорога, som блищала av води.",
       "bytes": [
         208800,
         263808
@@ -86,7 +86,7 @@
       "n": 9,
       "text_sv": "Hon tog fram mobilen.",
       "text_en": "She took out her phone.",
-      "text_uk": "Вона дістала телефон.",
+      "text_uk": "Hon дістала телефон.",
       "bytes": [
         294048,
         309168
@@ -96,7 +96,7 @@
       "n": 10,
       "text_sv": "Batteriet visade arton procent.",
       "text_en": "The battery indicator showed eighteen percent.",
-      "text_uk": "Індикатор заряду показував вісімнадцять відсотків.",
+      "text_uk": "Батарея показувала вісімнадцять відсотків.",
       "bytes": [
         309168,
         327888
@@ -106,7 +106,7 @@
       "n": 11,
       "text_sv": "Det fanns nästan ingen täckning.",
       "text_en": "There existed almost no signal coverage.",
-      "text_uk": "Формальний підмет було майже жодного покриття.",
+      "text_uk": "Det fanns nästan ingen покриття.",
       "bytes": [
         327888,
         351648
@@ -116,7 +116,7 @@
       "n": 12,
       "text_sv": "För bara en timme sedan hade dagen varit helt normal.",
       "text_en": "back only one hour ago had the day been completely normal.",
-      "text_uk": "Часовий маркер лише одну годину тому допоміжне дієслово давноминулого часу день був цілком звичайний.",
+      "text_uk": "För bara en годину sedan hade день varit цілком звичайний.",
       "bytes": [
         351648,
         382464
@@ -126,7 +126,7 @@
       "n": 13,
       "text_sv": "Nu var hon ensam vid en busshållplats långt från stan och hon hade ingen aning om hur hon skulle komma hem.",
       "text_en": "Now was she alone at a bus stop far from town and she had no idea about how she was going to get home.",
-      "text_uk": "Тепер була вона сама біля неозначений артикль зупинки далеко від міста і вона мала жодного уявлення про як вона мала дістатися додому.",
+      "text_uk": "Nu var hon сама vid en зупинки далеко från міста och hon мала ingen уявлення om як hon skulle дістатися додому.",
       "bytes": [
         382464,
         442800
@@ -136,7 +136,7 @@
       "n": 14,
       "text_sv": "Elin var tjugosju år och hade bott i Sverige i ungefär två år.",
       "text_en": "Elin was twenty-seven years and had lived in Sweden for about two years.",
-      "text_uk": "Елін було двадцять сім років і допоміжне дієслово давноминулого часу жила у Швеції протягом приблизно двох років.",
+      "text_uk": "Елін var двадцять сім років och hade жила i Швеції i приблизно двох років.",
       "bytes": [
         442800,
         480816
@@ -146,7 +146,7 @@
       "n": 15,
       "text_sv": "Hon bodde i Uppsala och hade den dagen hälsat på en vän som nyligen hade flyttat till en liten ort utanför staden.",
       "text_en": "She lived in Uppsala and had that day visited particle in “visit” a friend who recently had moved to a small locality outside the city.",
-      "text_uk": "Вона жила у Уппсалі і допоміжне дієслово давноминулого часу того дня завітала частка дієслова «відвідати» неозначений артикль подругу яка нещодавно допоміжне дієслово давноминулого часу переїхала до неозначений артикль маленького населеного пункту за межами міста.",
+      "text_uk": "Hon жила i Уппсалі och hade den дня завітала på en подругу som нещодавно hade переїхала till en маленького населеного пункту за межами міста.",
       "bytes": [
         480816,
         542160
@@ -156,7 +156,7 @@
       "n": 16,
       "text_sv": "På eftermiddagen hade de druckit kaffe, gått en promenad och pratat länge.",
       "text_en": "In the afternoon had they drunk coffee, gone for a walk and talked for a long time.",
-      "text_uk": "У пообідній час допоміжне дієслово давноминулого часу вони випили каву, вийшли на неозначений артикль прогулянку і розмовляли довго.",
+      "text_uk": "På пообідній час hade de випили каву, вийшли на en прогулянку och розмовляли länge.",
       "bytes": [
         542160,
         585648
@@ -166,7 +166,7 @@
       "n": 17,
       "text_sv": "När Elin såg tiden hade hon sagt: \"Jag måste gå.",
       "text_en": "When Elin noticed the time had she said: \" I must go.",
-      "text_uk": "Коли Елін помітила час допоміжне дієслово давноминулого часу вона сказала: \" я мушу іти.",
+      "text_uk": "När Елін помітила час hade hon сказала: \"Jag måste іти.",
       "bytes": [
         585648,
         615312
@@ -176,7 +176,7 @@
       "n": 18,
       "text_sv": "Min buss går snart.\"",
       "text_en": "My bus leaves soon. \"",
-      "text_uk": "Мій автобус вирушає скоро. \"",
+      "text_uk": "Min автобус вирушає snart.\"",
       "bytes": [
         615312,
         627840
@@ -186,7 +186,7 @@
       "n": 19,
       "text_sv": "Hennes vän hade erbjudit sig att köra henne till hållplatsen, men Elin hade sagt nej.",
       "text_en": "Her friend had offered oneself infinitive marker drive her to the stop, but Elin had said no.",
-      "text_uk": "Її подруга допоміжне дієслово давноминулого часу запропонувала зворотний займенник маркер інфінітива підвезти її до зупинки, але Елін допоміжне дієслово давноминулого часу сказала ні.",
+      "text_uk": "Hennes подруга hade запропонувала att підвезти henne till зупинки, men Елін hade сказала ні.",
       "bytes": [
         627840,
         670896
@@ -196,7 +196,7 @@
       "n": 20,
       "text_sv": "\"Det tar bara tio minuter att gå.\"",
       "text_en": "\" It takes only ten minutes infinitive marker walk. \"",
-      "text_uk": "\" Це займає лише десять хвилин маркер інфінітива іти. \"",
+      "text_uk": "\"Det займає bara десять хвилин att іти.\"",
       "bytes": [
         670896,
         691920
@@ -206,7 +206,7 @@
       "n": 21,
       "text_sv": "Det hade varit lite grått ute, men inget regn.",
       "text_en": "Formal subject had been a little grey outside, but no rain.",
-      "text_uk": "Формальний підмет допоміжне дієслово давноминулого часу було трохи похмуро надворі, але жодного дощу.",
+      "text_uk": "Det hade varit lite похмуро надворі, men inget дощу.",
       "bytes": [
         691920,
         723456
@@ -216,7 +216,7 @@
       "n": 22,
       "text_sv": "Fem minuter senare började det blåsa.",
       "text_en": "Five minutes later began formal subject blow.",
-      "text_uk": "П’ять хвилин пізніше почало формальний підмет дути.",
+      "text_uk": "П’ять хвилин пізніше почало det дути.",
       "bytes": [
         723456,
         745488
@@ -226,7 +226,7 @@
       "n": 23,
       "text_sv": "Sen kom regnet.",
       "text_en": "Then started the rain.",
-      "text_uk": "Потім пішов дощ.",
+      "text_uk": "Sen пішов дощ.",
       "bytes": [
         745488,
         763920
@@ -236,7 +236,7 @@
       "n": 24,
       "text_sv": "Elin gick snabbare, men vägen var längre än hon mindes.",
       "text_en": "Elin went faster, but the road was longer than she remembered.",
-      "text_uk": "Елін йшла швидше, але дорога була довшою ніж вона пам’ятала.",
+      "text_uk": "Елін йшла швидше, men дорога var довшою än hon пам’ятала.",
       "bytes": [
         763920,
         797184
@@ -246,7 +246,7 @@
       "n": 25,
       "text_sv": "När hon såg busskuren längre fram såg hon också bussen stå där.",
       "text_en": "When she saw the bus shelter further on ahead saw she also the bus stand there.",
-      "text_uk": "Коли вона побачила павільйон зупинки далі попереду побачила вона також автобус стояти там.",
+      "text_uk": "När hon побачила павільйон зупинки далі попереду побачила hon också автобус стояти där.",
       "bytes": [
         797184,
         839088
@@ -256,7 +256,7 @@
       "n": 26,
       "text_sv": "\"Vänta!\"",
       "text_en": "\" Wait! \"",
-      "text_uk": "\" Чекай! \"",
+      "text_uk": "\"Чекай!\"",
       "bytes": [
         839088,
         849744
@@ -266,7 +266,7 @@
       "n": 27,
       "text_sv": "ropade hon och började springa.",
       "text_en": "called out she and began run.",
-      "text_uk": "гукнула вона і почала бігти.",
+      "text_uk": "гукнула hon och почала бігти.",
       "bytes": [
         849744,
         867456
@@ -276,7 +276,7 @@
       "n": 28,
       "text_sv": "Men chauffören kunde inte se henne genom regnet.",
       "text_en": "But the driver could not see her through the rain.",
-      "text_uk": "Але водій міг не бачити її крізь дощ.",
+      "text_uk": "Men водій kunde inte бачити henne крізь дощ.",
       "bytes": [
         867456,
         900000
@@ -286,7 +286,7 @@
       "n": 29,
       "text_sv": "När Elin kom fram hade bussen redan börjat köra.",
       "text_en": "When Elin came up to it had the bus already begun drive away.",
-      "text_uk": "Коли Елін прийшла до зупинки допоміжне дієслово давноминулого часу автобус вже почав від’їжджати.",
+      "text_uk": "När Елін дісталася туди hade автобус redan почав від’їжджати.",
       "bytes": [
         900000,
         931392
@@ -296,7 +296,7 @@
       "n": 30,
       "text_sv": "Hon gick in i busskuren och satte väskan på den våta bänken.",
       "text_en": "She went in in the bus shelter and placed the bag on the wet bench.",
-      "text_uk": "Вона зайшла усередину у павільйон зупинки і поклала сумку на означений артикль мокрій лавці.",
+      "text_uk": "Hon зайшла в павільйон зупинки och поклала сумку på den мокрій лавці.",
       "bytes": [
         931392,
         961776
@@ -306,7 +306,7 @@
       "n": 31,
       "text_sv": "Jackan var genomblöt på axlarna och håret låg mot ansiktet.",
       "text_en": "The jacket was soaking wet on the shoulders and the hair lay against the face.",
-      "text_uk": "Куртка була промокла наскрізь на плечах і волосся лежало до обличчя.",
+      "text_uk": "Куртка var промокла наскрізь på плечах och волосся лежало до обличчя.",
       "bytes": [
         961776,
         1004112
@@ -316,7 +316,7 @@
       "n": 32,
       "text_sv": "Hon öppnade trafikappen och försökte söka efter nästa resa.",
       "text_en": "She opened the transit app and tried search search particle next journey.",
-      "text_uk": "Вона відкрила транспортний застосунок і намагалася шукати частка дієслова «шукати» наступну поїздку.",
+      "text_uk": "Hon відкрила транспортний застосунок och намагалася шукати nästa поїздку.",
       "bytes": [
         1004112,
         1047456
@@ -326,7 +326,7 @@
       "n": 33,
       "text_sv": "Skärmen laddade länge.",
       "text_en": "The screen was loading for a long time.",
-      "text_uk": "Екран завантажувався довго.",
+      "text_uk": "Екран завантажувався länge.",
       "bytes": [
         1047456,
         1063440
@@ -336,7 +336,7 @@
       "n": 34,
       "text_sv": "Sen kom informationen.",
       "text_en": "Then came the information.",
-      "text_uk": "Потім з’явилася інформація.",
+      "text_uk": "Sen з’явилася інформація.",
       "bytes": [
         1063440,
         1082160
@@ -346,7 +346,7 @@
       "n": 35,
       "text_sv": "Nästa buss, noll sex trettioåtta.",
       "text_en": "Next bus, zero six thirty-eight.",
-      "text_uk": "Наступний автобус, нуль шість тридцять вісім.",
+      "text_uk": "Nästa автобус, нуль шість тридцять вісім.",
       "bytes": [
         1082160,
         1108512
@@ -356,7 +356,7 @@
       "n": 36,
       "text_sv": "Elin stirrade på tiden.",
       "text_en": "Elin stared at the time.",
-      "text_uk": "Елін втупилася на час.",
+      "text_uk": "Елін втупилася på час.",
       "bytes": [
         1108512,
         1129680
@@ -366,7 +366,7 @@
       "n": 37,
       "text_sv": "\"Det kan inte vara sant\", sa hon tyst.",
       "text_en": "\" It can not be true \", said she quietly.",
-      "text_uk": "\" Це може не бути правдою \", сказала вона тихо.",
+      "text_uk": "\"Det kan inte бути правдою\", сказала hon тихо.",
       "bytes": [
         1129680,
         1155024
@@ -376,7 +376,7 @@
       "n": 38,
       "text_sv": "Hon försökte igen, men resultatet var samma.",
       "text_en": "She tried again, but the result was the same.",
-      "text_uk": "Вона намагалася знову, але результат був тим самим.",
+      "text_uk": "Hon намагалася знову, men результат var samma.",
       "bytes": [
         1155024,
         1186848
@@ -386,7 +386,7 @@
       "n": 39,
       "text_sv": "Hon tittade runt.",
       "text_en": "She looked around.",
-      "text_uk": "Вона подивилася навколо.",
+      "text_uk": "Hon подивилася навколо.",
       "bytes": [
         1186848,
         1200672
@@ -396,7 +396,7 @@
       "n": 40,
       "text_sv": "På andra sidan vägen fanns skog.",
       "text_en": "On other side the road there was forest.",
-      "text_uk": "На іншому боці дороги був ліс.",
+      "text_uk": "På іншому боці дороги fanns ліс.",
       "bytes": [
         1200672,
         1220832
@@ -406,7 +406,7 @@
       "n": 41,
       "text_sv": "Bakom busshållplatsen fanns ett öppet fält och längre bort några mörka hus, men hon visste inte hur långt bort de låg.",
       "text_en": "Behind the bus stop there was an open field and farther away a few dark houses, but she knew not how far away they were situated.",
-      "text_uk": "За зупинкою було неозначений артикль відкрите поле і ще далі від зупинки кілька темних будинків, але вона знала не як далеко звідти вони розташовувалися.",
+      "text_uk": "За зупинкою fanns ett відкрите поле och ще далі від зупинки några темних будинків, men hon знала inte як далеко звідти de розташовувалися.",
       "bytes": [
         1220832,
         1286496
@@ -416,7 +416,7 @@
       "n": 42,
       "text_sv": "Hon hade ingen bil, ingen taxiapp fungerade ordentligt och hennes vän bodde nästan fyra kilometer därifrån.",
       "text_en": "She had no car, no taxi app worked properly and her friend lived almost four kilometres from there.",
-      "text_uk": "Вона мала жодного автомобіля, жоден застосунок таксі працював як слід і її подруга жила майже чотири кілометри звідти.",
+      "text_uk": "Hon мала ingen автомобіля, ingen застосунок таксі працював як слід och hennes подруга жила nästan чотири кілометри звідти.",
       "bytes": [
         1286496,
         1354320
@@ -426,7 +426,7 @@
       "n": 43,
       "text_sv": "Att gå tillbaka i mörker och kraftigt regn kändes inte som en bra idé.",
       "text_en": "Infinitive marker walk back in darkness and heavy rain seemed not like a good idea.",
-      "text_uk": "Маркер інфінітива іти назад у темряві і сильному дощі здавалося не як неозначений артикль доброю ідеєю.",
+      "text_uk": "Att іти назад i темряві och сильному дощі здавалося inte som en доброю ідеєю.",
       "bytes": [
         1354320,
         1398672
@@ -436,7 +436,7 @@
       "n": 44,
       "text_sv": "Dessutom gick en del av vägen utan trottoar.",
       "text_en": "Besides ran a part of the road without pavement.",
-      "text_uk": "До того ж пролягала неозначений артикль частина родовий зв’язок дороги без тротуару.",
+      "text_uk": "До того ж пролягала en частина av дороги utan тротуару.",
       "bytes": [
         1398672,
         1429632
@@ -456,7 +456,7 @@
       "n": 46,
       "text_sv": "Först behövde hon förstå var hon var.",
       "text_en": "First needed to she understand where she was.",
-      "text_uk": "Спочатку мусила вона зрозуміти де вона була.",
+      "text_uk": "Спочатку треба було hon зрозуміти де hon var.",
       "bytes": [
         1453104,
         1481616
@@ -466,7 +466,7 @@
       "n": 47,
       "text_sv": "På skylten stod hållplatsens namn, Björkebo Vägskäl.",
       "text_en": "On the sign read the stop’s name, Björkebo road junction.",
-      "text_uk": "На табличці було написано зупинки назва, Б’єркебу роздоріжжя.",
+      "text_uk": "På табличці було написано зупинки назва, Б’єркебу роздоріжжя.",
       "bytes": [
         1481616,
         1517616
@@ -476,7 +476,7 @@
       "n": 48,
       "text_sv": "Under namnet fanns ett nummer och en liten tidtabell bakom plast.",
       "text_en": "Under the name there was a number and a small timetable behind plastic.",
-      "text_uk": "Під назвою був неозначений артикль номер і неозначений артикль маленький розклад за пластиком.",
+      "text_uk": "Під назвою fanns ett номер och en маленький розклад за пластиком.",
       "bytes": [
         1517616,
         1561392
@@ -486,7 +486,7 @@
       "n": 49,
       "text_sv": "Hon lyste med mobilen och läste.",
       "text_en": "She shone a light with her phone and read.",
-      "text_uk": "Вона посвітила за допомогою телефона і прочитала.",
+      "text_uk": "Hon посвітила med телефона och прочитала.",
       "bytes": [
         1561392,
         1582992
@@ -496,7 +496,7 @@
       "n": 50,
       "text_sv": "De flesta tiderna gällde vardagar.",
       "text_en": "The most the times applied to weekdays.",
-      "text_uk": "Означений артикль множини більшість часів відправлення стосувалися буднів.",
+      "text_uk": "De більшість часів відправлення стосувалися буднів.",
       "bytes": [
         1582992,
         1606032
@@ -506,7 +506,7 @@
       "n": 51,
       "text_sv": "Det var fredag kväll.",
       "text_en": "Formal subject was Friday evening.",
-      "text_uk": "Формальний підмет був п’ятничний вечір.",
+      "text_uk": "Det var п’ятничний вечір.",
       "bytes": [
         1606032,
         1626480
@@ -516,7 +516,7 @@
       "n": 52,
       "text_sv": "Längst ner stod ett telefonnummer till trafikföretagets kundservice.",
       "text_en": "Right at the bottom read a phone number to the transit company’s customer service.",
-      "text_uk": "У самому низу було написано неозначений артикль номер телефону до транспортної компанії служби підтримки.",
+      "text_uk": "У самому низу було написано ett номер телефону till транспортної компанії служби підтримки.",
       "bytes": [
         1626480,
         1662480
@@ -526,7 +526,7 @@
       "n": 53,
       "text_sv": "Hon ringde.",
       "text_en": "She called.",
-      "text_uk": "Вона зателефонувала.",
+      "text_uk": "Hon зателефонувала.",
       "bytes": [
         1662480,
         1672848
@@ -536,7 +536,7 @@
       "n": 54,
       "text_sv": "Telefonen började signalera, men efter några sekunder bröt samtalet.",
       "text_en": "The phone began give a ringing tone, but after a few seconds broke off the call.",
-      "text_uk": "Телефон почав подавати сигнал виклику, але після кількох секунд обірвався дзвінок.",
+      "text_uk": "Телефон почав подавати сигнал виклику, men після några секунд обірвався дзвінок.",
       "bytes": [
         1672848,
         1719216
@@ -546,7 +546,7 @@
       "n": 55,
       "text_sv": "Ingen täckning.",
       "text_en": "No signal coverage.",
-      "text_uk": "Жодного покриття.",
+      "text_uk": "Ingen покриття.",
       "bytes": [
         1719216,
         1879200
@@ -556,7 +556,7 @@
       "n": 56,
       "text_sv": "Elin höll mobilen högre i luften och gick ett par steg ut ur busskuren.",
       "text_en": "Elin held her phone higher in the air and took a couple steps out out of the bus shelter.",
-      "text_uk": "Елін тримала телефон вище у повітрі і зробила неозначений артикль пару кроків назовні із павільйону зупинки.",
+      "text_uk": "Елін тримала телефон вище i повітрі och зробила ett пару кроків назовні із павільйону зупинки.",
       "bytes": [
         1879200,
         1920816
@@ -566,7 +566,7 @@
       "n": 57,
       "text_sv": "En stapel kom tillbaka.",
       "text_en": "One bar of signal came back.",
-      "text_uk": "Одна поділка сигналу з’явилася знову.",
+      "text_uk": "En поділка сигналу з’явилася знову.",
       "bytes": [
         1920816,
         1942992
@@ -576,7 +576,7 @@
       "n": 58,
       "text_sv": "Hon ringde igen.",
       "text_en": "She called again.",
-      "text_uk": "Вона зателефонувала знову.",
+      "text_uk": "Hon зателефонувала знову.",
       "bytes": [
         1942992,
         1955232
@@ -586,7 +586,7 @@
       "n": 59,
       "text_sv": "Efter en stund svarade en kvinna.",
       "text_en": "After a while answered a woman.",
-      "text_uk": "Після неозначений артикль миті відповіла неозначений артикль жінка.",
+      "text_uk": "Після en миті відповіла en жінка.",
       "bytes": [
         1955232,
         1974240
@@ -596,7 +596,7 @@
       "n": 60,
       "text_sv": "\"Kundservice, det är Maria.\"",
       "text_en": "\" Customer service, it is Maria. \"",
-      "text_uk": "\" Служба підтримки, це є Марія. \"",
+      "text_uk": "\"Служба підтримки, det är Марія.\"",
       "bytes": [
         1974240,
         1990080
@@ -606,7 +606,7 @@
       "n": 61,
       "text_sv": "Elin drog efter andan.",
       "text_en": "Elin drew in breath-taking particle breath.",
-      "text_uk": "Елін перевела частка виразу «перевести подих» подих.",
+      "text_uk": "Елін перевела подих.",
       "bytes": [
         1990080,
         2004048
@@ -616,7 +616,7 @@
       "n": 62,
       "text_sv": "Hon försökte prata tydligt trots regnet.",
       "text_en": "She tried speak clearly despite the rain.",
-      "text_uk": "Вона намагалася говорити чітко попри дощ.",
+      "text_uk": "Hon намагалася говорити чітко попри дощ.",
       "bytes": [
         2004048,
         2031984
@@ -626,7 +626,7 @@
       "n": 63,
       "text_sv": "\"Hej, jag har missat sista bussen från Björkebo Vägskäl.",
       "text_en": "\" Hello, I have missed last the bus from Björkebo road junction.",
-      "text_uk": "\" Вітаю, я допоміжне дієслово перфекта пропустила останній автобус із Б’єркебу роздоріжжя.",
+      "text_uk": "\"Вітаю, jag har пропустила останній автобус från Б’єркебу роздоріжжя.",
       "bytes": [
         2031984,
         2064672
@@ -636,7 +636,7 @@
       "n": 64,
       "text_sv": "Jag försöker komma tillbaka till Uppsala.",
       "text_en": "I am trying get back to Uppsala.",
-      "text_uk": "Я намагаюся дістатися назад до Уппсали.",
+      "text_uk": "Jag намагаюся дістатися назад till Уппсали.",
       "bytes": [
         2064672,
         2082960
@@ -646,7 +646,7 @@
       "n": 65,
       "text_sv": "Finns det någon annan buss?\"",
       "text_en": "Is there formal subject any other bus? \"",
-      "text_uk": "Є формальний підмет якийсь інший автобус? \"",
+      "text_uk": "Finns det någon інший автобус?\"",
       "bytes": [
         2082960,
         2099520
@@ -656,7 +656,7 @@
       "n": 66,
       "text_sv": "Kvinnan bad henne vänta medan hon kontrollerade.",
       "text_en": "The woman asked her wait while she checked.",
-      "text_uk": "Жінка попросила її зачекати поки вона перевіряла.",
+      "text_uk": "Жінка попросила henne зачекати поки hon перевіряла.",
       "bytes": [
         2099520,
         2123856
@@ -666,7 +666,7 @@
       "n": 67,
       "text_sv": "Elin hörde tangentbord på andra sidan.",
       "text_en": "Elin heard keyboard on other the side.",
-      "text_uk": "Елін чула клавіатуру на іншому боці.",
+      "text_uk": "Елін чула клавіатуру på іншому боці.",
       "bytes": [
         2123856,
         2146608
@@ -676,7 +676,7 @@
       "n": 68,
       "text_sv": "\"Tyvärr\", sa kvinnan efter en stund.",
       "text_en": "\" Unfortunately \", said the woman after a while.",
-      "text_uk": "\" На жаль \", сказала жінка після неозначений артикль миті.",
+      "text_uk": "\"На жаль\", сказала жінка після en миті.",
       "bytes": [
         2146608,
         2169216
@@ -686,7 +686,7 @@
       "n": 69,
       "text_sv": "\"Det verkar inte gå fler bussar därifrån ikväll.\"",
       "text_en": "\" Formal subject seems not run any more buses from there tonight. \"",
-      "text_uk": "\" Формальний підмет схоже не ходити ще автобусів звідти сьогодні ввечері. \"",
+      "text_uk": "\"Det схоже inte ходити ще автобусів звідти сьогодні ввечері.\"",
       "bytes": [
         2169216,
         2197008
@@ -696,7 +696,7 @@
       "n": 70,
       "text_sv": "Elin tittade ut mot den mörka vägen.",
       "text_en": "Elin looked out towards the dark the road.",
-      "text_uk": "Елін подивилася назовні у бік означений артикль темної дороги.",
+      "text_uk": "Елін подивилася назовні у бік den темної дороги.",
       "bytes": [
         2197008,
         2220336
@@ -706,7 +706,7 @@
       "n": 71,
       "text_sv": "\"Finns det någon annan hållplats nära?\"",
       "text_en": "\" There is formal subject any other stop near? \"",
-      "text_uk": "\" Є формальний підмет якась інша зупинка поблизу? \"",
+      "text_uk": "\"Finns det någon інша зупинка поблизу?\"",
       "bytes": [
         2220336,
         2243664
@@ -716,7 +716,7 @@
       "n": 72,
       "text_sv": "Maria hittade en annan linje ungefär fem kilometer bort, men den sista bussen därifrån hade också nästan gått.",
       "text_en": "Maria found an other route about five kilometres away, but the last the bus from there had also almost left.",
-      "text_uk": "Марія знайшла неозначений артикль інший маршрут приблизно п’ять кілометрів звідти, але означений артикль останній автобус звідти допоміжне дієслово давноминулого часу також майже вирушив.",
+      "text_uk": "Марія знайшла en інший маршрут приблизно п’ять кілометрів звідти, men den останній автобус звідти hade också nästan вирушив.",
       "bytes": [
         2243664,
         2304720
@@ -726,7 +726,7 @@
       "n": 73,
       "text_sv": "Elin skulle inte hinna dit till fots.",
       "text_en": "Elin would be able to not make it in time there on foot.",
-      "text_uk": "Елін змогла б не встигнути туди прийменник способу пересування пішки.",
+      "text_uk": "Елін skulle inte встигнути туди пішки.",
       "bytes": [
         2304720,
         2327760
@@ -736,7 +736,7 @@
       "n": 74,
       "text_sv": "\"Kan ni skicka en taxi?\"",
       "text_en": "\" Can you send a taxi? \"",
-      "text_uk": "\" Можете ви надіслати неозначений артикль таксі? \"",
+      "text_uk": "\"Kan ni надіслати en таксі?\"",
       "bytes": [
         2327760,
         2343744
@@ -756,7 +756,7 @@
       "n": 76,
       "text_sv": "Kvinnan förklarade att kundservice inte kunde ordna en vanlig taxi bara för att hon hade missat bussen.",
       "text_en": "The woman explained that customer service not could arrange an ordinary taxi only because that she had missed the bus.",
-      "text_uk": "Жінка пояснила що служба підтримки не могла організувати неозначений артикль звичайне таксі лише тому що вона допоміжне дієслово давноминулого часу пропустила автобус.",
+      "text_uk": "Жінка пояснила att служба підтримки inte kunde організувати en звичайне таксі bara för att hon hade пропустила автобус.",
       "bytes": [
         2355696,
         2404368
@@ -766,7 +766,7 @@
       "n": 77,
       "text_sv": "Om bussen själv hade varit inställd kunde andra regler gälla, men i det här fallet hade bussen gått enligt tidtabellen.",
       "text_en": "If the bus itself had been cancelled could other rules apply, but in this near demonstrative the case had the bus left according to the timetable.",
-      "text_uk": "Якщо автобус сам допоміжне дієслово давноминулого часу був скасований могли інші правила діяти, але у цьому вказівна частка «цей» випадку допоміжне дієслово давноминулого часу автобус вирушив згідно з розкладом.",
+      "text_uk": "Om автобус сам hade varit скасований kunde інші правила діяти, men i det här випадку hade автобус вирушив згідно з розкладом.",
       "bytes": [
         2404368,
         2466000
@@ -776,7 +776,7 @@
       "n": 78,
       "text_sv": "Elin kände sig dum.",
       "text_en": "Elin felt reflexive particle foolish.",
-      "text_uk": "Елін почувала зворотна частка «-ся» дурною.",
+      "text_uk": "Елін почувалася дурною.",
       "bytes": [
         2466000,
         2477664
@@ -786,7 +786,7 @@
       "n": 79,
       "text_sv": "Hon hade hoppats att det skulle finnas en enkel lösning.",
       "text_en": "She had hoped that formal subject would exist a simple solution.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу сподівалася що формальний підмет мало існувати неозначений артикль просте рішення.",
+      "text_uk": "Hon hade сподівалася att det skulle існувати en просте рішення.",
       "bytes": [
         2477664,
         2506464
@@ -796,7 +796,7 @@
       "n": 80,
       "text_sv": "\"Okej\", sa hon.",
       "text_en": "\" Okay \", said she.",
-      "text_uk": "\" Гаразд \", сказала вона.",
+      "text_uk": "\"Гаразд\", сказала hon.",
       "bytes": [
         2506464,
         2523600
@@ -806,7 +806,7 @@
       "n": 81,
       "text_sv": "\"Tack ändå.\"",
       "text_en": "\" Thanks anyway. \"",
-      "text_uk": "\" Дякую все одно. \"",
+      "text_uk": "\"Дякую все одно.\"",
       "bytes": [
         2523600,
         2538000
@@ -816,7 +816,7 @@
       "n": 82,
       "text_sv": "Innan de avslutade frågade kvinnan om Elin var på en säker plats.",
       "text_en": "Before they finished asked the woman whether Elin was at a safe place.",
-      "text_uk": "Перш ніж вони закінчили запитала жінка чи Елін була у неозначений артикль безпечному місці.",
+      "text_uk": "Перш ніж de закінчили запитала жінка om Елін var på en безпечному місці.",
       "bytes": [
         2538000,
         2574576
@@ -826,7 +826,7 @@
       "n": 83,
       "text_sv": "Elin berättade att hon stod i ett busskur och att vädret var dåligt, men att hon inte var skadad.",
       "text_en": "Elin told that she stood in a bus shelter and that the weather was bad, but that she not was injured.",
-      "text_uk": "Елін розповіла що вона стояла у неозначений артикль павільйоні зупинки і що погода була погана, але що вона не була травмована.",
+      "text_uk": "Елін розповіла att hon стояла i ett павільйоні зупинки och att погода var погана, men att hon inte var травмована.",
       "bytes": [
         2574576,
         2627280
@@ -836,7 +836,7 @@
       "n": 84,
       "text_sv": "Kvinnan sa att om situationen blev akut eller farlig skulle Elin ringa 112.",
       "text_en": "The woman said that if the situation became urgent or dangerous should Elin call 112.",
-      "text_uk": "Жінка сказала що якщо ситуація стала невідкладною або небезпечною слід було Елін зателефонувати 112.",
+      "text_uk": "Жінка сказала att om ситуація blev невідкладною eller небезпечною skulle Елін зателефонувати 112.",
       "bytes": [
         2627280,
         2667600
@@ -846,7 +846,7 @@
       "n": 85,
       "text_sv": "Men annars kunde hon försöka kontakta någon som kunde hämta henne eller beställa taxi när hon fick bättre täckning.",
       "text_en": "But otherwise could she try contact someone who could pick up her or order taxi when she got better signal coverage.",
-      "text_uk": "Але інакше могла вона спробувати зв’язатися з кимось хто міг забрати її або замовити таксі коли вона отримала краще покриття.",
+      "text_uk": "Men інакше kunde hon спробувати зв’язатися з någon som kunde забрати henne eller замовити таксі när hon отримала краще покриття.",
       "bytes": [
         2667600,
         2724624
@@ -856,7 +856,7 @@
       "n": 86,
       "text_sv": "När samtalet var slut kände Elin sig både lugnare och mer ensam.",
       "text_en": "When the call was over felt Elin reflexive particle both calmer and more alone.",
-      "text_uk": "Коли дзвінок був завершений почувалася Елін зворотна частка «-ся» і спокійнішою і більше самотньою.",
+      "text_uk": "När дзвінок var завершений почувалася Елін і спокійнішою och більше самотньою.",
       "bytes": [
         2724624,
         2766528
@@ -866,7 +866,7 @@
       "n": 87,
       "text_sv": "Nu visste hon åtminstone att ingen buss skulle komma.",
       "text_en": "Now knew she at least that no bus would come.",
-      "text_uk": "Тепер знала вона принаймні що жоден автобус мав приїхати.",
+      "text_uk": "Nu знала hon принаймні att ingen автобус skulle приїхати.",
       "bytes": [
         2766528,
         2795184
@@ -876,7 +876,7 @@
       "n": 88,
       "text_sv": "Det var bättre än att stå och vänta på något som aldrig skulle hända.",
       "text_en": "Formal subject was better than infinitive marker stand and wait for something that never would happen.",
-      "text_uk": "Формальний підмет було краще ніж маркер інфінітива стояти і чекати на щось що ніколи мало статися.",
+      "text_uk": "Det var краще än att стояти och чекати på något som ніколи skulle статися.",
       "bytes": [
         2795184,
         2826144
@@ -886,7 +886,7 @@
       "n": 89,
       "text_sv": "Men hon behövde hitta en ny plan.",
       "text_en": "But she needed to find a new plan.",
-      "text_uk": "Але вона мусила знайти неозначений артикль новий план.",
+      "text_uk": "Men hon треба було знайти en новий план.",
       "bytes": [
         2826144,
         2846880
@@ -896,7 +896,7 @@
       "n": 90,
       "text_sv": "Hon ringde sin vän.",
       "text_en": "She called her own friend.",
-      "text_uk": "Вона зателефонувала своїй подрузі.",
+      "text_uk": "Hon зателефонувала sin подрузі.",
       "bytes": [
         2846880,
         2863584
@@ -906,7 +906,7 @@
       "n": 91,
       "text_sv": "Första samtalet gick inte fram.",
       "text_en": "First the call went not through.",
-      "text_uk": "Перший дзвінок пройшов не до адресата.",
+      "text_uk": "Перший дзвінок inte додзвонився.",
       "bytes": [
         2863584,
         2885904
@@ -916,7 +916,7 @@
       "n": 92,
       "text_sv": "Andra gången hörde hon en signal.",
       "text_en": "Second the time heard she a signal.",
-      "text_uk": "Другого разу чула вона неозначений артикль сигнал.",
+      "text_uk": "Другого разу чула hon en сигнал.",
       "bytes": [
         2885904,
         2905056
@@ -926,7 +926,7 @@
       "n": 93,
       "text_sv": "Sen svarade telefonsvararen.",
       "text_en": "Then answered the answering machine.",
-      "text_uk": "Потім відповів автовідповідач.",
+      "text_uk": "Sen відповів автовідповідач.",
       "bytes": [
         2905056,
         2924352
@@ -936,7 +936,7 @@
       "n": 94,
       "text_sv": "\"Hej, det är jag\", sa Elin.",
       "text_en": "\" Hello, it is I \", said Elin.",
-      "text_uk": "\" Вітаю, це є я \", сказала Елін.",
+      "text_uk": "\"Вітаю, det är jag\", сказала Елін.",
       "bytes": [
         2924352,
         2944512
@@ -946,7 +946,7 @@
       "n": 95,
       "text_sv": "\"Jag missade bussen.",
       "text_en": "\" I missed the bus.",
-      "text_uk": "\" Я пропустила автобус.",
+      "text_uk": "\"Jag пропустила автобус.",
       "bytes": [
         2944512,
         2959344
@@ -956,7 +956,7 @@
       "n": 96,
       "text_sv": "Ring mig när du ser det här.\"",
       "text_en": "Call me when you see it near demonstrative. \"",
-      "text_uk": "Зателефонуй мені коли ти бачиш це вказівна частка «цей». \"",
+      "text_uk": "Зателефонуй mig när du бачиш det här.\"",
       "bytes": [
         2959344,
         2971296
@@ -966,7 +966,7 @@
       "n": 97,
       "text_sv": "Hon skickade också ett meddelande.",
       "text_en": "She sent also a message.",
-      "text_uk": "Вона надіслала також неозначений артикль повідомлення.",
+      "text_uk": "Hon надіслала också ett повідомлення.",
       "bytes": [
         2971296,
         2995632
@@ -976,7 +976,7 @@
       "n": 98,
       "text_sv": "Sen försökte hon beställa taxi genom en app.",
       "text_en": "Then tried she order taxi via an app.",
-      "text_uk": "Потім намагалася вона замовити таксі через неозначений артикль застосунок.",
+      "text_uk": "Sen намагалася hon замовити таксі через en застосунок.",
       "bytes": [
         2995632,
         3019536
@@ -986,7 +986,7 @@
       "n": 99,
       "text_sv": "Appen öppnades, men kartan laddade inte.",
       "text_en": "The app opened, but the map was loading not.",
-      "text_uk": "Застосунок відкрився, але мапа завантажувалася не.",
+      "text_uk": "Застосунок відкрився, men мапа завантажувалася inte.",
       "bytes": [
         3019536,
         3047904
@@ -996,7 +996,7 @@
       "n": 100,
       "text_sv": "Hon skrev hållplatsens namn, men ingenting hände.",
       "text_en": "She wrote the stop’s name, but nothing happened.",
-      "text_uk": "Вона написала зупинки назву, але нічого не сталося.",
+      "text_uk": "Hon написала зупинки назву, men нічого не сталося.",
       "bytes": [
         3047904,
         3079584
@@ -1006,7 +1006,7 @@
       "n": 101,
       "text_sv": "Batteriet var nu tretton procent.",
       "text_en": "The battery was now thirteen percent.",
-      "text_uk": "Акумулятор був тепер тринадцять відсотків.",
+      "text_uk": "Батарея var nu тринадцять відсотків.",
       "bytes": [
         3079584,
         3101616
@@ -1026,7 +1026,7 @@
       "n": 103,
       "text_sv": "Hon kunde inte använda mobilen hela tiden.",
       "text_en": "She could not use her phone whole the time.",
-      "text_uk": "Вона могла не використовувати телефон весь час.",
+      "text_uk": "Hon kunde inte використовувати телефон весь час.",
       "bytes": [
         3115008,
         3134448
@@ -1036,7 +1036,7 @@
       "n": 104,
       "text_sv": "Då kom en kraftig vind.",
       "text_en": "Then came a strong wind.",
-      "text_uk": "Тоді прийшов неозначений артикль сильний вітер.",
+      "text_uk": "Då прийшов en сильний вітер.",
       "bytes": [
         3134448,
         3160224
@@ -1046,7 +1046,7 @@
       "n": 105,
       "text_sv": "Regnet slog snett in i busskuren och en tom plastflaska rullade över vägen.",
       "text_en": "The rain beat at an angle in in the bus shelter and an empty plastic bottle rolled across the road.",
-      "text_uk": "Дощ бив навскіс усередину у павільйон зупинки і неозначений артикль порожня пластикова пляшка покотилася через дорогу.",
+      "text_uk": "Дощ бив навскіс у павільйон зупинки och en порожня пластикова пляшка покотилася через дорогу.",
       "bytes": [
         3160224,
         3236112
@@ -1056,7 +1056,7 @@
       "n": 106,
       "text_sv": "Träden böjde sig i mörkret.",
       "text_en": "The trees bent reflexive particle in the darkness.",
-      "text_uk": "Дерева згинали зворотна частка «-ся» у темряві.",
+      "text_uk": "Дерева згиналися i темряві.",
       "bytes": [
         3236112,
         3236112
@@ -1066,7 +1066,7 @@
       "n": 107,
       "text_sv": "Elin drog jackan tätare omkring sig.",
       "text_en": "Elin pulled the jacket tighter around herself.",
-      "text_uk": "Елін стягнула куртку щільніше навколо себе.",
+      "text_uk": "Елін стягнула куртку щільніше навколо sig.",
       "bytes": [
         3236112,
         3255696
@@ -1076,7 +1076,7 @@
       "n": 108,
       "text_sv": "Hon började känna kylan genom de våta kläderna.",
       "text_en": "She began feel the cold through the wet the clothes.",
-      "text_uk": "Вона почала відчувати холод крізь означений артикль множини мокрий одяг.",
+      "text_uk": "Hon почала відчувати холод крізь de мокрі речі.",
       "bytes": [
         3255696,
         3284928
@@ -1086,7 +1086,7 @@
       "n": 109,
       "text_sv": "För första gången tänkte hon: \"Jag kanske faktiskt måste vara här länge.\"",
       "text_en": "For first the time thought she: \" I perhaps actually must be here for a long time. \"",
-      "text_uk": "У перший раз подумала вона: \" я можливо справді мушу бути тут довго. \"",
+      "text_uk": "För перший раз подумала hon: \"Jag можливо справді måste бути här länge.\"",
       "bytes": [
         3284928,
         3326832
@@ -1096,7 +1096,7 @@
       "n": 110,
       "text_sv": "Elin bestämde sig för att göra en sak i taget.",
       "text_en": "Elin decided reflexive particle particle in “decide to” infinitive marker do one thing at a time.",
-      "text_uk": "Елін визначила зворотна частка «-ся» частка при «вирішити» маркер інфінітива зробити одну річ за один раз.",
+      "text_uk": "Елін вирішила att зробити en річ за раз.",
       "bytes": [
         3326832,
         3353328
@@ -1106,7 +1106,7 @@
       "n": 111,
       "text_sv": "Först flyttade hon sig längst in i busskuren där det var torrare.",
       "text_en": "First moved she reflexive particle furthest in in the bus shelter where formal subject was drier.",
-      "text_uk": "Спочатку пересунула вона зворотна частка «-ся» найдалі усередину у павільйон зупинки де формальний підмет було сухіше.",
+      "text_uk": "Спочатку пересунулася hon найдалі в павільйон зупинки där det var сухіше.",
       "bytes": [
         3353328,
         3382704
@@ -1116,7 +1116,7 @@
       "n": 112,
       "text_sv": "Hon tog fram en tunn tröja ur väskan och satte den under jackan.",
       "text_en": "She took out a thin sweater out of the bag and put it under the jacket.",
-      "text_uk": "Вона дістала назовні неозначений артикль тонкий светр із сумки і вдягла його під куртку.",
+      "text_uk": "Hon дістала en тонкий светр із сумки och вдягла den під куртку.",
       "bytes": [
         3382704,
         3418128
@@ -1126,7 +1126,7 @@
       "n": 113,
       "text_sv": "Sen stängde hon av Bluetooth, sänkte ljuset på mobilen och aktiverade batterisparläge.",
       "text_en": "Then switched she off Bluetooth, lowered the light on her phone and activated battery-saving mode.",
-      "text_uk": "Потім вимкнула вона частка вимкнення Bluetooth, зменшила яскравість на телефоні і увімкнула режим енергозбереження.",
+      "text_uk": "Sen вимкнула hon Bluetooth, зменшила яскравість på телефоні och увімкнула режим енергозбереження.",
       "bytes": [
         3418128,
         3466800
@@ -1136,7 +1136,7 @@
       "n": 114,
       "text_sv": "Hon hade lärt sig det efter en resa när mobilen nästan hade dött på ett tåg.",
       "text_en": "She had learned reflexive particle it after a journey when her phone almost had died on a train.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу навчила зворотна частка «-ся» це після неозначений артикль поїздки коли телефон майже допоміжне дієслово давноминулого часу розрядився на неозначений артикль поїзді.",
+      "text_uk": "Hon hade навчилася det після en поїздки när телефон nästan hade розрядився på ett поїзді.",
       "bytes": [
         3466800,
         3498480
@@ -1146,7 +1146,7 @@
       "n": 115,
       "text_sv": "Den kunskapen kändes plötsligt mycket viktigare ändå.",
       "text_en": "That the knowledge felt suddenly much more important even so.",
-      "text_uk": "Те знання здавалося раптом набагато важливіше усе ж.",
+      "text_uk": "Den знання здавалося раптом mycket важливіше усе ж.",
       "bytes": [
         3498480,
         3531600
@@ -1156,7 +1156,7 @@
       "n": 116,
       "text_sv": "Hon tittade på kartan som hon hade hunnit öppna tidigare.",
       "text_en": "She looked at the map which she had had time open earlier.",
-      "text_uk": "Вона подивилася на мапу яку вона допоміжне дієслово давноминулого часу встигла відкрити раніше.",
+      "text_uk": "Hon подивилася på мапу som hon hade встигла відкрити раніше.",
       "bytes": [
         3531600,
         3557088
@@ -1166,7 +1166,7 @@
       "n": 117,
       "text_sv": "Det fanns några hus längre bort längs en mindre väg.",
       "text_en": "Existential subject there were a few houses further away along a smaller road.",
-      "text_uk": "Формальний підмет були кілька будинків ще далі віддалік уздовж неозначений артикль меншої дороги.",
+      "text_uk": "Det fanns några будинків ще далі віддалік уздовж en меншої дороги.",
       "bytes": [
         3557088,
         3583440
@@ -1176,7 +1176,7 @@
       "n": 118,
       "text_sv": "Ett av dem låg kanske en kilometer bort.",
       "text_en": "One of them was situated perhaps one kilometre away.",
-      "text_uk": "Один з них розташовувався можливо один кілометр далі.",
+      "text_uk": "Ett av dem розташовувався можливо en кілометр далі.",
       "bytes": [
         3583440,
         3607056
@@ -1186,7 +1186,7 @@
       "n": 119,
       "text_sv": "Hon funderade på att gå dit och fråga om hjälp, men hon kände inte området.",
       "text_en": "She considered preposition in “consider” infinitive marker walk there and ask for help, but she knew not the area.",
-      "text_uk": "Вона роздумувала прийменник при «обмірковувати» маркер інфінітива іти туди і просити про допомогу, але вона знала не місцевість.",
+      "text_uk": "Hon роздумувала på att іти туди och просити om допомогу, men hon знала inte місцевість.",
       "bytes": [
         3607056,
         3647952
@@ -1196,7 +1196,7 @@
       "n": 120,
       "text_sv": "Vägen var mörk och regnet gjorde sikten dålig.",
       "text_en": "The road was dark and the rain made the visibility poor.",
-      "text_uk": "Дорога була темна і дощ зробив видимість поганою.",
+      "text_uk": "Дорога var темна och дощ зробив видимість поганою.",
       "bytes": [
         3647952,
         3681648
@@ -1206,7 +1206,7 @@
       "n": 121,
       "text_sv": "Hon tänkte på vad som var säkrast.",
       "text_en": "She thought about what relative subject marker was safest.",
-      "text_uk": "Вона подумала про що показник підмета в підрядній частині було найбезпечніше.",
+      "text_uk": "Hon подумала på що som var найбезпечніше.",
       "bytes": [
         3681648,
         3701232
@@ -1216,7 +1216,7 @@
       "n": 122,
       "text_sv": "Att stanna i ett upplyst busskur nära en väg där bilar ibland passerade kändes bättre än att gå ut i mörkret utan att veta exakt vart hon skulle.",
       "text_en": "Infinitive marker stay in a lit bus shelter near a road where cars sometimes passed felt better than infinitive marker walk out in the darkness without infinitive marker know exactly where to she was going to.",
-      "text_uk": "Маркер інфінітива залишитися у неозначений артикль освітленому павільйоні зупинки поблизу неозначений артикль дороги де автомобілі іноді проїжджали здавалося краще ніж маркер інфінітива іти назовні у темряву без маркер інфінітива знати точно куди вона мала.",
+      "text_uk": "Att залишитися i ett освітленому павільйоні зупинки поблизу en дороги där автомобілі іноді проїжджали здавалося краще än att іти назовні i темряву utan att знати точно куди hon skulle.",
       "bytes": [
         3701232,
         3784032
@@ -1226,7 +1226,7 @@
       "n": 123,
       "text_sv": "Så hon väntade.",
       "text_en": "So she waited.",
-      "text_uk": "Тож вона чекала.",
+      "text_uk": "Så hon чекала.",
       "bytes": [
         3784032,
         3798720
@@ -1246,7 +1246,7 @@
       "n": 125,
       "text_sv": "Sen tjugo.",
       "text_en": "Then twenty.",
-      "text_uk": "Потім двадцять.",
+      "text_uk": "Sen двадцять.",
       "bytes": [
         3816576,
         3831696
@@ -1256,7 +1256,7 @@
       "n": 126,
       "text_sv": "Varje gång en bil kom reste hon sig och tittade, men ingen stannade.",
       "text_en": "Each time a car came along rose she reflexive particle and looked, but no one stopped.",
-      "text_uk": "Кожного разу неозначений артикль автомобіль під’їжджав підвела вона зворотна частка «-ся» і подивилася, але ніхто не зупинився.",
+      "text_uk": "Кожного разу en автомобіль під’їжджав підвелася hon och подивилася, men ingen зупинився.",
       "bytes": [
         3831696,
         3882528
@@ -1266,7 +1266,7 @@
       "n": 127,
       "text_sv": "Elin började tänka på alla små saker hon hade gjort fel.",
       "text_en": "Elin began think about all small things she had done wrong.",
-      "text_uk": "Елін почала думати про усі дрібні речі вона допоміжне дієслово давноминулого часу зробила неправильно.",
+      "text_uk": "Елін почала думати på alla дрібні речі hon hade зробила неправильно.",
       "bytes": [
         3882528,
         3914640
@@ -1276,7 +1276,7 @@
       "n": 128,
       "text_sv": "Hon hade gått hemifrån med bara fyrtiotvå procent batteri.",
       "text_en": "She had gone from home with only forty-two percent battery.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу пішла з дому з лише сорок два відсотками заряду.",
+      "text_uk": "Hon hade пішла з дому med bara сорок два відсотками заряду.",
       "bytes": [
         3914640,
         3943440
@@ -1286,7 +1286,7 @@
       "n": 129,
       "text_sv": "Hon hade inte kollat sista bussen ordentligt.",
       "text_en": "She had not checked last the bus properly.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу не перевірила останній автобус як слід.",
+      "text_uk": "Hon hade inte перевірила останній автобус як слід.",
       "bytes": [
         3943440,
         3965616
@@ -1296,7 +1296,7 @@
       "n": 130,
       "text_sv": "Hon hade sagt nej när vännen erbjöd skjuts.",
       "text_en": "She had said no when her friend offered a ride.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу сказала ні коли подруга запропонувала підвезення.",
+      "text_uk": "Hon hade сказала ні när подруга запропонувала підвезення.",
       "bytes": [
         3965616,
         3996432
@@ -1306,7 +1306,7 @@
       "n": 131,
       "text_sv": "\"Bra jobbat, Elin\", sa hon tyst till sig själv.",
       "text_en": "\" Well done, Elin \", said she quietly to herself self.",
-      "text_uk": "\" Добре спрацьовано, Елін \", сказала вона тихо до себе самої.",
+      "text_uk": "\"Добре спрацьовано, Елін\", сказала hon тихо till sig самої.",
       "bytes": [
         3996432,
         4026528
@@ -1316,7 +1316,7 @@
       "n": 132,
       "text_sv": "Men efter en stund märkte hon att det inte hjälpte att kritisera sig själv.",
       "text_en": "But after a while noticed she that formal subject not helped infinitive marker criticize herself self.",
-      "text_uk": "Але після неозначений артикль мить помітила вона що формальний підмет не допомогло маркер інфінітива критикувати себе саму.",
+      "text_uk": "Men після en мить помітила hon att det inte допомогло att критикувати sig саму.",
       "bytes": [
         4026528,
         4067280
@@ -1326,7 +1326,7 @@
       "n": 133,
       "text_sv": "Bussen var redan borta.",
       "text_en": "The bus was already gone.",
-      "text_uk": "Автобус був вже відсутній.",
+      "text_uk": "Автобус var redan відсутній.",
       "bytes": [
         4067280,
         4081104
@@ -1336,7 +1336,7 @@
       "n": 134,
       "text_sv": "Hon behövde lösa situationen som den var nu.",
       "text_en": "She needed to resolve the situation as it was now.",
-      "text_uk": "Вона мусила розв’язати ситуацію як вона була тепер.",
+      "text_uk": "Hon треба було розв’язати ситуацію som den var nu.",
       "bytes": [
         4081104,
         4105872
@@ -1346,7 +1346,7 @@
       "n": 135,
       "text_sv": "Efter ungefär en halvtimme såg hon plötsligt ljus mellan träden.",
       "text_en": "After about a half hour saw she suddenly light between the trees.",
-      "text_uk": "Після приблизно неозначений артикль пів години побачила вона раптом світло між деревами.",
+      "text_uk": "Після приблизно en пів години побачила hon раптом світло між деревами.",
       "bytes": [
         4105872,
         4136256
@@ -1356,7 +1356,7 @@
       "n": 136,
       "text_sv": "En bil kom långsamt längs vägen och stannade några meter från busskuren.",
       "text_en": "A car came along slowly along the road and stopped a few metres from the bus shelter.",
-      "text_uk": "Неозначений артикль автомобіль їхав повільно уздовж дороги і зупинився кілька метрів від павільйону зупинки.",
+      "text_uk": "En автомобіль їхав повільно уздовж дороги och зупинився några метрів från павільйону зупинки.",
       "bytes": [
         4136256,
         4180896
@@ -1366,7 +1366,7 @@
       "n": 137,
       "text_sv": "Elin blev först osäker.",
       "text_en": "Elin became first uncertain.",
-      "text_uk": "Елін стала спочатку невпевненою.",
+      "text_uk": "Елін blev спочатку невпевненою.",
       "bytes": [
         4180896,
         4201200
@@ -1376,7 +1376,7 @@
       "n": 138,
       "text_sv": "En äldre kvinna öppnade bildörren men satt kvar.",
       "text_en": "An older woman opened the car door but sat still there.",
-      "text_uk": "Неозначений артикль старша жінка відкрила дверцята автомобіля але сиділа на місці.",
+      "text_uk": "En старша жінка відкрила дверцята автомобіля men сиділа на місці.",
       "bytes": [
         4201200,
         4225968
@@ -1386,7 +1386,7 @@
       "n": 139,
       "text_sv": "\"Har bussen inte kommit?\"",
       "text_en": "\" Has the bus not come? \"",
-      "text_uk": "\" Допоміжне дієслово перфекта автобус не приїхав? \"",
+      "text_uk": "\"Har автобус inte приїхав?\"",
       "bytes": [
         4225968,
         4243392
@@ -1396,7 +1396,7 @@
       "n": 140,
       "text_sv": "ropade hon.",
       "text_en": "called out she.",
-      "text_uk": "гукнула вона.",
+      "text_uk": "гукнула hon.",
       "bytes": [
         4243392,
         4251600
@@ -1406,7 +1406,7 @@
       "n": 141,
       "text_sv": "Elin gick inte ända fram utan stannade nära busskuren.",
       "text_en": "Elin went not all the way up close but instead stopped near the bus shelter.",
-      "text_uk": "Елін йшла не аж впритул а зупинилася поблизу павільйону зупинки.",
+      "text_uk": "Елін йшла inte аж впритул utan зупинилася поблизу павільйону зупинки.",
       "bytes": [
         4251600,
         4285728
@@ -1416,7 +1416,7 @@
       "n": 142,
       "text_sv": "\"Jag missade den.",
       "text_en": "\" I missed it.",
-      "text_uk": "\" Я пропустила його.",
+      "text_uk": "\"Jag пропустила den.",
       "bytes": [
         4285728,
         4298688
@@ -1426,7 +1426,7 @@
       "n": 143,
       "text_sv": "Det var sista bussen.\"",
       "text_en": "It was last the bus. \"",
-      "text_uk": "Це було останній автобус. \"",
+      "text_uk": "Det var останній автобус.\"",
       "bytes": [
         4298688,
         4310352
@@ -1446,7 +1446,7 @@
       "n": 145,
       "text_sv": "\"Jag tänkte nästan det.",
       "text_en": "\" I thought almost it.",
-      "text_uk": "\" Я подумала майже це.",
+      "text_uk": "\"Jag подумала nästan det.",
       "bytes": [
         4325616,
         4340016
@@ -1456,7 +1456,7 @@
       "n": 146,
       "text_sv": "Jag bor där borta och såg att någon stod här länge.\"",
       "text_en": "I live there over there and saw that someone stood here for a long time. \"",
-      "text_uk": "Я живу там он там і побачила що хтось стояв тут довго. \"",
+      "text_uk": "Jag живу där віддалік och побачила att någon стояв här länge.\"",
       "bytes": [
         4340016,
         4362624
@@ -1466,7 +1466,7 @@
       "n": 147,
       "text_sv": "Hon pekade mot husen längre bort.",
       "text_en": "She pointed towards the houses further away.",
-      "text_uk": "Вона показала у бік будинків далі далі.",
+      "text_uk": "Hon показала у бік будинків далі.",
       "bytes": [
         4362624,
         4384224
@@ -1476,7 +1476,7 @@
       "n": 148,
       "text_sv": "Kvinnan hette Kerstin och frågade om Elin ville komma in och vänta tills hon kunde få skjuts.",
       "text_en": "The woman was called Kerstin and asked whether Elin wanted come in and wait until she could get a ride.",
-      "text_uk": "Жінка звалася Керстін і запитала чи Елін хотіла зайти усередину і зачекати доки вона могла отримати підвезення.",
+      "text_uk": "Жінка звалася Керстін och запитала om Елін хотіла зайти усередину och зачекати доки hon kunde отримати підвезення.",
       "bytes": [
         4384224,
         4429008
@@ -1486,7 +1486,7 @@
       "n": 149,
       "text_sv": "Elin kände en stor lättnad, men hon var fortfarande försiktig.",
       "text_en": "Elin felt a great relief, but she was still cautious.",
-      "text_uk": "Елін відчула неозначений артикль велике полегшення, але вона була досі обережною.",
+      "text_uk": "Елін відчула en велике полегшення, men hon var досі обережною.",
       "bytes": [
         4429008,
         4467024
@@ -1496,7 +1496,7 @@
       "n": 150,
       "text_sv": "Hon ringde snabbt sin vän igen och den här gången svarade hon.",
       "text_en": "She called quickly her own friend again and this near demonstrative the time answered she.",
-      "text_uk": "Вона зателефонувала швидко своїй подрузі знову і цього вказівна частка «цей» разу відповіла вона.",
+      "text_uk": "Hon зателефонувала швидко sin подрузі знову och den här разу відповіла hon.",
       "bytes": [
         4467024,
         4497408
@@ -1506,7 +1506,7 @@
       "n": 151,
       "text_sv": "\"Var är du?\"",
       "text_en": "\" Where are you? \"",
-      "text_uk": "\" Де є ти? \"",
+      "text_uk": "\"Де är du?\"",
       "bytes": [
         4497408,
         4507056
@@ -1526,7 +1526,7 @@
       "n": 153,
       "text_sv": "Elin berättade vad som hänt och att en kvinna från ett hus i närheten hade erbjudit hjälp.",
       "text_en": "Elin told what relative subject marker happened and that a woman from a house in the vicinity had offered help.",
-      "text_uk": "Елін розповіла що показник підмета в підрядній частині сталося і що неозначений артикль жінка від неозначений артикль будинку у околицях допоміжне дієслово давноминулого часу запропонувала допомогу.",
+      "text_uk": "Елін розповіла що som сталося och att en жінка från ett будинку i околицях hade запропонувала допомогу.",
       "bytes": [
         4521744,
         4565664
@@ -1536,7 +1536,7 @@
       "n": 154,
       "text_sv": "Vännen bad att få prata kort med kvinnan.",
       "text_en": "Her friend asked infinitive marker be allowed to speak briefly with the woman.",
-      "text_uk": "Подруга попросила маркер інфінітива мати змогу говорити коротко з жінкою.",
+      "text_uk": "Подруга попросила att мати змогу говорити коротко med жінкою.",
       "bytes": [
         4565664,
         4588848
@@ -1546,7 +1546,7 @@
       "n": 155,
       "text_sv": "Kerstin skrattade när Elin frågade: \"Självklart.\"",
       "text_en": "Kerstin laughed when Elin asked: \" of course. \"",
-      "text_uk": "Керстін засміялася коли Елін запитала: \" звичайно. \"",
+      "text_uk": "Керстін засміялася när Елін запитала: \"звичайно.\"",
       "bytes": [
         4588848,
         4624128
@@ -1556,7 +1556,7 @@
       "n": 156,
       "text_sv": "De pratade några sekunder och sedan sa vännen till Elin att hon själv skulle komma och hämta henne.",
       "text_en": "They talked a few seconds and then said her friend to Elin that she self was going to come and pick up her.",
-      "text_uk": "Вони розмовляли кілька секунд і потім сказала подруга прийменник адресата Елін що вона сама мала приїхати і забрати її.",
+      "text_uk": "De розмовляли några секунд och sedan сказала подруга till Елін att hon сама skulle приїхати och забрати henne.",
       "bytes": [
         4624128,
         4662864
@@ -1566,7 +1566,7 @@
       "n": 157,
       "text_sv": "Men det skulle ta ungefär trettiofem minuter eftersom hennes sambo hade bilen och först var på väg hem.",
       "text_en": "But formal subject would take about thirty-five minutes because her live-in partner had the car and only just was on road home.",
-      "text_uk": "Але формальний підмет мало зайняти приблизно тридцять п’ять хвилин оскільки її партнер мав автомобіль і лише був на дорозі додому.",
+      "text_uk": "Men det skulle зайняти приблизно тридцять п’ять хвилин оскільки hennes партнер мав автомобіль och тільки-но var на дорозі додому.",
       "bytes": [
         4662864,
         4714272
@@ -1576,7 +1576,7 @@
       "n": 158,
       "text_sv": "Nu fanns en plan.",
       "text_en": "Now there was a plan.",
-      "text_uk": "Тепер був неозначений артикль план.",
+      "text_uk": "Nu fanns en план.",
       "bytes": [
         4714272,
         4729824
@@ -1586,7 +1586,7 @@
       "n": 159,
       "text_sv": "Elin tackade Kerstin och följde med henne till huset.",
       "text_en": "Elin thanked Kerstin and followed along her to the house.",
-      "text_uk": "Елін подякувала Керстін і пішла слідом разом із нею до будинку.",
+      "text_uk": "Елін подякувала Керстін och пішла слідом med henne till будинку.",
       "bytes": [
         4729824,
         4754448
@@ -1596,7 +1596,7 @@
       "n": 160,
       "text_sv": "Det låg bara några minuters promenad från hållplatsen.",
       "text_en": "It was situated only a few minutes’ walk from the stop.",
-      "text_uk": "Це розташовувався лише кілька хвилин ходи від зупинки.",
+      "text_uk": "Det розташовувався bara några хвилин ходи från зупинки.",
       "bytes": [
         4754448,
         4783248
@@ -1606,7 +1606,7 @@
       "n": 161,
       "text_sv": "Kerstin gav henne en handduk och sa: \"Du ser ut som om du har badat med kläderna på.\"",
       "text_en": "Kerstin gave her a towel and said: \" you look appearance particle as if you have bathed with the clothes on. \"",
-      "text_uk": "Керстін дала їй неозначений артикль рушник і сказала: \" ти виглядаєш частка дієслова «виглядати» так ніби ти допоміжне дієслово перфекта купалася з одягом на собі. \"",
+      "text_uk": "Керстін дала henne en рушник och сказала: \"Du виглядаєш som om du har купалася просто в одязі.\"",
       "bytes": [
         4783248,
         4823568
@@ -1616,7 +1616,7 @@
       "n": 162,
       "text_sv": "Elin började skratta för första gången sedan bussen försvann.",
       "text_en": "Elin began laugh for first the time since the bus disappeared.",
-      "text_uk": "Елін почала сміятися у перший раз відколи автобус зник.",
+      "text_uk": "Елін почала сміятися för перший раз sedan автобус зник.",
       "bytes": [
         4823568,
         4851216
@@ -1626,7 +1626,7 @@
       "n": 163,
       "text_sv": "I köket var det varmt och ljust.",
       "text_en": "In the kitchen was formal subject warm and bright.",
-      "text_uk": "У кухні було формальний підмет тепло і світло.",
+      "text_uk": "I кухні var det тепло och світло.",
       "bytes": [
         4851216,
         4871232
@@ -1636,7 +1636,7 @@
       "n": 164,
       "text_sv": "Kerstin satte på vattenkokaren och frågade om Elin ville ha te.",
       "text_en": "Kerstin switched on the kettle and asked whether Elin wanted have tea.",
-      "text_uk": "Керстін увімкнула частка увімкнення чайник і запитала чи Елін хотіла випити чаю.",
+      "text_uk": "Керстін увімкнула чайник och запитала om Елін хотіла випити чаю.",
       "bytes": [
         4871232,
         4903488
@@ -1646,7 +1646,7 @@
       "n": 165,
       "text_sv": "Elin tackade ja och satte mobilen på laddning.",
       "text_en": "Elin accepted with thanks yes and put her phone on charging.",
-      "text_uk": "Елін подякувала так і поставила телефон на заряджання.",
+      "text_uk": "Елін подякувала так och поставила телефон på заряджання.",
       "bytes": [
         4903488,
         4928688
@@ -1656,7 +1656,7 @@
       "n": 166,
       "text_sv": "De började prata.",
       "text_en": "They began speak.",
-      "text_uk": "Вони почали говорити.",
+      "text_uk": "De почали говорити.",
       "bytes": [
         4928688,
         4943520
@@ -1666,7 +1666,7 @@
       "n": 167,
       "text_sv": "Kerstin hade bott i området i nästan fyrtio år.",
       "text_en": "Kerstin had lived in the area for almost forty years.",
-      "text_uk": "Керстін допоміжне дієслово давноминулого часу жила у місцевості протягом майже сорок років.",
+      "text_uk": "Керстін hade жила i місцевості i nästan сорок років.",
       "bytes": [
         4943520,
         4972320
@@ -1676,7 +1676,7 @@
       "n": 168,
       "text_sv": "Hon berättade att bussarna var bra på morgonen och eftermiddagen, men mycket färre på kvällen.",
       "text_en": "She told that the buses were good in the morning and the afternoon, but much fewer in the evening.",
-      "text_uk": "Вона розповіла що автобуси були зручні у ранковий час і пообідній час, але набагато менше у вечір.",
+      "text_uk": "Hon розповіла att автобуси var добрі på ранковий час och пообідній час, men mycket менше på вечір.",
       "bytes": [
         4972320,
         5017392
@@ -1686,7 +1686,7 @@
       "n": 169,
       "text_sv": "\"Här måste man alltid veta när sista bussen går\", sa hon.",
       "text_en": "\" Here must one always know when last the bus leaves \", said she.",
-      "text_uk": "\" Тут мусить людина завжди знати коли останній автобус вирушає \", сказала вона.",
+      "text_uk": "\"Här måste man завжди знати när останній автобус вирушає\", сказала hon.",
       "bytes": [
         5017392,
         5045184
@@ -1696,7 +1696,7 @@
       "n": 170,
       "text_sv": "\"Annars kan man få en väldigt lång kväll.\"",
       "text_en": "\" Otherwise can one get a very long evening. \"",
-      "text_uk": "\" Інакше може людина отримати неозначений артикль дуже довгий вечір. \"",
+      "text_uk": "\"Інакше kan man отримати en дуже довгий вечір.\"",
       "bytes": [
         5045184,
         5065344
@@ -1716,7 +1716,7 @@
       "n": 172,
       "text_sv": "\"Det har jag förstått nu.\"",
       "text_en": "\" It have I understood now. \"",
-      "text_uk": "\" Це допоміжне дієслово перфекта я зрозуміла тепер. \"",
+      "text_uk": "\"Det har jag зрозуміла nu.\"",
       "bytes": [
         5077296,
         5096736
@@ -1726,7 +1726,7 @@
       "n": 173,
       "text_sv": "Kerstin berättade att hon själv inte körde så mycket på vintern längre.",
       "text_en": "Kerstin told that she self not drove so a lot in the winter anymore.",
-      "text_uk": "Керстін розповіла що вона сама не водила так багато у зимовий час більше.",
+      "text_uk": "Керстін розповіла att hon сама inte водила så mycket på зимовий час більше.",
       "bytes": [
         5096736,
         5129568
@@ -1736,7 +1736,7 @@
       "n": 174,
       "text_sv": "Om det var mycket snö planerade hon resor efter bussarna.",
       "text_en": "If formal subject was a lot snow planned she trips according to the buses.",
-      "text_uk": "Якщо формальний підмет було багато снігу планувала вона поїздки відповідно до автобусів.",
+      "text_uk": "Om det var mycket снігу планувала hon поїздки відповідно до автобусів.",
       "bytes": [
         5129568,
         5157792
@@ -1746,7 +1746,7 @@
       "n": 175,
       "text_sv": "Hon visade en pappersversion av tidtabellen som låg på kylskåpet.",
       "text_en": "She showed a paper version of the timetable which lay on the refrigerator.",
-      "text_uk": "Вона показала неозначений артикль паперову версію родовий зв’язок розкладу який лежав на холодильнику.",
+      "text_uk": "Hon показала en паперову версію av розкладу som лежав på холодильнику.",
       "bytes": [
         5157792,
         5195088
@@ -1756,7 +1756,7 @@
       "n": 176,
       "text_sv": "Elin blev förvånad.",
       "text_en": "Elin became surprised.",
-      "text_uk": "Елін стала здивованою.",
+      "text_uk": "Елін blev здивованою.",
       "bytes": [
         5195088,
         5208768
@@ -1766,7 +1766,7 @@
       "n": 177,
       "text_sv": "\"Använder du inte appen?\"",
       "text_en": "\" Use you not the app? \"",
-      "text_uk": "\" Користуєшся ти не застосунком? \"",
+      "text_uk": "\"Користуєшся du inte застосунком?\"",
       "bytes": [
         5208768,
         5228352
@@ -1776,7 +1776,7 @@
       "n": 178,
       "text_sv": "Kerstin tog en klunk te.",
       "text_en": "Kerstin took a sip tea.",
-      "text_uk": "Керстін зробила неозначений артикль ковток чаю.",
+      "text_uk": "Керстін зробила en ковток чаю.",
       "bytes": [
         5228352,
         5241024
@@ -1786,7 +1786,7 @@
       "n": 179,
       "text_sv": "\"Jo, men papper behöver inget batteri.\"",
       "text_en": "\" Yes, but paper needs no battery. \"",
-      "text_uk": "\" Таки так, але папір потребує жодної батареї. \"",
+      "text_uk": "\"Таки так, men папір потребує inget батареї.\"",
       "bytes": [
         5241024,
         5271696
@@ -1806,7 +1806,7 @@
       "n": 181,
       "text_sv": "Det var svårt att säga emot.",
       "text_en": "Formal subject was difficult infinitive marker say against.",
-      "text_uk": "Формальний підмет було важко маркер інфінітива сказати усупереч.",
+      "text_uk": "Det var важко att заперечити.",
       "bytes": [
         5288400,
         5311584
@@ -1816,7 +1816,7 @@
       "n": 182,
       "text_sv": "Medan de väntade började Elin tänka på hur beroende hon var av mobilen.",
       "text_en": "While they waited began Elin think about how dependent she was on her phone.",
-      "text_uk": "Поки вони чекали почала Елін думати про як залежна вона була від телефону.",
+      "text_uk": "Поки de чекали почала Елін думати på як залежна hon var av телефону.",
       "bytes": [
         5311584,
         5351184
@@ -1826,7 +1826,7 @@
       "n": 183,
       "text_sv": "Biljett, karta, tidtabell, taxi, telefonnummer, kontakt med vänner.",
       "text_en": "Ticket, map, timetable, taxi, phone number, contact with friends.",
-      "text_uk": "Квиток, мапа, розклад, таксі, номер телефону, зв’язок з друзями.",
+      "text_uk": "Квиток, мапа, розклад, таксі, номер телефону, зв’язок med друзями.",
       "bytes": [
         5351184,
         5402016
@@ -1836,7 +1836,7 @@
       "n": 184,
       "text_sv": "Nästan allt fanns i samma lilla apparat.",
       "text_en": "Almost everything was in same little device.",
-      "text_uk": "Майже усе було у тому самому маленькому пристрої.",
+      "text_uk": "Nästan allt fanns i samma маленькому пристрої.",
       "bytes": [
         5402016,
         5429376
@@ -1846,7 +1846,7 @@
       "n": 185,
       "text_sv": "När batteriet blev lågt hade hon plötsligt blivit mycket mer sårbar.",
       "text_en": "When the battery became low had she suddenly become much more vulnerable.",
-      "text_uk": "Коли акумулятор став низьким допоміжне дієслово давноминулого часу вона раптом стала набагато більше вразливою.",
+      "text_uk": "När акумулятор blev низьким hade hon раптом стала mycket більше вразливою.",
       "bytes": [
         5429376,
         5471712
@@ -1856,7 +1856,7 @@
       "n": 186,
       "text_sv": "Hon tänkte på bank-ID-problemet hon en gång hade haft och log för sig själv.",
       "text_en": "She thought about the BankID problem she one time had had and smiled to herself self.",
-      "text_uk": "Вона подумала про проблему з BankID вона один раз допоміжне дієслово давноминулого часу мала і усміхнулася до себе самої.",
+      "text_uk": "Hon подумала på проблему з BankID hon en раз hade мала och усміхнулася för sig самої.",
       "bytes": [
         5471712,
         5508432
@@ -1866,7 +1866,7 @@
       "n": 187,
       "text_sv": "Teknik gjorde livet enkelt när den fungerade, men det var bra att ha en plan när den inte gjorde det.",
       "text_en": "Technology made life easy when it worked, but formal subject was good infinitive marker have a plan when it not did it.",
-      "text_uk": "Технологія робила життя простим коли вона працювала, але формальний підмет було добре маркер інфінітива мати неозначений артикль план коли вона не робила це.",
+      "text_uk": "Технологія робила життя простим när den працювала, men det var добре att мати en план när den inte робила det.",
       "bytes": [
         5508432,
         5560416
@@ -1876,7 +1876,7 @@
       "n": 188,
       "text_sv": "Samtalet gick sedan över till säkerhet.",
       "text_en": "The conversation shifted then transition particle to safety.",
-      "text_uk": "Розмова перейшла потім частка переходу до безпеки.",
+      "text_uk": "Розмова sedan перейшла till безпеки.",
       "bytes": [
         5560416,
         5580576
@@ -1886,7 +1886,7 @@
       "n": 189,
       "text_sv": "Kerstin frågade varför Elin inte hade gått tillbaka till sin vän.",
       "text_en": "Kerstin asked why Elin not had gone back to her own friend.",
-      "text_uk": "Керстін запитала чому Елін не допоміжне дієслово давноминулого часу пішла назад до своєї подруги.",
+      "text_uk": "Керстін запитала чому Елін inte hade пішла назад till sin подруги.",
       "bytes": [
         5580576,
         5603904
@@ -1896,7 +1896,7 @@
       "n": 190,
       "text_sv": "Elin förklarade att vägen var mörk och att hon inte ville gå flera kilometer längs en landsväg i regnet.",
       "text_en": "Elin explained that the road was dark and that she not wanted walk several kilometres along a country road in the rain.",
-      "text_uk": "Елін пояснила що дорога була темна і що вона не хотіла іти кілька кілометрів уздовж неозначений артикль заміської дороги у дощі.",
+      "text_uk": "Елін пояснила att дорога var темна och att hon inte хотіла іти кілька кілометрів уздовж en заміської дороги i дощі.",
       "bytes": [
         5603904,
         5658912
@@ -1916,7 +1916,7 @@
       "n": 192,
       "text_sv": "\"Bra.",
       "text_en": "\" Good.",
-      "text_uk": "\" Добре.",
+      "text_uk": "\"Добре.",
       "bytes": [
         5669280,
         5672592
@@ -1926,7 +1926,7 @@
       "n": 193,
       "text_sv": "Folk tänker ibland att de måste göra något direkt, men ibland är det bättre att stanna där man syns och ringa någon.\"",
       "text_en": "People think sometimes that they must do something immediately, but sometimes is formal subject better infinitive marker stay where one is visible and call someone. \"",
-      "text_uk": "Люди думають іноді що вони мусять зробити щось відразу, але іноді є формальний підмет краще маркер інфінітива залишитися де людина видно і зателефонувати комусь. \"",
+      "text_uk": "Люди думають іноді att de måste зробити något відразу, men іноді är det краще att залишитися där man видно och зателефонувати någon.\"",
       "bytes": [
         5672592,
         5729328
@@ -1936,7 +1936,7 @@
       "n": 194,
       "text_sv": "Elin tänkte på det.",
       "text_en": "Elin thought about it.",
-      "text_uk": "Елін подумала про це.",
+      "text_uk": "Елін подумала på det.",
       "bytes": [
         5729328,
         5744592
@@ -1946,7 +1946,7 @@
       "n": 195,
       "text_sv": "Hon hade känt sig passiv när hon satt i busskuren, men kanske hade det faktiskt varit ett klokt beslut.",
       "text_en": "She had felt reflexive particle passive when she sat in the bus shelter, but perhaps had it actually been a wise decision.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу почувала зворотна частка «-ся» пасивною коли вона сиділа у павільйоні зупинки, але можливо допоміжне дієслово давноминулого часу це справді було неозначений артикль мудре рішення.",
+      "text_uk": "Hon hade почувалася пасивною när hon сиділа i павільйоні зупинки, men можливо hade det справді varit ett мудре рішення.",
       "bytes": [
         5744592,
         5793264
@@ -1956,7 +1956,7 @@
       "n": 196,
       "text_sv": "Kerstin berättade också att om Elin hade blivit mycket kall, skadad eller känt sig i verklig fara, skulle hon förstås inte ha behövt tveka att söka akut hjälp.",
       "text_en": "Kerstin told also that if Elin had become very cold, injured or felt reflexive particle in real danger, would she of course not perfect auxiliary needed hesitate infinitive marker seek urgent help.",
-      "text_uk": "Керстін розповіла також що якщо Елін допоміжне дієслово давноминулого часу стала дуже холодною, травмована або почувала зворотна частка «-ся» у справжній небезпеці, би вона звісно не допоміжне дієслово перфекта потребувала вагатися маркер інфінітива звернутися по невідкладну допомогу.",
+      "text_uk": "Керстін розповіла också att om Елін hade стала mycket холодною, травмована eller почувалася i справжній небезпеці, skulle hon звісно inte вагатися att звернутися по невідкладну допомогу.",
       "bytes": [
         5793264,
         5874912
@@ -1966,7 +1966,7 @@
       "n": 197,
       "text_sv": "Men att missa en buss var inte automatiskt en nödsituation.",
       "text_en": "But infinitive marker miss a bus was not automatically an emergency.",
-      "text_uk": "Але маркер інфінітива пропустити неозначений артикль автобус було не автоматично неозначений артикль надзвичайною ситуацією.",
+      "text_uk": "Men att пропустити en автобус var inte автоматично en надзвичайною ситуацією.",
       "bytes": [
         5874912,
         5905296
@@ -1976,7 +1976,7 @@
       "n": 198,
       "text_sv": "Det var en viktig skillnad.",
       "text_en": "Formal subject was an important difference.",
-      "text_uk": "Формальний підмет було неозначений артикль важлива відмінність.",
+      "text_uk": "Det var en важлива відмінність.",
       "bytes": [
         5905296,
         5921568
@@ -1986,7 +1986,7 @@
       "n": 199,
       "text_sv": "När man blir stressad kan allt kännas akut, men det hjälper att fråga sig: \"Är jag i omedelbar fara?",
       "text_en": "When one becomes stressed can everything feel urgent, but it helps infinitive marker ask oneself: \" am I in immediate danger?",
-      "text_uk": "Коли людина стає стривоженою може усе відчуватися невідкладним, але це допомагає маркер інфінітива запитати себе: \" є я у безпосередній небезпеці?",
+      "text_uk": "När man стає напруженим kan allt відчуватися невідкладним, men det допомагає att запитати sig: \"Är jag i безпосередній небезпеці?",
       "bytes": [
         5921568,
         5981184
@@ -1996,7 +1996,7 @@
       "n": 200,
       "text_sv": "Är jag skadad?",
       "text_en": "Am I injured?",
-      "text_uk": "Є я травмована?",
+      "text_uk": "Är jag травмована?",
       "bytes": [
         5981184,
         5997456
@@ -2006,7 +2006,7 @@
       "n": 201,
       "text_sv": "Behöver jag räddningstjänst eller sjukvård?",
       "text_en": "Need I rescue services or medical care?",
-      "text_uk": "Потребую я рятувальної служби або медичної допомоги?",
+      "text_uk": "Потребую jag рятувальної служби eller медичної допомоги?",
       "bytes": [
         5997456,
         6018624
@@ -2016,7 +2016,7 @@
       "n": 202,
       "text_sv": "Eller behöver jag bara hitta ett säkert sätt hem?\"",
       "text_en": "Or need to I only find a safe way home? \"",
-      "text_uk": "Або мушу я лише знайти неозначений артикль безпечний спосіб додому? \"",
+      "text_uk": "Eller треба jag bara знайти ett безпечний спосіб додому?\"",
       "bytes": [
         6018624,
         6047280
@@ -2026,7 +2026,7 @@
       "n": 203,
       "text_sv": "För Elin var svaret det sista.",
       "text_en": "For Elin was the answer the latter.",
-      "text_uk": "Для Елін була відповідь означений артикль останнє.",
+      "text_uk": "För Елін var відповідь det останнє.",
       "bytes": [
         6047280,
         6068448
@@ -2036,7 +2036,7 @@
       "n": 204,
       "text_sv": "Hon var kall och blöt, men hon var säker, hade kontakt med en vän och satt nu i ett varmt hus.",
       "text_en": "She was cold and wet, but she was safe, had contact with a friend and sat now in a warm house.",
-      "text_uk": "Вона була змерзла і мокра, але вона була у безпеці, мала зв’язок з неозначений артикль подругою і сиділа тепер у неозначений артикль теплому будинку.",
+      "text_uk": "Hon var змерзла och мокра, men hon var у безпеці, мала зв’язок med en подругою och сиділа nu i ett теплому будинку.",
       "bytes": [
         6068448,
         6125328
@@ -2046,7 +2046,7 @@
       "n": 205,
       "text_sv": "Problemet hade blivit mycket mindre bara genom att hon tog det steg för steg.",
       "text_en": "The problem had become much smaller only through the fact that she took it step by step.",
-      "text_uk": "Проблема допоміжне дієслово давноминулого часу стала набагато меншою лише завдяки тому що вона долала це крок за кроком.",
+      "text_uk": "Проблема hade стала mycket меншою bara тим att hon долала det крок за кроком.",
       "bytes": [
         6125328,
         6162480
@@ -2056,7 +2056,7 @@
       "n": 206,
       "text_sv": "Strax efter klockan nio såg de billyktor utanför huset.",
       "text_en": "Shortly after o’clock nine saw they car headlights outside the house.",
-      "text_uk": "Невдовзі після години дев’ятої побачили вони автомобільні фари за межами будинку.",
+      "text_uk": "Невдовзі після години дев’ятої побачили de автомобільні фари за межами будинку.",
       "bytes": [
         6162480,
         6193584
@@ -2066,7 +2066,7 @@
       "n": 207,
       "text_sv": "Elins vän kom springande genom regnet med ett paraply.",
       "text_en": "Elin’s friend came rushing on foot through the rain with an umbrella.",
-      "text_uk": "Елін подруга прибігла біжучи крізь дощ з неозначений артикль парасолькою.",
+      "text_uk": "Подруга Елін прибігла крізь дощ med ett парасолькою.",
       "bytes": [
         6193584,
         6223536
@@ -2076,7 +2076,7 @@
       "n": 208,
       "text_sv": "\"Förlåt\", sa hon redan i dörren.",
       "text_en": "\" Sorry \", said she already in the doorway.",
-      "text_uk": "\" Вибач \", сказала вона вже у дверях.",
+      "text_uk": "\"Вибач\", сказала hon redan i дверях.",
       "bytes": [
         6223536,
         6242832
@@ -2086,7 +2086,7 @@
       "n": 209,
       "text_sv": "Elin reste sig och kramade henne.",
       "text_en": "Elin rose reflexive particle and hugged her.",
-      "text_uk": "Елін підвела зворотна частка «-ся» і обійняла її.",
+      "text_uk": "Елін підвелася och обійняла henne.",
       "bytes": [
         6242832,
         6261840
@@ -2096,7 +2096,7 @@
       "n": 210,
       "text_sv": "\"Det var inte ditt fel.",
       "text_en": "\" It was not your fault.",
-      "text_uk": "\" Це було не твоя провина.",
+      "text_uk": "\"Det var inte ditt провина.",
       "bytes": [
         6261840,
         6274944
@@ -2106,7 +2106,7 @@
       "n": 211,
       "text_sv": "Jag missade bussen.\"",
       "text_en": "I missed the bus. \"",
-      "text_uk": "Я пропустила автобус. \"",
+      "text_uk": "Jag пропустила автобус.\"",
       "bytes": [
         6274944,
         6284448
@@ -2116,7 +2116,7 @@
       "n": 212,
       "text_sv": "Kerstin stod i köket och log.",
       "text_en": "Kerstin stood in the kitchen and smiled.",
-      "text_uk": "Керстін стояла у кухні і усміхнулася.",
+      "text_uk": "Керстін стояла i кухні och усміхнулася.",
       "bytes": [
         6284448,
         6305040
@@ -2126,7 +2126,7 @@
       "n": 213,
       "text_sv": "Vännen tackade henne flera gånger för hjälpen.",
       "text_en": "Her friend thanked her several times for the help.",
-      "text_uk": "Подруга подякувала їй кілька разів за допомогу.",
+      "text_uk": "Подруга подякувала henne кілька разів för допомогу.",
       "bytes": [
         6305040,
         6324912
@@ -2136,7 +2136,7 @@
       "n": 214,
       "text_sv": "Innan Elin gick skrev hon ner Kerstins namn och lovade att komma förbi med något nästa gång hon besökte området.",
       "text_en": "Before Elin left wrote she writing-down particle Kerstin’s name and promised infinitive marker come by with something next time she visited the area.",
-      "text_uk": "Перш ніж Елін пішла написала вона частка дієслова «занотувати» Керстін ім’я і пообіцяла маркер інфінітива зайти у гості з чимось наступного разу вона відвідала місцевість.",
+      "text_uk": "Перш ніж Елін пішла занотувала hon Керстін ім’я och пообіцяла att зайти у гості med något nästa разу hon відвідала місцевість.",
       "bytes": [
         6324912,
         6380352
@@ -2146,7 +2146,7 @@
       "n": 215,
       "text_sv": "\"Du behöver inte\", sa Kerstin.",
       "text_en": "\" You need to not \", said Kerstin.",
-      "text_uk": "\" Ти мусиш не \", сказала Керстін.",
+      "text_uk": "\"Du не треба\", сказала Керстін.",
       "bytes": [
         6380352,
         6401232
@@ -2156,7 +2156,7 @@
       "n": 216,
       "text_sv": "\"Nästa gång kommer du säkert bara komma ihåg bussen.\"",
       "text_en": "\" Next time will you surely only remember recall particle the bus. \"",
-      "text_uk": "\" Наступного разу показник майбутнього часу ти напевно лише пригадати частка дієслова «пам’ятати» автобус. \"",
+      "text_uk": "\"Nästa разу kommer du напевно bara пам’ятати автобус.\"",
       "bytes": [
         6401232,
         6424128
@@ -2176,7 +2176,7 @@
       "n": 218,
       "text_sv": "\"Det kommer jag definitivt.\"",
       "text_en": "\" It will I definitely. \"",
-      "text_uk": "\" Це показник майбутнього часу я точно. \"",
+      "text_uk": "\"Det kommer jag точно.\"",
       "bytes": [
         6437520,
         6450624
@@ -2186,7 +2186,7 @@
       "n": 219,
       "text_sv": "De satte sig i bilen och började köra mot Uppsala.",
       "text_en": "They sat reflexive particle in the car and began drive towards Uppsala.",
-      "text_uk": "Вони сіли зворотна частка «-ся» у автомобіль і почали їхати у напрямку Уппсали.",
+      "text_uk": "De сіли i автомобіль och почали їхати у напрямку Уппсали.",
       "bytes": [
         6450624,
         6485616
@@ -2196,7 +2196,7 @@
       "n": 220,
       "text_sv": "Regnet slog fortfarande mot vindrutan, men nu lät det nästan lugnande.",
       "text_en": "The rain beat still against the windscreen, but now sounded it almost soothing.",
-      "text_uk": "Дощ бив досі об лобове скло, але тепер звучало це майже заспокійливо.",
+      "text_uk": "Дощ бив досі об лобове скло, men nu звучало det nästan заспокійливо.",
       "bytes": [
         6485616,
         6528240
@@ -2206,7 +2206,7 @@
       "n": 221,
       "text_sv": "Elin satt med värmen på högsta nivå och tittade ut på den mörka skogen.",
       "text_en": "Elin sat with the heat on highest level and looked out on the dark the forest.",
-      "text_uk": "Елін сиділа з обігрівом на найвищому рівні і подивилася назовні на означений артикль темний ліс.",
+      "text_uk": "Елін сиділа med обігрівом på найвищому рівні och подивилася назовні på den темний ліс.",
       "bytes": [
         6528240,
         6571296
@@ -2216,7 +2216,7 @@
       "n": 222,
       "text_sv": "För bara en timme sedan hade samma väg känts hotfull och tom.",
       "text_en": "back only one hour ago had same road felt threatening and empty.",
-      "text_uk": "Часовий маркер лише одну годину тому допоміжне дієслово давноминулого часу та сама дорога здавалася загрозливою і порожньою.",
+      "text_uk": "För bara en годину sedan hade samma дорога здавалася загрозливою och порожньою.",
       "bytes": [
         6571296,
         6602112
@@ -2226,7 +2226,7 @@
       "n": 223,
       "text_sv": "Nu satt hon tryggt i bilen och kunde tänka tydligare.",
       "text_en": "Now sat she safely in the car and could think more clearly.",
-      "text_uk": "Тепер сиділа вона у безпеці у автомобілі і могла думати ясніше.",
+      "text_uk": "Nu сиділа hon у безпеці i автомобілі och kunde думати ясніше.",
       "bytes": [
         6602112,
         6639408
@@ -2236,7 +2236,7 @@
       "n": 224,
       "text_sv": "Hennes vän frågade vad som hade hänt från början och Elin berättade allt.",
       "text_en": "Her friend asked what relative subject marker had happened from the beginning and Elin told everything.",
-      "text_uk": "Її подруга запитала що показник підмета в підрядній частині допоміжне дієслово давноминулого часу сталося від початку і Елін розповіла усе.",
+      "text_uk": "Hennes подруга запитала що som hade сталося från початку och Елін розповіла allt.",
       "bytes": [
         6639408,
         6679296
@@ -2246,7 +2246,7 @@
       "n": 225,
       "text_sv": "Hur hon hade sett bussen köra, hur hon ringt kundservice, hur mobilen nästan dog och hur Kerstin till slut hade kommit.",
       "text_en": "How she had seen the bus drive off, how she called customer service, how her phone almost died and how Kerstin at last had come.",
-      "text_uk": "Як вона допоміжне дієслово давноминулого часу бачила автобус від’їжджати, як вона телефонувала службі підтримки, як телефон майже розрядився і як Керстін під кінець допоміжне дієслово давноминулого часу прийшла.",
+      "text_uk": "Як hon hade бачила автобус від’їжджати, як hon телефонувала службі підтримки, як телефон nästan розрядився och як Керстін нарешті hade прийшла.",
       "bytes": [
         6679296,
         6746256
@@ -2256,7 +2256,7 @@
       "n": 226,
       "text_sv": "När hon berättade det lät situationen nästan som en liten film.",
       "text_en": "When she told it sounded the situation almost like a small film.",
-      "text_uk": "Коли вона розповіла це звучала ситуація майже як неозначений артикль маленький фільм.",
+      "text_uk": "När hon розповіла det звучала ситуація nästan som en маленький фільм.",
       "bytes": [
         6746256,
         6779376
@@ -2266,7 +2266,7 @@
       "n": 227,
       "text_sv": "\"Du kommer skratta åt det här imorgon\", sa vännen.",
       "text_en": "\" You will laugh at this near demonstrative tomorrow \", said her friend.",
-      "text_uk": "\" Ти показник майбутнього часу сміятися з цього вказівна частка «цей» завтра \", сказала подруга.",
+      "text_uk": "\"Du kommer сміятися з det här завтра\", сказала подруга.",
       "bytes": [
         6779376,
         6804000
@@ -2276,7 +2276,7 @@
       "n": 228,
       "text_sv": "Elin tittade på sina våta skor.",
       "text_en": "Elin looked at her own wet shoes.",
-      "text_uk": "Елін подивилася на свої мокрі черевики.",
+      "text_uk": "Елін подивилася på sina мокрі черевики.",
       "bytes": [
         6804000,
         6830496
@@ -2286,7 +2286,7 @@
       "n": 229,
       "text_sv": "\"Inte riktigt än.\"",
       "text_en": "\" Not really yet. \"",
-      "text_uk": "\" Не цілком ще. \"",
+      "text_uk": "\"Inte цілком än.\"",
       "bytes": [
         6830496,
         6840864
@@ -2296,7 +2296,7 @@
       "n": 230,
       "text_sv": "När Elin kom hem var klockan nästan tio.",
       "text_en": "When Elin came home was the time almost ten.",
-      "text_uk": "Коли Елін прийшла додому був час майже десять.",
+      "text_uk": "När Елін прийшла додому var час nästan десять.",
       "bytes": [
         6840864,
         6862320
@@ -2306,7 +2306,7 @@
       "n": 231,
       "text_sv": "Hon hängde den blöta jackan i badrummet, tog en varm dusch och gjorde en smörgås.",
       "text_en": "She hung the wet the jacket in the bathroom, took a warm shower and made a sandwich.",
-      "text_uk": "Вона повісила означений артикль мокру куртку у ванній, прийняла неозначений артикль теплий душ і зробила неозначений артикль бутерброд.",
+      "text_uk": "Hon повісила den мокру куртку i ванній, прийняла en теплий душ och зробила en бутерброд.",
       "bytes": [
         6862320,
         6900192
@@ -2316,7 +2316,7 @@
       "n": 232,
       "text_sv": "Sen satte hon sig i soffan med mobilen.",
       "text_en": "Then sat she reflexive particle on the sofa with her phone.",
-      "text_uk": "Потім сіла вона зворотна частка «-ся» на дивані з телефоном.",
+      "text_uk": "Sen сіла hon i дивані med телефоном.",
       "bytes": [
         6900192,
         6920640
@@ -2326,7 +2326,7 @@
       "n": 233,
       "text_sv": "Hon öppnade trafikappen igen och tittade på hållplatsen.",
       "text_en": "She opened the transit app again and looked at the stop.",
-      "text_uk": "Вона відкрила транспортний застосунок знову і подивилася на зупинку.",
+      "text_uk": "Hon відкрила транспортний застосунок знову och подивилася på зупинку.",
       "bytes": [
         6920640,
         6948144
@@ -2346,7 +2346,7 @@
       "n": 235,
       "text_sv": "Där stod fortfarande nästa avgång, 06:38.",
       "text_en": "There read still next departure, 06: 38.",
-      "text_uk": "Там було написано досі наступне відправлення, 06: 38.",
+      "text_uk": "Där було написано досі nästa відправлення, 06:38.",
       "bytes": [
         6966432,
         7005168
@@ -2356,7 +2356,7 @@
       "n": 236,
       "text_sv": "Hon tänkte på hur annorlunda kvällen hade blivit på grund av några få minuter.",
       "text_en": "She thought about how different the evening had become on account of a few minutes.",
-      "text_uk": "Вона подумала про як іншим вечір допоміжне дієслово давноминулого часу став з причині родовий зв’язок кількох лічених хвилин.",
+      "text_uk": "Hon подумала про те, як іншим вечір hade став через några лічених хвилин.",
       "bytes": [
         7005168,
         7049232
@@ -2366,7 +2366,7 @@
       "n": 237,
       "text_sv": "Om hon hade gått från vännen fem minuter tidigare hade hon varit hemma för länge sedan.",
       "text_en": "If she had gone from her friend five minutes earlier had she been at home back for a long time ago.",
-      "text_uk": "Якщо вона допоміжне дієслово давноминулого часу пішла від подруги п’ять хвилин раніше допоміжне дієслово давноминулого часу вона була вдома часовий маркер довго тому.",
+      "text_uk": "Om hon hade пішла från подруги п’ять хвилин раніше hade hon varit вдома för länge sedan.",
       "bytes": [
         7049232,
         7088400
@@ -2376,7 +2376,7 @@
       "n": 238,
       "text_sv": "Men samtidigt hade hon lärt sig mer under de här två timmarna än hon hade gjort under många vanliga bussresor.",
       "text_en": "But at the same time had she learned reflexive particle more during these near demonstrative two the hours than she had done during many ordinary bus trips.",
-      "text_uk": "Але водночас допоміжне дієслово давноминулого часу вона навчила зворотна частка «-ся» більше протягом ці вказівна частка «цей» два годин ніж вона допоміжне дієслово давноминулого часу зробила протягом багатьох звичайних автобусних поїздок.",
+      "text_uk": "Men водночас hade hon навчилася більше протягом de här дві години än hon hade зробила протягом багатьох звичайних автобусних поїздок.",
       "bytes": [
         7088400,
         7138080
@@ -2386,7 +2386,7 @@
       "n": 239,
       "text_sv": "Hon hade lärt sig att läsa hela tidtabellen, inte bara nästa buss i appen.",
       "text_en": "She had learned reflexive particle infinitive marker read whole the timetable, not only next bus in the app.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу навчила зворотна частка «-ся» маркер інфінітива читати весь розклад, не лише наступний автобус у застосунку.",
+      "text_uk": "Hon hade навчилася att читати весь розклад, inte bara nästa автобус i застосунку.",
       "bytes": [
         7138080,
         7180416
@@ -2396,7 +2396,7 @@
       "n": 240,
       "text_sv": "Hon hade lärt sig att det kan finnas mycket få kvällsbussar utanför städerna.",
       "text_en": "She had learned reflexive particle that formal subject can exist very few evening buses outside the cities.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу навчила зворотна частка «-ся» що формальний підмет може існувати дуже мало вечірніх автобусів за межами міст.",
+      "text_uk": "Hon hade навчилася att det kan існувати mycket мало вечірніх автобусів за межами міст.",
       "bytes": [
         7180416,
         7219440
@@ -2406,7 +2406,7 @@
       "n": 241,
       "text_sv": "Hon hade lärt sig att mobilen behöver batteri när man är långt hemifrån.",
       "text_en": "She had learned reflexive particle that her phone needs battery power when one is far from home.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу навчила зворотна частка «-ся» що телефон потребує заряду коли людина є далеко з дому.",
+      "text_uk": "Hon hade навчилася att телефон потребує заряду när man är далеко з дому.",
       "bytes": [
         7219440,
         7254288
@@ -2416,7 +2416,7 @@
       "n": 242,
       "text_sv": "Och framför allt hade hon lärt sig att panik inte hjälper när en plan går fel.",
       "text_en": "And above everything had she learned reflexive particle that panic not helps when a plan goes wrong.",
-      "text_uk": "І понад усе допоміжне дієслово давноминулого часу вона навчила зворотна частка «-ся» що паніка не допомагає коли неозначений артикль план іде неправильно.",
+      "text_uk": "Och понад allt hade hon навчилася att паніка inte допомагає när en план іде неправильно.",
       "bytes": [
         7254288,
         7295328
@@ -2426,7 +2426,7 @@
       "n": 243,
       "text_sv": "Nästa dag skickade Elin ett meddelande till Kerstin och tackade igen.",
       "text_en": "Next day sent Elin a message to Kerstin and gave thanks again.",
-      "text_uk": "Наступного дня надіслала Елін неозначений артикль повідомлення до Керстін і подякувала знову.",
+      "text_uk": "Nästa дня надіслала Елін ett повідомлення till Керстін och подякувала знову.",
       "bytes": [
         7295328,
         7327152
@@ -2436,7 +2436,7 @@
       "n": 244,
       "text_sv": "Sen gick hon till en butik och köpte en liten powerbank.",
       "text_en": "Then went she to a shop and bought a small power bank.",
-      "text_uk": "Потім йшла вона до неозначений артикль крамниці і купила неозначений артикль маленький павербанк.",
+      "text_uk": "Sen пішла hon till en крамниці och купила en маленький павербанк.",
       "bytes": [
         7327152,
         7353648
@@ -2446,7 +2446,7 @@
       "n": 245,
       "text_sv": "Hon la den i väskan och skickade en bild till sin vän.",
       "text_en": "She put it in the bag and sent a picture to her own friend.",
-      "text_uk": "Вона поклала його у сумку і надіслала неозначений артикль фотографію прийменник адресата своїй подрузі.",
+      "text_uk": "Hon поклала den i сумку och надіслала en фотографію till sin подрузі.",
       "bytes": [
         7353648,
         7374960
@@ -2456,7 +2456,7 @@
       "n": 246,
       "text_sv": "\"Min nya bästa vän.\"",
       "text_en": "\" My new best friend. \"",
-      "text_uk": "\" Мій новий найкращий друг. \"",
+      "text_uk": "\"Min новий найкращий друг.\"",
       "bytes": [
         7374960,
         7393824
@@ -2466,7 +2466,7 @@
       "n": 247,
       "text_sv": "Vännen svarade med en skrattande emoji och skrev: \"Och nästa gång kör jag dig till hållplatsen.\"",
       "text_en": "Her friend answered with a laughing emoji and wrote: \" and next time will drive I you to the stop. \"",
-      "text_uk": "Подруга відповіла з неозначений артикль сміхотливий емодзі і написала: \" і наступного разу підвезу я тебе до зупинки. \"",
+      "text_uk": "Подруга відповіла med en сміхотливий емодзі och написала: \"Och nästa разу підвезу jag dig till зупинки.\"",
       "bytes": [
         7393824,
         7440624
@@ -2476,7 +2476,7 @@
       "n": 248,
       "text_sv": "Elin svarade: \"Ja, tack.\"",
       "text_en": "Elin answered: \" yes, thanks. \"",
-      "text_uk": "Елін відповіла: \" так, дякую. \"",
+      "text_uk": "Елін відповіла: \"так, дякую.\"",
       "bytes": [
         7440624,
         7463232
@@ -2486,7 +2486,7 @@
       "n": 249,
       "text_sv": "Några veckor senare besökte hon samma vän igen.",
       "text_en": "A few weeks later visited she same friend again.",
-      "text_uk": "Кілька тижнів пізніше відвідала вона ту саму подругу знову.",
+      "text_uk": "Några тижнів пізніше відвідала hon samma подругу знову.",
       "bytes": [
         7463232,
         7490736
@@ -2496,7 +2496,7 @@
       "n": 250,
       "text_sv": "Den här gången kontrollerade hon bussarna redan på morgonen.",
       "text_en": "This near demonstrative the time checked she the buses already in the morning.",
-      "text_uk": "Цього вказівна частка «цей» разу перевіряла вона автобуси вже у ранковий час.",
+      "text_uk": "Den här разу перевіряла hon автобуси redan på ранковий час.",
       "bytes": [
         7490736,
         7518528
@@ -2506,7 +2506,7 @@
       "n": 251,
       "text_sv": "Sista bussen gick 19:40.",
       "text_en": "Last the bus left 19: 40.",
-      "text_uk": "Останній автобус вирушив 19: 40.",
+      "text_uk": "Останній автобус відправляється о 19:40.",
       "bytes": [
         7518528,
         7534512
@@ -2516,7 +2516,7 @@
       "n": 252,
       "text_sv": "Hon ställde ett alarm på mobilen klockan 19:00.",
       "text_en": "She set an alarm on her phone at 19: 00.",
-      "text_uk": "Вона встановила неозначений артикль будильник на телефоні о 19: 00.",
+      "text_uk": "Hon встановила ett будильник på телефоні о 19:00.",
       "bytes": [
         7534512,
         7568928
@@ -2526,7 +2526,7 @@
       "n": 253,
       "text_sv": "Vid halv sju började vännen skratta.",
       "text_en": "Around half past the previous hour seven began her friend laugh.",
-      "text_uk": "Близько пів на сьому почала подруга сміятися.",
+      "text_uk": "Vid пів на сьому почала подруга сміятися.",
       "bytes": [
         7568928,
         7591680
@@ -2536,7 +2536,7 @@
       "n": 254,
       "text_sv": "\"Du har blivit väldigt organiserad.\"",
       "text_en": "\" You have become very organized. \"",
-      "text_uk": "\" Ти допоміжне дієслово перфекта стала дуже організованою. \"",
+      "text_uk": "\"Du har стала дуже організованою.\"",
       "bytes": [
         7591680,
         7612128
@@ -2546,7 +2546,7 @@
       "n": 255,
       "text_sv": "Elin tog på sig jackan.",
       "text_en": "Elin put on reflexive particle the jacket.",
-      "text_uk": "Елін одягла частка одягання зворотна частка «-ся» куртку.",
+      "text_uk": "Елін одягла куртку.",
       "bytes": [
         7612128,
         7628400
@@ -2556,7 +2556,7 @@
       "n": 256,
       "text_sv": "\"En höststorm kan förändra en människa.\"",
       "text_en": "\" An autumn storm can change a person. \"",
-      "text_uk": "\" Неозначений артикль осінній шторм може змінити неозначений артикль людину. \"",
+      "text_uk": "\"En осінній шторм kan змінити en людину.\"",
       "bytes": [
         7628400,
         7655040
@@ -2566,7 +2566,7 @@
       "n": 257,
       "text_sv": "De gick tillsammans till hållplatsen.",
       "text_en": "They walked together to the stop.",
-      "text_uk": "Вони ішли разом до зупинки.",
+      "text_uk": "De ішли разом till зупинки.",
       "bytes": [
         7655040,
         7672752
@@ -2576,7 +2576,7 @@
       "n": 258,
       "text_sv": "Det var mörkt, men vädret var lugnt.",
       "text_en": "Formal subject was dark, but the weather was calm.",
-      "text_uk": "Формальний підмет було темно, але погода була спокійною.",
+      "text_uk": "Det var темно, men погода var спокійною.",
       "bytes": [
         7672752,
         7689168
@@ -2586,7 +2586,7 @@
       "n": 259,
       "text_sv": "När bussen kom stod Elin redan där tio minuter för tidigt.",
       "text_en": "When the bus arrived stood Elin already there ten minutes too early.",
-      "text_uk": "Коли автобус прибув стояла Елін вже там десять хвилин надто рано.",
+      "text_uk": "När автобус прибув стояла Елін redan där десять хвилин надто рано.",
       "bytes": [
         7689168,
         7722576
@@ -2596,7 +2596,7 @@
       "n": 260,
       "text_sv": "Chauffören öppnade dörren och hon gick ombord.",
       "text_en": "The driver opened the door and she went aboard.",
-      "text_uk": "Водій відкрив двері і вона ступила на борт.",
+      "text_uk": "Водій відкрив двері och hon ступила на борт.",
       "bytes": [
         7722576,
         7752096
@@ -2606,7 +2606,7 @@
       "n": 261,
       "text_sv": "Hon satte sig vid fönstret och såg hållplatsen försvinna bakom sig.",
       "text_en": "She sat reflexive particle at the window and saw the stop disappear behind herself.",
-      "text_uk": "Вона сіла зворотна частка «-ся» біля вікна і побачила зупинку зникати за собою.",
+      "text_uk": "Hon сіла vid вікна och побачила зупинку зникати за sig.",
       "bytes": [
         7752096,
         7786800
@@ -2616,7 +2616,7 @@
       "n": 262,
       "text_sv": "Den såg liten och helt vanlig ut.",
       "text_en": "It looked small and completely ordinary appearance particle.",
-      "text_uk": "Вона виглядала маленькою і цілком звичайною частка дієслова «виглядати».",
+      "text_uk": "Den виглядала маленькою och цілком звичайною.",
       "bytes": [
         7786800,
         7807104
@@ -2626,7 +2626,7 @@
       "n": 263,
       "text_sv": "Ingen som körde förbi skulle veta att Elin en regnig kväll hade stått där och trott att hon kanske skulle bli kvar hela natten.",
       "text_en": "No one who drove past would know that Elin a rainy evening had stood there and believed that she perhaps would remain still there whole the night.",
-      "text_uk": "Ніхто хто проїжджав повз би знати що Елін неозначений артикль дощовий вечір допоміжне дієслово давноминулого часу стояла там і думала що вона можливо доведеться залишитися на місці всю ніч.",
+      "text_uk": "Ingen som проїжджав повз skulle знати att Елін en дощовий вечір hade стояла där och думала att hon можливо skulle залишитися на місці всю ніч.",
       "bytes": [
         7807104,
         7870896
@@ -2636,7 +2636,7 @@
       "n": 264,
       "text_sv": "På vägen hem tänkte hon på hur annorlunda vardagen kan vara beroende på var i Sverige man befinner sig.",
       "text_en": "On the road home thought she about how different everyday life can be depending on where in Sweden one finds oneself reflexive particle.",
-      "text_uk": "На дорозі додому подумала вона про як інакшим повсякдення може бути залежно від де у Швеції людина перебуває зворотна частка «-ся».",
+      "text_uk": "På дорозі додому подумала hon på як інакшим повсякдення kan бути залежно від того, де i Швеції man перебуває.",
       "bytes": [
         7870896,
         7919712
@@ -2646,7 +2646,7 @@
       "n": 265,
       "text_sv": "I en stor stad kanske nästa buss kommer om tio minuter.",
       "text_en": "In a large city perhaps next bus will come in ten minutes.",
-      "text_uk": "У неозначений артикль великому місті можливо наступний автобус приїде через десять хвилин.",
+      "text_uk": "I en великому місті можливо nästa автобус приїде om десять хвилин.",
       "bytes": [
         7919712,
         7954992
@@ -2656,7 +2656,7 @@
       "n": 266,
       "text_sv": "Det finns tunnelbana, taxi, butiker och människor omkring dig.",
       "text_en": "Formal subject there is underground railway, taxi, shops and people around you.",
-      "text_uk": "Формальний підмет є метро, таксі, крамниці і люди навколо тебе.",
+      "text_uk": "Det finns метро, таксі, крамниці och люди навколо dig.",
       "bytes": [
         7954992,
         7990272
@@ -2666,7 +2666,7 @@
       "n": 267,
       "text_sv": "På landsbygden kan nästa buss komma flera timmar senare eller först nästa dag.",
       "text_en": "In the countryside can next bus come several hours later or not until next day.",
-      "text_uk": "У сільській місцевості може наступний автобус приїхати кілька годин пізніше або аж наступного дня.",
+      "text_uk": "På сільській місцевості kan nästa автобус приїхати кілька годин пізніше eller аж nästa дня.",
       "bytes": [
         7990272,
         8039088
@@ -2676,7 +2676,7 @@
       "n": 268,
       "text_sv": "Det betyder inte att livet där är sämre, men det kräver ibland mer planering.",
       "text_en": "It means not that life there is worse, but it requires sometimes more planning.",
-      "text_uk": "Це означає не що життя там є гірше, але це вимагає іноді більше планування.",
+      "text_uk": "Det означає inte att життя där är гірше, men det вимагає іноді більше планування.",
       "bytes": [
         8039088,
         8086464
@@ -2686,7 +2686,7 @@
       "n": 269,
       "text_sv": "Man behöver känna till avstånden, tiderna och vilka alternativ som finns.",
       "text_en": "One needs to know particle in “know about” the distances, the times and which alternatives that exist.",
-      "text_uk": "Людина мусить знати частка дієслова «знати про» відстані, час відправлення і які варіанти що існують.",
+      "text_uk": "Man треба знати відстані, час відправлення och які варіанти som finns.",
       "bytes": [
         8086464,
         8130816
@@ -2696,7 +2696,7 @@
       "n": 270,
       "text_sv": "För någon som nyligen har flyttat till Sverige är det lätt att tro att kollektivtrafiken fungerar ungefär likadant överallt.",
       "text_en": "For someone who recently have moved to Sweden is formal subject easy infinitive marker believe that public transport works about the same way everywhere.",
-      "text_uk": "Для когось хто нещодавно допоміжне дієслово перфекта переїхав до Швеції є формальний підмет легко маркер інфінітива вважати що громадський транспорт працює приблизно однаково скрізь.",
+      "text_uk": "För någon som нещодавно har переїхав till Швеції är det легко att вважати att громадський транспорт працює приблизно однаково скрізь.",
       "bytes": [
         8130816,
         8195616
@@ -2706,7 +2706,7 @@
       "n": 271,
       "text_sv": "Men en busshållplats mitt i Stockholm och en busshållplats bredvid en mörk skog är två väldigt olika platser efter klockan åtta på kvällen.",
       "text_en": "But a bus stop right in Stockholm and a bus stop beside a dark forest are two very different places after o’clock eight in the evening.",
-      "text_uk": "Але неозначений артикль зупинка просто у Стокгольмі і неозначений артикль зупинка поруч із неозначений артикль темним лісом є дві дуже різні місцини після години восьмої у вечір.",
+      "text_uk": "Men en зупинка в самому центрі Стокгольма och en зупинка поруч із en темним лісом är дві дуже різні місцини після години восьмої på вечір.",
       "bytes": [
         8195616,
         8273520
@@ -2716,7 +2716,7 @@
       "n": 272,
       "text_sv": "Elin hade också förstått något om svenska ord som hon tidigare bara hade sett i böcker.",
       "text_en": "Elin had also understood something about Swedish words that she earlier only had seen in books.",
-      "text_uk": "Елін допоміжне дієслово давноминулого часу також зрозуміла щось про шведські слова що вона раніше лише допоміжне дієслово давноминулого часу бачила у книжках.",
+      "text_uk": "Елін hade också зрозуміла något om шведські слова som hon раніше bara hade бачила i книжках.",
       "bytes": [
         8273520,
         8420832
@@ -2806,7 +2806,7 @@
       "n": 281,
       "text_sv": "Orden hade plötsligt fått en verklig situation.",
       "text_en": "The words had suddenly received a real situation.",
-      "text_uk": "Слова допоміжне дієслово давноминулого часу раптом отримали неозначений артикль конкретну ситуацію.",
+      "text_uk": "Слова hade раптом отримали en конкретну ситуацію.",
       "bytes": [
         8420832,
         8453232
@@ -2816,7 +2816,7 @@
       "n": 282,
       "text_sv": "När hon senare hörde någon säga: \"Jag måste gå nu, annars missar jag sista bussen\", förstod hon exakt varför personen reste sig så snabbt.",
       "text_en": "When she later heard someone say: \" I must go now, otherwise miss I last the bus \", understood she exactly why the person rose reflexive particle so quickly.",
-      "text_uk": "Коли вона пізніше чула когось сказати: \" я мушу йти тепер, інакше пропускаю я останній автобус \", зрозуміла вона точно чому людина підвела зворотна частка «-ся» так швидко.",
+      "text_uk": "När hon пізніше чула någon сказати: \"Jag måste йти nu, інакше пропускаю jag останній автобус\", зрозуміла hon точно чому людина підвелася så швидко.",
       "bytes": [
         8453232,
         8523072
@@ -2826,7 +2826,7 @@
       "n": 283,
       "text_sv": "Men det Elin mindes bäst var inte regnet, den tomma vägen eller den låga batterinivån.",
       "text_en": "But it Elin remembered best was not the rain, the empty the road or the low the battery level.",
-      "text_uk": "Але це Елін пам’ятала найкраще було не дощ, означений артикль порожня дорога або означений артикль низький рівень заряду.",
+      "text_uk": "Men det Елін пам’ятала найкраще var inte дощ, den порожня дорога eller den низький рівень заряду.",
       "bytes": [
         8523072,
         8573904
@@ -2836,7 +2836,7 @@
       "n": 284,
       "text_sv": "Hon mindes ljuset från Kerstins bil.",
       "text_en": "She remembered the light from Kerstin’s car.",
-      "text_uk": "Вона пам’ятала світло від Керстін автомобіля.",
+      "text_uk": "Hon пам’ятала світло från Керстін автомобіля.",
       "bytes": [
         8573904,
         8602128
@@ -2846,7 +2846,7 @@
       "n": 285,
       "text_sv": "En person hade sett en främling stå ensam vid en hållplats och hade valt att fråga om allt var okej.",
       "text_en": "A person had seen a stranger stand alone at a stop and had chosen infinitive marker ask whether everything was okay.",
-      "text_uk": "Неозначений артикль людина допоміжне дієслово давноминулого часу бачила неозначений артикль незнайомку стояти самотньою біля неозначений артикль зупинки і допоміжне дієслово давноминулого часу вирішила маркер інфінітива запитати чи усе було гаразд.",
+      "text_uk": "En людина hade бачила en незнайомку стояти самотньою vid en зупинки och hade вирішила att запитати om allt var гаразд.",
       "bytes": [
         8602128,
         8656992
@@ -2856,7 +2856,7 @@
       "n": 286,
       "text_sv": "Det lilla beslutet hade förändrat hela kvällen.",
       "text_en": "The little the decision had changed whole the evening.",
-      "text_uk": "Означений артикль маленьке рішення допоміжне дієслово давноминулого часу змінило весь вечір.",
+      "text_uk": "Det маленьке рішення hade змінило весь вечір.",
       "bytes": [
         8656992,
         8689680
@@ -2866,7 +2866,7 @@
       "n": 287,
       "text_sv": "När något oväntat händer i ett nytt land kan det kännas extra svårt.",
       "text_en": "When something unexpected happens in a new country can formal subject feel especially difficult.",
-      "text_uk": "Коли щось несподіване трапляється у неозначений артикль новій країні може формальний підмет відчуватися особливо важко.",
+      "text_uk": "När något несподіване трапляється i ett новій країні kan det відчуватися особливо важко.",
       "bytes": [
         8689680,
         8730144
@@ -2876,7 +2876,7 @@
       "n": 288,
       "text_sv": "Man måste inte bara lösa problemet, man måste göra det på ett språk man fortfarande lär sig och i ett system man kanske inte känner.",
       "text_en": "One must not only resolve the problem, one must do it in a language one still learns reflexive particle and in a system one perhaps not knows.",
-      "text_uk": "Людина мусить не лише розв’язати проблему, людина мусить зробити це прийменник при назві мови неозначений артикль мовою людина досі вивчає зворотна частка «-ся» і у неозначений артикль системі людина можливо не знає.",
+      "text_uk": "Man måste inte bara розв’язати проблему, man måste зробити det på ett мова man досі вивчає och i ett система man можливо inte знає.",
       "bytes": [
         8730144,
         8797968
@@ -2886,7 +2886,7 @@
       "n": 289,
       "text_sv": "Men Elin hade klarat det.",
       "text_en": "But Elin had managed it.",
-      "text_uk": "Але Елін допоміжне дієслово давноминулого часу впоралася з цим.",
+      "text_uk": "Men Елін hade впоралася з det.",
       "bytes": [
         8797968,
         8820288
@@ -2896,7 +2896,7 @@
       "n": 290,
       "text_sv": "Hon hade ringt kundservice.",
       "text_en": "She had called customer service.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу телефонувала службі підтримки.",
+      "text_uk": "Hon hade телефонувала службі підтримки.",
       "bytes": [
         8820288,
         8833536
@@ -2906,7 +2906,7 @@
       "n": 291,
       "text_sv": "Hon hade förklarat var hon var.",
       "text_en": "She had explained where she was.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу пояснила де вона була.",
+      "text_uk": "Hon hade пояснила де hon var.",
       "bytes": [
         8833536,
         8849088
@@ -2916,7 +2916,7 @@
       "n": 292,
       "text_sv": "Hon hade förstått informationen.",
       "text_en": "She had understood the information.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу зрозуміла інформацію.",
+      "text_uk": "Hon hade зрозуміла інформацію.",
       "bytes": [
         8849088,
         8865936
@@ -2926,7 +2926,7 @@
       "n": 293,
       "text_sv": "Hon hade gjort en ny plan när den första inte fungerade och hon hade vågat be om hjälp.",
       "text_en": "She had made a new plan when the one first not worked and she had dared ask for help.",
-      "text_uk": "Вона допоміжне дієслово давноминулого часу склала неозначений артикль новий план коли означений артикль перший не спрацював і вона допоміжне дієслово давноминулого часу наважилася попросити про допомогу.",
+      "text_uk": "Hon hade склала en новий план när den перший inte спрацював och hon hade наважилася попросити om допомогу.",
       "bytes": [
         8865936,
         8915472
@@ -2936,7 +2936,7 @@
       "n": 294,
       "text_sv": "Några månader senare berättade hon historien för en ny kollega som precis hade flyttat till Sverige.",
       "text_en": "A few months later told she the story to a new colleague who just had moved to Sweden.",
-      "text_uk": "Кілька місяців пізніше розповіла вона історію прийменник адресата неозначений артикль новій колезі яка щойно допоміжне дієслово давноминулого часу переїхала до Швеції.",
+      "text_uk": "Några місяців пізніше розповіла hon історію för en новій колезі som щойно hade переїхала till Швеції.",
       "bytes": [
         8915472,
         8958528
@@ -2946,7 +2946,7 @@
       "n": 295,
       "text_sv": "Kollegan frågade: \"Vad gjorde du när du förstod att det inte gick fler bussar?\"",
       "text_en": "The colleague asked: \" what did you when you understood that formal subject not ran any more buses? \"",
-      "text_uk": "Колега запитала: \" що зробила ти коли ти зрозуміла що формальний підмет не ходили ще автобуси? \"",
+      "text_uk": "Колега запитала: \"що зробила du när du зрозуміла att det inte ходили ще автобуси?\"",
       "bytes": [
         8958528,
         8994240
@@ -2956,7 +2956,7 @@
       "n": 296,
       "text_sv": "Elin tänkte efter.",
       "text_en": "Elin thought particle in “think over”.",
-      "text_uk": "Елін подумала частка дієслова «обміркувати».",
+      "text_uk": "Елін обміркувала.",
       "bytes": [
         8994240,
         9010368
@@ -2966,7 +2966,7 @@
       "n": 297,
       "text_sv": "\"Först fick jag panik\", sa hon.",
       "text_en": "\" First got I panic \", said she.",
-      "text_uk": "\" Спочатку відчула я паніку \", сказала вона.",
+      "text_uk": "\"Спочатку відчула jag паніку\", сказала hon.",
       "bytes": [
         9010368,
         9028944
@@ -2976,7 +2976,7 @@
       "n": 298,
       "text_sv": "\"Sen gjorde jag en sak i taget.\"",
       "text_en": "\" Then did I one thing at a time. \"",
-      "text_uk": "\" Потім зробила я одну річ за один раз. \"",
+      "text_uk": "\"Sen зробила jag en річ за раз.\"",
       "bytes": [
         9028944,
         9053856
@@ -2986,7 +2986,7 @@
       "n": 299,
       "text_sv": "Hon berättade om trafikappen, kundservice, batteriet och kvinnan som hjälpte henne.",
       "text_en": "She told about the transit app, customer service, the battery and the woman who helped her.",
-      "text_uk": "Вона розповіла про транспортний застосунок, служба підтримки, акумулятор і жінку яка допомогла їй.",
+      "text_uk": "Hon розповіла om транспортний застосунок, служба підтримки, акумулятор och жінку som допомогла henne.",
       "bytes": [
         9053856,
         9098496
@@ -2996,7 +2996,7 @@
       "n": 300,
       "text_sv": "Kollegan skrattade och frågade om hon fortfarande åkte buss på landsbygden.",
       "text_en": "The colleague laughed and asked whether she still travelled by bus in the countryside.",
-      "text_uk": "Колега засміялася і запитала чи вона досі їздила автобусом у сільській місцевості.",
+      "text_uk": "Колега засміялася och запитала om hon досі їздила автобусом på сільській місцевості.",
       "bytes": [
         9098496,
         9135360
@@ -3006,7 +3006,7 @@
       "n": 301,
       "text_sv": "\"Självklart\", svarade Elin.",
       "text_en": "\" Of course \", answered Elin.",
-      "text_uk": "\" Звичайно \", відповіла Елін.",
+      "text_uk": "\"Звичайно\", відповіла Елін.",
       "bytes": [
         9135360,
         9149328
@@ -3016,7 +3016,7 @@
       "n": 302,
       "text_sv": "\"Men nu vet jag alltid när den sista går.\"",
       "text_en": "\" But now know I always when the one last leaves. \"",
-      "text_uk": "\" Але тепер знаю я завжди коли означений артикль останній вирушає. \"",
+      "text_uk": "\"Men nu знаю jag завжди när den останній вирушає.\"",
       "bytes": [
         9149328,
         9172224
@@ -3026,7 +3026,7 @@
       "n": 303,
       "text_sv": "Och kanske var det hela lärdomen från den där kvällen.",
       "text_en": "And perhaps was it whole the lesson from that distal demonstrative the evening.",
-      "text_uk": "І можливо було це увесь урок з того вказівна частка «той» вечора.",
+      "text_uk": "Och можливо var det увесь урок från den där вечора.",
       "bytes": [
         9172224,
         9200016
@@ -3036,7 +3036,7 @@
       "n": 304,
       "text_sv": "En dålig dag behöver inte bli en katastrof bara för att planen går sönder.",
       "text_en": "A poor day need to not become a disaster only because that the plan goes apart.",
-      "text_uk": "Неозначений артикль поганий день мусить не стати неозначений артикль катастрофою лише тому що план іде шкереберть.",
+      "text_uk": "En поганий день не обов’язково стане en катастрофою bara för att план іде шкереберть.",
       "bytes": [
         9200016,
         9237024
@@ -3046,7 +3046,7 @@
       "n": 305,
       "text_sv": "Ibland måste man stå kvar en stund i regnet, läsa skylten en gång till och hitta nästa steg.",
       "text_en": "Sometimes must one stand still there a while in the rain, read the sign one time more and find next step.",
-      "text_uk": "Іноді мусить людина стояти на місці неозначений артикль мить у дощі, читати табличку один раз ще і знайти наступний крок.",
+      "text_uk": "Іноді måste man стояти на місці en мить i дощі, читати табличку en раз till och знайти nästa крок.",
       "bytes": [
         9237024,
         9289872
@@ -3056,7 +3056,7 @@
       "n": 306,
       "text_sv": "För i Sverige, precis som överallt annars, kommer inte alltid nästa buss när man vill.",
       "text_en": "because in Sweden, just as everywhere else, comes not always next bus when one wants.",
-      "text_uk": "Адже у Швеції, точно як скрізь інде, приїжджає не завжди наступний автобус коли людина хоче.",
+      "text_uk": "För i Швеції, точно som скрізь інде, приїжджає inte завжди nästa автобус när man vill.",
       "bytes": [
         9289872,
         9340128
@@ -3066,7 +3066,7 @@
       "n": 307,
       "text_sv": "Och ibland kommer den inte förrän 06:38 nästa morgon.",
       "text_en": "And sometimes comes it not until 06: 38 next morning.",
-      "text_uk": "І іноді приїде він не раніше ніж о 06: 38 наступного ранку.",
+      "text_uk": "Och іноді приїде den inte раніше ніж о 06:38 nästa ранку.",
       "bytes": [
         9340128,
         9500832
