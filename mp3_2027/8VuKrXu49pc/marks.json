@@ -5,8 +5,8 @@
     {
       "n": 1,
       "text_sv": "Klockan var nitton fyrtiosex när Elin såg bakljusen från bussen försvinna bakom träden.",
-      "text_en": "The time was nineteen forty-six when Elin saw the taillights from the bus disappear behind the trees.",
-      "text_uk": "На годиннику було дев’ятнадцять сорок шість коли Елін побачила задні ліхтарі від автобуса зникати за деревами.",
+      "text_en": "The time was nineteen forty-six when Elin saw the taillights of the bus disappear behind the trees.",
+      "text_uk": "На годиннику було дев’ятнадцять сорок шість, коли Елін побачила, як задні ліхтарі автобуса зникли за деревами.",
       "bytes": [
         0,
         43200
@@ -15,8 +15,8 @@
     {
       "n": 2,
       "text_sv": "Hon sprang några meter längs vägen och vinkade med båda armarna, men det var för sent.",
-      "text_en": "She ran a few metres along the road and waved with both her arms, but it was too late.",
-      "text_uk": "Вона бігла кілька метрів уздовж дороги і махала обома руками, але було надто пізно.",
+      "text_en": "She ran a few metres along the road and waved with both arms, but it was too late.",
+      "text_uk": "Вона пробігла кілька метрів уздовж дороги й помахала обома руками, але було вже надто пізно.",
       "bytes": [
         43200,
         84960
@@ -25,8 +25,8 @@
     {
       "n": 3,
       "text_sv": "Bussen fortsatte bort genom regnet.",
-      "text_en": "The bus continued on away through the rain.",
-      "text_uk": "Автобус попрямував геть крізь дощ.",
+      "text_en": "The bus continued on through the rain.",
+      "text_uk": "Автобус поїхав далі крізь дощ.",
       "bytes": [
         84960,
         111024
@@ -35,8 +35,8 @@
     {
       "n": 4,
       "text_sv": "Elin stannade mitt på den tomma landsvägen och försökte förstå vad som just hade hänt.",
-      "text_en": "Elin stopped right on the empty the country road and tried understand what relative subject marker just had happened.",
-      "text_uk": "Елін зупинилася просто на означений артикль порожній заміській дорозі і намагалася зрозуміти що показник підмета в підрядній частині щойно допоміжне дієслово давноминулого часу сталося.",
+      "text_en": "Elin stopped right on the empty country road and tried to understand what had just happened.",
+      "text_uk": "Елін зупинилася посеред порожньої заміської дороги й намагалася зрозуміти, що щойно сталося.",
       "bytes": [
         111024,
         156528
@@ -45,8 +45,8 @@
     {
       "n": 5,
       "text_sv": "Det här var den sista bussen hem.",
-      "text_en": "It near demonstrative was the last the bus home.",
-      "text_uk": "Це вказівна частка «цей» було означений артикль останній автобус додому.",
+      "text_en": "This was the last bus home.",
+      "text_uk": "Це був останній автобус додому.",
       "bytes": [
         156528,
         181728
@@ -55,7 +55,7 @@
     {
       "n": 6,
       "text_sv": "Nästa buss skulle gå nästa morgon.",
-      "text_en": "Next bus was due to leave next morning.",
+      "text_en": "The next bus was due to leave the next morning.",
       "text_uk": "Наступний автобус мав вирушити наступного ранку.",
       "bytes": [
         181728,
@@ -65,8 +65,8 @@
     {
       "n": 7,
       "text_sv": "Runt henne fanns bara mörk skog, ett litet busskur och en smal väg som glänste av vatten.",
-      "text_en": "Around her there was only dark forest, a small bus shelter and a narrow road which gleamed from water.",
-      "text_uk": "Навколо неї був лише темний ліс, неозначений артикль маленький павільйон зупинки і неозначений артикль вузька дорога яка блищала від води.",
+      "text_en": "Around her there was only dark forest, a small bus shelter and a narrow road that glistened with water.",
+      "text_uk": "Навколо неї були лише темний ліс, маленький павільйон зупинки й вузька дорога, що блищала від води.",
       "bytes": [
         208800,
         263808
@@ -76,7 +76,7 @@
       "n": 8,
       "text_sv": "Regnet föll hårdare för varje minut.",
       "text_en": "The rain fell harder with each minute.",
-      "text_uk": "Дощ падав сильніше з кожною хвилиною.",
+      "text_uk": "Дощ ішов сильніше з кожною хвилиною.",
       "bytes": [
         263808,
         294048
@@ -86,7 +86,7 @@
       "n": 9,
       "text_sv": "Hon tog fram mobilen.",
       "text_en": "She took out her phone.",
-      "text_uk": "Вона дістала частка дієслова «дістати» телефон.",
+      "text_uk": "Вона дістала телефон.",
       "bytes": [
         294048,
         309168
@@ -95,8 +95,8 @@
     {
       "n": 10,
       "text_sv": "Batteriet visade arton procent.",
-      "text_en": "The battery showed eighteen percent.",
-      "text_uk": "Акумулятор показував вісімнадцять відсотків.",
+      "text_en": "The battery indicator showed eighteen percent.",
+      "text_uk": "Індикатор заряду показував вісімнадцять відсотків.",
       "bytes": [
         309168,
         327888
