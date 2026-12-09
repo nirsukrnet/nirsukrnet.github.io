@@ -65,7 +65,7 @@
     {
       "n": 7,
       "text_sv": "Måste man vara svensk för att vara Lucia?",
-      "text_en": "Must one be Swedish (nationality) in order infinitive marker to be Lucia?",
+      "text_en": "Must one be Swedish in order infinitive marker to be Lucia?",
       "text_uk": "Мусить людина бути шведкою для того маркер інфінітива бути Люсією?",
       "bytes": [
         164304,
@@ -125,7 +125,7 @@
     {
       "n": 13,
       "text_sv": "För några månader sedan hade hon flyttat från Iran till Sverige.",
-      "text_en": "Temporal marker a few months ago had (past perfect auxiliary) she moved from Iran to Sweden.",
+      "text_en": "Temporal marker a few months ago had she moved from Iran to Sweden.",
       "text_uk": "Часовий маркер кілька місяців тому допоміжне дієслово давноминулого часу вона переїхала з Ірану до Швеції.",
       "bytes": [
         316512,
@@ -135,7 +135,7 @@
     {
       "n": 14,
       "text_sv": "Hon var tjugofyra år och studerade svenska på SFI.",
-      "text_en": "She was twenty-four years and studied Swedish at SFI (Swedish for immigrants).",
+      "text_en": "She was twenty-four years and studied Swedish at Swedish for Immigrants.",
       "text_uk": "Вона була двадцять чотири роки і вивчала шведську на курсах шведської для іммігрантів.",
       "bytes": [
         341424,
@@ -145,7 +145,7 @@
     {
       "n": 15,
       "text_sv": "Det mesta var fortfarande nytt.",
-      "text_en": "The (definite article) most of it was still new.",
+      "text_en": "The most of it was still new.",
       "text_uk": "Означений артикль більшість усього було все ще новим.",
       "bytes": [
         370080,
@@ -155,7 +155,7 @@
     {
       "n": 16,
       "text_sv": "Bussarna, maten, det kalla vädret och alla människor som verkade veta exakt vad de skulle göra, även när Leila själv inte förstod någonting.",
-      "text_en": "The buses, the food, the (definite article) cold the weather and all people who seemed to know exactly what they should do, even when Leila herself not understood anything.",
+      "text_en": "The buses, the food, the cold the weather and all people who seemed to know exactly what they should do, even when Leila herself not understood anything.",
       "text_uk": "Автобуси, їжа, означений артикль холодна погода і всі люди які здавалося знати точно що вони мали робити, навіть коли Лейла сама не розуміла нічого.",
       "bytes": [
         386496,
@@ -165,7 +165,7 @@
     {
       "n": 17,
       "text_sv": "Den här dagen hade hon sett något märkligt på vägen hem.",
-      "text_en": "This near demonstrative day had (past perfect auxiliary) she seen something strange on the way home.",
+      "text_en": "This near demonstrative day had she seen something strange on the way home.",
       "text_uk": "Цього вказівна частка «цей» дня допоміжне дієслово давноминулого часу вона бачила щось дивне на дорозі додому.",
       "bytes": [
         462816,
@@ -255,7 +255,7 @@
     {
       "n": 26,
       "text_sv": "På kvällen visade hon bilden för sin vän Emma.",
-      "text_en": "In the evening showed she the picture to (recipient) her friend Emma.",
+      "text_en": "In the evening showed she the picture to her friend Emma.",
       "text_uk": "У вечір показала вона зображення прийменник адресата своїй подрузі Еммі.",
       "bytes": [
         642240,
@@ -315,7 +315,7 @@
     {
       "n": 32,
       "text_sv": "Det är lite svårt att förklara, men vi firar Lucia varje år den trettonde december.",
-      "text_en": "It is a bit hard infinitive marker to explain, but we celebrate Lucia every year the (definite article) thirteenth December.",
+      "text_en": "It is a bit hard infinitive marker to explain, but we celebrate Lucia every year the thirteenth December.",
       "text_uk": "Це є трохи важко маркер інфінітива пояснити, але ми святкуємо день святої Люсії кожного року означений артикль тринадцятого грудня.",
       "bytes": [
         727920,
@@ -435,7 +435,7 @@
     {
       "n": 44,
       "text_sv": "Jag menar, måste man vara svensk för att vara Lucia?",
-      "text_en": "I mean, must one be Swedish (nationality) in order infinitive marker to be Lucia?",
+      "text_en": "I mean, must one be Swedish in order infinitive marker to be Lucia?",
       "text_uk": "Я маю на увазі, мусить людина бути шведкою для того маркер інфінітива бути Люсією?",
       "bytes": [
         958320,
@@ -505,7 +505,7 @@
     {
       "n": 51,
       "text_sv": "Vi har körövning i kväll.",
-      "text_en": "We have choir practice this (time expression) evening.",
+      "text_en": "We have choir practice this evening.",
       "text_uk": "Ми маємо хорову репетицію сьогодні увечері.",
       "bytes": [
         1099728,
@@ -645,7 +645,7 @@
     {
       "n": 65,
       "text_sv": "Det var länge sedan hon hade sjungit tillsammans med andra människor.",
-      "text_en": "Formal subject was long since she had (past perfect auxiliary) sung together with other people.",
+      "text_en": "Formal subject was long since she had sung together with other people.",
       "text_uk": "Формальний підмет було давно відтоді вона допоміжне дієслово давноминулого часу співала разом з іншими людьми.",
       "bytes": [
         1275408,
@@ -675,7 +675,7 @@
     {
       "n": 68,
       "text_sv": "Till slut sa hon: \"Okej, men bara för att titta.\"",
-      "text_en": "At (in the end) last (in the end) said she: \" Okay, but only in order infinitive marker to watch. \"",
+      "text_en": "At last said she: \" Okay, but only in order infinitive marker to watch. \"",
       "text_uk": "Під кінець сказала вона: \" Окей, але лише для того маркер інфінітива подивитися. \"",
       "bytes": [
         1344096,
@@ -815,7 +815,7 @@
     {
       "n": 82,
       "text_sv": "\"Det gör ingenting.",
-      "text_en": "\" It matters (in this expression) nothing.",
+      "text_en": "\" It matters nothing.",
       "text_uk": "\" Це важить нічого.",
       "bytes": [
         1572192,
@@ -955,7 +955,7 @@
     {
       "n": 96,
       "text_sv": "\"De flesta har sjungit sångerna sedan de var barn.\"",
-      "text_en": "\" The (plural article) most have (perfect auxiliary) sung the songs since the (plural article) were children. \"",
+      "text_en": "\" The most have sung the songs since the were children. \"",
       "text_uk": "\" Означений артикль множини більшість допоміжне дієслово перфекта співали пісні відтоді означений артикль множини були дітьми. \"",
       "bytes": [
         1789056,
@@ -985,7 +985,7 @@
     {
       "n": 99,
       "text_sv": "Hon tappade bort sig och började sjunga när de andra var tysta.",
-      "text_en": "She lost track (in tappa bort sig) reflexive particle and began to sing when the others were silent.",
+      "text_en": "She lost track reflexive particle and began to sing when the others were silent.",
       "text_uk": "Вона втратила орієнтир зворотна частка і почала співати коли означений артикль множини інші були тихими.",
       "bytes": [
         1850256,
@@ -1015,7 +1015,7 @@
     {
       "n": 102,
       "text_sv": "Hade hon stört honom?",
-      "text_en": "Had (past perfect auxiliary) she disturbed him?",
+      "text_en": "Had she disturbed him?",
       "text_uk": "Допоміжне дієслово давноминулого часу вона потурбувала його?",
       "bytes": [
         1907136,
@@ -1075,7 +1075,7 @@
     {
       "n": 108,
       "text_sv": "\"Men du har bara varit här en gång.\"",
-      "text_en": "\" But you have (perfect auxiliary) only been here one time. \"",
+      "text_en": "\" But you have only been here one time. \"",
       "text_uk": "\" Але ти допоміжне дієслово перфекта лише була тут одну раз. \"",
       "bytes": [
         2000448,
@@ -1125,7 +1125,7 @@
     {
       "n": 113,
       "text_sv": "Det var mannen som hade vänt sig om under sången.",
-      "text_en": "It was the man who had (past perfect auxiliary) turned reflexive particle around during the song.",
+      "text_en": "It was the man who had turned reflexive particle around during the song.",
       "text_uk": "Це був чоловік який допоміжне дієслово давноминулого часу повернув зворотна частка «-ся» назад під час пісні.",
       "bytes": [
         2059776,
@@ -1145,7 +1145,7 @@
     {
       "n": 115,
       "text_sv": "\"Jag letade efter rätt sida i mitt papper.",
-      "text_en": "\" I looked for (what is sought) correct page in my sheet music.",
+      "text_en": "\" I looked for correct page in my sheet music.",
       "text_uk": "\" Я шукав прийменник при «шукати» потрібну сторінку у моєму нотах.",
       "bytes": [
         2097792,
@@ -1155,7 +1155,7 @@
     {
       "n": 116,
       "text_sv": "Jag såg att du hade hittat den.\"",
-      "text_en": "I saw that you had (past perfect auxiliary) found it. \"",
+      "text_en": "I saw that you had found it. \"",
       "text_uk": "Я бачив що ти допоміжне дієслово давноминулого часу знайшла її. \"",
       "bytes": [
         2114928,
@@ -1185,7 +1185,7 @@
     {
       "n": 119,
       "text_sv": "\"Ja, jag är ny i kören och tappar också bort mig ibland.\"",
-      "text_en": "\" Yes, I am new in the choir and lose also track (in tappa bort sig) reflexive particle sometimes. \"",
+      "text_en": "\" Yes, I am new in the choir and lose also track reflexive particle sometimes. \"",
       "text_uk": "\" Так, я є новий у хорі і втрачаю також орієнтир зворотна частка «-ся» іноді. \"",
       "bytes": [
         2155680,
@@ -1215,7 +1215,7 @@
     {
       "n": 122,
       "text_sv": "När han hade gått började Emma le.",
-      "text_en": "When he had (past perfect auxiliary) gone began Emma to smile.",
+      "text_en": "When he had gone began Emma to smile.",
       "text_uk": "Коли він допоміжне дієслово давноминулого часу пішов почала Емма усміхатися.",
       "bytes": [
         2205792,
@@ -1245,7 +1245,7 @@
     {
       "n": 125,
       "text_sv": "Hon hade trott att mannen var irriterad, men han hade bara behövt hjälp.",
-      "text_en": "She had (past perfect auxiliary) thought that the man was irritated, but he had (past perfect auxiliary) only needed help.",
+      "text_en": "She had thought that the man was irritated, but he had only needed help.",
       "text_uk": "Вона допоміжне дієслово давноминулого часу думала що чоловік був роздратований, але він допоміжне дієслово давноминулого часу лише потребував допомоги.",
       "bytes": [
         2240640,
@@ -1265,7 +1265,7 @@
     {
       "n": 127,
       "text_sv": "De följande dagarna övade Leila hemma.",
-      "text_en": "The (plural article) following days practiced Leila at home.",
+      "text_en": "The following days practiced Leila at home.",
       "text_uk": "Означений артикль множини наступні дні репетирувала Лейла вдома.",
       "bytes": [
         2302560,
@@ -1275,7 +1275,7 @@
     {
       "n": 128,
       "text_sv": "Hon lyssnade på sångerna i mobilen och försökte sjunga med.",
-      "text_en": "She listened to (listening) the songs in her phone and tried to sing along.",
+      "text_en": "She listened to the songs in her phone and tried to sing along.",
       "text_uk": "Вона слухала прийменник при «слухати» пісні у телефоні і спробувала співати разом.",
       "bytes": [
         2319984,
@@ -1405,7 +1405,7 @@
     {
       "n": 141,
       "text_sv": "\"Vad är Lucia?\"",
-      "text_en": "\" What is Lucia (the celebration)? \"",
+      "text_en": "\" What is Lucia? \"",
       "text_uk": "\" Що є свято Люсії? \"",
       "bytes": [
         2496096,
@@ -1425,7 +1425,7 @@
     {
       "n": 143,
       "text_sv": "Hon berättade om den trettonde december, ljusen och människorna som sjöng tillsammans.",
-      "text_en": "She told about the (definite article) thirteenth December, the candles and the people who sang together.",
+      "text_en": "She told about the thirteenth December, the candles and the people who sang together.",
       "text_uk": "Вона розповіла про означений артикль тринадцятого грудня, свічки і людей які співали разом.",
       "bytes": [
         2520288,
@@ -1475,7 +1475,7 @@
     {
       "n": 148,
       "text_sv": "Det hade hennes syster rätt i.",
-      "text_en": "That was (right) her sister right about (that).",
+      "text_en": "That was her sister right about.",
       "text_uk": "Це мала її сестра рацію щодо цього.",
       "bytes": [
         2622672,
@@ -1565,7 +1565,7 @@
     {
       "n": 157,
       "text_sv": "\"Har du sjungit i kör tidigare?\"",
-      "text_en": "\" Have (perfect auxiliary) you sung in choir before? \"",
+      "text_en": "\" Have you sung in choir before? \"",
       "text_uk": "\" Допоміжне дієслово перфекта ти співала у хорі раніше? \"",
       "bytes": [
         2794176,
@@ -1615,7 +1615,7 @@
     {
       "n": 162,
       "text_sv": "För första gången sedan hon flyttade till Sverige kände hon att hon hade hittat en plats där hon inte behövde förklara så mycket.",
-      "text_en": "For (first time) first time since she moved to Sweden felt she that she had (past perfect auxiliary) found a place where she not needed to to explain so much.",
+      "text_en": "For first time since she moved to Sweden felt she that she had found a place where she not needed to to explain so much.",
       "text_uk": "У перший раз відтоді вона переїхала до Швеції відчула вона що вона допоміжне дієслово давноминулого часу знайшла неозначений артикль місце де вона не мусила пояснювати так багато.",
       "bytes": [
         2870496,
@@ -1675,7 +1675,7 @@
     {
       "n": 168,
       "text_sv": "\"Sofia, som skulle vara vår Lucia, har blivit sjuk.",
-      "text_en": "\" Sofia, who was going to be our Lucia, has (perfect auxiliary) become sick.",
+      "text_en": "\" Sofia, who was going to be our Lucia, has become sick.",
       "text_uk": "\" Софія, яка мала бути нашою Люсією, допоміжне дієслово перфекта стала хворою.",
       "bytes": [
         3026160,
@@ -1765,7 +1765,7 @@
     {
       "n": 177,
       "text_sv": "Den vita klänningen, ljusen, kvinnan som gick först.",
-      "text_en": "The (definite article) white dress, the candles, the woman who went first.",
+      "text_en": "The white dress, the candles, the woman who went first.",
       "text_uk": "Означений артикль біла сукня, свічки, жінка яка йшла першою.",
       "bytes": [
         3184128,
@@ -1775,7 +1775,7 @@
     {
       "n": 178,
       "text_sv": "Hon hade aldrig tänkt på sig själv i den rollen.",
-      "text_en": "She had (past perfect auxiliary) never thought about herself self (emphatic) in that role.",
+      "text_en": "She had never thought about herself self in that role.",
       "text_uk": "Вона допоміжне дієслово давноминулого часу ніколи думала про себе саму у тій ролі.",
       "bytes": [
         3216672,
@@ -1785,7 +1785,7 @@
     {
       "n": 179,
       "text_sv": "Hon var ju fortfarande ny i Sverige och hon hade bara varit med i kören i några veckor.",
-      "text_en": "She was after all still new in Sweden and she had (past perfect auxiliary) only been participating for (duration) the choir for a few weeks.",
+      "text_en": "She was after all still new in Sweden and she had only been participating for the choir for a few weeks.",
       "text_uk": "Вона була ж все ще нова у Швеції і вона допоміжне дієслово давноминулого часу лише була учасницею протягом хорі у кількох тижнів.",
       "bytes": [
         3237840,
@@ -1905,7 +1905,7 @@
     {
       "n": 191,
       "text_sv": "Hade hon gjort något fel?",
-      "text_en": "Had (past perfect auxiliary) she done something wrong?",
+      "text_en": "Had she done something wrong?",
       "text_uk": "Допоміжне дієслово давноминулого часу вона зробила щось неправильно?",
       "bytes": [
         3488832,
@@ -1915,7 +1915,7 @@
     {
       "n": 192,
       "text_sv": "Efter övningen gick de andra mot dörren.",
-      "text_en": "After the practice went the (plural article) others toward the door.",
+      "text_en": "After the practice went the others toward the door.",
       "text_uk": "Після репетиції пішли означений артикль множини інші до дверей.",
       "bytes": [
         3502656,
@@ -1965,7 +1965,7 @@
     {
       "n": 197,
       "text_sv": "\"Du har lärt dig sångerna väldigt snabbt\".",
-      "text_en": "\" You have (perfect auxiliary) learned reflexive particle the songs very quickly \".",
+      "text_en": "\" You have learned reflexive particle the songs very quickly \".",
       "text_uk": "\" Ти допоміжне дієслово перфекта вивчила зворотна частка дієслова пісні дуже швидко \".",
       "bytes": [
         3599280,
@@ -1975,7 +1975,7 @@
     {
       "n": 198,
       "text_sv": "\"Jag har övat mycket hemma\".",
-      "text_en": "\" I have (perfect auxiliary) practiced a lot at home \".",
+      "text_en": "\" I have practiced a lot at home \".",
       "text_uk": "\" Я допоміжне дієслово перфекта репетирувала багато вдома \".",
       "bytes": [
         3618432,
@@ -2015,7 +2015,7 @@
     {
       "n": 202,
       "text_sv": "\"Jag har pratat med de andra i gruppen.",
-      "text_en": "\" I have (perfect auxiliary) talked with the (plural article) others in the group.",
+      "text_en": "\" I have talked with the others in the group.",
       "text_uk": "\" Я допоміжне дієслово перфекта говорила з означений артикль множини іншими у групі.",
       "bytes": [
         3669840,
@@ -2075,7 +2075,7 @@
     {
       "n": 208,
       "text_sv": "\"Skulle du vilja vara vår Lucia i år?\"",
-      "text_en": "\" Would (conditional) you like (would like) to be our Lucia this (year) year? \"",
+      "text_en": "\" Would you like to be our Lucia this year? \"",
       "text_uk": "\" Умовна частка «б» ти хотіла бути нашою Люсією цього року? \"",
       "bytes": [
         3751344,
@@ -2125,7 +2125,7 @@
     {
       "n": 213,
       "text_sv": "\"Jag har ju precis flyttat till Sverige\".",
-      "text_en": "\" I have (perfect auxiliary) after all just moved to Sweden \".",
+      "text_en": "\" I have after all just moved to Sweden \".",
       "text_uk": "\" Я допоміжне дієслово перфекта ж щойно переїхала до Швеції \".",
       "bytes": [
         3833424,
@@ -2155,7 +2155,7 @@
     {
       "n": 216,
       "text_sv": "\"Du kan sångerna tillräckligt bra och du har arbetat hårt\".",
-      "text_en": "\" You know the songs sufficiently well and you have (perfect auxiliary) worked hard \".",
+      "text_en": "\" You know the songs sufficiently well and you have worked hard \".",
       "text_uk": "\" Ти знаєш пісні досить добре і ти допоміжне дієслово перфекта працювала наполегливо \".",
       "bytes": [
         3880080,
@@ -2225,7 +2225,7 @@
     {
       "n": 223,
       "text_sv": "\"Men varför frågar ni mig?\"",
-      "text_en": "\" But why ask you (plural) me? \"",
+      "text_en": "\" But why ask you me? \"",
       "text_uk": "\" Але чому питаєте ви мене? \"",
       "bytes": [
         4073328,
@@ -2235,7 +2235,7 @@
     {
       "n": 224,
       "text_sv": "\"För att du har en fin, lugn röst och för att flera i gruppen tycker att du skulle passa bra\".",
-      "text_en": "\" Because (för att) causal link you have a fine, calm voice and because (för att) causal link several in the group think that you would (conditional) fit well \".",
+      "text_en": "\" Because causal link you have a fine, calm voice and because causal link several in the group think that you would fit well \".",
       "text_uk": "\" Тому що ти маєш неозначений артикль гарний, спокійний голос і тому що кілька у групі думають що ти умовна частка «б» пасувала добре \".",
       "bytes": [
         4088304,
@@ -2295,7 +2295,7 @@
     {
       "n": 230,
       "text_sv": "På vägen hem frågade Emma vad Karin hade sagt.",
-      "text_en": "On the way home asked Emma what Karin had (past perfect auxiliary) said.",
+      "text_en": "On the way home asked Emma what Karin had said.",
       "text_uk": "На шляху додому запитала Емма що Карін допоміжне дієслово давноминулого часу сказала.",
       "bytes": [
         4232592,
@@ -2395,7 +2395,7 @@
     {
       "n": 240,
       "text_sv": "Det var kanske den svåraste frågan.",
-      "text_en": "It was maybe the (definite article) hardest question.",
+      "text_en": "It was maybe the hardest question.",
       "text_uk": "Це було можливо означений артикль найважче питання.",
       "bytes": [
         4440960,
@@ -2425,7 +2425,7 @@
     {
       "n": 243,
       "text_sv": "Alla gånger hon inte hade förstått vad någon sa.",
-      "text_en": "All times she not had (past perfect auxiliary) understood what someone said.",
+      "text_en": "All times she not had understood what someone said.",
       "text_uk": "Усі рази вона не допоміжне дієслово давноминулого часу зрозуміла що хтось сказав.",
       "bytes": [
         4510512,
@@ -2435,7 +2435,7 @@
     {
       "n": 244,
       "text_sv": "Alla gånger hon hade varit rädd för att prata svenska.",
-      "text_en": "All times she had (past perfect auxiliary) been afraid of infinitive marker speak Swedish.",
+      "text_en": "All times she had been afraid of infinitive marker speak Swedish.",
       "text_uk": "Усі рази вона допоміжне дієслово давноминулого часу була налякана від маркер інфінітива говорити шведською.",
       "bytes": [
         4533984,
@@ -2565,7 +2565,7 @@
     {
       "n": 257,
       "text_sv": "Kommer du ihåg när du var liten och skulle sjunga på skolavslutningen?",
-      "text_en": "Remember (with ihåg) you recall particle when you were little and was going to to sing at the end-of-term ceremony?",
+      "text_en": "Remember you recall particle when you were little and was going to to sing at the end-of-term ceremony?",
       "text_uk": "Пам’ятаєш ти частка дієслова «пам’ятати» коли ти була маленька і мала співати на святі закінчення навчального року?",
       "bytes": [
         4767120,
@@ -2615,7 +2615,7 @@
     {
       "n": 262,
       "text_sv": "Leila log åt minnet.",
-      "text_en": "Leila smiled at (prompted by) the memory.",
+      "text_en": "Leila smiled at the memory.",
       "text_uk": "Лейла усміхнулася згадуючи той спогад.",
       "bytes": [
         4858848,
@@ -2625,7 +2625,7 @@
     {
       "n": 263,
       "text_sv": "Du har redan flyttat till ett nytt land, sa hennes mamma.",
-      "text_en": "You have (perfect auxiliary) already moved to a new country, said her mom.",
+      "text_en": "You have already moved to a new country, said her mom.",
       "text_uk": "Ти допоміжне дієслово перфекта вже переїхала до неозначений артикль нової країни, сказала її мама.",
       "bytes": [
         4874544,
@@ -2635,7 +2635,7 @@
     {
       "n": 264,
       "text_sv": "Du har lärt dig ett nytt språk och börjat ett nytt liv.",
-      "text_en": "You have (perfect auxiliary) learned reflexive particle a new language and begun a new life.",
+      "text_en": "You have learned reflexive particle a new language and begun a new life.",
       "text_uk": "Ти допоміжне дієслово перфекта навчила зворотна частка «-ся» неозначений артикль нову мову і почала неозначений артикль нове життя.",
       "bytes": [
         4898592,
@@ -2685,7 +2685,7 @@
     {
       "n": 269,
       "text_sv": "Till slut tryckte hon på skicka.",
-      "text_en": "At (in the end) last (in the end) pressed she on send (button).",
+      "text_en": "At last pressed she on send.",
       "text_uk": "Під кінець натиснула вона на «Надіслати».",
       "bytes": [
         5002848,
@@ -2695,7 +2695,7 @@
     {
       "n": 270,
       "text_sv": "Söndagen den trettonde december kom.",
-      "text_en": "Sunday the (definite article) thirteenth December arrived.",
+      "text_en": "Sunday the thirteenth December arrived.",
       "text_uk": "Неділя означений артикль тринадцятого грудня настала.",
       "bytes": [
         5026752,
@@ -2715,7 +2715,7 @@
     {
       "n": 272,
       "text_sv": "Inne i den stora salen satt människor på stolar i långa rader.",
-      "text_en": "Inside in the (definite article) large hall sat people on chairs in long rows.",
+      "text_en": "Inside in the large hall sat people on chairs in long rows.",
       "text_uk": "Всередині у означений артикль великій залі сиділи люди на стільцях у довгих рядах.",
       "bytes": [
         5068080,
@@ -2805,7 +2805,7 @@
     {
       "n": 281,
       "text_sv": "Sedan hördes de första tonerna av sång.",
-      "text_en": "Then could be heard the (plural article) first the notes of (genitive link) song.",
+      "text_en": "Then could be heard the first the notes of song.",
       "text_uk": "Потім пролунали означений артикль множини перші ноти родовий зв’язок співу.",
       "bytes": [
         5231664,
@@ -2935,7 +2935,7 @@
     {
       "n": 294,
       "text_sv": "Längre fram satt Oscar vid sidan av de andra sångarna.",
-      "text_en": "Farther forward sat Oscar at side of (genitive link) the (plural article) other singers.",
+      "text_en": "Farther forward sat Oscar at side of the other singers.",
       "text_uk": "Далі попереду сидів Оскар з боку родовий зв’язок означений артикль множини інших співаків.",
       "bytes": [
         5495040,
@@ -2985,7 +2985,7 @@
     {
       "n": 299,
       "text_sv": "När den sista sången var slut blev det tyst ett ögonblick.",
-      "text_en": "When the (definite article) last song was over became formal subject silent a moment.",
+      "text_en": "When the last song was over became formal subject silent a moment.",
       "text_uk": "Коли означений артикль остання пісня була завершена стало формальний підмет тихо неозначений артикль мить.",
       "bytes": [
         5600736,
@@ -3035,7 +3035,7 @@
     {
       "n": 304,
       "text_sv": "Tack för att ni frågade mig, svarade hon.",
-      "text_en": "Thanks for the fact that you (plural) asked me, answered she.",
+      "text_en": "Thanks for the fact that you asked me, answered she.",
       "text_uk": "Дякую за те, що ви запросили мене, відповіла вона.",
       "bytes": [
         5730480,
@@ -3046,7 +3046,7 @@
       "n": 305,
       "text_sv": "Vid bordet i korridoren stod kaffe, glögg och gula saffransbullar som kallades lussekatter.",
       "text_en": "At the table in the corridor stood coffee, Swedish mulled wine and yellow saffron buns that were called Lucia buns.",
-      "text_uk": "Біля столу у коридорі стояли кава, ґлеґ і жовті шафранові булочки які називалися люсекаттер (шафранові булочки).",
+      "text_uk": "Біля столу у коридорі стояли кава, ґлеґ і жовті шафранові булочки які називалися шафранові булочки.",
       "bytes": [
         5754384,
         5804496
@@ -3075,7 +3075,7 @@
     {
       "n": 308,
       "text_sv": "Nå, hur känns det att ha varit Lucia?",
-      "text_en": "Well, how feels formal subject infinitive marker have (perfect auxiliary) been Lucia?",
+      "text_en": "Well, how feels formal subject infinitive marker have been Lucia?",
       "text_uk": "Ну, як відчувається формальний підмет маркер інфінітива допоміжне дієслово перфекта бути Люсією?",
       "bytes": [
         5832288,
@@ -3125,7 +3125,7 @@
     {
       "n": 313,
       "text_sv": "Leila såg tillbaka mot den stora salen.",
-      "text_en": "Leila looked back toward the (definite article) large hall.",
+      "text_en": "Leila looked back toward the large hall.",
       "text_uk": "Лейла глянула назад до означений артикль великої зали.",
       "bytes": [
         5914224,
@@ -3135,7 +3135,7 @@
     {
       "n": 314,
       "text_sv": "För några veckor sedan hade hon stått ensam framför ett skyltfönster och tittat på bilden av en kvinna med ljus på huvudet.",
-      "text_en": "Temporal marker a few weeks ago had (past perfect auxiliary) she stood alone in front of a shop window and looked at the picture depicting a woman with candles on the head.",
+      "text_en": "Temporal marker a few weeks ago had she stood alone in front of a shop window and looked at the picture depicting a woman with candles on the head.",
       "text_uk": "Часовий маркер кілька тижнів тому допоміжне дієслово давноминулого часу вона стояла одна перед неозначений артикль вітриною і дивилася на зображення із зображенням неозначений артикль жінки з свічками на голові.",
       "bytes": [
         5933520,
@@ -3145,7 +3145,7 @@
     {
       "n": 315,
       "text_sv": "Då hade hon undrat om någon som hon kunde vara en del av den här traditionen.",
-      "text_en": "Then had (past perfect auxiliary) she wondered whether someone like her could be a part of this near demonstrative tradition.",
+      "text_en": "Then had she wondered whether someone like her could be a part of this near demonstrative tradition.",
       "text_uk": "Тоді допоміжне дієслово давноминулого часу вона замислювалася чи хтось як вона могла бути неозначений артикль частиною цілого при «частина» цієї вказівна частка «цей» традиції.",
       "bytes": [
         5988672,
@@ -3185,7 +3185,7 @@
     {
       "n": 319,
       "text_sv": "Men den här kvällen hade hon fått en ny erfarenhet, nya vänner och ett minne som hon skulle bära med sig länge.",
-      "text_en": "But this near demonstrative evening had (past perfect auxiliary) she gotten a new experience, new friends and a memory that she would carry with her a long time.",
+      "text_en": "But this near demonstrative evening had she gotten a new experience, new friends and a memory that she would carry with her a long time.",
       "text_uk": "Але цей вказівна частка «цей» вечір допоміжне дієслово давноминулого часу вона отримала неозначений артикль новий досвід, нових друзів і неозначений артикль спогад який вона мала нести із собою довго.",
       "bytes": [
         6090336,
@@ -3255,7 +3255,7 @@
     {
       "n": 326,
       "text_sv": "Och för första gången på länge kändes den mörka decemberkvällen inte särskilt kall.",
-      "text_en": "And for (first time) first time in (a long time) a long time felt the (definite article) dark December evening not especially cold.",
+      "text_en": "And for first time in a long time felt the dark December evening not especially cold.",
       "text_uk": "І у перший раз за довгий час здавався означений артикль темний грудневий вечір не особливо холодним.",
       "bytes": [
         6243264,
@@ -3626,7 +3626,7 @@
       "key": "svensk",
       "form": "svensk",
       "n": 7,
-      "en": "Swedish (nationality)",
+      "en": "Swedish",
       "uk": "шведкою"
     },
     {
@@ -3913,7 +3913,7 @@
       "key": "sfi",
       "form": "SFI",
       "n": 14,
-      "en": "SFI (Swedish for immigrants)",
+      "en": "Swedish for Immigrants",
       "uk": "курсах шведської для іммігрантів"
     },
     {
@@ -4858,7 +4858,7 @@
       "key": "slut",
       "form": "slut",
       "n": 68,
-      "en": "last (in the end)",
+      "en": "last",
       "uk": "кінець"
     },
     {
@@ -5061,7 +5061,7 @@
       "key": "gör",
       "form": "gör",
       "n": 82,
-      "en": "matters (in this expression)",
+      "en": "matters",
       "uk": "важить"
     },
     {
@@ -5292,7 +5292,7 @@
       "key": "bort",
       "form": "bort",
       "n": 99,
-      "en": "track (in tappa bort sig)",
+      "en": "track",
       "uk": "орієнтир"
     },
     {
@@ -5481,7 +5481,7 @@
       "key": "efter",
       "form": "efter",
       "n": 115,
-      "en": "for (what is sought)",
+      "en": "for",
       "uk": "прийменник при «шукати»"
     },
     {
@@ -6363,7 +6363,7 @@
       "key": "vilja",
       "form": "vilja",
       "n": 208,
-      "en": "like (would like)",
+      "en": "like",
       "uk": "хотіла"
     },
     {
@@ -6496,7 +6496,7 @@
       "key": "ni",
       "form": "ni",
       "n": 223,
-      "en": "you (plural)",
+      "en": "you",
       "uk": "ви"
     },
     {
@@ -6769,7 +6769,7 @@
       "key": "åt",
       "form": "åt",
       "n": 262,
-      "en": "at (prompted by)",
+      "en": "at",
       "uk": "згадуючи"
     },
     {
@@ -6853,7 +6853,7 @@
       "key": "skicka",
       "form": "skicka",
       "n": 269,
-      "en": "send (button)",
+      "en": "send",
       "uk": "«Надіслати»"
     },
     {
@@ -7253,7 +7253,7 @@
       "form": "lussekatter",
       "n": 305,
       "en": "Lucia buns",
-      "uk": "люсекаттер (шафранові булочки)"
+      "uk": "шафранові булочки"
     },
     {
       "key": "bulle",
