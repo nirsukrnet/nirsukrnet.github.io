@@ -153,8 +153,11 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 <style id="mp3_2027">
 /* mp3_2027: підказки до шведських слів у перекладі */
 .gw{text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.wordHint{position:absolute;z-index:15;max-width:min(260px,calc(100% - 8px));padding:4px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);box-shadow:0 6px 18px rgb(0 0 0/.22);font-size:14px;line-height:1.35;cursor:default}
+.wordHint{position:absolute;z-index:15;max-width:min(260px,calc(100% - 8px));padding:5px 10px;border:2px solid var(--voifg);border-radius:10px;background:var(--say);color:var(--sayfg);box-shadow:0 6px 18px rgb(0 0 0/.22);font-size:14px;line-height:1.35;cursor:default}
 .wordHint b,.wordHint span{display:block}
+.wordHint .word,.wordHint .phrase mark{color:var(--voifg);font-weight:800}
+.wordHint .phrase{color:var(--acc2);font-weight:700}
+.wordHint .phrase mark{background:none}
 .wordHint .en{color:var(--mut);font-size:12px}
 /* mp3_2027: word markup, settings dialog */
 .w{border-radius:4px}
@@ -282,7 +285,7 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
     <label>Підказки
       <button id="btnHints" type="button" aria-pressed="false">Вимкнено</button>
     </label>
-    <p class="hintp">Тап по шведському слову в українському перекладі показує його переклад.</p>
+    <p class="hintp">Тап по шведському слову в українському перекладі показує приклад із ним (або переклад).</p>
     <label>Лише незнайомі
       <button id="btnOnlyUnknown" type="button" aria-pressed="false">Вимкнено</button>
     </label>
@@ -556,6 +559,33 @@ function ukHintHtml(item) {
 }
 
 // ---- картка-підказка: одна на сторінку, живе всередині картки речення ----
+// Картки слів із прикладом (word_cards.json: слово -> {phrase, uk}).
+let wordCards = {};
+fetch('word_cards.json', { cache: 'no-cache' })
+  .then((res) => (res.ok ? res.json() : Promise.reject(new Error('HTTP ' + res.status))))
+  .then((cards) => { wordCards = cards; })
+  .catch((err) => console.warn('word_cards.json', err.message));
+
+// Приклад із виділеним словом, на яке тапнули.
+function phraseHtml(phrase, key) {
+  return phrase.split(/([\p{L}\p{M}]+)/u)
+    .map((part) => (wordKey(part) === key ? `<mark>${esc(part)}</mark>` : esc(part)))
+    .join('');
+}
+
+// Є картка слова — показуємо приклад з неї; немає — переклад із словника уроку.
+function hintHtml(span, n) {
+  const key = span.dataset.key;
+  const word = `<b class="word">${esc(span.textContent)}</b>`;
+  const card = Object.hasOwn(wordCards, key) ? wordCards[key] : null;
+  if (card) return `${word}<b class="phrase">${phraseHtml(card.phrase, key)}</b><span>${esc(card.uk)}</span>`;
+  const row = hintRow(key, n);
+  if (!row || !(row.uk || row.en)) return '';
+  return word
+    + (row.uk ? `<span>${esc(row.uk)}</span>` : '')
+    + (row.en ? `<span class="en">${esc(row.en)}</span>` : '');
+}
+
 let hintBox = null;
 let hintTimer = 0;
 
@@ -577,14 +607,12 @@ function hintRow(key, n) {
 function showHint(span) {
   closeHint();
   const li = span.closest('li');
-  const row = hintRow(span.dataset.key, Number(li.dataset.n));
-  if (!row || !(row.uk || row.en)) return;
+  const html = hintHtml(span, Number(li.dataset.n));
+  if (!html) return;
   hintBox = document.createElement('div');
   hintBox.className = 'wordHint';
   hintBox.setAttribute('role', 'status');
-  hintBox.innerHTML = `<b>${esc(span.textContent)}</b>`
-    + (row.uk ? `<span>${esc(row.uk)}</span>` : '')
-    + (row.en ? `<span class="en">${esc(row.en)}</span>` : '');
+  hintBox.innerHTML = html;
   li.appendChild(hintBox);
   const box = li.getBoundingClientRect();
   const word = span.getBoundingClientRect();

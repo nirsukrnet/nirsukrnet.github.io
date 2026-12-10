@@ -1,0 +1,426 @@
+{
+ "jag": {
+  "phrase": "jag vet",
+  "uk": "я знаю"
+ },
+ "du": {
+  "phrase": "du ser",
+  "uk": "ти бачиш"
+ },
+ "han": {
+  "phrase": "han kom",
+  "uk": "він прийшов"
+ },
+ "hon": {
+  "phrase": "hon gick",
+  "uk": "вона пішла"
+ },
+ "den": {
+  "phrase": "den är bra",
+  "uk": "це (воно) добре"
+ },
+ "det": {
+  "phrase": "det är sant",
+  "uk": "це правда"
+ },
+ "vi": {
+  "phrase": "vi var här",
+  "uk": "ми були тут"
+ },
+ "ni": {
+  "phrase": "ni kan",
+  "uk": "ви можете"
+ },
+ "de": {
+  "phrase": "de kom",
+  "uk": "вони прийшли"
+ },
+ "man": {
+  "phrase": "man måste",
+  "uk": "треба"
+ },
+ "mig": {
+  "phrase": "se mig",
+  "uk": "побач мене"
+ },
+ "dig": {
+  "phrase": "till dig",
+  "uk": "до тебе"
+ },
+ "honom": {
+  "phrase": "med honom",
+  "uk": "з ним"
+ },
+ "henne": {
+  "phrase": "för henne",
+  "uk": "для неї"
+ },
+ "oss": {
+  "phrase": "oss två",
+  "uk": "нас двох"
+ },
+ "er": {
+  "phrase": "till er",
+  "uk": "до вас"
+ },
+ "dem": {
+  "phrase": "utan dem",
+  "uk": "без них"
+ },
+ "sig": {
+  "phrase": "hjälpa sig",
+  "uk": "допомогти собі"
+ },
+ "dom": {
+  "phrase": "dom kom",
+  "uk": "вони прийшли"
+ },
+ "hen": {
+  "phrase": "hen är här",
+  "uk": "вони тут"
+ },
+ "en": {
+  "phrase": "en buss",
+  "uk": "автобус"
+ },
+ "ett": {
+  "phrase": "ett hus",
+  "uk": "будинок"
+ },
+ "(plural)": {
+  "phrase": "bussar",
+  "uk": "автобуси"
+ },
+ "sin": {
+  "phrase": "hon tog sin mobil",
+  "uk": "вона взяла свій телефон"
+ },
+ "sitt": {
+  "phrase": "han ser sitt hus",
+  "uk": "він бачить свій будинок"
+ },
+ "sina": {
+  "phrase": "de hämtar sina väskor",
+  "uk": "вони забирають свої сумки"
+ },
+ "henom": {
+  "phrase": "jag ringde henom",
+  "uk": "я подзвонив йому/їй"
+ },
+ "min": {
+  "phrase": "min buss",
+  "uk": "мій автобус"
+ },
+ "mitt": {
+  "phrase": "mitt hus",
+  "uk": "мій будинок"
+ },
+ "mina": {
+  "phrase": "mina vänner",
+  "uk": "мої друзі"
+ },
+ "din": {
+  "phrase": "din bil",
+  "uk": "твоя машина"
+ },
+ "ditt": {
+  "phrase": "ditt namn",
+  "uk": "твоє ім'я"
+ },
+ "dina": {
+  "phrase": "dina nycklar",
+  "uk": "твої ключі"
+ },
+ "hans": {
+  "phrase": "hans väska",
+  "uk": "його сумка"
+ },
+ "hennes": {
+  "phrase": "hennes vän",
+  "uk": "її подруга"
+ },
+ "dess": {
+  "phrase": "staden och dess hus",
+  "uk": "місто та його будинки"
+ },
+ "vår": {
+  "phrase": "vår plan",
+  "uk": "наш план"
+ },
+ "vårt": {
+  "phrase": "vårt tåg",
+  "uk": "наш поїзд"
+ },
+ "våra": {
+  "phrase": "våra barn",
+  "uk": "наші діти"
+ },
+ "ert": {
+  "phrase": "ert hus",
+  "uk": "ваш будинок"
+ },
+ "era": {
+  "phrase": "era biljetter",
+  "uk": "ваші квитки"
+ },
+ "deras": {
+  "phrase": "deras bil",
+  "uk": "їхня машина"
+ },
+ "denna": {
+  "phrase": "denna dag",
+  "uk": "цей день"
+ },
+ "detta": {
+  "phrase": "detta år",
+  "uk": "цей рік"
+ },
+ "dessa": {
+  "phrase": "dessa dagar",
+  "uk": "ці дні"
+ },
+ "denne": {
+  "phrase": "denne man",
+  "uk": "цей чоловік"
+ },
+ "någon": {
+  "phrase": "någon annan",
+  "uk": "хтось інший"
+ },
+ "något": {
+  "phrase": "något nytt",
+  "uk": "щось нове"
+ },
+ "några": {
+  "phrase": "några meter",
+  "uk": "кілька метрів"
+ },
+ "nån": {
+  "phrase": "nån annan",
+  "uk": "хтось інший (розмовне)"
+ },
+ "ingen": {
+  "phrase": "ingen täckning",
+  "uk": "немає зв'язку"
+ },
+ "inget": {
+  "phrase": "inget regn",
+  "uk": "жодного дощу"
+ },
+ "inga": {
+  "phrase": "inga bussar",
+  "uk": "жодних автобусів"
+ },
+ "alla": {
+  "phrase": "alla vet",
+  "uk": "усі знають"
+ },
+ "allt": {
+  "phrase": "allt är bra",
+  "uk": "усе добре"
+ },
+ "var": {
+  "phrase": "var dag",
+  "uk": "кожен день"
+ },
+ "är": {
+  "phrase": "det är sant",
+  "uk": "це правда"
+ },
+ "har": {
+  "phrase": "jag har en bil",
+  "uk": "я маю машину"
+ },
+ "skulle": {
+  "phrase": "hon skulle gå",
+  "uk": "вона мала йти"
+ },
+ "kan": {
+  "phrase": "jag kan komma",
+  "uk": "я можу прийти"
+ },
+ "kunde": {
+  "phrase": "han kunde inte se",
+  "uk": "він не міг бачити"
+ },
+ "måste": {
+  "phrase": "jag måste gå",
+  "uk": "я мушу йти"
+ },
+ "vill": {
+  "phrase": "jag vill hem",
+  "uk": "я хочу додому"
+ },
+ "ska": {
+  "phrase": "vi ska åka",
+  "uk": "ми поїдемо"
+ },
+ "blir": {
+  "phrase": "det blir mörkt",
+  "uk": "темніє"
+ },
+ "blev": {
+  "phrase": "det blev kallt",
+  "uk": "стало холодно"
+ },
+ "fanns": {
+  "phrase": "det fanns skog",
+  "uk": "там був ліс"
+ },
+ "varit": {
+  "phrase": "det hade varit grått",
+  "uk": "було сіро"
+ },
+ "och": {
+  "phrase": "du och jag",
+  "uk": "ти і я"
+ },
+ "eller": {
+  "phrase": "nu eller aldrig",
+  "uk": "зараз або ніколи"
+ },
+ "att": {
+  "phrase": "att gå hem",
+  "uk": "іти додому"
+ },
+ "som": {
+  "phrase": "en vän som bor här",
+  "uk": "друг, який живе тут"
+ },
+ "när": {
+  "phrase": "när hon kom",
+  "uk": "коли вона прийшла"
+ },
+ "om": {
+  "phrase": "om du vill",
+  "uk": "якщо хочеш"
+ },
+ "för": {
+  "phrase": "för det regnar",
+  "uk": "бо йде дощ"
+ },
+ "så": {
+  "phrase": "så jag gick",
+  "uk": "тож я пішов"
+ },
+ "sen": {
+  "phrase": "sen kom regnet",
+  "uk": "потім пішов дощ"
+ },
+ "sedan": {
+  "phrase": "för en timme sedan",
+  "uk": "годину тому"
+ },
+ "än": {
+  "phrase": "längre än hon mindes",
+  "uk": "довше, ніж вона пам'ятала"
+ },
+ "då": {
+  "phrase": "då gick vi",
+  "uk": "тоді ми пішли"
+ },
+ "i": {
+  "phrase": "i Uppsala",
+  "uk": "в Уппсалі"
+ },
+ "till": {
+  "phrase": "till hållplatsen",
+  "uk": "до зупинки"
+ },
+ "från": {
+  "phrase": "från bussen",
+  "uk": "з автобуса"
+ },
+ "med": {
+  "phrase": "med mobilen",
+  "uk": "з телефоном"
+ },
+ "utan": {
+  "phrase": "utan trottoar",
+  "uk": "без тротуару"
+ },
+ "vid": {
+  "phrase": "vid vägen",
+  "uk": "біля дороги"
+ },
+ "av": {
+  "phrase": "en del av vägen",
+  "uk": "частина дороги"
+ },
+ "på": {
+  "phrase": "på bänken",
+  "uk": "на лавці"
+ },
+ "inte": {
+  "phrase": "jag vet inte",
+  "uk": "я не знаю"
+ },
+ "bara": {
+  "phrase": "bara en timme",
+  "uk": "лише година"
+ },
+ "också": {
+  "phrase": "jag också",
+  "uk": "я також"
+ },
+ "nu": {
+  "phrase": "nu går vi",
+  "uk": "тепер ідемо"
+ },
+ "här": {
+  "phrase": "jag är här",
+  "uk": "я тут"
+ },
+ "där": {
+  "phrase": "bussen står där",
+  "uk": "автобус стоїть там"
+ },
+ "lite": {
+  "phrase": "lite grått",
+  "uk": "трохи сіро"
+ },
+ "mycket": {
+  "phrase": "mycket regn",
+  "uk": "багато дощу"
+ },
+ "länge": {
+  "phrase": "prata länge",
+  "uk": "довго розмовляти"
+ },
+ "snart": {
+  "phrase": "bussen går snart",
+  "uk": "автобус скоро їде"
+ },
+ "redan": {
+  "phrase": "den har redan gått",
+  "uk": "він уже поїхав"
+ },
+ "nästan": {
+  "phrase": "nästan ingen",
+  "uk": "майже ніхто"
+ },
+ "det här": {
+  "phrase": "det här är mitt",
+  "uk": "це моє"
+ },
+ "den här": {
+  "phrase": "den här bussen",
+  "uk": "цей автобус"
+ },
+ "nästa": {
+  "phrase": "nästa buss",
+  "uk": "наступний автобус"
+ },
+ "samma": {
+  "phrase": "samma tid",
+  "uk": "той самий час"
+ },
+ "men": {
+  "phrase": "men det var sent",
+  "uk": "але було пізно"
+ },
+ "finns": {
+  "phrase": "det finns en buss",
+  "uk": "є автобус"
+ }
+}
