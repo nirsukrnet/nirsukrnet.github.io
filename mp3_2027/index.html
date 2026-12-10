@@ -151,6 +151,11 @@ html[data-theme$="-big"] .pos-menu button{min-height:48px;font-size:18px}
 html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-size:18px}
 </style>
 <style id="mp3_2027">
+/* mp3_2027: підказки до шведських слів у перекладі */
+.gw{text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.wordHint{position:absolute;z-index:15;max-width:min(260px,calc(100% - 8px));padding:4px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg);box-shadow:0 6px 18px rgb(0 0 0/.22);font-size:14px;line-height:1.35;cursor:default}
+.wordHint b,.wordHint span{display:block}
+.wordHint .en{color:var(--mut);font-size:12px}
 /* mp3_2027: word markup, settings dialog */
 .w{border-radius:4px}
 /* незнайоме слово в оригіналі підсвічується завжди, незалежно від розмітки */
@@ -274,6 +279,10 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
       <button id="btnInserts" type="button" aria-pressed="false">Вимкнено</button>
     </label>
     <p class="hintp">Під реченням показати слово-вставку і її переклад (звук не змінюється).</p>
+    <label>Підказки
+      <button id="btnHints" type="button" aria-pressed="false">Вимкнено</button>
+    </label>
+    <p class="hintp">Тап по шведському слову в українському перекладі показує його переклад.</p>
     <label>Лише незнайомі
       <button id="btnOnlyUnknown" type="button" aria-pressed="false">Вимкнено</button>
     </label>
@@ -304,6 +313,8 @@ const LS_MARKUP_KEY = 'mp3_2027_markup';
 const LS_INSERTS_KEY = 'mp3_2027_inserts';
 const LS_ONLY_UNKNOWN_KEY = 'mp3_2027_only_unknown';
 const LS_PAUSES_KEY = 'mp3_2027_pauses';
+const LS_HINTS_KEY = 'mp3_2027_hints';
+const HINT_MS = 15000;
 const LS_WORDS_KEY = 'mp3_2027_words'; // кеш mp3_2027/words, як knownWords у beta
 
 // Firebase: шлях відносно кореня набору даних (як '../db_youtube2/...' у voicetrain). db_youtube2/* не чіпаємо.
@@ -331,6 +342,7 @@ const state = {
   markup: false,
   showInserts: false,
   onlyUnknown: false,
+  hints: true,
   pauses: DEFAULT_PAUSES.slice(),
 };
 let words = {}; // wordKey -> {status: 'unknown'|'known', at}
@@ -353,6 +365,7 @@ const dlgSettings = document.getElementById('dlgSettings');
 const btnMarkup = document.getElementById('btnMarkup');
 const btnInserts = document.getElementById('btnInserts');
 const btnOnlyUnknown = document.getElementById('btnOnlyUnknown');
+const btnHints = document.getElementById('btnHints');
 
 // ---- ключ слова (з voicetrain/beta/glue_batches.js: wordKey) ----
 function wordKey(word) {
@@ -525,10 +538,69 @@ function translationHtml(item) {
     parts.push(`<div class="tr tr-en">${esc(item.en)}</div>`);
   }
   if (state.showUk && item.uk && item.uk !== item.text) {
-    parts.push(`<div class="tr tr-uk">${esc(item.uk)}</div>`);
+    parts.push(`<div class="tr tr-uk">${state.hints ? ukHintHtml(item) : esc(item.uk)}</div>`);
   }
   return parts.join('');
 }
+
+// Переклад: слова, що лишилися шведськими (латиниця і є в реченні), можна тапнути.
+function ukHintHtml(item) {
+  const svKeys = new Set(itemWordKeys(item));
+  return item.uk.split(/(\s+)/).map((tok) => {
+    const m = tok.match(/^([^\p{L}\p{M}]*)(.*?[\p{L}\p{M}])([^\p{L}\p{M}]*)$/u);
+    if (!m || !/\p{Script=Latin}/u.test(m[2])) return esc(tok);
+    const key = wordKey(m[2].replace(/[^\p{L}\p{M}]/gu, ''));
+    if (!svKeys.has(key)) return esc(tok);
+    return `${esc(m[1])}<span class="gw" data-key="${esc(key)}">${esc(m[2])}</span>${esc(m[3])}`;
+  }).join('');
+}
+
+// ---- картка-підказка: одна на сторінку, живе всередині картки речення ----
+let hintBox = null;
+let hintTimer = 0;
+
+function closeHint() {
+  clearTimeout(hintTimer);
+  if (hintBox) hintBox.remove();
+  hintBox = null;
+}
+
+// Спершу переклад саме з цього речення, інакше — будь-який переклад слова в уроці.
+function hintRow(key, n) {
+  const rows = [
+    ...(state.marks.vocabulary || []),
+    ...(state.marks.inserts || []).map((ins) => ({ ...ins, key: ins.word_key })),
+  ].filter((row) => row.key === key);
+  return rows.find((row) => row.n === n) || rows[0];
+}
+
+function showHint(span) {
+  closeHint();
+  const li = span.closest('li');
+  const row = hintRow(span.dataset.key, Number(li.dataset.n));
+  if (!row || !(row.uk || row.en)) return;
+  hintBox = document.createElement('div');
+  hintBox.className = 'wordHint';
+  hintBox.setAttribute('role', 'status');
+  hintBox.innerHTML = `<b>${esc(span.textContent)}</b>`
+    + (row.uk ? `<span>${esc(row.uk)}</span>` : '')
+    + (row.en ? `<span class="en">${esc(row.en)}</span>` : '');
+  li.appendChild(hintBox);
+  const box = li.getBoundingClientRect();
+  const word = span.getBoundingClientRect();
+  const left = Math.min(word.left - box.left, li.clientWidth - hintBox.offsetWidth - 4);
+  hintBox.style.left = `${Math.max(4, left)}px`;
+  hintBox.style.top = `${word.bottom - box.top + 3}px`;
+  hintTimer = setTimeout(closeHint, HINT_MS);
+}
+
+// Тап поза карткою та шведським словом закриває підказку.
+document.addEventListener('click', (e) => {
+  if (hintBox && !e.target.closest('.wordHint, .gw')) closeHint();
+}, true);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeHint();
+});
 
 // Шведське речення: кожне слово в span (як у coll_words.html), статус слова — в data-st.
 function svHtml(item) {
@@ -580,6 +652,7 @@ function insertsHtml(item) {
 
 function renderCardList() {
   clearWordSel(); // список перемальовується — тимчасовий вибір стає недійсним
+  closeHint();
   elCardList.innerHTML = '';
   elCardList.classList.toggle('only-unknown', state.onlyUnknown);
   let shown = 0;
@@ -1076,6 +1149,10 @@ btnInserts.addEventListener('click', () => {
   applySetting('showInserts', btnInserts, LS_INSERTS_KEY, !state.showInserts);
   renderCardList();
 });
+btnHints.addEventListener('click', () => {
+  applySetting('hints', btnHints, LS_HINTS_KEY, !state.hints);
+  renderCardList();
+});
 btnOnlyUnknown.addEventListener('click', () => {
   applySetting('onlyUnknown', btnOnlyUnknown, LS_ONLY_UNKNOWN_KEY, !state.onlyUnknown);
   renderCardList();
@@ -1083,6 +1160,12 @@ btnOnlyUnknown.addEventListener('click', () => {
 
 // ---- клік по картці / слову ----
 elCardList.addEventListener('click', (e) => {
+  if (e.target.closest('.wordHint')) return;
+  const gloss = e.target.closest('.gw');
+  if (gloss) {
+    showHint(gloss);
+    return;
+  }
   const span = e.target.closest('.w');
   if (span && state.markup) {
     markWord(span);
@@ -1136,6 +1219,13 @@ function initializePreferences() {
   applyMarkup(readFlag(LS_MARKUP_KEY));
   applySetting('showInserts', btnInserts, LS_INSERTS_KEY, readFlag(LS_INSERTS_KEY));
   applySetting('onlyUnknown', btnOnlyUnknown, LS_ONLY_UNKNOWN_KEY, readFlag(LS_ONLY_UNKNOWN_KEY));
+  let hintsOff = false;
+  try {
+    hintsOff = localStorage.getItem(LS_HINTS_KEY) === '0';
+  } catch {
+    // ignore
+  }
+  applySetting('hints', btnHints, LS_HINTS_KEY, !hintsOff);
 }
 
 function showLesson() {
