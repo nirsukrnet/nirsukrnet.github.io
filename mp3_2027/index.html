@@ -153,6 +153,9 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 <style id="mp3_2027">
 /* mp3_2027: підказки до шведських слів у перекладі */
 .gw{text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.kept,.gw{color:#0f7a4d}
+html[data-theme^=dark] .kept,html[data-theme^=dark] .gw{color:#6ee7a8}
+@media (prefers-color-scheme:dark){html:not([data-theme]) .kept,html:not([data-theme]) .gw{color:#6ee7a8}}
 .wordHint{position:absolute;z-index:15;max-width:min(260px,calc(100% - 8px));padding:5px 10px;border:2px solid var(--voifg);border-radius:10px;background:var(--say);color:var(--sayfg);box-shadow:0 6px 18px rgb(0 0 0/.22);font-size:14px;line-height:1.35;cursor:default}
 .wordHint b,.wordHint span{display:block}
 .wordHint .word,.wordHint .phrase mark{color:var(--voifg);font-weight:800}
@@ -538,7 +541,7 @@ function setActiveCard(index) {
 function translationHtml(item) {
   const parts = [];
   if (state.showEn && item.en && item.en !== item.text) {
-    parts.push(`<div class="tr tr-en">${esc(item.en)}</div>`);
+    parts.push(`<div class="tr tr-en">${state.hints ? enKeptHtml(item) : esc(item.en)}</div>`);
   }
   if (state.showUk && item.uk && item.uk !== item.text) {
     parts.push(`<div class="tr tr-uk">${state.hints ? ukHintHtml(item) : esc(item.uk)}</div>`);
@@ -556,6 +559,24 @@ function ukHintHtml(item) {
     if (!svKeys.has(key)) return esc(tok);
     return `${esc(m[1])}<span class="gw" data-key="${esc(key)}">${esc(m[2])}</span>${esc(m[3])}`;
   }).join('');
+}
+
+// Шведські слова речення, що лишилися неперекладеними в українському рядку.
+function keptKeys(item) {
+  const svKeys = new Set(itemWordKeys(item));
+  return new Set(itemWordKeys({ text: item.uk || '' }).filter((key) => svKeys.has(key) && /\p{Script=Latin}/u.test(key)));
+}
+
+// В англійському рядку тим самим кольором — переклади цих слів (зі словника уроку).
+function enKeptHtml(item) {
+  const found = [...keptKeys(item)]
+    .map((key) => hintRow(key, item.n)?.en)
+    .filter(Boolean)
+    .sort((a, b) => b.length - a.length)
+    .map((en) => en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  if (!found.length) return esc(item.en);
+  const re = new RegExp(`(?<![\\p{L}])(${found.join('|')})(?![\\p{L}])`, 'giu');
+  return item.en.split(re).map((part, i) => (i % 2 ? `<span class="kept">${esc(part)}</span>` : esc(part))).join('');
 }
 
 // ---- картка-підказка: одна на сторінку, живе всередині картки речення ----
@@ -632,13 +653,14 @@ document.addEventListener('keydown', (e) => {
 
 // Шведське речення: кожне слово в span (як у coll_words.html), статус слова — в data-st.
 function svHtml(item) {
+  const kept = state.hints ? keptKeys(item) : new Set();
   return item.text.split(/(\s+)/).map((tok) => {
     if (!tok || /^\s+$/.test(tok)) return esc(tok);
     const m = tok.match(/^([^\p{L}\p{M}]*)(.*?[\p{L}\p{M}])([^\p{L}\p{M}]*)$/u);
     if (!m) return esc(tok);
     const key = wordKey(m[2].replace(/[^\p{L}\p{M}]/gu, ''));
     const st = words[key] ? words[key].status : '';
-    return `${esc(m[1])}<span class="w" data-key="${esc(key)}"${st ? ` data-st="${st}"` : ''}>${esc(m[2])}</span>${esc(m[3])}`;
+    return `${esc(m[1])}<span class="w${kept.has(key) ? ' kept' : ''}" data-key="${esc(key)}"${st ? ` data-st="${st}"` : ''}>${esc(m[2])}</span>${esc(m[3])}`;
   }).join('');
 }
 
