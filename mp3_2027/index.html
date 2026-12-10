@@ -153,9 +153,9 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 <style id="mp3_2027">
 /* mp3_2027: підказки до шведських слів у перекладі */
 .gw{text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.kept,.gw{color:#0f7a4d}
-html[data-theme^=dark] .kept,html[data-theme^=dark] .gw{color:#6ee7a8}
-@media (prefers-color-scheme:dark){html:not([data-theme]) .kept,html:not([data-theme]) .gw{color:#6ee7a8}}
+.line.say .kept{color:#8a6d1f}.tr-uk .gw{color:#9a3f10}.tr-en .kept{color:#1d4ed8}
+html[data-theme^=dark] .line.say .kept{color:#ffd98a}html[data-theme^=dark] .tr-uk .gw{color:#ff9a4d}html[data-theme^=dark] .tr-en .kept{color:#8fb4ff}
+@media (prefers-color-scheme:dark){html:not([data-theme]) .line.say .kept{color:#ffd98a}html:not([data-theme]) .tr-uk .gw{color:#ff9a4d}html:not([data-theme]) .tr-en .kept{color:#8fb4ff}}
 .wordHint{position:absolute;z-index:15;max-width:min(260px,calc(100% - 8px));padding:5px 10px;border:2px solid var(--voifg);border-radius:10px;background:var(--say);color:var(--sayfg);box-shadow:0 6px 18px rgb(0 0 0/.22);font-size:14px;line-height:1.35;cursor:default}
 .wordHint b,.wordHint span{display:block}
 .wordHint .word,.wordHint .phrase mark{color:var(--voifg);font-weight:800}
