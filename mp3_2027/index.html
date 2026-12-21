@@ -113,8 +113,7 @@ ul#cardList{overflow:visible;margin:0;padding-bottom:calc(130px + env(safe-area-
 #btnPlayFromN{flex:1;min-height:40px;font-size:15px;box-shadow:none}
 .pos-menu{top:auto;bottom:calc(100% + 6px)}
 #themeMenu{left:auto;right:0;width:auto}
-#btnRestart{min-height:40px;font-weight:600;white-space:nowrap}
-.bar:has(#btnRestart:not([hidden])) :is(#btnGoN,#posOf){display:none}
+#btnToStart{flex:none;width:44px;padding:0;font-size:16px}
 </style>
 <style id="fullwidth">
 .dialog{max-width:none;padding:2px 0 0}
@@ -144,8 +143,8 @@ html[data-theme$="-big"] button{min-height:48px;font-size:18px}
 html[data-theme$="-big"] .bar .flag{min-width:52px;font-size:17px}
 html[data-theme$="-big"] .icon,html[data-theme$="-big"] #btnListMenu{width:48px;font-size:20px}
 html[data-theme$="-big"] input[type=number]{width:76px;min-height:48px;font-size:18px}
-html[data-theme$="-big"] #btnGoN,html[data-theme$="-big"] #btnRestart{min-height:52px}
-html[data-theme$="-big"] #btnRestart{font-size:16px;padding:6px 8px}
+html[data-theme$="-big"] #btnGoN{min-height:52px}
+html[data-theme$="-big"] #btnToStart{width:48px;font-size:20px}
 html[data-theme$="-big"] #btnPlayFromN{min-height:52px;font-size:18px;padding:6px 10px;white-space:nowrap}
 html[data-theme$="-big"] .pos-menu button{min-height:48px;font-size:18px}
 html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-size:18px}
@@ -230,6 +229,7 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
   <div class="progress" aria-hidden="true"><i id="progBar"></i></div>
   <div class="bar" id="rowLegacyFlags">
     <button id="btnListMenu" class="icon" type="button" aria-label="Меню уроків">☰</button>
+    <button id="btnToStart" type="button" title="На початок (1)" aria-label="На початок (1)">⏮</button>
     <button id="btnEn" class="flag" type="button" data-selected="0" aria-pressed="false">EN</button>
     <button id="btnUk" class="flag" type="button" data-selected="0" aria-pressed="false">UK</button>
     <span class="sp"></span>
@@ -253,7 +253,6 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
     </div>
     <span class="muted" id="posOf"></span>
     <button id="btnGoN" type="button">Go</button>
-    <button id="btnRestart" type="button" hidden>⟲ На початок</button>
     <button id="btnPlayFromN" type="button">▶ Play from N</button>
   </div>
 </div></nav>
@@ -285,6 +284,10 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
       <button id="btnInserts" type="button" aria-pressed="false">Вимкнено</button>
     </label>
     <p class="hintp">Під реченням показати слово-вставку і її переклад (звук не змінюється).</p>
+    <label>Переклад слів: грати
+      <button id="btnPlayInserts" type="button" aria-pressed="true">Увімкнено</button>
+    </label>
+    <p class="hintp">Вимкнено: звучать лише речення. Паузи 1–3 тоді не діють; поле повтору далі визначає, де видно рядок перекладу.</p>
     <label>Підказки
       <button id="btnHints" type="button" aria-pressed="false">Вимкнено</button>
     </label>
@@ -294,6 +297,7 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
     </label>
     <p class="hintp">Показувати й грати лише речення, де є незнайоме слово.</p>
     <h2 style="margin-top:14px">Паузи (с)</h2>
+    <label>Повтор перекладу: кожна N-та поява слова<input id="inRepeat" type="number" min="1" max="20" step="1" /></label>
     <label>Пауза 1 (оригінал → слово)<input id="inPause1" type="number" min="0" max="10" step="0.1" /></label>
     <label>Пауза 2 (слово → переклад)<input id="inPause2" type="number" min="0" max="10" step="0.1" /></label>
     <label>Пауза 3 (переклад → оригінал)<input id="inPause3" type="number" min="0" max="10" step="0.1" /></label>
@@ -305,6 +309,7 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
   </nav>
 </dialog>
 <script src="../yout_pl2/yu2_global_var.js"></script>
+<script src="insert-plan.js"></script>
 <script>
 'use strict';
 
@@ -320,6 +325,9 @@ const LS_INSERTS_KEY = 'mp3_2027_inserts';
 const LS_ONLY_UNKNOWN_KEY = 'mp3_2027_only_unknown';
 const LS_PAUSES_KEY = 'mp3_2027_pauses';
 const LS_HINTS_KEY = 'mp3_2027_hints';
+const LS_PLAY_INSERTS_KEY = 'mp3_2027_play_inserts';
+const LS_REPEAT_KEY = 'mp3_2027_repeat';
+const DEFAULT_REPEAT = 3;
 const HINT_MS = 15000;
 const LS_WORDS_KEY = 'mp3_2027_words'; // кеш mp3_2027/words, як knownWords у beta
 
@@ -349,6 +357,9 @@ const state = {
   showInserts: false,
   onlyUnknown: false,
   hints: true,
+  playInserts: true,
+  repeat: DEFAULT_REPEAT,
+  insertMap: new Map(),
   pauses: DEFAULT_PAUSES.slice(),
 };
 let words = {}; // wordKey -> {status: 'unknown'|'known', at}
@@ -364,7 +375,7 @@ const btnEn = document.getElementById('btnEn');
 const btnUk = document.getElementById('btnUk');
 const btnGoN = document.getElementById('btnGoN');
 const btnPlayFromN = document.getElementById('btnPlayFromN');
-const btnRestart = document.getElementById('btnRestart');
+const btnToStart = document.getElementById('btnToStart');
 const elMediaLog = document.getElementById('elMediaLog');
 const sessionKeeper = document.getElementById('sessionKeeper');
 const dlgSettings = document.getElementById('dlgSettings');
@@ -372,10 +383,16 @@ const btnMarkup = document.getElementById('btnMarkup');
 const btnInserts = document.getElementById('btnInserts');
 const btnOnlyUnknown = document.getElementById('btnOnlyUnknown');
 const btnHints = document.getElementById('btnHints');
+const btnPlayInserts = document.getElementById('btnPlayInserts');
+const inRepeat = document.getElementById('inRepeat');
 
 // ---- ключ слова (з voicetrain/beta/glue_batches.js: wordKey) ----
-function wordKey(word) {
-  return String(word).trim().toLowerCase().replace(/[.$#[\]/]/g, '_');
+// Один ключ на сторінці й у insert-plan.js (= Dict_Kelly/video/mp3_words.py:word_key).
+const wordKey = InsertPlan.wordKey;
+
+// Карта «речення -> вставки, що звучать/показуються» за правилом «кожна R-та поява».
+function rebuildInsertPlan() {
+  state.insertMap = InsertPlan.insertPlan(state.marks?.sentences || [], state.marks?.inserts || [], state.repeat);
 }
 
 function esc(text) {
@@ -505,7 +522,6 @@ function renderStepLabel(item, index) {
 }
 
 function goToN() {
-  if (btnRestart) btnRestart.hidden = true;
   let index = readPosIndex();
   if (index < 0) {
     elCurrent.textContent = 'Enter step number N.';
@@ -690,7 +706,7 @@ function nearestEligible(index) {
 
 // Вставки речення, які звучать (і показуються окремими барами).
 function itemInserts(item) {
-  return (state.marks.inserts || []).filter((ins) => ins.n === item.n && insertEligible(ins));
+  return (state.insertMap.get(item.n) || []).filter(insertEligible);
 }
 
 function insertsHtml(item) {
@@ -1058,7 +1074,6 @@ async function playFromIndex(startIndex) {
   state.runId += 1;
   const run = state.runId;
   state.playing = true;
-  if (btnRestart) btnRestart.hidden = true;
   setPlayFromNLabel(true);
   const unlocked = unlockAudio();
   try {
@@ -1070,12 +1085,11 @@ async function playFromIndex(startIndex) {
       if (!sentenceEligible(playList()[i])) continue;
       await playSentence(i, run);
       if (!alive(run)) break;
-      await playInserts(i, run);
+      if (state.playInserts) await playInserts(i, run);
     }
     if (alive(run)) {
       setActiveCard(-1);
       elCurrent.textContent = 'Finished.';
-      if (btnRestart) btnRestart.hidden = false;
     }
   } catch (err) {
     console.error(err);
@@ -1199,6 +1213,30 @@ btnInserts.addEventListener('click', () => {
   applySetting('showInserts', btnInserts, LS_INSERTS_KEY, !state.showInserts);
   renderCardList();
 });
+btnPlayInserts.addEventListener('click', () => {
+  applySetting('playInserts', btnPlayInserts, LS_PLAY_INSERTS_KEY, !state.playInserts);
+});
+function readRepeat() {
+  try {
+    const v = Number(localStorage.getItem(LS_REPEAT_KEY));
+    if (Number.isInteger(v) && v >= 1 && v <= 20) return v;
+  } catch {
+    // ignore
+  }
+  return DEFAULT_REPEAT;
+}
+inRepeat.addEventListener('input', () => {
+  const v = Number(inRepeat.value);
+  if (!Number.isInteger(v) || v < 1 || v > 20) return;
+  state.repeat = v;
+  try {
+    localStorage.setItem(LS_REPEAT_KEY, String(v));
+  } catch {
+    // ignore
+  }
+  rebuildInsertPlan();
+  renderCardList();
+});
 btnHints.addEventListener('click', () => {
   applySetting('hints', btnHints, LS_HINTS_KEY, !state.hints);
   renderCardList();
@@ -1228,7 +1266,7 @@ elCardList.addEventListener('click', (e) => {
 });
 
 btnGoN.addEventListener('click', goToN);
-btnRestart.addEventListener('click', () => {
+btnToStart.addEventListener('click', () => {
   if (state.playing) return;
   inPos.value = '1';
   const index = goToN();
@@ -1264,11 +1302,20 @@ function initializePreferences() {
   state.showEn = readFlag(LS_EN_KEY);
   state.showUk = readFlag(LS_UK_KEY);
   state.pauses = readPauses();
+  state.repeat = readRepeat();
+  inRepeat.value = String(state.repeat);
   paintFlag(btnEn, state.showEn);
   paintFlag(btnUk, state.showUk);
   applyMarkup(readFlag(LS_MARKUP_KEY));
   applySetting('showInserts', btnInserts, LS_INSERTS_KEY, readFlag(LS_INSERTS_KEY));
   applySetting('onlyUnknown', btnOnlyUnknown, LS_ONLY_UNKNOWN_KEY, readFlag(LS_ONLY_UNKNOWN_KEY));
+  let playOff = false;
+  try {
+    playOff = localStorage.getItem(LS_PLAY_INSERTS_KEY) === '0';
+  } catch {
+    // ignore
+  }
+  applySetting('playInserts', btnPlayInserts, LS_PLAY_INSERTS_KEY, !playOff);
   let hintsOff = false;
   try {
     hintsOff = localStorage.getItem(LS_HINTS_KEY) === '0';
