@@ -22,7 +22,7 @@ function selectPanel(id) {
   }
   if (id === 'lessonsPanel') renderLessons();
   if (id === 'wordsPanel') renderMarkedWords();
-  if (id === 'settingsPanel') pauseInputs.forEach((input, i) => { input.value = state.pauses[i]; });
+  if (id === 'settingsPanel') { pauseInputs.forEach((input, i) => { input.value = state.pauses[i]; }); inRepeat.value = String(state.repeat); }
 }
 
 function openMenu(panel, trigger) {
@@ -173,10 +173,10 @@ async function loadLesson(row, historyMode) {
     videoId = id;
     lessonBase = base;
     state.marks = marks;
+    rebuildInsertPlan();
     vocabulary = lessonVocabulary(marks);
     state.items = marks.sentences.map(s => ({ n: s.n, text: s.text_sv, en: s.text_en, uk: s.text_uk, bytes: s.bytes }));
     state.currentIndex = state.lastPlayedIndex = state.savedIndex = -1;
-    btnRestart.hidden = true;
     elMediaLog.textContent = row.title;
     document.title = row.title + ' · mp3_2027';
     bindMediaHandlers();

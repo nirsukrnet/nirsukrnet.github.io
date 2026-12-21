@@ -3085,16 +3085,6 @@
       "uk_file": "tts/uk_3afb26f72550eaa17790ebf0.mp3"
     },
     {
-      "word_key": "träden",
-      "n": 1,
-      "form": "träden",
-      "lemma": "träd",
-      "uk": "дерево",
-      "en": "tree",
-      "sv_file": "tts/sv_träden.mp3",
-      "uk_file": "tts/uk_träden.mp3"
-    },
-    {
       "word_key": "armarna",
       "n": 2,
       "form": "armarna",
@@ -3133,26 +3123,6 @@
       "uk": "махала",
       "sv_file": "tts/sv_60ca6af92830d2a965b251c2.mp3",
       "uk_file": "tts/uk_ccae586fb298a7e85639cee7.mp3"
-    },
-    {
-      "word_key": "regnet",
-      "n": 3,
-      "form": "regnet",
-      "lemma": "regn",
-      "en": "the rain",
-      "uk": "дощ",
-      "sv_file": "tts/sv_2fc912822dd60836292a2312.mp3",
-      "uk_file": "tts/uk_4877a91e7a9edac8006ba1d9.mp3"
-    },
-    {
-      "word_key": "landsvägen",
-      "n": 4,
-      "form": "landsvägen",
-      "lemma": "landsväg",
-      "uk": "заміська дорога",
-      "en": "country road",
-      "sv_file": "tts/sv_landsvägen.mp3",
-      "uk_file": "tts/uk_landsvägen.mp3"
     },
     {
       "word_key": "tomma",
