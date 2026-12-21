@@ -7,24 +7,20 @@ import { createRequire } from 'node:module';
 const { insertPlan, wordKey } = createRequire(import.meta.url)('./insert-plan.js');
 const load = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
 const after = load('./test-fixtures/8VuKrXu49pc.marks.json'); // після B5: 130 слів
-const before = load('./8VuKrXu49pc/marks.json'); // 133 слів
+const live = load('./8VuKrXu49pc/marks.json'); // файл уроку після B5 (крок «Вставки», 2026-12-21)
 const total = (plan) => [...plan.values()].reduce((s, l) => s + l.length, 0);
 const ns = (plan, key) => [...plan].filter(([, l]) => l.some((i) => i.word_key === key)).map(([n]) => n).sort((a, b) => a - b);
 const plan = (m, R) => insertPlan(m.sentences, m.inserts, R);
 
-test('fixture has 130 words, real file 133', () => {
+test('fixture has 130 words and equals the lesson file after B5', () => {
   assert.equal(after.inserts.length, 130);
-  assert.equal(before.inserts.length, 133);
+  assert.deepEqual(live, after);
+  for (const gone of ['regnet', 'landsvägen', 'träden']) assert.ok(!live.inserts.some((i) => i.word_key === gone));
 });
 test('counts after B5: R=1/3/12', () => {
   assert.equal(total(plan(after, 1)), 207);
   assert.equal(total(plan(after, 3)), 141);
   assert.equal(total(plan(after, 12)), 130);
-});
-test('sanity: unmodified marks.json 223/147/133', () => {
-  assert.equal(total(plan(before, 1)), 223);
-  assert.equal(total(plan(before, 3)), 147);
-  assert.equal(total(plan(before, 12)), 133);
 });
 test('sen and satte at R=3', () => {
   assert.deepEqual(ns(plan(after, 3), 'sen'), [23, 98, 232]);
