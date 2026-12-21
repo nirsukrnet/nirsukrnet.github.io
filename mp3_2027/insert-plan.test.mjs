@@ -12,9 +12,11 @@ const total = (plan) => [...plan.values()].reduce((s, l) => s + l.length, 0);
 const ns = (plan, key) => [...plan].filter(([, l]) => l.some((i) => i.word_key === key)).map(([n]) => n).sort((a, b) => a - b);
 const plan = (m, R) => insertPlan(m.sentences, m.inserts, R);
 
-test('fixture has 130 words and equals the lesson file after B5', () => {
+test('fixture has 130 words; lesson file keeps them (new unknown words may be added)', () => {
   assert.equal(after.inserts.length, 130);
-  assert.deepEqual(live, after);
+  const liveKeys = new Set(live.inserts.map((i) => i.word_key));
+  for (const i of after.inserts) assert.ok(liveKeys.has(i.word_key), i.word_key);
+  assert.deepEqual(live.sentences, after.sentences);
   for (const gone of ['regnet', 'landsvägen', 'träden']) assert.ok(!live.inserts.some((i) => i.word_key === gone));
 });
 test('counts after B5: R=1/3/12', () => {
