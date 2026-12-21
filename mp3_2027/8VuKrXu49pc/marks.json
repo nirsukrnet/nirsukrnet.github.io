@@ -3525,6 +3525,16 @@
       "uk_file": "tts/uk_93e74483941947a49f000519.mp3"
     },
     {
+      "word_key": "bad",
+      "n": 66,
+      "form": "bad",
+      "lemma": "",
+      "en": "asked",
+      "uk": "попросила",
+      "sv_file": "tts/sv_e8f9ffe8912d183b3e62ca89.mp3",
+      "uk_file": "tts/uk_7cf90760f69921bf1c77c918.mp3"
+    },
+    {
       "word_key": "tangentbord",
       "n": 67,
       "form": "tangentbord",
@@ -3705,6 +3715,16 @@
       "uk_file": "tts/uk_c836918321a32e1c0110b8c7.mp3"
     },
     {
+      "word_key": "både",
+      "n": 86,
+      "form": "både",
+      "lemma": "",
+      "en": "both",
+      "uk": "і",
+      "sv_file": "tts/sv_813018bb8dadbe6582fcdef1.mp3",
+      "uk_file": "tts/uk_1be7e76bc2d3923c9ff61e18.mp3"
+    },
+    {
       "word_key": "åtminstone",
       "n": 87,
       "form": "åtminstone",
@@ -3713,6 +3733,16 @@
       "uk": "принаймні",
       "sv_file": "tts/sv_72e3a2d36e19ce59f7facfb5.mp3",
       "uk_file": "tts/uk_15011e96a1fb43ea5f25cdab.mp3"
+    },
+    {
+      "word_key": "ingenting",
+      "n": 100,
+      "form": "ingenting",
+      "lemma": "",
+      "en": "nothing",
+      "uk": "нічого",
+      "sv_file": "tts/sv_d67b5abd313431b92bf29bef.mp3",
+      "uk_file": "tts/uk_6a93c1949a759a7b5801830a.mp3"
     },
     {
       "word_key": "rullade",
@@ -4235,6 +4265,16 @@
       "uk_file": "tts/uk_b8a537c768d1a3f396031ae9.mp3"
     },
     {
+      "word_key": "förbi",
+      "n": 214,
+      "form": "förbi",
+      "lemma": "",
+      "en": "by",
+      "uk": "у гості",
+      "sv_file": "tts/sv_b96d36f2879ae966b1513332.mp3",
+      "uk_file": "tts/uk_2a49cf542ef966dd996952d2.mp3"
+    },
+    {
       "word_key": "vindrutan",
       "n": 220,
       "form": "vindrutan",
@@ -4365,6 +4405,16 @@
       "uk_file": "tts/uk_139e0046a09c68081928493e.mp3"
     },
     {
+      "word_key": "likadant",
+      "n": 270,
+      "form": "likadant",
+      "lemma": "",
+      "en": "the same way",
+      "uk": "однаково",
+      "sv_file": "tts/sv_1b9c0b62627f033d97fba8b5.mp3",
+      "uk_file": "tts/uk_8dbcfbf49a589cf55eb354e4.mp3"
+    },
+    {
       "word_key": "försenad",
       "n": 275,
       "form": "Försenad",
@@ -4373,6 +4423,16 @@
       "uk": "Затриманий",
       "sv_file": "tts/sv_d5364c45b999e107d3efa497.mp3",
       "uk_file": "tts/uk_c033497d041111fab4383205.mp3"
+    },
+    {
+      "word_key": "oväntat",
+      "n": 287,
+      "form": "oväntat",
+      "lemma": "",
+      "en": "unexpected",
+      "uk": "несподіване",
+      "sv_file": "tts/sv_43289a9d5c712db66916d4c7.mp3",
+      "uk_file": "tts/uk_9f88f1a778cf096966e850f0.mp3"
     }
   ],
   "vocabulary": [
