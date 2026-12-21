@@ -3665,6 +3665,16 @@
       "uk_file": "tts/uk_3dd831b6bdee0ca35a4d975f.mp3"
     },
     {
+      "word_key": "ändå",
+      "n": 81,
+      "form": "ändå",
+      "lemma": "",
+      "en": "anyway",
+      "uk": "все одно",
+      "sv_file": "tts/sv_9b53405ccd06a714e110ac11.mp3",
+      "uk_file": "tts/uk_c918e753285cf33b08ca418b.mp3"
+    },
+    {
       "word_key": "avslutade",
       "n": 82,
       "form": "avslutade",
