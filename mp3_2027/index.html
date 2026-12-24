@@ -566,9 +566,21 @@ function translationHtml(item) {
 }
 
 // Переклад: слова, що лишилися шведськими (латиниця і є в реченні), можна тапнути.
+// Слова поза словником (marks: uk_own) — український переклад моделі з тим самим пунктиром; тап — підказка шведського слова.
 function ukHintHtml(item) {
+  const own = (item.ukOwn || []).filter((o) => o && o.uk && o.sv);
+  if (!own.length) return ukLatinHintHtml(item, item.uk);
+  const bySv = new Map(own.map((o) => [o.uk.toLowerCase(), wordKey(o.sv)]));
+  const alts = [...bySv.keys()].sort((a, b) => b.length - a.length).map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const re = new RegExp(`(?<![\\p{L}])(${alts.join('|')})(?![\\p{L}])`, 'giu');
+  return item.uk.split(re).map((part, i) => (i % 2
+    ? `<span class="gw" data-key="${esc(bySv.get(part.toLowerCase()) || '')}">${esc(part)}</span>`
+    : ukLatinHintHtml(item, part))).join('');
+}
+
+function ukLatinHintHtml(item, text) {
   const svKeys = new Set(itemWordKeys(item));
-  return item.uk.split(/(\s+)/).map((tok) => {
+  return text.split(/(\s+)/).map((tok) => {
     const m = tok.match(/^([^\p{L}\p{M}]*)(.*?[\p{L}\p{M}])([^\p{L}\p{M}]*)$/u);
     if (!m || !/\p{Script=Latin}/u.test(m[2])) return esc(tok);
     const key = wordKey(m[2].replace(/[^\p{L}\p{M}]/gu, ''));
