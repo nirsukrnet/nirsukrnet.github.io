@@ -175,7 +175,7 @@ async function loadLesson(row, historyMode) {
     state.marks = marks;
     rebuildInsertPlan();
     vocabulary = lessonVocabulary(marks);
-    state.items = marks.sentences.map(s => ({ n: s.n, text: s.text_sv, en: s.text_en, uk: s.text_uk, bytes: s.bytes,
+    state.items = marks.sentences.map(s => ({ n: s.n, text: s.text_sv, en: s.text_en, uk: s.text_uk, uk2: s.text_uk2 || '', bytes: s.bytes,
       ukOwn: Array.isArray(s.uk_own) ? s.uk_own : [] }));
     state.currentIndex = state.lastPlayedIndex = state.savedIndex = -1;
     elMediaLog.textContent = row.title;

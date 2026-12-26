@@ -16,7 +16,7 @@ test('fixture has 130 words; lesson file keeps them (new unknown words may be ad
   assert.equal(after.inserts.length, 130);
   const liveKeys = new Set(live.inserts.map((i) => i.word_key));
   for (const i of after.inserts) assert.ok(liveKeys.has(i.word_key), i.word_key);
-  assert.deepEqual(live.sentences, after.sentences);
+  assert.deepEqual(live.sentences.map(({ text_uk2, ...s }) => s), after.sentences); // text_uk2 додано 2026-12-26
   for (const gone of ['regnet', 'landsvägen', 'träden']) assert.ok(!live.inserts.some((i) => i.word_key === gone));
 });
 test('counts after B5: R=1/3/12', () => {

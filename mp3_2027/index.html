@@ -48,7 +48,7 @@ li[data-mark=focus]{border-left:5px solid var(--focus)}
 .line.on{outline:2px solid var(--acc);outline-offset:1px}
 .kind{display:none}
 .tr{margin-top:6px;font-size:14px;line-height:1.4}
-.tr-en{color:#3b6fd8}.tr-uk{color:#c2631f}
+.tr-en{color:#3b6fd8}.tr-uk{color:#c2631f}.tr-uk2{color:#1f7a4d}
 .card-audio{position:absolute;width:1px;height:1px;opacity:.01;pointer-events:none}
 .pos-wrap,.ico-wrap{position:relative}
 .pos-menu{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:100%;width:max-content;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:4px;display:none;box-shadow:0 10px 30px rgba(0,0,0,.18)}
@@ -153,8 +153,8 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 /* mp3_2027: підказки до шведських слів у перекладі */
 .gw{text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
 .line.say .kept{color:#8a6d1f}.tr-uk .gw{color:#9a3f10}.tr-en .kept{color:#1d4ed8}
-html[data-theme^=dark] .line.say .kept{color:#ffd98a}html[data-theme^=dark] .tr-uk .gw{color:#ff9a4d}html[data-theme^=dark] .tr-en .kept{color:#8fb4ff}
-@media (prefers-color-scheme:dark){html:not([data-theme]) .line.say .kept{color:#ffd98a}html:not([data-theme]) .tr-uk .gw{color:#ff9a4d}html:not([data-theme]) .tr-en .kept{color:#8fb4ff}}
+html[data-theme^=dark] .line.say .kept{color:#ffd98a}html[data-theme^=dark] .tr-uk .gw{color:#ff9a4d}html[data-theme^=dark] .tr-en .kept{color:#8fb4ff}html[data-theme^=dark] .tr-uk2{color:#6fcf97}
+@media (prefers-color-scheme:dark){html:not([data-theme]) .line.say .kept{color:#ffd98a}html:not([data-theme]) .tr-uk .gw{color:#ff9a4d}html:not([data-theme]) .tr-en .kept{color:#8fb4ff}html:not([data-theme]) .tr-uk2{color:#6fcf97}}
 .wordHint{position:absolute;z-index:15;max-width:min(260px,calc(100% - 8px));padding:5px 10px;border:2px solid var(--voifg);border-radius:10px;background:var(--say);color:var(--sayfg);box-shadow:0 6px 18px rgb(0 0 0/.22);font-size:14px;line-height:1.35;cursor:default}
 .wordHint b,.wordHint span{display:block}
 .wordHint .word,.wordHint .phrase mark{color:var(--voifg);font-weight:800}
@@ -232,6 +232,7 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
     <button id="btnToStart" type="button" title="На початок (1)" aria-label="На початок (1)">⏮</button>
     <button id="btnEn" class="flag" type="button" data-selected="0" aria-pressed="false">EN</button>
     <button id="btnUk" class="flag" type="button" data-selected="0" aria-pressed="false">UK</button>
+    <button id="btnUk2" class="flag" type="button" data-selected="0" aria-pressed="false" title="Природний переклад" hidden>UK2</button>
     <span class="sp"></span>
     <div class="ico-wrap" id="themeWrap">
       <button id="btnTheme" class="icon" type="button" aria-label="Theme" aria-haspopup="menu" aria-expanded="false">◐</button>
@@ -320,6 +321,7 @@ let audioRequests = new AbortController();
 const LS_STEP_KEY = 'mp3_2027_stepIndex';
 const LS_EN_KEY = 'mp3_2027_showEn';
 const LS_UK_KEY = 'mp3_2027_showUk';
+const LS_UK2_KEY = 'mp3_2027_showUk2';
 const LS_MARKUP_KEY = 'mp3_2027_markup';
 const LS_INSERTS_KEY = 'mp3_2027_inserts';
 const LS_ONLY_UNKNOWN_KEY = 'mp3_2027_only_unknown';
@@ -353,6 +355,7 @@ const state = {
   savedIndex: -1,
   showEn: false,
   showUk: false,
+  showUk2: false,
   markup: false,
   showInserts: false,
   onlyUnknown: false,
@@ -373,6 +376,7 @@ const posMenu = document.getElementById('posMenu');
 const posGoStart = document.getElementById('posGoStart');
 const btnEn = document.getElementById('btnEn');
 const btnUk = document.getElementById('btnUk');
+const btnUk2 = document.getElementById('btnUk2');
 const btnGoN = document.getElementById('btnGoN');
 const btnPlayFromN = document.getElementById('btnPlayFromN');
 const btnToStart = document.getElementById('btnToStart');
@@ -561,6 +565,9 @@ function translationHtml(item) {
   }
   if (state.showUk && item.uk && item.uk !== item.text) {
     parts.push(`<div class="tr tr-uk">${state.hints ? ukHintHtml(item) : esc(item.uk)}</div>`);
+  }
+  if (state.showUk2 && item.uk2) {
+    parts.push(`<div class="tr tr-uk2">${esc(item.uk2)}</div>`);
   }
   return parts.join('');
 }
@@ -1137,7 +1144,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') setPosMenuOpen(false);
 });
 
-// ---- кнопки EN / UK ----
+// ---- кнопки EN / UK / UK2 (UK — слово за словом, UK2 — природний переклад) ----
 function readFlag(key) {
   try {
     return localStorage.getItem(key) === '1';
@@ -1154,19 +1161,23 @@ function paintFlag(button, on) {
 function toggleFlag(which) {
   if (which === 'en') state.showEn = !state.showEn;
   if (which === 'uk') state.showUk = !state.showUk;
+  if (which === 'uk2') state.showUk2 = !state.showUk2;
   try {
     localStorage.setItem(LS_EN_KEY, state.showEn ? '1' : '0');
     localStorage.setItem(LS_UK_KEY, state.showUk ? '1' : '0');
+    localStorage.setItem(LS_UK2_KEY, state.showUk2 ? '1' : '0');
   } catch {
     // ignore
   }
   paintFlag(btnEn, state.showEn);
   paintFlag(btnUk, state.showUk);
+  paintFlag(btnUk2, state.showUk2);
   renderCardList();
 }
 
 btnEn.addEventListener('click', () => toggleFlag('en'));
 btnUk.addEventListener('click', () => toggleFlag('uk'));
+btnUk2.addEventListener('click', () => toggleFlag('uk2'));
 
 // ---- налаштування: розмітка і паузи ----
 function applyMarkup(on) {
@@ -1313,11 +1324,13 @@ function initializePreferences() {
   words = readLocalWords();
   state.showEn = readFlag(LS_EN_KEY);
   state.showUk = readFlag(LS_UK_KEY);
+  state.showUk2 = readFlag(LS_UK2_KEY);
   state.pauses = readPauses();
   state.repeat = readRepeat();
   inRepeat.value = String(state.repeat);
   paintFlag(btnEn, state.showEn);
   paintFlag(btnUk, state.showUk);
+  paintFlag(btnUk2, state.showUk2);
   applyMarkup(readFlag(LS_MARKUP_KEY));
   applySetting('showInserts', btnInserts, LS_INSERTS_KEY, readFlag(LS_INSERTS_KEY));
   applySetting('onlyUnknown', btnOnlyUnknown, LS_ONLY_UNKNOWN_KEY, readFlag(LS_ONLY_UNKNOWN_KEY));
@@ -1338,6 +1351,7 @@ function initializePreferences() {
 }
 
 function showLesson() {
+  btnUk2.hidden = !state.items.some((item) => item.uk2); // урок без природного перекладу
   document.getElementById('elTotal').textContent = `${state.items.length} речень · ${(state.marks.inserts || []).length} вставок`;
   renderCardList();
   inPos.min = '1';
