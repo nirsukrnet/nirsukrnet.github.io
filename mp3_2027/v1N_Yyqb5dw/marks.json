@@ -1,0 +1,8140 @@
+{
+  "video_id": "v1N_Yyqb5dw",
+  "audio": "orig.mp3",
+  "sentences": [
+    {
+      "n": 1,
+      "text_sv": "Okej, mina vänner!",
+      "text_en": "",
+      "text_uk": "Окей, mina друг!",
+      "bytes": [
+        0,
+        91440
+      ],
+      "uk_own": [
+        {
+          "sv": "Okej",
+          "uk": "окей"
+        },
+        {
+          "sv": "vänner",
+          "uk": "друг"
+        }
+      ],
+      "text_uk2": "Окей, друзі мої!"
+    },
+    {
+      "n": 2,
+      "text_sv": "Det är en dag med strålande väder.",
+      "text_en": "",
+      "text_uk": "Det är en день med чудовий погода.",
+      "bytes": [
+        91440,
+        142128
+      ],
+      "uk_own": [
+        {
+          "sv": "strålande",
+          "uk": "чудовий"
+        }
+      ],
+      "text_uk2": "Сьогодні день із чудовою погодою."
+    },
+    {
+      "n": 3,
+      "text_sv": "Och det innebär bara en sak, tänker jag.",
+      "text_en": "",
+      "text_uk": "Och det означати bara en річ, думати jag.",
+      "bytes": [
+        142128,
+        168336
+      ],
+      "uk_own": [
+        {
+          "sv": "innebär",
+          "uk": "означати"
+        }
+      ],
+      "text_uk2": "І це, як на мене, означає лише одне."
+    },
+    {
+      "n": 4,
+      "text_sv": "Det innebär att det är motorcykelväder.",
+      "text_en": "",
+      "text_uk": "Det означати att det är погода для мотоцикла.",
+      "bytes": [
+        168336,
+        178272
+      ],
+      "uk_own": [
+        {
+          "sv": "innebär",
+          "uk": "означати"
+        },
+        {
+          "sv": "motorcykelväder",
+          "uk": "погода для мотоцикла"
+        }
+      ],
+      "text_uk2": "Це означає, що погода саме для мотоцикла."
+    },
+    {
+      "n": 5,
+      "text_sv": "Det är för övrigt Valborgsmässoafton.",
+      "text_en": "",
+      "text_uk": "Det är för до речі Valborgsmässoafton.",
+      "bytes": [
+        178272,
+        208800
+      ],
+      "uk_own": [
+        {
+          "sv": "övrigt",
+          "uk": "до речі"
+        }
+      ],
+      "text_uk2": "До речі, сьогодні переддень Вальпургієвої ночі."
+    },
+    {
+      "n": 6,
+      "text_sv": "Alltså en högtidsdag i Sverige.",
+      "text_en": "",
+      "text_uk": "Тобто en свято i Швеція.",
+      "bytes": [
+        208800,
+        231552
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "högtidsdag",
+          "uk": "свято"
+        }
+      ],
+      "text_uk2": "Тобто святковий день у Швеції."
+    },
+    {
+      "n": 7,
+      "text_sv": "Men det bryr jag mig inte jättemycket om.",
+      "text_en": "",
+      "text_uk": "Men det перейматися jag mig inte дуже сильно om.",
+      "bytes": [
+        231552,
+        259488
+      ],
+      "uk_own": [
+        {
+          "sv": "bryr",
+          "uk": "перейматися"
+        },
+        {
+          "sv": "jättemycket",
+          "uk": "дуже сильно"
+        }
+      ],
+      "text_uk2": "Але мене це не надто хвилює."
+    },
+    {
+      "n": 8,
+      "text_sv": "Framförallt är jag intresserad av det fina vädret.",
+      "text_en": "",
+      "text_uk": "Передусім är jag зацікавлений av det гарний погода.",
+      "bytes": [
+        259488,
+        280800
+      ],
+      "uk_own": [
+        {
+          "sv": "Framförallt",
+          "uk": "передусім"
+        }
+      ],
+      "text_uk2": "Насамперед мене цікавить гарна погода."
+    },
+    {
+      "n": 9,
+      "text_sv": "Och jag vill, idag, ta med dig på en fin tur på motorcykeln.",
+      "text_en": "",
+      "text_uk": "Och jag vill, сьогодні, брати з собою med dig på en гарний поїздка på мотоцикл.",
+      "bytes": [
+        280800,
+        326304
+      ],
+      "uk_own": [
+        {
+          "sv": "idag",
+          "uk": "сьогодні"
+        },
+        {
+          "sv": "tur",
+          "uk": "поїздка"
+        },
+        {
+          "sv": "motorcykeln",
+          "uk": "мотоцикл"
+        }
+      ],
+      "text_uk2": "І сьогодні я хочу взяти тебе із собою в гарну поїздку на мотоциклі."
+    },
+    {
+      "n": 10,
+      "text_sv": "Här uppe har jag bott, för övrigt.",
+      "text_en": "",
+      "text_uk": "Här нагорі har jag жити, för до речі.",
+      "bytes": [
+        326304,
+        336816
+      ],
+      "uk_own": [
+        {
+          "sv": "uppe",
+          "uk": "нагорі"
+        },
+        {
+          "sv": "övrigt",
+          "uk": "до речі"
+        }
+      ],
+      "text_uk2": "Тут, до речі, я колись жив."
+    },
+    {
+      "n": 11,
+      "text_sv": "Ett område som heter Herrhagen, i Karlstad.",
+      "text_en": "",
+      "text_uk": "Ett район som зватися Herrhagen, i Karlstad.",
+      "bytes": [
+        336816,
+        364608
+      ],
+      "uk_own": [
+        {
+          "sv": "område",
+          "uk": "район"
+        }
+      ],
+      "text_uk2": "У районі, який називається Герргаген, у Карлстаді."
+    },
+    {
+      "n": 12,
+      "text_sv": "Här har jag handlat virke.",
+      "text_en": "",
+      "text_uk": "Här har jag handlat деревина.",
+      "bytes": [
+        364608,
+        393408
+      ],
+      "uk_own": [
+        {
+          "sv": "virke",
+          "uk": "деревина"
+        }
+      ],
+      "text_uk2": "Тут я купував пиломатеріали."
+    },
+    {
+      "n": 13,
+      "text_sv": "Brädor och plankor och sånt.",
+      "text_en": "",
+      "text_uk": "Дошка och брус och таке.",
+      "bytes": [
+        393408,
+        431712
+      ],
+      "uk_own": [
+        {
+          "sv": "Brädor",
+          "uk": "дошка"
+        },
+        {
+          "sv": "plankor",
+          "uk": "брус"
+        },
+        {
+          "sv": "sånt",
+          "uk": "таке"
+        }
+      ],
+      "text_uk2": "Дошки, бруси й таке інше."
+    },
+    {
+      "n": 14,
+      "text_sv": "Okej, det här är ju Lätt Svenska med Oskar.",
+      "text_en": "",
+      "text_uk": "Окей, det här är адже Легкий Шведська med Oskar.",
+      "bytes": [
+        431712,
+        459792
+      ],
+      "uk_own": [
+        {
+          "sv": "Okej",
+          "uk": "окей"
+        }
+      ],
+      "text_uk2": "Окей, це ж «Легка шведська з Оскаром»."
+    },
+    {
+      "n": 15,
+      "text_sv": "Och jag har inte bestämt mig riktigt för vad jag ska prata om.",
+      "text_en": "",
+      "text_uk": "Och jag har inte вирішити на користь mig справді för що jag ska розмовляти om.",
+      "bytes": [
+        459792,
+        508320
+      ],
+      "uk_own": [],
+      "text_uk2": "І я ще не зовсім вирішив, про що говоритиму."
+    },
+    {
+      "n": 16,
+      "text_sv": "Jag kommer väl helt enkelt att prata om allt möjligt.",
+      "text_en": "",
+      "text_uk": "Jag допоміжне майбутнього мабуть просто enkelt att розмовляти om allt можливий.",
+      "bytes": [
+        508320,
+        543456
+      ],
+      "uk_own": [
+        {
+          "sv": "väl",
+          "uk": "мабуть"
+        }
+      ],
+      "text_uk2": "Мабуть, я просто говоритиму про все на світі."
+    },
+    {
+      "n": 17,
+      "text_sv": "Högt och lågt.",
+      "text_en": "",
+      "text_uk": "Високо och низько.",
+      "bytes": [
+        543456,
+        557280
+      ],
+      "uk_own": [
+        {
+          "sv": "Högt",
+          "uk": "високо"
+        },
+        {
+          "sv": "lågt",
+          "uk": "низько"
+        }
+      ],
+      "text_uk2": "Про серйозне й не дуже."
+    },
+    {
+      "n": 18,
+      "text_sv": "Spontana infall.",
+      "text_en": "",
+      "text_uk": "Спонтанний раптова думка.",
+      "bytes": [
+        557280,
+        577440
+      ],
+      "uk_own": [
+        {
+          "sv": "Spontana",
+          "uk": "спонтанний"
+        },
+        {
+          "sv": "infall",
+          "uk": "раптова думка"
+        }
+      ],
+      "text_uk2": "Спонтанні ідеї."
+    },
+    {
+      "n": 19,
+      "text_sv": "Allting som faller mig in, när jag åker fram här på min nya motorcykel för året.",
+      "text_en": "",
+      "text_uk": "Все som faller mig in, när jag їхати уперед här på min новий мотоцикл för рік.",
+      "bytes": [
+        577440,
+        629136
+      ],
+      "uk_own": [
+        {
+          "sv": "Allting",
+          "uk": "все"
+        },
+        {
+          "sv": "åker",
+          "uk": "їхати"
+        },
+        {
+          "sv": "motorcykel",
+          "uk": "мотоцикл"
+        }
+      ],
+      "text_uk2": "Усе, що спаде мені на думку, поки я їду тут на своєму новому мотоциклі цього року."
+    },
+    {
+      "n": 20,
+      "text_sv": "That's right.",
+      "text_en": "",
+      "text_uk": "That's правильно.",
+      "bytes": [
+        629136,
+        648288
+      ],
+      "uk_own": [
+        {
+          "sv": "right",
+          "uk": "правильно"
+        }
+      ],
+      "text_uk2": "Саме так."
+    },
+    {
+      "n": 21,
+      "text_sv": "Jag har bytt in, alltså jag har bytt min före-detta motorcykel, min förra motorcykel, Triumph Tiger 900, mot en Triumph Bonneville Speedmaster.",
+      "text_en": "",
+      "text_uk": "Jag har обміняти in, тобто jag har обміняти min колишній мотоцикл, min попередній мотоцикл, Triumph Тайгер 900, mot en Triumph Bonneville Speedmaster.",
+      "bytes": [
+        648288,
+        750672
+      ],
+      "uk_own": [
+        {
+          "sv": "bytt",
+          "uk": "обміняти"
+        },
+        {
+          "sv": "alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "bytt",
+          "uk": "обміняти"
+        },
+        {
+          "sv": "före-detta",
+          "uk": "колишній"
+        },
+        {
+          "sv": "motorcykel",
+          "uk": "мотоцикл"
+        },
+        {
+          "sv": "förra",
+          "uk": "попередній"
+        },
+        {
+          "sv": "motorcykel",
+          "uk": "мотоцикл"
+        },
+        {
+          "sv": "Tiger",
+          "uk": "Тайгер"
+        }
+      ],
+      "text_uk2": "Я здав в обмін, тобто я обміняв свій колишній мотоцикл, свій попередній мотоцикл, Triumph Tiger 900, на Triumph Bonneville Speedmaster."
+    },
+    {
+      "n": 22,
+      "text_sv": "Och det här är en keeper.",
+      "text_en": "",
+      "text_uk": "Och det här är en те, що варто залишити собі.",
+      "bytes": [
+        750672,
+        782784
+      ],
+      "uk_own": [
+        {
+          "sv": "keeper",
+          "uk": "те, що варто залишити собі"
+        }
+      ],
+      "text_uk2": "І цей точно вартий того, щоб його залишити."
+    },
+    {
+      "n": 23,
+      "text_sv": "Det här är...",
+      "text_en": "",
+      "text_uk": "Det här är...",
+      "bytes": [
+        782784,
+        789120
+      ],
+      "uk_own": [],
+      "text_uk2": "Це..."
+    },
+    {
+      "n": 24,
+      "text_sv": "Ja, hur säger man det på svenska?",
+      "text_en": "",
+      "text_uk": "Так, як казати man det på шведська?",
+      "bytes": [
+        789120,
+        802800
+      ],
+      "uk_own": [],
+      "text_uk2": "Так, як це сказати шведською?"
+    },
+    {
+      "n": 25,
+      "text_sv": "Det här är...",
+      "text_en": "",
+      "text_uk": "Det här är...",
+      "bytes": [
+        802800,
+        812016
+      ],
+      "uk_own": [],
+      "text_uk2": "Це..."
+    },
+    {
+      "n": 26,
+      "text_sv": "...the one, höll jag på att säga, men det hade inte heller varit svenska.",
+      "text_en": "",
+      "text_uk": "...the one, мало не jag på att казати, men det hade inte теж varit шведська.",
+      "bytes": [
+        812016,
+        845856
+      ],
+      "uk_own": [
+        {
+          "sv": "höll",
+          "uk": "мало не"
+        }
+      ],
+      "text_uk2": "...той самий, мало не сказав я, але це теж була б не шведська."
+    },
+    {
+      "n": 27,
+      "text_sv": "Jag har inte riktigt bestämt mig för vart vi ska, mina vänner.",
+      "text_en": "",
+      "text_uk": "Jag har inte справді вирішити на користь mig för куди vi ska, mina друг.",
+      "bytes": [
+        845856,
+        862560
+      ],
+      "uk_own": [
+        {
+          "sv": "vart",
+          "uk": "куди"
+        },
+        {
+          "sv": "vänner",
+          "uk": "друг"
+        }
+      ],
+      "text_uk2": "Я ще не зовсім вирішив, куди ми поїдемо, друзі мої."
+    },
+    {
+      "n": 28,
+      "text_sv": "Jag bara åker just nu.",
+      "text_en": "",
+      "text_uk": "Jag bara їхати саме зараз nu.",
+      "bytes": [
+        862560,
+        873216
+      ],
+      "uk_own": [
+        {
+          "sv": "åker",
+          "uk": "їхати"
+        }
+      ],
+      "text_uk2": "Я просто зараз їду."
+    },
+    {
+      "n": 29,
+      "text_sv": "Jag bara åker omkring.",
+      "text_en": "",
+      "text_uk": "Jag bara їхати навколо.",
+      "bytes": [
+        873216,
+        885024
+      ],
+      "uk_own": [
+        {
+          "sv": "åker",
+          "uk": "їхати"
+        },
+        {
+          "sv": "omkring",
+          "uk": "навколо"
+        }
+      ],
+      "text_uk2": "Я просто катаюся навколо."
+    },
+    {
+      "n": 30,
+      "text_sv": "Så får vi se vart vi tar vägen.",
+      "text_en": "",
+      "text_uk": "Så får vi дивитися куди vi подітися vägen.",
+      "bytes": [
+        885024,
+        931824
+      ],
+      "uk_own": [
+        {
+          "sv": "vart",
+          "uk": "куди"
+        }
+      ],
+      "text_uk2": "Тож подивимося, куди нас заведе дорога."
+    },
+    {
+      "n": 31,
+      "text_sv": "Det här är en stor motorcykel.",
+      "text_en": "",
+      "text_uk": "Det här är en великий мотоцикл.",
+      "bytes": [
+        931824,
+        956304
+      ],
+      "uk_own": [
+        {
+          "sv": "motorcykel",
+          "uk": "мотоцикл"
+        }
+      ],
+      "text_uk2": "Це великий мотоцикл."
+    },
+    {
+      "n": 32,
+      "text_sv": "Den väger 263 kilo.",
+      "text_en": "",
+      "text_uk": "Den важити 263 кілограм.",
+      "bytes": [
+        956304,
+        977616
+      ],
+      "uk_own": [
+        {
+          "sv": "väger",
+          "uk": "важити"
+        },
+        {
+          "sv": "kilo",
+          "uk": "кілограм"
+        }
+      ],
+      "text_uk2": "Він важить 263 кілограми."
+    },
+    {
+      "n": 33,
+      "text_sv": "Motorn är på 1200 kubik.",
+      "text_en": "",
+      "text_uk": "Двигун är på 1200 кубічний сантиметр.",
+      "bytes": [
+        977616,
+        997056
+      ],
+      "uk_own": [
+        {
+          "sv": "Motorn",
+          "uk": "двигун"
+        },
+        {
+          "sv": "kubik",
+          "uk": "кубічний сантиметр"
+        }
+      ],
+      "text_uk2": "Двигун має об'єм 1200 кубів."
+    },
+    {
+      "n": 34,
+      "text_sv": "Och det borde innebära att den...",
+      "text_en": "",
+      "text_uk": "Och det слід означати att den...",
+      "bytes": [
+        997056,
+        1020528
+      ],
+      "uk_own": [
+        {
+          "sv": "innebära",
+          "uk": "означати"
+        }
+      ],
+      "text_uk2": "І це мало б означати, що він..."
+    },
+    {
+      "n": 35,
+      "text_sv": "Ja, den borde vara svårkörd.",
+      "text_en": "",
+      "text_uk": "Так, den слід бути важкий у керуванні.",
+      "bytes": [
+        1020528,
+        1033632
+      ],
+      "uk_own": [
+        {
+          "sv": "svårkörd",
+          "uk": "важкий у керуванні"
+        }
+      ],
+      "text_uk2": "Так, він мав би бути важким в керуванні."
+    },
+    {
+      "n": 36,
+      "text_sv": "Men den är inte det.",
+      "text_en": "",
+      "text_uk": "Men den är inte det.",
+      "bytes": [
+        1033632,
+        1041552
+      ],
+      "uk_own": [],
+      "text_uk2": "Але це не так."
+    },
+    {
+      "n": 37,
+      "text_sv": "Den känns väldigt liksom smidig och lätt.",
+      "text_en": "",
+      "text_uk": "Den почуватися дуже ніби маневрений och легкий.",
+      "bytes": [
+        1041552,
+        1060128
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        },
+        {
+          "sv": "smidig",
+          "uk": "маневрений"
+        }
+      ],
+      "text_uk2": "Він відчувається дуже, так би мовити, маневреним і легким."
+    },
+    {
+      "n": 38,
+      "text_sv": "Så fort man är uppe i lite hastighet så känns den lätt.",
+      "text_en": "",
+      "text_uk": "Så щойно man är досягти (швидкості) i lite швидкість så почуватися den легкий.",
+      "bytes": [
+        1060128,
+        1079136
+      ],
+      "uk_own": [
+        {
+          "sv": "fort",
+          "uk": "щойно"
+        },
+        {
+          "sv": "uppe",
+          "uk": "досягти (швидкості)"
+        },
+        {
+          "sv": "hastighet",
+          "uk": "швидкість"
+        }
+      ],
+      "text_uk2": "Щойно трохи розженешся, він відчувається легким."
+    },
+    {
+      "n": 39,
+      "text_sv": "Trots att jag egentligen alltså har 263 kilo cykel att förhålla mig till.",
+      "text_en": "",
+      "text_uk": "Незважаючи на att jag власне тобто har 263 кілограм байк att мати справу mig till.",
+      "bytes": [
+        1079136,
+        1117440
+      ],
+      "uk_own": [
+        {
+          "sv": "Trots",
+          "uk": "незважаючи на"
+        },
+        {
+          "sv": "egentligen",
+          "uk": "власне"
+        },
+        {
+          "sv": "alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "kilo",
+          "uk": "кілограм"
+        },
+        {
+          "sv": "cykel",
+          "uk": "байк"
+        },
+        {
+          "sv": "förhålla",
+          "uk": "мати справу"
+        }
+      ],
+      "text_uk2": "Хоча насправді мені доводиться мати справу з 263 кілограмами мотоцикла."
+    },
+    {
+      "n": 40,
+      "text_sv": "Här bygger de.",
+      "text_en": "",
+      "text_uk": "Här будувати de.",
+      "bytes": [
+        1117440,
+        1147248
+      ],
+      "uk_own": [
+        {
+          "sv": "bygger",
+          "uk": "будувати"
+        }
+      ],
+      "text_uk2": "Тут щось будують."
+    },
+    {
+      "n": 41,
+      "text_sv": "Jag vet inte riktigt vad.",
+      "text_en": "",
+      "text_uk": "Jag знати inte точно що.",
+      "bytes": [
+        1147248,
+        1154160
+      ],
+      "uk_own": [
+        {
+          "sv": "riktigt",
+          "uk": "точно"
+        }
+      ],
+      "text_uk2": "Я не знаю точно, що саме."
+    },
+    {
+      "n": 42,
+      "text_sv": "Det är en viss förväntan i luften ändå, är det inte det?",
+      "text_en": "",
+      "text_uk": "Det är en певний очікування i повітря все-таки, är det inte det?",
+      "bytes": [
+        1154160,
+        1194192
+      ],
+      "uk_own": [
+        {
+          "sv": "viss",
+          "uk": "певний"
+        },
+        {
+          "sv": "förväntan",
+          "uk": "очікування"
+        },
+        {
+          "sv": "luften",
+          "uk": "повітря"
+        }
+      ],
+      "text_uk2": "І все ж у повітрі відчувається якесь очікування, чи не так?"
+    },
+    {
+      "n": 43,
+      "text_sv": "Lite skön stämning.",
+      "text_en": "",
+      "text_uk": "Lite приємний атмосфера.",
+      "bytes": [
+        1194192,
+        1203552
+      ],
+      "uk_own": [
+        {
+          "sv": "skön",
+          "uk": "приємний"
+        }
+      ],
+      "text_uk2": "Трохи приємна атмосфера."
+    },
+    {
+      "n": 44,
+      "text_sv": "Vi kanske borde åka upp till universitetet?",
+      "text_en": "",
+      "text_uk": "Vi можливо слід поїхати upp till університет?",
+      "bytes": [
+        1203552,
+        1234368
+      ],
+      "uk_own": [
+        {
+          "sv": "åka",
+          "uk": "поїхати"
+        },
+        {
+          "sv": "universitetet",
+          "uk": "університет"
+        }
+      ],
+      "text_uk2": "Може, нам варто поїхати до університету?"
+    },
+    {
+      "n": 45,
+      "text_sv": "Det är ju Valborgsmässoafton.",
+      "text_en": "",
+      "text_uk": "Det är адже Valborgsmässoafton.",
+      "bytes": [
+        1234368,
+        1264032
+      ],
+      "uk_own": [],
+      "text_uk2": "Сьогодні ж переддень Вальпургієвої ночі."
+    },
+    {
+      "n": 46,
+      "text_sv": "Och det är en, liksom, stor festdag i Sverige.",
+      "text_en": "",
+      "text_uk": "Och det är en, ніби, великий свято i Швеція.",
+      "bytes": [
+        1264032,
+        1301616
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        },
+        {
+          "sv": "festdag",
+          "uk": "свято"
+        }
+      ],
+      "text_uk2": "А це, так би мовити, велике свято у Швеції."
+    },
+    {
+      "n": 47,
+      "text_sv": "Vad firar man på Valborg egentligen?",
+      "text_en": "",
+      "text_uk": "Що святкувати man på Valborg власне?",
+      "bytes": [
+        1301616,
+        1312848
+      ],
+      "uk_own": [
+        {
+          "sv": "firar",
+          "uk": "святкувати"
+        },
+        {
+          "sv": "egentligen",
+          "uk": "власне"
+        }
+      ],
+      "text_uk2": "Що ж насправді святкують на Вальпургієву ніч?"
+    },
+    {
+      "n": 48,
+      "text_sv": "Jag tror att man firar att våren är här.",
+      "text_en": "",
+      "text_uk": "Jag вважати att man святкувати att весна är här.",
+      "bytes": [
+        1312848,
+        1333440
+      ],
+      "uk_own": [
+        {
+          "sv": "firar",
+          "uk": "святкувати"
+        },
+        {
+          "sv": "våren",
+          "uk": "весна"
+        }
+      ],
+      "text_uk2": "Думаю, святкують те, що весна вже тут."
+    },
+    {
+      "n": 49,
+      "text_sv": "Gå inte ut (i vägen) please...",
+      "text_en": "",
+      "text_uk": "Виходити inte ut (i дорога) будь ласка...",
+      "bytes": [
+        1333440,
+        1343376
+      ],
+      "uk_own": [
+        {
+          "sv": "please",
+          "uk": "будь ласка"
+        }
+      ],
+      "text_uk2": "Не виходь (на дорогу), будь ласка..."
+    },
+    {
+      "n": 50,
+      "text_sv": "Tackar.",
+      "text_en": "",
+      "text_uk": "Дякувати.",
+      "bytes": [
+        1343376,
+        1359216
+      ],
+      "uk_own": [],
+      "text_uk2": "Дякую."
+    },
+    {
+      "n": 51,
+      "text_sv": "Men framförallt så tror jag att man firar därför att det är härligt att ha lite party.",
+      "text_en": "",
+      "text_uk": "Men передусім så вважати jag att man святкувати тому що att det är чудовий att мати lite вечірка.",
+      "bytes": [
+        1359216,
+        1421568
+      ],
+      "uk_own": [
+        {
+          "sv": "framförallt",
+          "uk": "передусім"
+        },
+        {
+          "sv": "firar",
+          "uk": "святкувати"
+        },
+        {
+          "sv": "härligt",
+          "uk": "чудовий"
+        },
+        {
+          "sv": "party",
+          "uk": "вечірка"
+        }
+      ],
+      "text_uk2": "Але насамперед, думаю, святкують тому, що приємно трохи повеселитися на вечірці."
+    },
+    {
+      "n": 52,
+      "text_sv": "Lite kalas.",
+      "text_en": "",
+      "text_uk": "Lite гулянка.",
+      "bytes": [
+        1421568,
+        1430352
+      ],
+      "uk_own": [
+        {
+          "sv": "kalas",
+          "uk": "гулянка"
+        }
+      ],
+      "text_uk2": "Трохи свята."
+    },
+    {
+      "n": 53,
+      "text_sv": "Ja, vi får se om vi kommer till universitetet, eller om vi inte gör det.",
+      "text_en": "",
+      "text_uk": "Так, vi får дивитися om vi приходити till університет, eller om vi inte робити det.",
+      "bytes": [
+        1430352,
+        1476432
+      ],
+      "uk_own": [
+        {
+          "sv": "universitetet",
+          "uk": "університет"
+        }
+      ],
+      "text_uk2": "Так, побачимо, чи доїдемо ми до університету, чи ні."
+    },
+    {
+      "n": 54,
+      "text_sv": "Chansen finns.",
+      "text_en": "",
+      "text_uk": "Шанс finns.",
+      "bytes": [
+        1476432,
+        1492416
+      ],
+      "uk_own": [
+        {
+          "sv": "Chansen",
+          "uk": "шанс"
+        }
+      ],
+      "text_uk2": "Шанс є."
+    },
+    {
+      "n": 55,
+      "text_sv": "Chansen finns.",
+      "text_en": "",
+      "text_uk": "Шанс finns.",
+      "bytes": [
+        1492416,
+        1498032
+      ],
+      "uk_own": [
+        {
+          "sv": "Chansen",
+          "uk": "шанс"
+        }
+      ],
+      "text_uk2": "Шанс є."
+    },
+    {
+      "n": 56,
+      "text_sv": "Jag åker för övrigt runt i min hemstad, Karlstad, idag.",
+      "text_en": "",
+      "text_uk": "Jag їздити för до речі навколо i min рідне місто, Karlstad, сьогодні.",
+      "bytes": [
+        1498032,
+        1548576
+      ],
+      "uk_own": [
+        {
+          "sv": "åker",
+          "uk": "їздити"
+        },
+        {
+          "sv": "övrigt",
+          "uk": "до речі"
+        },
+        {
+          "sv": "hemstad",
+          "uk": "рідне місто"
+        },
+        {
+          "sv": "idag",
+          "uk": "сьогодні"
+        }
+      ],
+      "text_uk2": "До речі, сьогодні я катаюся своїм рідним містом, Карлстадом."
+    },
+    {
+      "n": 57,
+      "text_sv": "Du kanske ska över här i och för sig.",
+      "text_en": "",
+      "text_uk": "Du можливо ska över här i och för sig.",
+      "bytes": [
+        1548576,
+        1569168
+      ],
+      "uk_own": [],
+      "text_uk2": "Ти, власне, можеш переходити тут."
+    },
+    {
+      "n": 58,
+      "text_sv": "Det går bra.",
+      "text_en": "",
+      "text_uk": "Det йти хороший.",
+      "bytes": [
+        1569168,
+        1579104
+      ],
+      "uk_own": [],
+      "text_uk2": "Усе гаразд."
+    },
+    {
+      "n": 59,
+      "text_sv": "Vi kanske gör det då?",
+      "text_en": "",
+      "text_uk": "Vi можливо робити det då?",
+      "bytes": [
+        1579104,
+        1652256
+      ],
+      "uk_own": [],
+      "text_uk2": "То, може, так і зробимо?"
+    },
+    {
+      "n": 60,
+      "text_sv": "Vi kanske åker upp till...",
+      "text_en": "",
+      "text_uk": "Vi можливо поїхати upp till...",
+      "bytes": [
+        1652256,
+        1671552
+      ],
+      "uk_own": [
+        {
+          "sv": "åker",
+          "uk": "поїхати"
+        }
+      ],
+      "text_uk2": "Може, поїдемо до..."
+    },
+    {
+      "n": 61,
+      "text_sv": "universitetet.",
+      "text_en": "",
+      "text_uk": "університет.",
+      "bytes": [
+        1671552,
+        1682064
+      ],
+      "uk_own": [
+        {
+          "sv": "universitetet",
+          "uk": "університет"
+        }
+      ],
+      "text_uk2": "університету."
+    },
+    {
+      "n": 62,
+      "text_sv": "Why not?",
+      "text_en": "",
+      "text_uk": "Why ні?",
+      "bytes": [
+        1682064,
+        1693872
+      ],
+      "uk_own": [
+        {
+          "sv": "not",
+          "uk": "ні"
+        }
+      ],
+      "text_uk2": "Чому б ні?"
+    },
+    {
+      "n": 63,
+      "text_sv": "Vi har inget bättre för oss.",
+      "text_en": "",
+      "text_uk": "Vi har inget кращий för oss.",
+      "bytes": [
+        1693872,
+        1701360
+      ],
+      "uk_own": [],
+      "text_uk2": "Нам більше нічим зайнятися."
+    },
+    {
+      "n": 64,
+      "text_sv": "Eller, inget bättre förslag på destination idag.",
+      "text_en": "",
+      "text_uk": "Eller, inget кращий пропозиція på пункт призначення сьогодні.",
+      "bytes": [
+        1701360,
+        1747008
+      ],
+      "uk_own": [
+        {
+          "sv": "förslag",
+          "uk": "пропозиція"
+        },
+        {
+          "sv": "destination",
+          "uk": "пункт призначення"
+        },
+        {
+          "sv": "idag",
+          "uk": "сьогодні"
+        }
+      ],
+      "text_uk2": "Або ж немає кращої пропозиції, куди сьогодні поїхати."
+    },
+    {
+      "n": 65,
+      "text_sv": "Kan vi åka lite snabbare kanske?",
+      "text_en": "",
+      "text_uk": "Kan vi їхати lite швидко можливо?",
+      "bytes": [
+        1747008,
+        1802016
+      ],
+      "uk_own": [
+        {
+          "sv": "åka",
+          "uk": "їхати"
+        }
+      ],
+      "text_uk2": "Може, поїдемо трохи швидше?"
+    },
+    {
+      "n": 66,
+      "text_sv": "Här är en gammal friidrottsarena.",
+      "text_en": "",
+      "text_uk": "Här är en старий легкоатлетичний стадіон.",
+      "bytes": [
+        1802016,
+        1832976
+      ],
+      "uk_own": [
+        {
+          "sv": "friidrottsarena",
+          "uk": "легкоатлетичний стадіон"
+        }
+      ],
+      "text_uk2": "Тут старий легкоатлетичний стадіон."
+    },
+    {
+      "n": 67,
+      "text_sv": "Friidrott.",
+      "text_en": "",
+      "text_uk": "Friidrott.",
+      "bytes": [
+        1832976,
+        1838448
+      ],
+      "uk_own": [],
+      "text_uk2": "Легка атлетика."
+    },
+    {
+      "n": 68,
+      "text_sv": "Track Field.",
+      "text_en": "",
+      "text_uk": "Track Field.",
+      "bytes": [
+        1838448,
+        1845072
+      ],
+      "uk_own": [],
+      "text_uk2": "Легка атлетика."
+    },
+    {
+      "n": 69,
+      "text_sv": "Tingvalla Idrottsplats.",
+      "text_en": "",
+      "text_uk": "Tingvalla Стадіон.",
+      "bytes": [
+        1845072,
+        1865232
+      ],
+      "uk_own": [
+        {
+          "sv": "Idrottsplats",
+          "uk": "стадіон"
+        }
+      ],
+      "text_uk2": "Спортивний майданчик Тінгвалла."
+    },
+    {
+      "n": 70,
+      "text_sv": "Men den är nedlagd nu.",
+      "text_en": "",
+      "text_uk": "Men den är закритий nu.",
+      "bytes": [
+        1865232,
+        1877472
+      ],
+      "uk_own": [
+        {
+          "sv": "nedlagd",
+          "uk": "закритий"
+        }
+      ],
+      "text_uk2": "Але тепер він закритий."
+    },
+    {
+      "n": 71,
+      "text_sv": "De använder inte den längre.",
+      "text_en": "",
+      "text_uk": "De використовувати inte den längre.",
+      "bytes": [
+        1877472,
+        1885248
+      ],
+      "uk_own": [],
+      "text_uk2": "Ним більше не користуються."
+    },
+    {
+      "n": 72,
+      "text_sv": "Titta.",
+      "text_en": "",
+      "text_uk": "Дивитися.",
+      "bytes": [
+        1885248,
+        1918368
+      ],
+      "uk_own": [],
+      "text_uk2": "Дивись."
+    },
+    {
+      "n": 73,
+      "text_sv": "Här har det slagits svenska rekord, i löpning och längdhopp och höjdhopp och allt vad det är.",
+      "text_en": "",
+      "text_uk": "Här har det бити шведський рекорд, i біг och стрибок у довжину och стрибок у висоту och allt що det är.",
+      "bytes": [
+        1918368,
+        1987776
+      ],
+      "uk_own": [
+        {
+          "sv": "rekord",
+          "uk": "рекорд"
+        },
+        {
+          "sv": "löpning",
+          "uk": "біг"
+        },
+        {
+          "sv": "längdhopp",
+          "uk": "стрибок у довжину"
+        },
+        {
+          "sv": "höjdhopp",
+          "uk": "стрибок у висоту"
+        }
+      ],
+      "text_uk2": "Тут встановлювали шведські рекорди, у бігу, стрибках у довжину, стрибках у висоту і в усьому такому."
+    },
+    {
+      "n": 74,
+      "text_sv": "Det där är pansarvagnar.",
+      "text_en": "",
+      "text_uk": "Det där är танк.",
+      "bytes": [
+        1987776,
+        2037456
+      ],
+      "uk_own": [
+        {
+          "sv": "pansarvagnar",
+          "uk": "танк"
+        }
+      ],
+      "text_uk2": "Он там бронемашини."
+    },
+    {
+      "n": 75,
+      "text_sv": "De är inte aktiva.",
+      "text_en": "",
+      "text_uk": "De är inte діючий.",
+      "bytes": [
+        2037456,
+        2054304
+      ],
+      "uk_own": [
+        {
+          "sv": "aktiva",
+          "uk": "діючий"
+        }
+      ],
+      "text_uk2": "Вони не діючі."
+    },
+    {
+      "n": 76,
+      "text_sv": "Det är inte krig här.",
+      "text_en": "",
+      "text_uk": "Det är inte війна här.",
+      "bytes": [
+        2054304,
+        2075472
+      ],
+      "uk_own": [
+        {
+          "sv": "krig",
+          "uk": "війна"
+        }
+      ],
+      "text_uk2": "Тут немає війни."
+    },
+    {
+      "n": 77,
+      "text_sv": "Men det är ett museum där.",
+      "text_en": "",
+      "text_uk": "Men det är ett музей där.",
+      "bytes": [
+        2075472,
+        2100672
+      ],
+      "uk_own": [
+        {
+          "sv": "museum",
+          "uk": "музей"
+        }
+      ],
+      "text_uk2": "Але там музей."
+    },
+    {
+      "n": 78,
+      "text_sv": "På det här fältet här så är det ibland festivaler.",
+      "text_en": "",
+      "text_uk": "På det här поле här så är det іноді фестиваль.",
+      "bytes": [
+        2100672,
+        2157120
+      ],
+      "uk_own": [
+        {
+          "sv": "fältet",
+          "uk": "поле"
+        },
+        {
+          "sv": "festivaler",
+          "uk": "фестиваль"
+        }
+      ],
+      "text_uk2": "На цьому полі іноді бувають фестивалі."
+    },
+    {
+      "n": 79,
+      "text_sv": "Musikfestival, till exempel.",
+      "text_en": "",
+      "text_uk": "Musikfestival, till наприклад.",
+      "bytes": [
+        2157120,
+        2170368
+      ],
+      "uk_own": [],
+      "text_uk2": "Наприклад, музичний фестиваль."
+    },
+    {
+      "n": 80,
+      "text_sv": "Eller så kan det vara cirkus,.",
+      "text_en": "",
+      "text_uk": "Eller så kan det бути цирк,.",
+      "bytes": [
+        2170368,
+        2183616
+      ],
+      "uk_own": [
+        {
+          "sv": "cirkus",
+          "uk": "цирк"
+        }
+      ],
+      "text_uk2": "Або це може бути цирк."
+    },
+    {
+      "n": 81,
+      "text_sv": "Om det kommer en cirkus till stan, då brukar de vara där.",
+      "text_en": "",
+      "text_uk": "Om det приходити en цирк till місто, då зазвичай (робити) de бути där.",
+      "bytes": [
+        2183616,
+        2220048
+      ],
+      "uk_own": [
+        {
+          "sv": "cirkus",
+          "uk": "цирк"
+        },
+        {
+          "sv": "stan",
+          "uk": "місто"
+        },
+        {
+          "sv": "brukar",
+          "uk": "зазвичай (робити)"
+        }
+      ],
+      "text_uk2": "Якщо до міста приїжджає цирк, то він зазвичай розташовується там."
+    },
+    {
+      "n": 82,
+      "text_sv": "Jag vet inte hur det känns att titta på den här videon.",
+      "text_en": "",
+      "text_uk": "Jag знати inte як det відчувати att дивитися på den här відео.",
+      "bytes": [
+        2220048,
+        2262816
+      ],
+      "uk_own": [
+        {
+          "sv": "videon",
+          "uk": "відео"
+        }
+      ],
+      "text_uk2": "Не знаю, як воно — дивитися це відео."
+    },
+    {
+      "n": 83,
+      "text_sv": "Det är första gången jag har min GoPro-kamera här på hjälmen, liksom.",
+      "text_en": "",
+      "text_uk": "Det är перший раз jag har min GoPro-kamera här på шолом, ніби.",
+      "bytes": [
+        2262816,
+        2307600
+      ],
+      "uk_own": [
+        {
+          "sv": "hjälmen",
+          "uk": "шолом"
+        },
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        }
+      ],
+      "text_uk2": "Це перший раз, коли моя камера GoPro тут, на шоломі, так би мовити."
+    },
+    {
+      "n": 84,
+      "text_sv": "Jag har alltid haft den på bröstet här nere annars.",
+      "text_en": "",
+      "text_uk": "Jag har завжди мати den på груди här внизу зазвичай.",
+      "bytes": [
+        2307600,
+        2340144
+      ],
+      "uk_own": [
+        {
+          "sv": "bröstet",
+          "uk": "груди"
+        },
+        {
+          "sv": "nere",
+          "uk": "внизу"
+        },
+        {
+          "sv": "annars",
+          "uk": "зазвичай"
+        }
+      ],
+      "text_uk2": "Зазвичай я завжди тримав її тут, унизу, на грудях."
+    },
+    {
+      "n": 85,
+      "text_sv": "Jag har heller ingen aning om hur ljudet är just nu.",
+      "text_en": "",
+      "text_uk": "Jag har теж ingen уявлення om як звук är саме nu.",
+      "bytes": [
+        2340144,
+        2358864
+      ],
+      "uk_own": [
+        {
+          "sv": "aning",
+          "uk": "уявлення"
+        },
+        {
+          "sv": "ljudet",
+          "uk": "звук"
+        }
+      ],
+      "text_uk2": "Я також зовсім не знаю, який зараз звук."
+    },
+    {
+      "n": 86,
+      "text_sv": "Det kan jag liksom inte veta.",
+      "text_en": "",
+      "text_uk": "Det kan jag ніби inte знати.",
+      "bytes": [
+        2358864,
+        2373264
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        }
+      ],
+      "text_uk2": "Цього я, так би мовити, знати не можу."
+    },
+    {
+      "n": 87,
+      "text_sv": "Jag brukar vara ett kontroll-freak annars när det kommer till att ha hand om mitt eget ljud och sådär.",
+      "text_en": "",
+      "text_uk": "Jag зазвичай (робити) бути ett фанат контролю взагалі när det kommer till att ha hand om mitt власний звук och sådär.",
+      "bytes": [
+        2373264,
+        2432304
+      ],
+      "uk_own": [
+        {
+          "sv": "brukar",
+          "uk": "зазвичай (робити)"
+        },
+        {
+          "sv": "kontroll-freak",
+          "uk": "фанат контролю"
+        },
+        {
+          "sv": "annars",
+          "uk": "взагалі"
+        },
+        {
+          "sv": "eget",
+          "uk": "власний"
+        },
+        {
+          "sv": "ljud",
+          "uk": "звук"
+        }
+      ],
+      "text_uk2": "Зазвичай я буваю тим ще контрол-фріком, коли йдеться про те, щоб дбати про власний звук і таке інше."
+    },
+    {
+      "n": 88,
+      "text_sv": "Men här...",
+      "text_en": "",
+      "text_uk": "Men här...",
+      "bytes": [
+        2432304,
+        2442240
+      ],
+      "uk_own": [],
+      "text_uk2": "Але тут..."
+    },
+    {
+      "n": 89,
+      "text_sv": "Här är det omöjligt.",
+      "text_en": "",
+      "text_uk": "Här är det неможливий.",
+      "bytes": [
+        2442240,
+        2456928
+      ],
+      "uk_own": [
+        {
+          "sv": "omöjligt",
+          "uk": "неможливий"
+        }
+      ],
+      "text_uk2": "Тут це неможливо."
+    },
+    {
+      "n": 90,
+      "text_sv": "Det är bara att göra i ordning så gott man kan med sin GoPro och en liten mikrofon som går upp i hjälmen, och sen hoppas på det bästa.",
+      "text_en": "",
+      "text_uk": "Det är bara att göra i ordning så gott man kan med sin GoPro och en маленький мікрофон som підніматися upp i шолом, och sen сподіватися på det кращий.",
+      "bytes": [
+        2456928,
+        2519856
+      ],
+      "uk_own": [
+        {
+          "sv": "mikrofon",
+          "uk": "мікрофон"
+        },
+        {
+          "sv": "hjälmen",
+          "uk": "шолом"
+        }
+      ],
+      "text_uk2": "Лишається тільки якнайкраще все підготувати зі своєю GoPro і маленьким мікрофоном, який заходить у шолом, а потім сподіватися на краще."
+    },
+    {
+      "n": 91,
+      "text_sv": "Men det har hänt flera gånger, att jag kommer hem och märker att det fattas material, eller att jag inte kan använda materialet därför att det filmar åt fel håll, eller därför att mikrofonen inte tog upp något ljud.",
+      "text_en": "",
+      "text_uk": "Men det har траплятися кілька раз, att jag приходити додому och помічати att det бракувати матеріал, eller att jag inte kan використовувати матеріал тому що att det знімати åt неправильний бік, eller тому att мікрофон inte tog upp något звук.",
+      "bytes": [
+        2519856,
+        2636640
+      ],
+      "uk_own": [
+        {
+          "sv": "hänt",
+          "uk": "траплятися"
+        },
+        {
+          "sv": "fattas",
+          "uk": "бракувати"
+        },
+        {
+          "sv": "material",
+          "uk": "матеріал"
+        },
+        {
+          "sv": "materialet",
+          "uk": "матеріал"
+        },
+        {
+          "sv": "filmar",
+          "uk": "знімати"
+        },
+        {
+          "sv": "håll",
+          "uk": "бік"
+        },
+        {
+          "sv": "mikrofonen",
+          "uk": "мікрофон"
+        },
+        {
+          "sv": "ljud",
+          "uk": "звук"
+        }
+      ],
+      "text_uk2": "Але вже кілька разів траплялося, що я приїжджаю додому й помічаю, що матеріалу бракує, або що я не можу використати матеріал, бо камера знімала не в той бік, або тому, що мікрофон не записав жодного звуку."
+    },
+    {
+      "n": 92,
+      "text_sv": "Så, man håller tummarna och...",
+      "text_en": "",
+      "text_uk": "Så, man тримати кулаки tummarna och...",
+      "bytes": [
+        2636640,
+        2663280
+      ],
+      "uk_own": [
+        {
+          "sv": "håller",
+          "uk": "тримати кулаки"
+        }
+      ],
+      "text_uk2": "Тож тримаємо кулаки і..."
+    },
+    {
+      "n": 93,
+      "text_sv": "Fingers crossed, det var därför jag gjorde så.",
+      "text_en": "",
+      "text_uk": "Тримати кулаки crossed, det var тому jag робити så.",
+      "bytes": [
+        2663280,
+        2671056
+      ],
+      "uk_own": [
+        {
+          "sv": "Fingers",
+          "uk": "тримати кулаки"
+        }
+      ],
+      "text_uk2": "Тримаємо кулаки — ось чому я так зробив."
+    },
+    {
+      "n": 94,
+      "text_sv": "Man håller tummarna och hoppas på det bästa.",
+      "text_en": "",
+      "text_uk": "Man тримати кулаки tummarna och сподіватися på det кращий.",
+      "bytes": [
+        2671056,
+        2684592
+      ],
+      "uk_own": [
+        {
+          "sv": "håller",
+          "uk": "тримати кулаки"
+        }
+      ],
+      "text_uk2": "Тримаємо кулаки й сподіваємося на краще."
+    },
+    {
+      "n": 95,
+      "text_sv": "Här ska vi åka ner snart, tror jag.",
+      "text_en": "",
+      "text_uk": "Här ska vi їхати вниз snart, вважати jag.",
+      "bytes": [
+        2684592,
+        2725200
+      ],
+      "uk_own": [
+        {
+          "sv": "åka",
+          "uk": "їхати"
+        }
+      ],
+      "text_uk2": "Тут ми скоро поїдемо вниз, думаю."
+    },
+    {
+      "n": 96,
+      "text_sv": "Svänga höger.",
+      "text_en": "",
+      "text_uk": "Повертати праворуч.",
+      "bytes": [
+        2725200,
+        2731968
+      ],
+      "uk_own": [
+        {
+          "sv": "Svänga",
+          "uk": "повертати"
+        },
+        {
+          "sv": "höger",
+          "uk": "праворуч"
+        }
+      ],
+      "text_uk2": "Повернемо праворуч."
+    },
+    {
+      "n": 97,
+      "text_sv": "Den kommer plötsligt, den här svängen.",
+      "text_en": "",
+      "text_uk": "Den приходити раптом, den här поворот.",
+      "bytes": [
+        2731968,
+        2767680
+      ],
+      "uk_own": [
+        {
+          "sv": "svängen",
+          "uk": "поворот"
+        }
+      ],
+      "text_uk2": "Цей поворот з'являється раптово."
+    },
+    {
+      "n": 98,
+      "text_sv": "Så vi är lite med på det, på bromsen.",
+      "text_en": "",
+      "text_uk": "Så vi är lite med på det, på гальмо.",
+      "bytes": [
+        2767680,
+        2795328
+      ],
+      "uk_own": [
+        {
+          "sv": "bromsen",
+          "uk": "гальмо"
+        }
+      ],
+      "text_uk2": "Тож ми трохи пригальмовуємо."
+    },
+    {
+      "n": 99,
+      "text_sv": "Ja, det går att bromsa på den här också.",
+      "text_en": "",
+      "text_uk": "Так, det går att гальмувати på den här också.",
+      "bytes": [
+        2795328,
+        2815488
+      ],
+      "uk_own": [
+        {
+          "sv": "bromsa",
+          "uk": "гальмувати"
+        }
+      ],
+      "text_uk2": "Так, на цьому теж можна гальмувати."
+    },
+    {
+      "n": 100,
+      "text_sv": "Alltså, vilken underbar dag.",
+      "text_en": "",
+      "text_uk": "Ну, який чудовий день.",
+      "bytes": [
+        2815488,
+        2847168
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "ну"
+        },
+        {
+          "sv": "underbar",
+          "uk": "чудовий"
+        }
+      ],
+      "text_uk2": "Ну й чудовий же день."
+    },
+    {
+      "n": 101,
+      "text_sv": "Vilket väder!",
+      "text_en": "",
+      "text_uk": "Який погода!",
+      "bytes": [
+        2847168,
+        2851488
+      ],
+      "uk_own": [],
+      "text_uk2": "Яка погода!"
+    },
+    {
+      "n": 102,
+      "text_sv": "Jag blir också lite vårallergisk, som du kanske hör, men...",
+      "text_en": "",
+      "text_uk": "Jag blir också lite з весняною алергією, som du можливо чути, men...",
+      "bytes": [
+        2851488,
+        2881584
+      ],
+      "uk_own": [
+        {
+          "sv": "vårallergisk",
+          "uk": "з весняною алергією"
+        }
+      ],
+      "text_uk2": "У мене теж трохи весняна алергія, як ти, можливо, чуєш, але..."
+    },
+    {
+      "n": 103,
+      "text_sv": "det får det vara värt.",
+      "text_en": "",
+      "text_uk": "det får det бути вартий.",
+      "bytes": [
+        2881584,
+        2900592
+      ],
+      "uk_own": [
+        {
+          "sv": "värt",
+          "uk": "вартий"
+        }
+      ],
+      "text_uk2": "воно того варте."
+    },
+    {
+      "n": 104,
+      "text_sv": "Nu är vi uppe på en stadsdel som heter Kronoparken, i Karlstad.",
+      "text_en": "",
+      "text_uk": "Nu är vi нагорі på en район міста som зватися Kronoparken, i Karlstad.",
+      "bytes": [
+        2900592,
+        2946384
+      ],
+      "uk_own": [
+        {
+          "sv": "uppe",
+          "uk": "нагорі"
+        },
+        {
+          "sv": "stadsdel",
+          "uk": "район міста"
+        }
+      ],
+      "text_uk2": "Тепер ми піднялися в район, який називається Крунупаркен, у Карлстаді."
+    },
+    {
+      "n": 105,
+      "text_sv": "Och här är jag jätteofta därför att Karlstad Universitet ligger här framme, och en byggnad som heter Innovation Park ligger här också.",
+      "text_en": "",
+      "text_uk": "Och här är jag дуже часто тому що att Karlstad Університет розташовуватися här попереду, och en будівля som зватися Інновейшн Парк розташовуватися här också.",
+      "bytes": [
+        2946384,
+        3018528
+      ],
+      "uk_own": [
+        {
+          "sv": "jätteofta",
+          "uk": "дуже часто"
+        },
+        {
+          "sv": "Universitet",
+          "uk": "університет"
+        },
+        {
+          "sv": "ligger",
+          "uk": "розташовуватися"
+        },
+        {
+          "sv": "framme",
+          "uk": "попереду"
+        },
+        {
+          "sv": "byggnad",
+          "uk": "будівля"
+        },
+        {
+          "sv": "Innovation",
+          "uk": "Інновейшн"
+        },
+        {
+          "sv": "Park",
+          "uk": "Парк"
+        },
+        {
+          "sv": "ligger",
+          "uk": "розташовуватися"
+        }
+      ],
+      "text_uk2": "І тут я буваю дуже часто, бо попереду розташований Університет Карлстада, і будівля, яка називається Innovation Park, теж тут."
+    },
+    {
+      "n": 106,
+      "text_sv": "Där har jag också jobbat, till och från med olika projekt och olika företag, de senaste nio åren nästan.",
+      "text_en": "",
+      "text_uk": "Där har jag också працювати, till och från med різний проєкт och різний компанія, de senaste дев'ять рік nästan.",
+      "bytes": [
+        3018528,
+        3077136
+      ],
+      "uk_own": [
+        {
+          "sv": "projekt",
+          "uk": "проєкт"
+        }
+      ],
+      "text_uk2": "Там я теж працював, час від часу, над різними проєктами й у різних компаніях, майже останні дев'ять років."
+    },
+    {
+      "n": 107,
+      "text_sv": "I olika utsträckning.",
+      "text_en": "",
+      "text_uk": "I різний міра.",
+      "bytes": [
+        3077136,
+        3093552
+      ],
+      "uk_own": [
+        {
+          "sv": "utsträckning",
+          "uk": "міра"
+        }
+      ],
+      "text_uk2": "У різному обсязі."
+    },
+    {
+      "n": 108,
+      "text_sv": "I olika grad.",
+      "text_en": "",
+      "text_uk": "I різний ступінь.",
+      "bytes": [
+        3093552,
+        3101616
+      ],
+      "uk_own": [
+        {
+          "sv": "grad",
+          "uk": "ступінь"
+        }
+      ],
+      "text_uk2": "У різній мірі."
+    },
+    {
+      "n": 109,
+      "text_sv": "Här finns det något som heter Fritidsbanken.",
+      "text_en": "",
+      "text_uk": "Här finns det något som зватися Fritidsbanken.",
+      "bytes": [
+        3101616,
+        3123648
+      ],
+      "uk_own": [],
+      "text_uk2": "Тут є дещо, що називається Fritidsbanken."
+    },
+    {
+      "n": 110,
+      "text_sv": "Det kan jag rekommendera, om man är i Sverige.",
+      "text_en": "",
+      "text_uk": "Det kan jag рекомендувати, om man är i Швеція.",
+      "bytes": [
+        3123648,
+        3137184
+      ],
+      "uk_own": [
+        {
+          "sv": "rekommendera",
+          "uk": "рекомендувати"
+        }
+      ],
+      "text_uk2": "Можу це порадити, якщо ви у Швеції."
+    },
+    {
+      "n": 111,
+      "text_sv": "Där får man låna gratis fritidsutrustning.",
+      "text_en": "",
+      "text_uk": "Där får man позичати безкоштовно спорядження для дозвілля.",
+      "bytes": [
+        3137184,
+        3153456
+      ],
+      "uk_own": [
+        {
+          "sv": "låna",
+          "uk": "позичати"
+        },
+        {
+          "sv": "fritidsutrustning",
+          "uk": "спорядження для дозвілля"
+        }
+      ],
+      "text_uk2": "Там можна безкоштовно взяти напрокат спорядження для дозвілля."
+    },
+    {
+      "n": 112,
+      "text_sv": "Hockeyklubbor.",
+      "text_en": "",
+      "text_uk": "Hockeyklubbor.",
+      "bytes": [
+        3153456,
+        3161664
+      ],
+      "uk_own": [],
+      "text_uk2": "Хокейні ключки."
+    },
+    {
+      "n": 113,
+      "text_sv": "Golfklubbor.",
+      "text_en": "",
+      "text_uk": "Golfklubbor.",
+      "bytes": [
+        3161664,
+        3164112
+      ],
+      "uk_own": [],
+      "text_uk2": "Ключки для гольфу."
+    },
+    {
+      "n": 114,
+      "text_sv": "Skidor.",
+      "text_en": "",
+      "text_uk": "Лижі.",
+      "bytes": [
+        3164112,
+        3170016
+      ],
+      "uk_own": [
+        {
+          "sv": "Skidor",
+          "uk": "лижі"
+        }
+      ],
+      "text_uk2": "Лижі."
+    },
+    {
+      "n": 115,
+      "text_sv": "Snowboard.",
+      "text_en": "",
+      "text_uk": "Snowboard.",
+      "bytes": [
+        3170016,
+        3177072
+      ],
+      "uk_own": [],
+      "text_uk2": "Сноуборд."
+    },
+    {
+      "n": 116,
+      "text_sv": "Skateboard.",
+      "text_en": "",
+      "text_uk": "Skateboard.",
+      "bytes": [
+        3177072,
+        3193776
+      ],
+      "uk_own": [],
+      "text_uk2": "Скейтборд."
+    },
+    {
+      "n": 117,
+      "text_sv": "Gratis.",
+      "text_en": "",
+      "text_uk": "Безкоштовно.",
+      "bytes": [
+        3193776,
+        3196512
+      ],
+      "uk_own": [],
+      "text_uk2": "Безкоштовно."
+    },
+    {
+      "n": 118,
+      "text_sv": "Bara att låna.",
+      "text_en": "",
+      "text_uk": "Bara att позичати.",
+      "bytes": [
+        3196512,
+        3202272
+      ],
+      "uk_own": [
+        {
+          "sv": "låna",
+          "uk": "позичати"
+        }
+      ],
+      "text_uk2": "Просто бери напрокат."
+    },
+    {
+      "n": 119,
+      "text_sv": "Man kan låna i liksom två veckor, och sen lämnar man tillbaka.",
+      "text_en": "",
+      "text_uk": "Man kan позичати i ніби два тиждень, och sen повертати man tillbaka.",
+      "bytes": [
+        3202272,
+        3228480
+      ],
+      "uk_own": [
+        {
+          "sv": "låna",
+          "uk": "позичати"
+        },
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        }
+      ],
+      "text_uk2": "Можна взяти, скажімо, на два тижні, а потім повернути."
+    },
+    {
+      "n": 120,
+      "text_sv": "Gratis.",
+      "text_en": "",
+      "text_uk": "Безкоштовно.",
+      "bytes": [
+        3228480,
+        3233232
+      ],
+      "uk_own": [],
+      "text_uk2": "Безкоштовно."
+    },
+    {
+      "n": 121,
+      "text_sv": "Kostar ingenting.",
+      "text_en": "",
+      "text_uk": "Коштувати ніщо.",
+      "bytes": [
+        3233232,
+        3237984
+      ],
+      "uk_own": [
+        {
+          "sv": "Kostar",
+          "uk": "коштувати"
+        }
+      ],
+      "text_uk2": "Нічого не коштує."
+    },
+    {
+      "n": 122,
+      "text_sv": "Här är Innovation Park.",
+      "text_en": "",
+      "text_uk": "Här är Інновейшн Парк.",
+      "bytes": [
+        3237984,
+        3255552
+      ],
+      "uk_own": [
+        {
+          "sv": "Innovation",
+          "uk": "Інновейшн"
+        },
+        {
+          "sv": "Park",
+          "uk": "Парк"
+        }
+      ],
+      "text_uk2": "Ось Innovation Park."
+    },
+    {
+      "n": 123,
+      "text_sv": "Här är universitetet.",
+      "text_en": "",
+      "text_uk": "Här är університет.",
+      "bytes": [
+        3255552,
+        3261024
+      ],
+      "uk_own": [
+        {
+          "sv": "universitetet",
+          "uk": "університет"
+        }
+      ],
+      "text_uk2": "Ось університет."
+    },
+    {
+      "n": 124,
+      "text_sv": "Där går studenter som redan nu har börjat dricka öl.",
+      "text_en": "",
+      "text_uk": "Där йти студент som redan nu har починати пити пиво.",
+      "bytes": [
+        3261024,
+        3282624
+      ],
+      "uk_own": [
+        {
+          "sv": "studenter",
+          "uk": "студент"
+        },
+        {
+          "sv": "dricka",
+          "uk": "пити"
+        },
+        {
+          "sv": "öl",
+          "uk": "пиво"
+        }
+      ],
+      "text_uk2": "Там ідуть студенти, які вже зараз почали пити пиво."
+    },
+    {
+      "n": 125,
+      "text_sv": "Klockan är ju ändå 12 på dagen, så det är väl rimligt.",
+      "text_en": "",
+      "text_uk": "Година är адже все-таки 12 på удень, så det är мабуть rimligt.",
+      "bytes": [
+        3282624,
+        3313008
+      ],
+      "uk_own": [
+        {
+          "sv": "väl",
+          "uk": "мабуть"
+        }
+      ],
+      "text_uk2": "Зараз усе ж 12 година дня, тож це, мабуть, нормально."
+    },
+    {
+      "n": 126,
+      "text_sv": "Här har de också börjat förfesta.",
+      "text_en": "",
+      "text_uk": "Här har de också починати розігріватися перед вечіркою.",
+      "bytes": [
+        3313008,
+        3323376
+      ],
+      "uk_own": [
+        {
+          "sv": "förfesta",
+          "uk": "розігріватися перед вечіркою"
+        }
+      ],
+      "text_uk2": "Тут вони теж уже почали розігріватися перед вечіркою."
+    },
+    {
+      "n": 127,
+      "text_sv": "Hoppas ni orkar hela kvällen.",
+      "text_en": "",
+      "text_uk": "Сподіватися ni мати сили цілий вечір.",
+      "bytes": [
+        3323376,
+        3344256
+      ],
+      "uk_own": [
+        {
+          "sv": "orkar",
+          "uk": "мати сили"
+        }
+      ],
+      "text_uk2": "Сподіваюся, ви витримаєте весь вечір."
+    },
+    {
+      "n": 128,
+      "text_sv": "Jag ska åka dit bort och titta lite grann, därför att jag tror att det kommer att vara en liten festlighet här borta ikväll.",
+      "text_en": "",
+      "text_uk": "Jag ska поїхати туди bort och дивитися lite трішки, тому att jag вважати att det допоміжне майбутнього att бути en маленький святкування här borta сьогодні ввечері.",
+      "bytes": [
+        3344256,
+        3415248
+      ],
+      "uk_own": [
+        {
+          "sv": "åka",
+          "uk": "поїхати"
+        },
+        {
+          "sv": "dit",
+          "uk": "туди"
+        },
+        {
+          "sv": "grann",
+          "uk": "трішки"
+        },
+        {
+          "sv": "festlighet",
+          "uk": "святкування"
+        },
+        {
+          "sv": "ikväll",
+          "uk": "сьогодні ввечері"
+        }
+      ],
+      "text_uk2": "Я поїду туди й трохи подивлюся, бо думаю, що сьогодні ввечері там буде невелике святкування."
+    },
+    {
+      "n": 129,
+      "text_sv": "Kul att se om det redan har börjat tycker jag.",
+      "text_en": "",
+      "text_uk": "Веселий att дивитися om det redan har починати думати jag.",
+      "bytes": [
+        3415248,
+        3431808
+      ],
+      "uk_own": [],
+      "text_uk2": "Цікаво подивитися, чи воно вже почалося, як на мене."
+    },
+    {
+      "n": 130,
+      "text_sv": "Här är själva universitetet för övrigt.",
+      "text_en": "",
+      "text_uk": "Här är сам університет för до речі.",
+      "bytes": [
+        3431808,
+        3449664
+      ],
+      "uk_own": [
+        {
+          "sv": "universitetet",
+          "uk": "університет"
+        },
+        {
+          "sv": "övrigt",
+          "uk": "до речі"
+        }
+      ],
+      "text_uk2": "Ось, до речі, сам університет."
+    },
+    {
+      "n": 131,
+      "text_sv": "Oj, vad tidigt jag växlade där.",
+      "text_en": "",
+      "text_uk": "Ой, vad рано jag перемикати передачу där.",
+      "bytes": [
+        3449664,
+        3458448
+      ],
+      "uk_own": [
+        {
+          "sv": "Oj",
+          "uk": "ой"
+        },
+        {
+          "sv": "växlade",
+          "uk": "перемикати передачу"
+        }
+      ],
+      "text_uk2": "Ой, як рано я там перемкнув передачу."
+    },
+    {
+      "n": 132,
+      "text_sv": "Tur att jag inte fick motorstopp.",
+      "text_en": "",
+      "text_uk": "Щастя att jag inte отримувати зупинка двигуна.",
+      "bytes": [
+        3458448,
+        3477888
+      ],
+      "uk_own": [
+        {
+          "sv": "Tur",
+          "uk": "щастя"
+        },
+        {
+          "sv": "motorstopp",
+          "uk": "зупинка двигуна"
+        }
+      ],
+      "text_uk2": "Добре, що двигун не заглух."
+    },
+    {
+      "n": 133,
+      "text_sv": "Det hade varit pinsamt här vid universitetet.",
+      "text_en": "",
+      "text_uk": "Det hade varit соромний här vid університет.",
+      "bytes": [
+        3477888,
+        3490128
+      ],
+      "uk_own": [
+        {
+          "sv": "pinsamt",
+          "uk": "соромний"
+        },
+        {
+          "sv": "universitetet",
+          "uk": "університет"
+        }
+      ],
+      "text_uk2": "Це було б ніяково тут, біля університету."
+    },
+    {
+      "n": 134,
+      "text_sv": "Här kommer en hund.",
+      "text_en": "",
+      "text_uk": "Här приходити en собака.",
+      "bytes": [
+        3490128,
+        3495456
+      ],
+      "uk_own": [
+        {
+          "sv": "hund",
+          "uk": "собака"
+        }
+      ],
+      "text_uk2": "Ось іде собака."
+    },
+    {
+      "n": 135,
+      "text_sv": "Då tar vi det lugnt.",
+      "text_en": "",
+      "text_uk": "Då бути обережним vi det lugnt.",
+      "bytes": [
+        3495456,
+        3500352
+      ],
+      "uk_own": [],
+      "text_uk2": "Тож будьмо спокійні."
+    },
+    {
+      "n": 136,
+      "text_sv": "Inte skrämma.",
+      "text_en": "",
+      "text_uk": "Inte лякати.",
+      "bytes": [
+        3500352,
+        3508560
+      ],
+      "uk_own": [
+        {
+          "sv": "skrämma",
+          "uk": "лякати"
+        }
+      ],
+      "text_uk2": "Не лякати."
+    },
+    {
+      "n": 137,
+      "text_sv": "Och ett barn som sover.",
+      "text_en": "",
+      "text_uk": "Och ett дитина som спати.",
+      "bytes": [
+        3508560,
+        3521088
+      ],
+      "uk_own": [
+        {
+          "sv": "barn",
+          "uk": "дитина"
+        },
+        {
+          "sv": "sover",
+          "uk": "спати"
+        }
+      ],
+      "text_uk2": "І дитина, яка спить."
+    },
+    {
+      "n": 138,
+      "text_sv": "Här uppe har jag bott, för övrigt, i en lägenhet.",
+      "text_en": "",
+      "text_uk": "Här нагорі har jag жити, för до речі, i en квартира.",
+      "bytes": [
+        3521088,
+        3537360
+      ],
+      "uk_own": [
+        {
+          "sv": "uppe",
+          "uk": "нагорі"
+        },
+        {
+          "sv": "övrigt",
+          "uk": "до речі"
+        },
+        {
+          "sv": "lägenhet",
+          "uk": "квартира"
+        }
+      ],
+      "text_uk2": "Тут, до речі, я колись жив, у квартирі."
+    },
+    {
+      "n": 139,
+      "text_sv": "Det var en annan tid.",
+      "text_en": "",
+      "text_uk": "Det var en інший час.",
+      "bytes": [
+        3537360,
+        3559248
+      ],
+      "uk_own": [],
+      "text_uk2": "То був інший час."
+    },
+    {
+      "n": 140,
+      "text_sv": "Här tror jag vi gör en U-sväng, helt enkelt.",
+      "text_en": "",
+      "text_uk": "Här вважати jag vi робити en U-sväng, просто enkelt.",
+      "bytes": [
+        3559248,
+        3574080
+      ],
+      "uk_own": [],
+      "text_uk2": "Тут, думаю, ми просто розвернемося."
+    },
+    {
+      "n": 141,
+      "text_sv": "Såhär ser det ut mina vänner.",
+      "text_en": "",
+      "text_uk": "Såhär виглядати det ut mina друг.",
+      "bytes": [
+        3574080,
+        3589200
+      ],
+      "uk_own": [
+        {
+          "sv": "vänner",
+          "uk": "друг"
+        }
+      ],
+      "text_uk2": "Ось так це виглядає, друзі мої."
+    },
+    {
+      "n": 142,
+      "text_sv": "Här har jag hållt många lektioner.",
+      "text_en": "",
+      "text_uk": "Här har jag проводити багато заняття.",
+      "bytes": [
+        3589200,
+        3621456
+      ],
+      "uk_own": [
+        {
+          "sv": "hållt",
+          "uk": "проводити"
+        },
+        {
+          "sv": "lektioner",
+          "uk": "заняття"
+        }
+      ],
+      "text_uk2": "Тут я провів багато уроків."
+    },
+    {
+      "n": 143,
+      "text_sv": "Och också gått på många lektioner.",
+      "text_en": "",
+      "text_uk": "Och också відвідувати på багато заняття.",
+      "bytes": [
+        3621456,
+        3643344
+      ],
+      "uk_own": [
+        {
+          "sv": "lektioner",
+          "uk": "заняття"
+        }
+      ],
+      "text_uk2": "І також відвідав багато уроків."
+    },
+    {
+      "n": 144,
+      "text_sv": "Jag har ju pluggat här, och jag föreläser här ibland.",
+      "text_en": "",
+      "text_uk": "Jag har адже вчитися här, och jag читати лекції här іноді.",
+      "bytes": [
+        3643344,
+        3673584
+      ],
+      "uk_own": [
+        {
+          "sv": "pluggat",
+          "uk": "вчитися"
+        },
+        {
+          "sv": "föreläser",
+          "uk": "читати лекції"
+        }
+      ],
+      "text_uk2": "Я ж тут навчався, і іноді я тут читаю лекції."
+    },
+    {
+      "n": 145,
+      "text_sv": "\"Vem bryr sig?\", undrar du, och det gör faktiskt jag med.",
+      "text_en": "",
+      "text_uk": "\"Хто перейматися sig?\", цікавитися du, och det gör насправді jag med.",
+      "bytes": [
+        3673584,
+        3707712
+      ],
+      "uk_own": [
+        {
+          "sv": "bryr",
+          "uk": "перейматися"
+        },
+        {
+          "sv": "undrar",
+          "uk": "цікавитися"
+        }
+      ],
+      "text_uk2": "«Кого це хвилює?», спитаєш ти, і мене, власне, теж."
+    },
+    {
+      "n": 146,
+      "text_sv": "Men vad ska jag prata om då?",
+      "text_en": "",
+      "text_uk": "Men що ska jag розмовляти om då?",
+      "bytes": [
+        3707712,
+        3720672
+      ],
+      "uk_own": [],
+      "text_uk2": "Але про що ж мені тоді говорити?"
+    },
+    {
+      "n": 147,
+      "text_sv": "Vad ska jag prata om?",
+      "text_en": "",
+      "text_uk": "Що ska jag розмовляти om?",
+      "bytes": [
+        3720672,
+        3727728
+      ],
+      "uk_own": [],
+      "text_uk2": "Про що мені говорити?"
+    },
+    {
+      "n": 148,
+      "text_sv": "Det är väl som det är?",
+      "text_en": "",
+      "text_uk": "Det är мабуть som det är?",
+      "bytes": [
+        3727728,
+        3754512
+      ],
+      "uk_own": [
+        {
+          "sv": "väl",
+          "uk": "мабуть"
+        }
+      ],
+      "text_uk2": "Мабуть, як є, так і є?"
+    },
+    {
+      "n": 149,
+      "text_sv": "Kan vi bara glida här kanske.",
+      "text_en": "",
+      "text_uk": "Kan vi bara ковзати här можливо.",
+      "bytes": [
+        3754512,
+        3782880
+      ],
+      "uk_own": [
+        {
+          "sv": "glida",
+          "uk": "ковзати"
+        }
+      ],
+      "text_uk2": "Може, просто покотимося тут?"
+    },
+    {
+      "n": 150,
+      "text_sv": "Inte sätta ner foten.",
+      "text_en": "",
+      "text_uk": "Inte класти вниз нога.",
+      "bytes": [
+        3782880,
+        3790944
+      ],
+      "uk_own": [
+        {
+          "sv": "foten",
+          "uk": "нога"
+        }
+      ],
+      "text_uk2": "Не ставити ногу на землю."
+    },
+    {
+      "n": 151,
+      "text_sv": "Här luktade det cigarett, kan jag säga.",
+      "text_en": "",
+      "text_uk": "Här пахнути det цигарка, kan jag казати.",
+      "bytes": [
+        3790944,
+        3822336
+      ],
+      "uk_own": [
+        {
+          "sv": "luktade",
+          "uk": "пахнути"
+        },
+        {
+          "sv": "cigarett",
+          "uk": "цигарка"
+        }
+      ],
+      "text_uk2": "Тут пахло сигаретою, можу сказати."
+    },
+    {
+      "n": 152,
+      "text_sv": "Nu ska vi se, om vi kan få en vink.",
+      "text_en": "",
+      "text_uk": "Nu ska vi дивитися, om vi kan отримувати en помах рукою.",
+      "bytes": [
+        3822336,
+        3858480
+      ],
+      "uk_own": [
+        {
+          "sv": "vink",
+          "uk": "помах рукою"
+        }
+      ],
+      "text_uk2": "Зараз подивимося, чи вдасться нам отримати помахування."
+    },
+    {
+      "n": 153,
+      "text_sv": "Hej, hej!",
+      "text_en": "",
+      "text_uk": "Привіт, hej!",
+      "bytes": [
+        3858480,
+        3877056
+      ],
+      "uk_own": [],
+      "text_uk2": "Привіт, привіт!"
+    },
+    {
+      "n": 154,
+      "text_sv": "Så är det.",
+      "text_en": "",
+      "text_uk": "Så är det.",
+      "bytes": [
+        3877056,
+        3884256
+      ],
+      "uk_own": [],
+      "text_uk2": "Так воно і є."
+    },
+    {
+      "n": 155,
+      "text_sv": "Man (vi) vinkar till varandra, vi motorcyklister.",
+      "text_en": "",
+      "text_uk": "Man (vi) махати till один одному, vi мотоцикліст.",
+      "bytes": [
+        3884256,
+        3914064
+      ],
+      "uk_own": [
+        {
+          "sv": "vinkar",
+          "uk": "махати"
+        },
+        {
+          "sv": "varandra",
+          "uk": "один одному"
+        },
+        {
+          "sv": "motorcyklister",
+          "uk": "мотоцикліст"
+        }
+      ],
+      "text_uk2": "Ми махаємо одне одному, ми, мотоциклісти."
+    },
+    {
+      "n": 156,
+      "text_sv": "Nästan alla gör det.",
+      "text_en": "",
+      "text_uk": "Nästan alla робити det.",
+      "bytes": [
+        3914064,
+        3929616
+      ],
+      "uk_own": [],
+      "text_uk2": "Майже всі так роблять."
+    },
+    {
+      "n": 157,
+      "text_sv": "Det finns undantag.",
+      "text_en": "",
+      "text_uk": "Det finns виняток.",
+      "bytes": [
+        3929616,
+        3943152
+      ],
+      "uk_own": [
+        {
+          "sv": "undantag",
+          "uk": "виняток"
+        }
+      ],
+      "text_uk2": "Є винятки."
+    },
+    {
+      "n": 158,
+      "text_sv": "Av någon anledning så brukar inte Harley Davidson...",
+      "text_en": "",
+      "text_uk": "Av någon причина så зазвичай (робити) inte Harley Davidson...",
+      "bytes": [
+        3943152,
+        3963312
+      ],
+      "uk_own": [
+        {
+          "sv": "anledning",
+          "uk": "причина"
+        },
+        {
+          "sv": "brukar",
+          "uk": "зазвичай (робити)"
+        }
+      ],
+      "text_uk2": "З якоїсь причини Harley Davidson зазвичай не..."
+    },
+    {
+      "n": 159,
+      "text_sv": "En viss typ av Harley Davidson-förare har liksom ingen lust att vinka.",
+      "text_en": "",
+      "text_uk": "En певний тип av Harley Davidson-förare har ніби ingen бажання att махати.",
+      "bytes": [
+        3963312,
+        3996720
+      ],
+      "uk_own": [
+        {
+          "sv": "viss",
+          "uk": "певний"
+        },
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        },
+        {
+          "sv": "lust",
+          "uk": "бажання"
+        },
+        {
+          "sv": "vinka",
+          "uk": "махати"
+        }
+      ],
+      "text_uk2": "Певний тип водіїв Harley Davidson, так би мовити, не має бажання махати."
+    },
+    {
+      "n": 160,
+      "text_sv": "Jag vet inte varför.",
+      "text_en": "",
+      "text_uk": "Jag знати inte чому.",
+      "bytes": [
+        3996720,
+        4005504
+      ],
+      "uk_own": [],
+      "text_uk2": "Не знаю чому."
+    },
+    {
+      "n": 161,
+      "text_sv": "Man vinkar såhär: \"Hej, hej!\"",
+      "text_en": "",
+      "text_uk": "Man махати так: \"Привіт, hej!\"",
+      "bytes": [
+        4005504,
+        4021488
+      ],
+      "uk_own": [
+        {
+          "sv": "vinkar",
+          "uk": "махати"
+        },
+        {
+          "sv": "såhär",
+          "uk": "так"
+        }
+      ],
+      "text_uk2": "Махають ось так: «Привіт, привіт!»"
+    },
+    {
+      "n": 162,
+      "text_sv": "Och så bara...De bara kör såhär, som om ingenting, som om de inte hade sett en.",
+      "text_en": "",
+      "text_uk": "Och så просто вони bara їхати отак, som om ніщо, som om de inte hade помічати en.",
+      "bytes": [
+        4021488,
+        4065984
+      ],
+      "uk_own": [
+        {
+          "sv": "bara...De",
+          "uk": "просто вони"
+        },
+        {
+          "sv": "kör",
+          "uk": "їхати"
+        },
+        {
+          "sv": "såhär",
+          "uk": "отак"
+        }
+      ],
+      "text_uk2": "А вони просто... Вони просто їдуть ось так, ніби нічого, ніби вони тебе не бачили."
+    },
+    {
+      "n": 163,
+      "text_sv": "Jag vet inte om det känner att, det här är liksom...",
+      "text_en": "",
+      "text_uk": "Jag знати inte om det відчувати att, det här är ніби...",
+      "bytes": [
+        4065984,
+        4088880
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        }
+      ],
+      "text_uk2": "Не знаю, чи вони відчувають, що це, так би мовити..."
+    },
+    {
+      "n": 164,
+      "text_sv": "det vi andra kör, typ en Triumph Bonneville, det är inte en \"riktig\" motorcykel, enligt dem, kanske.",
+      "text_en": "",
+      "text_uk": "det vi інший їздити, тип en Triumph Bonneville, det är inte en \"справжній\" мотоцикл, згідно з dem, можливо.",
+      "bytes": [
+        4088880,
+        4124304
+      ],
+      "uk_own": [
+        {
+          "sv": "kör",
+          "uk": "їздити"
+        },
+        {
+          "sv": "motorcykel",
+          "uk": "мотоцикл"
+        },
+        {
+          "sv": "enligt",
+          "uk": "згідно з"
+        }
+      ],
+      "text_uk2": "те, на чому їздимо ми, інші, наприклад Triumph Bonneville, це, можливо, на їхню думку, не «справжній» мотоцикл."
+    },
+    {
+      "n": 165,
+      "text_sv": "Jag vet inte.",
+      "text_en": "",
+      "text_uk": "Jag знати inte.",
+      "bytes": [
+        4124304,
+        4147632
+      ],
+      "uk_own": [],
+      "text_uk2": "Не знаю."
+    },
+    {
+      "n": 166,
+      "text_sv": "Sen brukar man inte vinka åt mopeder.",
+      "text_en": "",
+      "text_uk": "Sen зазвичай (робити) man inte махати до мопед.",
+      "bytes": [
+        4147632,
+        4172112
+      ],
+      "uk_own": [
+        {
+          "sv": "brukar",
+          "uk": "зазвичай (робити)"
+        },
+        {
+          "sv": "vinka",
+          "uk": "махати"
+        },
+        {
+          "sv": "mopeder",
+          "uk": "мопед"
+        }
+      ],
+      "text_uk2": "А мопедам зазвичай не махають."
+    },
+    {
+      "n": 167,
+      "text_sv": "Du vet?",
+      "text_en": "",
+      "text_uk": "Du знати?",
+      "bytes": [
+        4172112,
+        4183344
+      ],
+      "uk_own": [],
+      "text_uk2": "Розумієш?"
+    },
+    {
+      "n": 168,
+      "text_sv": "En moped.",
+      "text_en": "",
+      "text_uk": "En мопед.",
+      "bytes": [
+        4183344,
+        4205376
+      ],
+      "uk_own": [
+        {
+          "sv": "moped",
+          "uk": "мопед"
+        }
+      ],
+      "text_uk2": "Мопед."
+    },
+    {
+      "n": 169,
+      "text_sv": "Utan...",
+      "text_en": "",
+      "text_uk": "Utan...",
+      "bytes": [
+        4205376,
+        4210704
+      ],
+      "uk_own": [],
+      "text_uk2": "А..."
+    },
+    {
+      "n": 170,
+      "text_sv": "Ja, de blir väldigt förvånade helt enkelt, om man vinkar.",
+      "text_en": "",
+      "text_uk": "Так, de blir дуже здивований просто enkelt, om man махати.",
+      "bytes": [
+        4210704,
+        4221648
+      ],
+      "uk_own": [
+        {
+          "sv": "vinkar",
+          "uk": "махати"
+        }
+      ],
+      "text_uk2": "Так, вони просто дуже дивуються, якщо їм помахати."
+    },
+    {
+      "n": 171,
+      "text_sv": "De tror såhär: \"Jaha, var det där någon jag kände?\", tänker de.",
+      "text_en": "",
+      "text_uk": "De вважати так: \"Jaha, var det där någon jag знати (когось)?\", думати de.",
+      "bytes": [
+        4221648,
+        4243104
+      ],
+      "uk_own": [
+        {
+          "sv": "såhär",
+          "uk": "так"
+        }
+      ],
+      "text_uk2": "Вони думають так: «Ага, це був хтось, кого я знаю?», думають вони."
+    },
+    {
+      "n": 172,
+      "text_sv": "Så, jag brukar inte heller vinka åt dem.",
+      "text_en": "",
+      "text_uk": "Så, jag зазвичай (робити) inte теж махати до dem.",
+      "bytes": [
+        4243104,
+        4251744
+      ],
+      "uk_own": [
+        {
+          "sv": "brukar",
+          "uk": "зазвичай (робити)"
+        },
+        {
+          "sv": "vinka",
+          "uk": "махати"
+        }
+      ],
+      "text_uk2": "Тож я їм теж зазвичай не махаю."
+    },
+    {
+      "n": 173,
+      "text_sv": "Ibland kan jag göra det, om jag känner mig på lite bushumör.",
+      "text_en": "",
+      "text_uk": "Іноді kan jag робити det, om jag почуватися mig på lite пустотливий настрій.",
+      "bytes": [
+        4251744,
+        4265424
+      ],
+      "uk_own": [
+        {
+          "sv": "bushumör",
+          "uk": "пустотливий настрій"
+        }
+      ],
+      "text_uk2": "Іноді можу, якщо я в трохи пустотливому настрої."
+    },
+    {
+      "n": 174,
+      "text_sv": "Så det är kul att liksom inkludera mopeder i \"motorcykelfamiljen\".",
+      "text_en": "",
+      "text_uk": "Så det är веселий att ніби включати мопед i \"мотоциклетна родина\".",
+      "bytes": [
+        4265424,
+        4313952
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        },
+        {
+          "sv": "inkludera",
+          "uk": "включати"
+        },
+        {
+          "sv": "mopeder",
+          "uk": "мопед"
+        },
+        {
+          "sv": "motorcykelfamiljen",
+          "uk": "мотоциклетна родина"
+        }
+      ],
+      "text_uk2": "Тож весело, так би мовити, включати мопеди в «родину мотоциклістів»."
+    },
+    {
+      "n": 175,
+      "text_sv": "Här du, käre vän.",
+      "text_en": "",
+      "text_uk": "Här du, дорогий друг.",
+      "bytes": [
+        4313952,
+        4332960
+      ],
+      "uk_own": [
+        {
+          "sv": "käre",
+          "uk": "дорогий"
+        },
+        {
+          "sv": "vän",
+          "uk": "друг"
+        }
+      ],
+      "text_uk2": "Ось ти, любий друже."
+    },
+    {
+      "n": 176,
+      "text_sv": "Då ska vi se...",
+      "text_en": "",
+      "text_uk": "Då ska vi дивитися...",
+      "bytes": [
+        4332960,
+        4344624
+      ],
+      "uk_own": [],
+      "text_uk2": "Зараз подивимося..."
+    },
+    {
+      "n": 177,
+      "text_sv": "Okej.",
+      "text_en": "",
+      "text_uk": "Окей.",
+      "bytes": [
+        4344624,
+        4354992
+      ],
+      "uk_own": [
+        {
+          "sv": "Okej",
+          "uk": "окей"
+        }
+      ],
+      "text_uk2": "Окей."
+    },
+    {
+      "n": 178,
+      "text_sv": "Det var det jag tänkte nämligen.",
+      "text_en": "",
+      "text_uk": "Det var det jag думати саме.",
+      "bytes": [
+        4354992,
+        4362912
+      ],
+      "uk_own": [
+        {
+          "sv": "nämligen",
+          "uk": "саме"
+        }
+      ],
+      "text_uk2": "Саме так я і думав."
+    },
+    {
+      "n": 179,
+      "text_sv": "Det var det jag tänkte.",
+      "text_en": "",
+      "text_uk": "Det var det jag думати.",
+      "bytes": [
+        4362912,
+        4366224
+      ],
+      "uk_own": [],
+      "text_uk2": "Саме так я і думав."
+    },
+    {
+      "n": 180,
+      "text_sv": "Om du skulle in där så hade det varit dumt om jag körde om dig.",
+      "text_en": "",
+      "text_uk": "Om du skulle всередину där så hade det varit дурний om jag обганяти om dig.",
+      "bytes": [
+        4366224,
+        4391712
+      ],
+      "uk_own": [
+        {
+          "sv": "dumt",
+          "uk": "дурний"
+        }
+      ],
+      "text_uk2": "Якби ти повертав туди, було б нерозумно, якби я тебе обігнав."
+    },
+    {
+      "n": 181,
+      "text_sv": "Därför gjorde jag inte det.",
+      "text_en": "",
+      "text_uk": "Тому робити jag inte det.",
+      "bytes": [
+        4391712,
+        4397040
+      ],
+      "uk_own": [],
+      "text_uk2": "Тому я цього не зробив."
+    },
+    {
+      "n": 182,
+      "text_sv": "Det gäller, på den här motorcykeln, att var ytterst försiktig med gasreglaget här.",
+      "text_en": "",
+      "text_uk": "Det йтися (про), på den här мотоцикл, att var надзвичайно обережний med ручка газу här.",
+      "bytes": [
+        4397040,
+        4490496
+      ],
+      "uk_own": [
+        {
+          "sv": "gäller",
+          "uk": "йтися (про)"
+        },
+        {
+          "sv": "motorcykeln",
+          "uk": "мотоцикл"
+        },
+        {
+          "sv": "ytterst",
+          "uk": "надзвичайно"
+        },
+        {
+          "sv": "försiktig",
+          "uk": "обережний"
+        },
+        {
+          "sv": "gasreglaget",
+          "uk": "ручка газу"
+        }
+      ],
+      "text_uk2": "На цьому мотоциклі треба бути надзвичайно обережним із ручкою газу."
+    },
+    {
+      "n": 183,
+      "text_sv": "Man måste liksom vara väldigt...",
+      "text_en": "",
+      "text_uk": "Man måste ніби бути дуже...",
+      "bytes": [
+        4490496,
+        4507632
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        }
+      ],
+      "text_uk2": "Треба, так би мовити, бути дуже..."
+    },
+    {
+      "n": 184,
+      "text_sv": "Det är absolut inte den, som man gör.",
+      "text_en": "",
+      "text_uk": "Det är абсолютно inte den, som man робити.",
+      "bytes": [
+        4507632,
+        4546944
+      ],
+      "uk_own": [
+        {
+          "sv": "absolut",
+          "uk": "абсолютно"
+        }
+      ],
+      "text_uk2": "Це зовсім не так, як роблять."
+    },
+    {
+      "n": 185,
+      "text_sv": "Utan...",
+      "text_en": "",
+      "text_uk": "Utan...",
+      "bytes": [
+        4546944,
+        4551984
+      ],
+      "uk_own": [],
+      "text_uk2": "А..."
+    },
+    {
+      "n": 186,
+      "text_sv": "Det är mer...",
+      "text_en": "",
+      "text_uk": "Det är mer...",
+      "bytes": [
+        4551984,
+        4562496
+      ],
+      "uk_own": [],
+      "text_uk2": "Це більше..."
+    },
+    {
+      "n": 187,
+      "text_sv": "Såhär.",
+      "text_en": "",
+      "text_uk": "Såhär.",
+      "bytes": [
+        4562496,
+        4570560
+      ],
+      "uk_own": [],
+      "text_uk2": "Ось так."
+    },
+    {
+      "n": 188,
+      "text_sv": "Jag funderar lite på vart jag ska.",
+      "text_en": "",
+      "text_uk": "Jag думати lite på куди jag ska.",
+      "bytes": [
+        4570560,
+        4601376
+      ],
+      "uk_own": [
+        {
+          "sv": "vart",
+          "uk": "куди"
+        }
+      ],
+      "text_uk2": "Я трохи думаю, куди мені поїхати."
+    },
+    {
+      "n": 189,
+      "text_sv": "Äh, jag kör på här.",
+      "text_en": "",
+      "text_uk": "Äh, jag їхати далі på här.",
+      "bytes": [
+        4601376,
+        4645728
+      ],
+      "uk_own": [],
+      "text_uk2": "Ех, поїду далі тут."
+    },
+    {
+      "n": 190,
+      "text_sv": "Här nere ligger Alsters Herrgård.",
+      "text_en": "",
+      "text_uk": "Här внизу розташовуватися Альстерс Herrgård.",
+      "bytes": [
+        4645728,
+        4662576
+      ],
+      "uk_own": [
+        {
+          "sv": "nere",
+          "uk": "внизу"
+        },
+        {
+          "sv": "ligger",
+          "uk": "розташовуватися"
+        },
+        {
+          "sv": "Alsters",
+          "uk": "Альстерс"
+        }
+      ],
+      "text_uk2": "Там унизу розташована садиба Альстер."
+    },
+    {
+      "n": 191,
+      "text_sv": "Här har jag spelat teater en hel sommar.",
+      "text_en": "",
+      "text_uk": "Här har jag грати театр en цілий літо.",
+      "bytes": [
+        4662576,
+        4693536
+      ],
+      "uk_own": [
+        {
+          "sv": "teater",
+          "uk": "театр"
+        },
+        {
+          "sv": "sommar",
+          "uk": "літо"
+        }
+      ],
+      "text_uk2": "Тут я ціле літо грав у театрі."
+    },
+    {
+      "n": 192,
+      "text_sv": "Vi spelade \"Möss och Människor\".",
+      "text_en": "",
+      "text_uk": "Vi грати \"Миша och Людина\".",
+      "bytes": [
+        4693536,
+        4705056
+      ],
+      "uk_own": [
+        {
+          "sv": "Möss",
+          "uk": "миша"
+        }
+      ],
+      "text_uk2": "Ми ставили «Про мишей і людей»."
+    },
+    {
+      "n": 193,
+      "text_sv": "Möss och Människor, av...",
+      "text_en": "",
+      "text_uk": "Миша och Людина, av...",
+      "bytes": [
+        4705056,
+        4734144
+      ],
+      "uk_own": [
+        {
+          "sv": "Möss",
+          "uk": "миша"
+        }
+      ],
+      "text_uk2": "«Про мишей і людей», автора..."
+    },
+    {
+      "n": 194,
+      "text_sv": "Det är väl John Steinbeck va?",
+      "text_en": "",
+      "text_uk": "Det är мабуть John Steinbeck так??",
+      "bytes": [
+        4734144,
+        4744512
+      ],
+      "uk_own": [
+        {
+          "sv": "väl",
+          "uk": "мабуть"
+        },
+        {
+          "sv": "va",
+          "uk": "так?"
+        }
+      ],
+      "text_uk2": "Це ж Джон Стейнбек, так?"
+    },
+    {
+      "n": 195,
+      "text_sv": "Of Mice and Men.",
+      "text_en": "",
+      "text_uk": "Of Mice і Men.",
+      "bytes": [
+        4744512,
+        4749120
+      ],
+      "uk_own": [
+        {
+          "sv": "and",
+          "uk": "і"
+        }
+      ],
+      "text_uk2": "Про мишей і людей."
+    },
+    {
+      "n": 196,
+      "text_sv": "Det är en fin teater.",
+      "text_en": "",
+      "text_uk": "Det är en гарний вистава.",
+      "bytes": [
+        4749120,
+        4786992
+      ],
+      "uk_own": [
+        {
+          "sv": "teater",
+          "uk": "вистава"
+        }
+      ],
+      "text_uk2": "Це гарний театр."
+    },
+    {
+      "n": 197,
+      "text_sv": "Det var en fin uppsättning.",
+      "text_en": "",
+      "text_uk": "Det var en гарний постановка.",
+      "bytes": [
+        4786992,
+        4797072
+      ],
+      "uk_own": [
+        {
+          "sv": "uppsättning",
+          "uk": "постановка"
+        }
+      ],
+      "text_uk2": "Це була гарна постановка."
+    },
+    {
+      "n": 198,
+      "text_sv": "Amanda, min sambo, var med också, så vi fick chansen att spela tillsammans.",
+      "text_en": "",
+      "text_uk": "Amanda, min партнер (у цивільному шлюбі), var med också, så vi отримувати шанс att грати разом.",
+      "bytes": [
+        4797072,
+        4831344
+      ],
+      "uk_own": [
+        {
+          "sv": "sambo",
+          "uk": "партнер (у цивільному шлюбі)"
+        },
+        {
+          "sv": "chansen",
+          "uk": "шанс"
+        }
+      ],
+      "text_uk2": "Аманда, моя партнерка, теж брала участь, тож ми мали нагоду зіграти разом."
+    },
+    {
+      "n": 199,
+      "text_sv": "Och då hade hon tvillingar i magen.",
+      "text_en": "",
+      "text_uk": "Och då мати hon близнюк i живіт.",
+      "bytes": [
+        4831344,
+        4859856
+      ],
+      "uk_own": [
+        {
+          "sv": "tvillingar",
+          "uk": "близнюк"
+        },
+        {
+          "sv": "magen",
+          "uk": "живіт"
+        }
+      ],
+      "text_uk2": "І тоді вона була вагітна двійнею."
+    },
+    {
+      "n": 200,
+      "text_sv": "Så det var en speciell sommar.",
+      "text_en": "",
+      "text_uk": "Så det var en особливий літо.",
+      "bytes": [
+        4859856,
+        4895568
+      ],
+      "uk_own": [
+        {
+          "sv": "speciell",
+          "uk": "особливий"
+        },
+        {
+          "sv": "sommar",
+          "uk": "літо"
+        }
+      ],
+      "text_uk2": "Тож це було особливе літо."
+    },
+    {
+      "n": 201,
+      "text_sv": "Det här kan man gilla.",
+      "text_en": "",
+      "text_uk": "Det här kan man подобатися.",
+      "bytes": [
+        4895568,
+        4906224
+      ],
+      "uk_own": [],
+      "text_uk2": "Оце може сподобатися."
+    },
+    {
+      "n": 202,
+      "text_sv": "Det är en, så kallad, Epa-traktor.",
+      "text_en": "",
+      "text_uk": "Det är en, så званий, ЕПА-трактор.",
+      "bytes": [
+        4906224,
+        4921488
+      ],
+      "uk_own": [
+        {
+          "sv": "kallad",
+          "uk": "званий"
+        },
+        {
+          "sv": "Epa-traktor",
+          "uk": "ЕПА-трактор"
+        }
+      ],
+      "text_uk2": "Це так званий Epa-трактор."
+    },
+    {
+      "n": 203,
+      "text_sv": "Går det bra?",
+      "text_en": "",
+      "text_uk": "Йти det хороший?",
+      "bytes": [
+        4921488,
+        4976352
+      ],
+      "uk_own": [],
+      "text_uk2": "Усе гаразд?"
+    },
+    {
+      "n": 204,
+      "text_sv": "Det är bilar som man får köra om man har fyllt 15 år, och de går i 30 km/h.",
+      "text_en": "",
+      "text_uk": "Det är автомобіль som man får водити om man har виповнитися (про вік) 15 рік, och de йти i 30 км/год.",
+      "bytes": [
+        4976352,
+        5028048
+      ],
+      "uk_own": [
+        {
+          "sv": "bilar",
+          "uk": "автомобіль"
+        },
+        {
+          "sv": "köra",
+          "uk": "водити"
+        },
+        {
+          "sv": "fyllt",
+          "uk": "виповнитися (про вік)"
+        },
+        {
+          "sv": "km/h",
+          "uk": "км/год"
+        }
+      ],
+      "text_uk2": "Це автомобілі, на яких можна їздити з 15 років, і вони їдуть зі швидкістю 30 км/год."
+    },
+    {
+      "n": 205,
+      "text_sv": "Så, här till exempel så kör man ju mycket snabbare än 30 km/h, men den där får köra här, och det är en 15-åring som sitter bakom ratten.",
+      "text_en": "",
+      "text_uk": "Så, här till наприклад så їздити man адже mycket швидко än 30 км/год, men den där får їздити här, och det är en п'ятнадцятирічний підліток som сидіти позаду кермо.",
+      "bytes": [
+        5028048,
+        5111424
+      ],
+      "uk_own": [
+        {
+          "sv": "kör",
+          "uk": "їздити"
+        },
+        {
+          "sv": "km/h",
+          "uk": "км/год"
+        },
+        {
+          "sv": "köra",
+          "uk": "їздити"
+        },
+        {
+          "sv": "15-åring",
+          "uk": "п'ятнадцятирічний підліток"
+        },
+        {
+          "sv": "ratten",
+          "uk": "кермо"
+        }
+      ],
+      "text_uk2": "Тож тут, наприклад, їдуть значно швидше, ніж 30 км/год, але тому можна тут їздити, і за кермом сидить 15-річний підліток."
+    },
+    {
+      "n": 206,
+      "text_sv": "Så det är alltid en pågående debatt om vad man tycker om det här med Epa-traktorer.",
+      "text_en": "",
+      "text_uk": "Så det är завжди en тривалий дискусія om що man думати om det här med Epa-traktorer.",
+      "bytes": [
+        5111424,
+        5164560
+      ],
+      "uk_own": [
+        {
+          "sv": "pågående",
+          "uk": "тривалий"
+        },
+        {
+          "sv": "debatt",
+          "uk": "дискусія"
+        }
+      ],
+      "text_uk2": "Тож завжди триває дискусія про те, що люди думають про ці Epa-трактори."
+    },
+    {
+      "n": 207,
+      "text_sv": "Vissa tycker att: \"Det är klart att de måste få köra.",
+      "text_en": "",
+      "text_uk": "Деякі думати att: \"Det är klart att de måste få їздити.",
+      "bytes": [
+        5164560,
+        5181120
+      ],
+      "uk_own": [
+        {
+          "sv": "Vissa",
+          "uk": "деякі"
+        },
+        {
+          "sv": "köra",
+          "uk": "їздити"
+        }
+      ],
+      "text_uk2": "Дехто вважає: «Звісно, їм треба дозволити їздити."
+    },
+    {
+      "n": 208,
+      "text_sv": "Vad ska de göra annars?\"",
+      "text_en": "",
+      "text_uk": "Що ska de робити інакше?\"",
+      "bytes": [
+        5181120,
+        5187744
+      ],
+      "uk_own": [
+        {
+          "sv": "annars",
+          "uk": "інакше"
+        }
+      ],
+      "text_uk2": "Що їм іще робити?»"
+    },
+    {
+      "n": 209,
+      "text_sv": "\"Man är 15 år.",
+      "text_en": "",
+      "text_uk": "\"Man är 15 рік.",
+      "bytes": [
+        5187744,
+        5193072
+      ],
+      "uk_own": [],
+      "text_uk2": "«Тобі 15 років."
+    },
+    {
+      "n": 210,
+      "text_sv": "Man vill har frihet\", och så vidare.",
+      "text_en": "",
+      "text_uk": "Man vill har свобода\", och så далі.",
+      "bytes": [
+        5193072,
+        5203584
+      ],
+      "uk_own": [
+        {
+          "sv": "frihet",
+          "uk": "свобода"
+        }
+      ],
+      "text_uk2": "Тобі хочеться свободи», і так далі."
+    },
+    {
+      "n": 211,
+      "text_sv": "Jag kan köpa det.",
+      "text_en": "",
+      "text_uk": "Jag kan прийняти (аргумент) det.",
+      "bytes": [
+        5203584,
+        5217552
+      ],
+      "uk_own": [
+        {
+          "sv": "köpa",
+          "uk": "прийняти (аргумент)"
+        }
+      ],
+      "text_uk2": "Я можу це прийняти."
+    },
+    {
+      "n": 212,
+      "text_sv": "Och vissa tycker att: \"Är det verkligen klokt och rimligt att 15-åringar sitter och kör bil i 30 km/h på 70-vägar?\", till exempel.",
+      "text_en": "",
+      "text_uk": "Och деякі думати att: \"Är det справді розумний och rimligt att п'ятнадцятирічний підліток сидіти och водити автомобіль i 30 км/год på дорога з обмеженням 70 км/год?\", till наприклад.",
+      "bytes": [
+        5217552,
+        5295456
+      ],
+      "uk_own": [
+        {
+          "sv": "vissa",
+          "uk": "деякі"
+        },
+        {
+          "sv": "klokt",
+          "uk": "розумний"
+        },
+        {
+          "sv": "15-åringar",
+          "uk": "п'ятнадцятирічний підліток"
+        },
+        {
+          "sv": "kör",
+          "uk": "водити"
+        },
+        {
+          "sv": "bil",
+          "uk": "автомобіль"
+        },
+        {
+          "sv": "km/h",
+          "uk": "км/год"
+        },
+        {
+          "sv": "70-vägar",
+          "uk": "дорога з обмеженням 70 км/год"
+        }
+      ],
+      "text_uk2": "А дехто вважає: «Чи справді розумно й доречно, щоб 15-річні сиділи й їздили на машині зі швидкістю 30 км/год дорогами, де обмеження 70?», наприклад."
+    },
+    {
+      "n": 213,
+      "text_sv": "Och jag kan köpa det också.",
+      "text_en": "",
+      "text_uk": "Och jag kan прийняти (аргумент) det också.",
+      "bytes": [
+        5295456,
+        5306832
+      ],
+      "uk_own": [
+        {
+          "sv": "köpa",
+          "uk": "прийняти (аргумент)"
+        }
+      ],
+      "text_uk2": "І це я теж можу прийняти."
+    },
+    {
+      "n": 214,
+      "text_sv": "Man är ju också lite irriterad ibland, tyvärr, när man hamnar bakom en sån där, och det blir lång kö.",
+      "text_en": "",
+      "text_uk": "Man är адже också lite роздратований іноді, на жаль, när man опинятися позаду en такий där, och det blir довгий черга.",
+      "bytes": [
+        5306832,
+        5347584
+      ],
+      "uk_own": [
+        {
+          "sv": "irriterad",
+          "uk": "роздратований"
+        },
+        {
+          "sv": "tyvärr",
+          "uk": "на жаль"
+        },
+        {
+          "sv": "hamnar",
+          "uk": "опинятися"
+        },
+        {
+          "sv": "sån",
+          "uk": "такий"
+        },
+        {
+          "sv": "kö",
+          "uk": "черга"
+        }
+      ],
+      "text_uk2": "Іноді, на жаль, теж трохи дратуєшся, коли опиняєшся позаду такого, і утворюється довга черга."
+    },
+    {
+      "n": 215,
+      "text_sv": "Då kan man känna: \"Varför ska du vara ute och köra här i 30 km/h?\"",
+      "text_en": "",
+      "text_uk": "Då kan man відчувати: \"Чому ska du бути надворі och їздити här i 30 км/год?\"",
+      "bytes": [
+        5347584,
+        5409504
+      ],
+      "uk_own": [
+        {
+          "sv": "ute",
+          "uk": "надворі"
+        },
+        {
+          "sv": "köra",
+          "uk": "їздити"
+        },
+        {
+          "sv": "km/h",
+          "uk": "км/год"
+        }
+      ],
+      "text_uk2": "Тоді можна подумати: «Навіщо тобі тут їздити зі швидкістю 30 км/год?»"
+    },
+    {
+      "n": 216,
+      "text_sv": "Men, det är som det är just nu.",
+      "text_en": "",
+      "text_uk": "Men, det är som det är саме зараз nu.",
+      "bytes": [
+        5409504,
+        5429232
+      ],
+      "uk_own": [],
+      "text_uk2": "Але зараз є так, як є."
+    },
+    {
+      "n": 217,
+      "text_sv": "Och har man motorcykel, då brukar det gå lätt att helt enkelt köra förbi.",
+      "text_en": "",
+      "text_uk": "Och har man мотоцикл, då зазвичай (робити) det gå легкий att просто enkelt їхати повз.",
+      "bytes": [
+        5429232,
+        5506704
+      ],
+      "uk_own": [
+        {
+          "sv": "motorcykel",
+          "uk": "мотоцикл"
+        },
+        {
+          "sv": "brukar",
+          "uk": "зазвичай (робити)"
+        },
+        {
+          "sv": "köra",
+          "uk": "їхати"
+        }
+      ],
+      "text_uk2": "А якщо маєш мотоцикл, то зазвичай легко просто обігнати."
+    },
+    {
+      "n": 218,
+      "text_sv": "Helt otrolig dag.",
+      "text_en": "",
+      "text_uk": "Цілком неймовірний день.",
+      "bytes": [
+        5506704,
+        5577264
+      ],
+      "uk_own": [
+        {
+          "sv": "otrolig",
+          "uk": "неймовірний"
+        }
+      ],
+      "text_uk2": "Неймовірний день."
+    },
+    {
+      "n": 219,
+      "text_sv": "Att få åka runt på motorcykel...",
+      "text_en": "",
+      "text_uk": "Att få їздити навколо på мотоцикл...",
+      "bytes": [
+        5577264,
+        5628096
+      ],
+      "uk_own": [
+        {
+          "sv": "åka",
+          "uk": "їздити"
+        },
+        {
+          "sv": "motorcykel",
+          "uk": "мотоцикл"
+        }
+      ],
+      "text_uk2": "Мати змогу кататися на мотоциклі..."
+    },
+    {
+      "n": 220,
+      "text_sv": "Det är den första dagen på året, tror jag, som det är uppemot 18 grader varmt.",
+      "text_en": "",
+      "text_uk": "Det är den перший день på рік, вважати jag, som det är близько до 18 градус тепло.",
+      "bytes": [
+        5628096,
+        5671296
+      ],
+      "uk_own": [
+        {
+          "sv": "uppemot",
+          "uk": "близько до"
+        },
+        {
+          "sv": "grader",
+          "uk": "градус"
+        },
+        {
+          "sv": "varmt",
+          "uk": "тепло"
+        }
+      ],
+      "text_uk2": "Це, думаю, перший день у році, коли майже 18 градусів тепла."
+    },
+    {
+      "n": 221,
+      "text_sv": "Det är helt ljuvligt.",
+      "text_en": "",
+      "text_uk": "Det är цілком чудовий.",
+      "bytes": [
+        5671296,
+        5695344
+      ],
+      "uk_own": [
+        {
+          "sv": "ljuvligt",
+          "uk": "чудовий"
+        }
+      ],
+      "text_uk2": "Це просто чудово."
+    },
+    {
+      "n": 222,
+      "text_sv": "Jag ångrar att jag tog mina vintervantar.",
+      "text_en": "",
+      "text_uk": "Jag шкодувати att jag взяти mina зимова рукавиця.",
+      "bytes": [
+        5695344,
+        5720112
+      ],
+      "uk_own": [
+        {
+          "sv": "ångrar",
+          "uk": "шкодувати"
+        },
+        {
+          "sv": "vintervantar",
+          "uk": "зимова рукавиця"
+        }
+      ],
+      "text_uk2": "Шкодую, що взяв зимові рукавиці."
+    },
+    {
+      "n": 223,
+      "text_sv": "De här är jättevarma, de här vantarna.",
+      "text_en": "",
+      "text_uk": "De här är дуже теплий, de här рукавиця.",
+      "bytes": [
+        5720112,
+        5751504
+      ],
+      "uk_own": [
+        {
+          "sv": "jättevarma",
+          "uk": "дуже теплий"
+        },
+        {
+          "sv": "vantarna",
+          "uk": "рукавиця"
+        }
+      ],
+      "text_uk2": "Ці рукавиці дуже теплі."
+    },
+    {
+      "n": 224,
+      "text_sv": "Men!",
+      "text_en": "",
+      "text_uk": "Men!",
+      "bytes": [
+        5751504,
+        5755392
+      ],
+      "uk_own": [],
+      "text_uk2": "Але!"
+    },
+    {
+      "n": 225,
+      "text_sv": "Jag visste inte!",
+      "text_en": "",
+      "text_uk": "Jag знати inte!",
+      "bytes": [
+        5755392,
+        5760576
+      ],
+      "uk_own": [],
+      "text_uk2": "Я не знав!"
+    },
+    {
+      "n": 226,
+      "text_sv": "Jag trodde att det skulle vara mycket kallare.",
+      "text_en": "",
+      "text_uk": "Jag вважати att det skulle бути mycket холодний.",
+      "bytes": [
+        5760576,
+        5769792
+      ],
+      "uk_own": [],
+      "text_uk2": "Я думав, що буде значно холодніше."
+    },
+    {
+      "n": 227,
+      "text_sv": "Jag är nästan, nästan för varm just nu.",
+      "text_en": "",
+      "text_uk": "Jag är nästan, nästan för гарячий саме зараз nu.",
+      "bytes": [
+        5769792,
+        5790096
+      ],
+      "uk_own": [
+        {
+          "sv": "varm",
+          "uk": "гарячий"
+        }
+      ],
+      "text_uk2": "Зараз мені майже, майже занадто жарко."
+    },
+    {
+      "n": 228,
+      "text_sv": "Jag är väldigt ovan vid den känslan.",
+      "text_en": "",
+      "text_uk": "Jag är дуже незвиклий vid den відчуття.",
+      "bytes": [
+        5790096,
+        5808960
+      ],
+      "uk_own": [
+        {
+          "sv": "ovan",
+          "uk": "незвиклий"
+        },
+        {
+          "sv": "känslan",
+          "uk": "відчуття"
+        }
+      ],
+      "text_uk2": "Я дуже не звик до цього відчуття."
+    },
+    {
+      "n": 229,
+      "text_sv": "Det var inte länge sedan det var snö.",
+      "text_en": "",
+      "text_uk": "Det var inte länge sedan det var сніг.",
+      "bytes": [
+        5808960,
+        5845824
+      ],
+      "uk_own": [
+        {
+          "sv": "snö",
+          "uk": "сніг"
+        }
+      ],
+      "text_uk2": "Не так давно лежав сніг."
+    },
+    {
+      "n": 230,
+      "text_sv": "Vart vill jag?",
+      "text_en": "",
+      "text_uk": "Куди vill jag?",
+      "bytes": [
+        5845824,
+        5851872
+      ],
+      "uk_own": [
+        {
+          "sv": "Vart",
+          "uk": "куди"
+        }
+      ],
+      "text_uk2": "Куди я хочу?"
+    },
+    {
+      "n": 231,
+      "text_sv": "Inte dit i alla fall.",
+      "text_en": "",
+      "text_uk": "Inte туди i alla у будь-якому разі.",
+      "bytes": [
+        5851872,
+        5861376
+      ],
+      "uk_own": [
+        {
+          "sv": "dit",
+          "uk": "туди"
+        }
+      ],
+      "text_uk2": "Принаймні не туди."
+    },
+    {
+      "n": 232,
+      "text_sv": "\"Vart vill jag?\"",
+      "text_en": "",
+      "text_uk": "\"Куди vill jag?\"",
+      "bytes": [
+        5861376,
+        5880240
+      ],
+      "uk_own": [
+        {
+          "sv": "Vart",
+          "uk": "куди"
+        }
+      ],
+      "text_uk2": "«Куди я хочу?»"
+    },
+    {
+      "n": 233,
+      "text_sv": "Det är en bra fråga.",
+      "text_en": "",
+      "text_uk": "Det är en хороший питання.",
+      "bytes": [
+        5880240,
+        5885136
+      ],
+      "uk_own": [],
+      "text_uk2": "Гарне питання."
+    },
+    {
+      "n": 234,
+      "text_sv": "Vart vill jag?",
+      "text_en": "",
+      "text_uk": "Куди vill jag?",
+      "bytes": [
+        5885136,
+        5891328
+      ],
+      "uk_own": [
+        {
+          "sv": "Vart",
+          "uk": "куди"
+        }
+      ],
+      "text_uk2": "Куди я хочу?"
+    },
+    {
+      "n": 235,
+      "text_sv": "Framåt!",
+      "text_en": "",
+      "text_uk": "Уперед!",
+      "bytes": [
+        5891328,
+        5915376
+      ],
+      "uk_own": [
+        {
+          "sv": "Framåt",
+          "uk": "уперед"
+        }
+      ],
+      "text_uk2": "Уперед!"
+    },
+    {
+      "n": 236,
+      "text_sv": "Jag vet inte riktigt...",
+      "text_en": "",
+      "text_uk": "Jag знати inte точно...",
+      "bytes": [
+        5915376,
+        5920992
+      ],
+      "uk_own": [
+        {
+          "sv": "riktigt",
+          "uk": "точно"
+        }
+      ],
+      "text_uk2": "Я не знаю точно..."
+    },
+    {
+      "n": 237,
+      "text_sv": "riktningen.",
+      "text_en": "",
+      "text_uk": "напрямок.",
+      "bytes": [
+        5920992,
+        5931936
+      ],
+      "uk_own": [
+        {
+          "sv": "riktningen",
+          "uk": "напрямок"
+        }
+      ],
+      "text_uk2": "напрямку."
+    },
+    {
+      "n": 238,
+      "text_sv": "Någonstans.",
+      "text_en": "",
+      "text_uk": "Кудись.",
+      "bytes": [
+        5931936,
+        5935392
+      ],
+      "uk_own": [
+        {
+          "sv": "Någonstans",
+          "uk": "кудись"
+        }
+      ],
+      "text_uk2": "Кудись."
+    },
+    {
+      "n": 239,
+      "text_sv": "Jag vill dit det är fint.",
+      "text_en": "",
+      "text_uk": "Jag vill туди det är гарний.",
+      "bytes": [
+        5935392,
+        5945472
+      ],
+      "uk_own": [
+        {
+          "sv": "dit",
+          "uk": "туди"
+        }
+      ],
+      "text_uk2": "Я хочу туди, де гарно."
+    },
+    {
+      "n": 240,
+      "text_sv": "Jag vill också dit det finns lunch, så småningom.",
+      "text_en": "",
+      "text_uk": "Jag vill också туди det finns обід, så згодом.",
+      "bytes": [
+        5945472,
+        5960736
+      ],
+      "uk_own": [
+        {
+          "sv": "dit",
+          "uk": "туди"
+        },
+        {
+          "sv": "lunch",
+          "uk": "обід"
+        }
+      ],
+      "text_uk2": "Я також хочу туди, де згодом знайдеться обід."
+    },
+    {
+      "n": 241,
+      "text_sv": "Fina hästar.",
+      "text_en": "",
+      "text_uk": "Гарний кінь.",
+      "bytes": [
+        5960736,
+        5973984
+      ],
+      "uk_own": [
+        {
+          "sv": "hästar",
+          "uk": "кінь"
+        }
+      ],
+      "text_uk2": "Гарні коні."
+    },
+    {
+      "n": 242,
+      "text_sv": "Inga hästar.",
+      "text_en": "",
+      "text_uk": "Inga кінь.",
+      "bytes": [
+        5973984,
+        6007680
+      ],
+      "uk_own": [
+        {
+          "sv": "hästar",
+          "uk": "кінь"
+        }
+      ],
+      "text_uk2": "Немає коней."
+    },
+    {
+      "n": 243,
+      "text_sv": "Fin bänk.",
+      "text_en": "",
+      "text_uk": "Гарний лавка.",
+      "bytes": [
+        6007680,
+        6018480
+      ],
+      "uk_own": [
+        {
+          "sv": "bänk",
+          "uk": "лавка"
+        }
+      ],
+      "text_uk2": "Гарна лавка."
+    },
+    {
+      "n": 244,
+      "text_sv": "Fin skog.",
+      "text_en": "",
+      "text_uk": "Гарний ліс.",
+      "bytes": [
+        6018480,
+        6116256
+      ],
+      "uk_own": [
+        {
+          "sv": "skog",
+          "uk": "ліс"
+        }
+      ],
+      "text_uk2": "Гарний ліс."
+    },
+    {
+      "n": 245,
+      "text_sv": "Alltså...",
+      "text_en": "",
+      "text_uk": "Ну...",
+      "bytes": [
+        6116256,
+        6164784
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "ну"
+        }
+      ],
+      "text_uk2": "Тобто..."
+    },
+    {
+      "n": 246,
+      "text_sv": "Jag har ingen aning om vart jag är.",
+      "text_en": "",
+      "text_uk": "Jag har ingen уявлення om де jag är.",
+      "bytes": [
+        6164784,
+        6171696
+      ],
+      "uk_own": [
+        {
+          "sv": "aning",
+          "uk": "уявлення"
+        },
+        {
+          "sv": "vart",
+          "uk": "де"
+        }
+      ],
+      "text_uk2": "Я зовсім не знаю, де я."
+    },
+    {
+      "n": 247,
+      "text_sv": "Jag vet liksom inte...",
+      "text_en": "",
+      "text_uk": "Jag знати ніби inte...",
+      "bytes": [
+        6171696,
+        6203952
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        }
+      ],
+      "text_uk2": "Я, так би мовити, не знаю..."
+    },
+    {
+      "n": 248,
+      "text_sv": "...åt vilket håll jag åker ens en gång.",
+      "text_en": "",
+      "text_uk": "...åt який бік jag їхати навіть en раз.",
+      "bytes": [
+        6203952,
+        6228288
+      ],
+      "uk_own": [
+        {
+          "sv": "håll",
+          "uk": "бік"
+        },
+        {
+          "sv": "åker",
+          "uk": "їхати"
+        },
+        {
+          "sv": "ens",
+          "uk": "навіть"
+        }
+      ],
+      "text_uk2": "...навіть у який бік я їду."
+    },
+    {
+      "n": 249,
+      "text_sv": "Vilket väderstreck.",
+      "text_en": "",
+      "text_uk": "Який сторона світу.",
+      "bytes": [
+        6228288,
+        6234624
+      ],
+      "uk_own": [
+        {
+          "sv": "väderstreck",
+          "uk": "сторона світу"
+        }
+      ],
+      "text_uk2": "Яка сторона світу."
+    },
+    {
+      "n": 250,
+      "text_sv": "Oj, vad fint.",
+      "text_en": "",
+      "text_uk": "Ой, vad гарний.",
+      "bytes": [
+        6234624,
+        6317280
+      ],
+      "uk_own": [
+        {
+          "sv": "Oj",
+          "uk": "ой"
+        }
+      ],
+      "text_uk2": "Ой, як гарно."
+    },
+    {
+      "n": 251,
+      "text_sv": "Wow.",
+      "text_en": "",
+      "text_uk": "Wow.",
+      "bytes": [
+        6317280,
+        6348672
+      ],
+      "uk_own": [],
+      "text_uk2": "Вау."
+    },
+    {
+      "n": 252,
+      "text_sv": "Det här var väldigt fina vägar att åka på.",
+      "text_en": "",
+      "text_uk": "Det här var дуже гарний дорога att їздити på.",
+      "bytes": [
+        6348672,
+        6399936
+      ],
+      "uk_own": [
+        {
+          "sv": "åka",
+          "uk": "їздити"
+        }
+      ],
+      "text_uk2": "Це були дуже гарні дороги для їзди."
+    },
+    {
+      "n": 253,
+      "text_sv": "Premium-motorcykelvägar.",
+      "text_en": "",
+      "text_uk": "Premium-motorcykelvägar.",
+      "bytes": [
+        6399936,
+        6408288
+      ],
+      "uk_own": [],
+      "text_uk2": "Мотоциклетні дороги преміумкласу."
+    },
+    {
+      "n": 254,
+      "text_sv": "\"Anneberg\".",
+      "text_en": "",
+      "text_uk": "\"Anneberg\".",
+      "bytes": [
+        6408288,
+        6414336
+      ],
+      "uk_own": [],
+      "text_uk2": "«Аннеберг»."
+    },
+    {
+      "n": 255,
+      "text_sv": "Vad är det?",
+      "text_en": "",
+      "text_uk": "Що är det?",
+      "bytes": [
+        6414336,
+        6424560
+      ],
+      "uk_own": [],
+      "text_uk2": "Що це?"
+    },
+    {
+      "n": 256,
+      "text_sv": "Och vad är mitt alternativ?",
+      "text_en": "",
+      "text_uk": "Och що är mitt варіант?",
+      "bytes": [
+        6424560,
+        6442416
+      ],
+      "uk_own": [
+        {
+          "sv": "alternativ",
+          "uk": "варіант"
+        }
+      ],
+      "text_uk2": "І яка в мене альтернатива?"
+    },
+    {
+      "n": 257,
+      "text_sv": "Det här är ju nackdelen med att inte ha någon aning om vart man är.",
+      "text_en": "",
+      "text_uk": "Det här är адже недолік med att inte мати någon уявлення om де man är.",
+      "bytes": [
+        6442416,
+        6465312
+      ],
+      "uk_own": [
+        {
+          "sv": "nackdelen",
+          "uk": "недолік"
+        },
+        {
+          "sv": "aning",
+          "uk": "уявлення"
+        },
+        {
+          "sv": "vart",
+          "uk": "де"
+        }
+      ],
+      "text_uk2": "Це ж і є недолік того, що зовсім не знаєш, де ти."
+    },
+    {
+      "n": 258,
+      "text_sv": "Jag vet inte alltså...",
+      "text_en": "",
+      "text_uk": "Jag знати inte тобто...",
+      "bytes": [
+        6465312,
+        6502464
+      ],
+      "uk_own": [
+        {
+          "sv": "alltså",
+          "uk": "тобто"
+        }
+      ],
+      "text_uk2": "Я не знаю, тобто..."
+    },
+    {
+      "n": 259,
+      "text_sv": "\"Hedetången\".",
+      "text_en": "",
+      "text_uk": "\"Hedetången\".",
+      "bytes": [
+        6502464,
+        6506640
+      ],
+      "uk_own": [],
+      "text_uk2": "«Гедетонген»."
+    },
+    {
+      "n": 260,
+      "text_sv": "Vad är det?",
+      "text_en": "",
+      "text_uk": "Що är det?",
+      "bytes": [
+        6506640,
+        6517440
+      ],
+      "uk_own": [],
+      "text_uk2": "Що це?"
+    },
+    {
+      "n": 261,
+      "text_sv": "Var är jag?",
+      "text_en": "",
+      "text_uk": "Var är jag?",
+      "bytes": [
+        6517440,
+        6536592
+      ],
+      "uk_own": [],
+      "text_uk2": "Де я?"
+    },
+    {
+      "n": 262,
+      "text_sv": "Fördelen med att inte veta vart man är, är ju att allting blir ett äventyr.",
+      "text_en": "",
+      "text_uk": "Перевага med att inte знати де man är, är адже att все blir ett пригода.",
+      "bytes": [
+        6536592,
+        6588000
+      ],
+      "uk_own": [
+        {
+          "sv": "Fördelen",
+          "uk": "перевага"
+        },
+        {
+          "sv": "vart",
+          "uk": "де"
+        },
+        {
+          "sv": "allting",
+          "uk": "все"
+        },
+        {
+          "sv": "äventyr",
+          "uk": "пригода"
+        }
+      ],
+      "text_uk2": "Перевага того, що не знаєш, де ти, у тому, що все стає пригодою."
+    },
+    {
+      "n": 263,
+      "text_sv": "Nackdelen är att...",
+      "text_en": "",
+      "text_uk": "Недолік är att...",
+      "bytes": [
+        6588000,
+        6592896
+      ],
+      "uk_own": [
+        {
+          "sv": "Nackdelen",
+          "uk": "недолік"
+        }
+      ],
+      "text_uk2": "Недолік у тому, що..."
+    },
+    {
+      "n": 264,
+      "text_sv": "...jag är hungrig, till exempel.",
+      "text_en": "",
+      "text_uk": "...jag är голодний, till наприклад.",
+      "bytes": [
+        6592896,
+        6617520
+      ],
+      "uk_own": [
+        {
+          "sv": "hungrig",
+          "uk": "голодний"
+        },
+        {
+          "sv": "exempel",
+          "uk": "наприклад"
+        }
+      ],
+      "text_uk2": "...я голодний, наприклад."
+    },
+    {
+      "n": 265,
+      "text_sv": "Jag skulle vilja äta lunch.",
+      "text_en": "",
+      "text_uk": "Jag skulle хотіти їсти обід.",
+      "bytes": [
+        6617520,
+        6624000
+      ],
+      "uk_own": [
+        {
+          "sv": "äta",
+          "uk": "їсти"
+        },
+        {
+          "sv": "lunch",
+          "uk": "обід"
+        }
+      ],
+      "text_uk2": "Я хотів би пообідати."
+    },
+    {
+      "n": 266,
+      "text_sv": "Och jag vet inte vart jag är.",
+      "text_en": "",
+      "text_uk": "Och jag знати inte де jag är.",
+      "bytes": [
+        6624000,
+        6637248
+      ],
+      "uk_own": [
+        {
+          "sv": "vart",
+          "uk": "де"
+        }
+      ],
+      "text_uk2": "І я не знаю, де я."
+    },
+    {
+      "n": 267,
+      "text_sv": "Men det här...",
+      "text_en": "",
+      "text_uk": "Men det här...",
+      "bytes": [
+        6637248,
+        6653088
+      ],
+      "uk_own": [],
+      "text_uk2": "Але це..."
+    },
+    {
+      "n": 268,
+      "text_sv": "Det känns ju inte som att lunchen är ditåt riktigt.",
+      "text_en": "",
+      "text_uk": "Det почуватися адже inte som att обід är у тому напрямку справді.",
+      "bytes": [
+        6653088,
+        6663024
+      ],
+      "uk_own": [
+        {
+          "sv": "lunchen",
+          "uk": "обід"
+        },
+        {
+          "sv": "ditåt",
+          "uk": "у тому напрямку"
+        }
+      ],
+      "text_uk2": "Не схоже, що обід десь у той бік."
+    },
+    {
+      "n": 269,
+      "text_sv": "Hallå?",
+      "text_en": "",
+      "text_uk": "Алло?",
+      "bytes": [
+        6663024,
+        6685776
+      ],
+      "uk_own": [],
+      "text_uk2": "Агов?"
+    },
+    {
+      "n": 270,
+      "text_sv": "Finns det lunch?",
+      "text_en": "",
+      "text_uk": "Finns det обід?",
+      "bytes": [
+        6685776,
+        6696864
+      ],
+      "uk_own": [
+        {
+          "sv": "lunch",
+          "uk": "обід"
+        }
+      ],
+      "text_uk2": "Є обід?"
+    },
+    {
+      "n": 271,
+      "text_sv": "Nej.",
+      "text_en": "",
+      "text_uk": "Ні.",
+      "bytes": [
+        6696864,
+        6718032
+      ],
+      "uk_own": [
+        {
+          "sv": "Nej",
+          "uk": "ні"
+        }
+      ],
+      "text_uk2": "Ні."
+    },
+    {
+      "n": 272,
+      "text_sv": "Finns det någon restaurang här?",
+      "text_en": "",
+      "text_uk": "Finns det någon ресторан här?",
+      "bytes": [
+        6718032,
+        6763824
+      ],
+      "uk_own": [
+        {
+          "sv": "restaurang",
+          "uk": "ресторан"
+        }
+      ],
+      "text_uk2": "Чи є тут якийсь ресторан?"
+    },
+    {
+      "n": 273,
+      "text_sv": "Jag skojade bara.",
+      "text_en": "",
+      "text_uk": "Jag жартувати bara.",
+      "bytes": [
+        6763824,
+        6773472
+      ],
+      "uk_own": [
+        {
+          "sv": "skojade",
+          "uk": "жартувати"
+        }
+      ],
+      "text_uk2": "Я просто пожартував."
+    },
+    {
+      "n": 274,
+      "text_sv": "Det kommer ju bli grusväg här.",
+      "text_en": "",
+      "text_uk": "Det допоміжне майбутнього адже ставати ґрунтова дорога här.",
+      "bytes": [
+        6773472,
+        6781824
+      ],
+      "uk_own": [
+        {
+          "sv": "grusväg",
+          "uk": "ґрунтова дорога"
+        }
+      ],
+      "text_uk2": "Тут же буде гравійна дорога."
+    },
+    {
+      "n": 275,
+      "text_sv": "Känslan är ju att det kommer bli grusväg.",
+      "text_en": "",
+      "text_uk": "Відчуття är адже att det допоміжне майбутнього ставати ґрунтова дорога.",
+      "bytes": [
+        6781824,
+        6797808
+      ],
+      "uk_own": [
+        {
+          "sv": "Känslan",
+          "uk": "відчуття"
+        },
+        {
+          "sv": "grusväg",
+          "uk": "ґрунтова дорога"
+        }
+      ],
+      "text_uk2": "Відчуття таке, що буде гравійна дорога."
+    },
+    {
+      "n": 276,
+      "text_sv": "Jag vill inte det på den här motorcykeln.",
+      "text_en": "",
+      "text_uk": "Jag vill inte det på den här мотоцикл.",
+      "bytes": [
+        6797808,
+        7401888
+      ],
+      "uk_own": [
+        {
+          "sv": "motorcykeln",
+          "uk": "мотоцикл"
+        }
+      ],
+      "text_uk2": "Я цього не хочу на цьому мотоциклі."
+    }
+  ],
+  "vocabulary": [
+    {
+      "key": "okej",
+      "form": "Okej",
+      "n": 1,
+      "en": "",
+      "uk": "окей"
+    },
+    {
+      "key": "vänner",
+      "form": "vänner",
+      "n": 1,
+      "en": "",
+      "uk": "друг"
+    },
+    {
+      "key": "dag",
+      "form": "dag",
+      "n": 2,
+      "en": "",
+      "uk": "день"
+    },
+    {
+      "key": "strålande",
+      "form": "strålande",
+      "n": 2,
+      "en": "",
+      "uk": "чудовий"
+    },
+    {
+      "key": "väder",
+      "form": "väder",
+      "n": 2,
+      "en": "",
+      "uk": "погода"
+    },
+    {
+      "key": "innebär",
+      "form": "innebär",
+      "n": 3,
+      "en": "",
+      "uk": "означати"
+    },
+    {
+      "key": "sak",
+      "form": "sak",
+      "n": 3,
+      "en": "",
+      "uk": "річ"
+    },
+    {
+      "key": "tänker",
+      "form": "tänker",
+      "n": 3,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "motorcykelväder",
+      "form": "motorcykelväder",
+      "n": 4,
+      "en": "",
+      "uk": "погода для мотоцикла"
+    },
+    {
+      "key": "övrigt",
+      "form": "övrigt",
+      "n": 5,
+      "en": "",
+      "uk": "до речі"
+    },
+    {
+      "key": "alltså",
+      "form": "Alltså",
+      "n": 6,
+      "en": "",
+      "uk": "тобто"
+    },
+    {
+      "key": "högtidsdag",
+      "form": "högtidsdag",
+      "n": 6,
+      "en": "",
+      "uk": "свято"
+    },
+    {
+      "key": "sverige",
+      "form": "Sverige",
+      "n": 6,
+      "en": "",
+      "uk": "Швеція"
+    },
+    {
+      "key": "bryr",
+      "form": "bryr",
+      "n": 7,
+      "en": "",
+      "uk": "перейматися"
+    },
+    {
+      "key": "jättemycket",
+      "form": "jättemycket",
+      "n": 7,
+      "en": "",
+      "uk": "дуже сильно"
+    },
+    {
+      "key": "framförallt",
+      "form": "Framförallt",
+      "n": 8,
+      "en": "",
+      "uk": "передусім"
+    },
+    {
+      "key": "intresserad",
+      "form": "intresserad",
+      "n": 8,
+      "en": "",
+      "uk": "зацікавлений"
+    },
+    {
+      "key": "fina",
+      "form": "fina",
+      "n": 8,
+      "en": "",
+      "uk": "гарний"
+    },
+    {
+      "key": "vädret",
+      "form": "vädret",
+      "n": 8,
+      "en": "",
+      "uk": "погода"
+    },
+    {
+      "key": "idag",
+      "form": "idag",
+      "n": 9,
+      "en": "",
+      "uk": "сьогодні"
+    },
+    {
+      "key": "ta",
+      "form": "ta",
+      "n": 9,
+      "en": "",
+      "uk": "брати з собою"
+    },
+    {
+      "key": "fin",
+      "form": "fin",
+      "n": 9,
+      "en": "",
+      "uk": "гарний"
+    },
+    {
+      "key": "tur",
+      "form": "tur",
+      "n": 9,
+      "en": "",
+      "uk": "поїздка"
+    },
+    {
+      "key": "motorcykeln",
+      "form": "motorcykeln",
+      "n": 9,
+      "en": "",
+      "uk": "мотоцикл"
+    },
+    {
+      "key": "uppe",
+      "form": "uppe",
+      "n": 10,
+      "en": "",
+      "uk": "нагорі"
+    },
+    {
+      "key": "bott",
+      "form": "bott",
+      "n": 10,
+      "en": "",
+      "uk": "жити"
+    },
+    {
+      "key": "område",
+      "form": "område",
+      "n": 11,
+      "en": "",
+      "uk": "район"
+    },
+    {
+      "key": "heter",
+      "form": "heter",
+      "n": 11,
+      "en": "",
+      "uk": "зватися"
+    },
+    {
+      "key": "virke",
+      "form": "virke",
+      "n": 12,
+      "en": "",
+      "uk": "деревина"
+    },
+    {
+      "key": "brädor",
+      "form": "Brädor",
+      "n": 13,
+      "en": "",
+      "uk": "дошка"
+    },
+    {
+      "key": "plankor",
+      "form": "plankor",
+      "n": 13,
+      "en": "",
+      "uk": "брус"
+    },
+    {
+      "key": "sånt",
+      "form": "sånt",
+      "n": 13,
+      "en": "",
+      "uk": "таке"
+    },
+    {
+      "key": "ju",
+      "form": "ju",
+      "n": 14,
+      "en": "",
+      "uk": "адже"
+    },
+    {
+      "key": "lätt",
+      "form": "Lätt",
+      "n": 14,
+      "en": "",
+      "uk": "легкий"
+    },
+    {
+      "key": "svenska",
+      "form": "Svenska",
+      "n": 14,
+      "en": "",
+      "uk": "шведська"
+    },
+    {
+      "key": "bestämt",
+      "form": "bestämt",
+      "n": 15,
+      "en": "",
+      "uk": "вирішити на користь"
+    },
+    {
+      "key": "riktigt",
+      "form": "riktigt",
+      "n": 15,
+      "en": "",
+      "uk": "справді"
+    },
+    {
+      "key": "vad",
+      "form": "vad",
+      "n": 15,
+      "en": "",
+      "uk": "що"
+    },
+    {
+      "key": "prata",
+      "form": "prata",
+      "n": 15,
+      "en": "",
+      "uk": "розмовляти"
+    },
+    {
+      "key": "kommer",
+      "form": "kommer",
+      "n": 16,
+      "en": "",
+      "uk": "допоміжне майбутнього"
+    },
+    {
+      "key": "väl",
+      "form": "väl",
+      "n": 16,
+      "en": "",
+      "uk": "мабуть"
+    },
+    {
+      "key": "helt",
+      "form": "helt",
+      "n": 16,
+      "en": "",
+      "uk": "просто"
+    },
+    {
+      "key": "möjligt",
+      "form": "möjligt",
+      "n": 16,
+      "en": "",
+      "uk": "можливий"
+    },
+    {
+      "key": "högt",
+      "form": "Högt",
+      "n": 17,
+      "en": "",
+      "uk": "високо"
+    },
+    {
+      "key": "lågt",
+      "form": "lågt",
+      "n": 17,
+      "en": "",
+      "uk": "низько"
+    },
+    {
+      "key": "spontana",
+      "form": "Spontana",
+      "n": 18,
+      "en": "",
+      "uk": "спонтанний"
+    },
+    {
+      "key": "infall",
+      "form": "infall",
+      "n": 18,
+      "en": "",
+      "uk": "раптова думка"
+    },
+    {
+      "key": "allting",
+      "form": "Allting",
+      "n": 19,
+      "en": "",
+      "uk": "все"
+    },
+    {
+      "key": "åker",
+      "form": "åker",
+      "n": 19,
+      "en": "",
+      "uk": "їхати"
+    },
+    {
+      "key": "fram",
+      "form": "fram",
+      "n": 19,
+      "en": "",
+      "uk": "уперед"
+    },
+    {
+      "key": "nya",
+      "form": "nya",
+      "n": 19,
+      "en": "",
+      "uk": "новий"
+    },
+    {
+      "key": "motorcykel",
+      "form": "motorcykel",
+      "n": 19,
+      "en": "",
+      "uk": "мотоцикл"
+    },
+    {
+      "key": "året",
+      "form": "året",
+      "n": 19,
+      "en": "",
+      "uk": "рік"
+    },
+    {
+      "key": "right",
+      "form": "right",
+      "n": 20,
+      "en": "",
+      "uk": "правильно"
+    },
+    {
+      "key": "bytt",
+      "form": "bytt",
+      "n": 21,
+      "en": "",
+      "uk": "обміняти"
+    },
+    {
+      "key": "föredetta",
+      "form": "före-detta",
+      "n": 21,
+      "en": "",
+      "uk": "колишній"
+    },
+    {
+      "key": "förra",
+      "form": "förra",
+      "n": 21,
+      "en": "",
+      "uk": "попередній"
+    },
+    {
+      "key": "tiger",
+      "form": "Tiger",
+      "n": 21,
+      "en": "",
+      "uk": "Тайгер"
+    },
+    {
+      "key": "keeper",
+      "form": "keeper",
+      "n": 22,
+      "en": "",
+      "uk": "те, що варто залишити собі"
+    },
+    {
+      "key": "ja",
+      "form": "Ja",
+      "n": 24,
+      "en": "",
+      "uk": "так"
+    },
+    {
+      "key": "hur",
+      "form": "hur",
+      "n": 24,
+      "en": "",
+      "uk": "як"
+    },
+    {
+      "key": "säger",
+      "form": "säger",
+      "n": 24,
+      "en": "",
+      "uk": "казати"
+    },
+    {
+      "key": "höll",
+      "form": "höll",
+      "n": 26,
+      "en": "",
+      "uk": "мало не"
+    },
+    {
+      "key": "säga",
+      "form": "säga",
+      "n": 26,
+      "en": "",
+      "uk": "казати"
+    },
+    {
+      "key": "heller",
+      "form": "heller",
+      "n": 26,
+      "en": "",
+      "uk": "теж"
+    },
+    {
+      "key": "vart",
+      "form": "vart",
+      "n": 27,
+      "en": "",
+      "uk": "куди"
+    },
+    {
+      "key": "just",
+      "form": "just",
+      "n": 28,
+      "en": "",
+      "uk": "саме зараз"
+    },
+    {
+      "key": "omkring",
+      "form": "omkring",
+      "n": 29,
+      "en": "",
+      "uk": "навколо"
+    },
+    {
+      "key": "se",
+      "form": "se",
+      "n": 30,
+      "en": "",
+      "uk": "дивитися"
+    },
+    {
+      "key": "tar",
+      "form": "tar",
+      "n": 30,
+      "en": "",
+      "uk": "подітися"
+    },
+    {
+      "key": "stor",
+      "form": "stor",
+      "n": 31,
+      "en": "",
+      "uk": "великий"
+    },
+    {
+      "key": "väger",
+      "form": "väger",
+      "n": 32,
+      "en": "",
+      "uk": "важити"
+    },
+    {
+      "key": "kilo",
+      "form": "kilo",
+      "n": 32,
+      "en": "",
+      "uk": "кілограм"
+    },
+    {
+      "key": "motorn",
+      "form": "Motorn",
+      "n": 33,
+      "en": "",
+      "uk": "двигун"
+    },
+    {
+      "key": "kubik",
+      "form": "kubik",
+      "n": 33,
+      "en": "",
+      "uk": "кубічний сантиметр"
+    },
+    {
+      "key": "borde",
+      "form": "borde",
+      "n": 34,
+      "en": "",
+      "uk": "слід"
+    },
+    {
+      "key": "innebära",
+      "form": "innebära",
+      "n": 34,
+      "en": "",
+      "uk": "означати"
+    },
+    {
+      "key": "vara",
+      "form": "vara",
+      "n": 35,
+      "en": "",
+      "uk": "бути"
+    },
+    {
+      "key": "svårkörd",
+      "form": "svårkörd",
+      "n": 35,
+      "en": "",
+      "uk": "важкий у керуванні"
+    },
+    {
+      "key": "känns",
+      "form": "känns",
+      "n": 37,
+      "en": "",
+      "uk": "почуватися"
+    },
+    {
+      "key": "väldigt",
+      "form": "väldigt",
+      "n": 37,
+      "en": "",
+      "uk": "дуже"
+    },
+    {
+      "key": "liksom",
+      "form": "liksom",
+      "n": 37,
+      "en": "",
+      "uk": "ніби"
+    },
+    {
+      "key": "smidig",
+      "form": "smidig",
+      "n": 37,
+      "en": "",
+      "uk": "маневрений"
+    },
+    {
+      "key": "fort",
+      "form": "fort",
+      "n": 38,
+      "en": "",
+      "uk": "щойно"
+    },
+    {
+      "key": "hastighet",
+      "form": "hastighet",
+      "n": 38,
+      "en": "",
+      "uk": "швидкість"
+    },
+    {
+      "key": "trots",
+      "form": "Trots",
+      "n": 39,
+      "en": "",
+      "uk": "незважаючи на"
+    },
+    {
+      "key": "egentligen",
+      "form": "egentligen",
+      "n": 39,
+      "en": "",
+      "uk": "власне"
+    },
+    {
+      "key": "cykel",
+      "form": "cykel",
+      "n": 39,
+      "en": "",
+      "uk": "байк"
+    },
+    {
+      "key": "förhålla",
+      "form": "förhålla",
+      "n": 39,
+      "en": "",
+      "uk": "мати справу"
+    },
+    {
+      "key": "bygger",
+      "form": "bygger",
+      "n": 40,
+      "en": "",
+      "uk": "будувати"
+    },
+    {
+      "key": "vet",
+      "form": "vet",
+      "n": 41,
+      "en": "",
+      "uk": "знати"
+    },
+    {
+      "key": "viss",
+      "form": "viss",
+      "n": 42,
+      "en": "",
+      "uk": "певний"
+    },
+    {
+      "key": "förväntan",
+      "form": "förväntan",
+      "n": 42,
+      "en": "",
+      "uk": "очікування"
+    },
+    {
+      "key": "luften",
+      "form": "luften",
+      "n": 42,
+      "en": "",
+      "uk": "повітря"
+    },
+    {
+      "key": "ändå",
+      "form": "ändå",
+      "n": 42,
+      "en": "",
+      "uk": "все-таки"
+    },
+    {
+      "key": "skön",
+      "form": "skön",
+      "n": 43,
+      "en": "",
+      "uk": "приємний"
+    },
+    {
+      "key": "stämning",
+      "form": "stämning",
+      "n": 43,
+      "en": "",
+      "uk": "атмосфера"
+    },
+    {
+      "key": "kanske",
+      "form": "kanske",
+      "n": 44,
+      "en": "",
+      "uk": "можливо"
+    },
+    {
+      "key": "åka",
+      "form": "åka",
+      "n": 44,
+      "en": "",
+      "uk": "поїхати"
+    },
+    {
+      "key": "universitetet",
+      "form": "universitetet",
+      "n": 44,
+      "en": "",
+      "uk": "університет"
+    },
+    {
+      "key": "festdag",
+      "form": "festdag",
+      "n": 46,
+      "en": "",
+      "uk": "свято"
+    },
+    {
+      "key": "firar",
+      "form": "firar",
+      "n": 47,
+      "en": "",
+      "uk": "святкувати"
+    },
+    {
+      "key": "tror",
+      "form": "tror",
+      "n": 48,
+      "en": "",
+      "uk": "вважати"
+    },
+    {
+      "key": "våren",
+      "form": "våren",
+      "n": 48,
+      "en": "",
+      "uk": "весна"
+    },
+    {
+      "key": "gå",
+      "form": "Gå",
+      "n": 49,
+      "en": "",
+      "uk": "виходити"
+    },
+    {
+      "key": "vägen",
+      "form": "vägen",
+      "n": 49,
+      "en": "",
+      "uk": "дорога"
+    },
+    {
+      "key": "please",
+      "form": "please",
+      "n": 49,
+      "en": "",
+      "uk": "будь ласка"
+    },
+    {
+      "key": "tackar",
+      "form": "Tackar",
+      "n": 50,
+      "en": "",
+      "uk": "дякувати"
+    },
+    {
+      "key": "därför",
+      "form": "därför",
+      "n": 51,
+      "en": "",
+      "uk": "тому що"
+    },
+    {
+      "key": "härligt",
+      "form": "härligt",
+      "n": 51,
+      "en": "",
+      "uk": "чудовий"
+    },
+    {
+      "key": "ha",
+      "form": "ha",
+      "n": 51,
+      "en": "",
+      "uk": "мати"
+    },
+    {
+      "key": "party",
+      "form": "party",
+      "n": 51,
+      "en": "",
+      "uk": "вечірка"
+    },
+    {
+      "key": "kalas",
+      "form": "kalas",
+      "n": 52,
+      "en": "",
+      "uk": "гулянка"
+    },
+    {
+      "key": "gör",
+      "form": "gör",
+      "n": 53,
+      "en": "",
+      "uk": "робити"
+    },
+    {
+      "key": "chansen",
+      "form": "Chansen",
+      "n": 54,
+      "en": "",
+      "uk": "шанс"
+    },
+    {
+      "key": "runt",
+      "form": "runt",
+      "n": 56,
+      "en": "",
+      "uk": "навколо"
+    },
+    {
+      "key": "hemstad",
+      "form": "hemstad",
+      "n": 56,
+      "en": "",
+      "uk": "рідне місто"
+    },
+    {
+      "key": "går",
+      "form": "går",
+      "n": 58,
+      "en": "",
+      "uk": "йти"
+    },
+    {
+      "key": "bra",
+      "form": "bra",
+      "n": 58,
+      "en": "",
+      "uk": "хороший"
+    },
+    {
+      "key": "not",
+      "form": "not",
+      "n": 62,
+      "en": "",
+      "uk": "ні"
+    },
+    {
+      "key": "bättre",
+      "form": "bättre",
+      "n": 63,
+      "en": "",
+      "uk": "кращий"
+    },
+    {
+      "key": "förslag",
+      "form": "förslag",
+      "n": 64,
+      "en": "",
+      "uk": "пропозиція"
+    },
+    {
+      "key": "destination",
+      "form": "destination",
+      "n": 64,
+      "en": "",
+      "uk": "пункт призначення"
+    },
+    {
+      "key": "snabbare",
+      "form": "snabbare",
+      "n": 65,
+      "en": "",
+      "uk": "швидко"
+    },
+    {
+      "key": "gammal",
+      "form": "gammal",
+      "n": 66,
+      "en": "",
+      "uk": "старий"
+    },
+    {
+      "key": "friidrottsarena",
+      "form": "friidrottsarena",
+      "n": 66,
+      "en": "",
+      "uk": "легкоатлетичний стадіон"
+    },
+    {
+      "key": "idrottsplats",
+      "form": "Idrottsplats",
+      "n": 69,
+      "en": "",
+      "uk": "стадіон"
+    },
+    {
+      "key": "nedlagd",
+      "form": "nedlagd",
+      "n": 70,
+      "en": "",
+      "uk": "закритий"
+    },
+    {
+      "key": "använder",
+      "form": "använder",
+      "n": 71,
+      "en": "",
+      "uk": "використовувати"
+    },
+    {
+      "key": "titta",
+      "form": "Titta",
+      "n": 72,
+      "en": "",
+      "uk": "дивитися"
+    },
+    {
+      "key": "slagits",
+      "form": "slagits",
+      "n": 73,
+      "en": "",
+      "uk": "бити"
+    },
+    {
+      "key": "rekord",
+      "form": "rekord",
+      "n": 73,
+      "en": "",
+      "uk": "рекорд"
+    },
+    {
+      "key": "löpning",
+      "form": "löpning",
+      "n": 73,
+      "en": "",
+      "uk": "біг"
+    },
+    {
+      "key": "längdhopp",
+      "form": "längdhopp",
+      "n": 73,
+      "en": "",
+      "uk": "стрибок у довжину"
+    },
+    {
+      "key": "höjdhopp",
+      "form": "höjdhopp",
+      "n": 73,
+      "en": "",
+      "uk": "стрибок у висоту"
+    },
+    {
+      "key": "pansarvagnar",
+      "form": "pansarvagnar",
+      "n": 74,
+      "en": "",
+      "uk": "танк"
+    },
+    {
+      "key": "aktiva",
+      "form": "aktiva",
+      "n": 75,
+      "en": "",
+      "uk": "діючий"
+    },
+    {
+      "key": "krig",
+      "form": "krig",
+      "n": 76,
+      "en": "",
+      "uk": "війна"
+    },
+    {
+      "key": "museum",
+      "form": "museum",
+      "n": 77,
+      "en": "",
+      "uk": "музей"
+    },
+    {
+      "key": "fältet",
+      "form": "fältet",
+      "n": 78,
+      "en": "",
+      "uk": "поле"
+    },
+    {
+      "key": "ibland",
+      "form": "ibland",
+      "n": 78,
+      "en": "",
+      "uk": "іноді"
+    },
+    {
+      "key": "festivaler",
+      "form": "festivaler",
+      "n": 78,
+      "en": "",
+      "uk": "фестиваль"
+    },
+    {
+      "key": "exempel",
+      "form": "exempel",
+      "n": 79,
+      "en": "",
+      "uk": "наприклад"
+    },
+    {
+      "key": "cirkus",
+      "form": "cirkus",
+      "n": 80,
+      "en": "",
+      "uk": "цирк"
+    },
+    {
+      "key": "stan",
+      "form": "stan",
+      "n": 81,
+      "en": "",
+      "uk": "місто"
+    },
+    {
+      "key": "brukar",
+      "form": "brukar",
+      "n": 81,
+      "en": "",
+      "uk": "зазвичай (робити)"
+    },
+    {
+      "key": "videon",
+      "form": "videon",
+      "n": 82,
+      "en": "",
+      "uk": "відео"
+    },
+    {
+      "key": "första",
+      "form": "första",
+      "n": 83,
+      "en": "",
+      "uk": "перший"
+    },
+    {
+      "key": "gången",
+      "form": "gången",
+      "n": 83,
+      "en": "",
+      "uk": "раз"
+    },
+    {
+      "key": "hjälmen",
+      "form": "hjälmen",
+      "n": 83,
+      "en": "",
+      "uk": "шолом"
+    },
+    {
+      "key": "alltid",
+      "form": "alltid",
+      "n": 84,
+      "en": "",
+      "uk": "завжди"
+    },
+    {
+      "key": "haft",
+      "form": "haft",
+      "n": 84,
+      "en": "",
+      "uk": "мати"
+    },
+    {
+      "key": "bröstet",
+      "form": "bröstet",
+      "n": 84,
+      "en": "",
+      "uk": "груди"
+    },
+    {
+      "key": "nere",
+      "form": "nere",
+      "n": 84,
+      "en": "",
+      "uk": "внизу"
+    },
+    {
+      "key": "annars",
+      "form": "annars",
+      "n": 84,
+      "en": "",
+      "uk": "зазвичай"
+    },
+    {
+      "key": "aning",
+      "form": "aning",
+      "n": 85,
+      "en": "",
+      "uk": "уявлення"
+    },
+    {
+      "key": "ljudet",
+      "form": "ljudet",
+      "n": 85,
+      "en": "",
+      "uk": "звук"
+    },
+    {
+      "key": "veta",
+      "form": "veta",
+      "n": 86,
+      "en": "",
+      "uk": "знати"
+    },
+    {
+      "key": "kontrollfreak",
+      "form": "kontroll-freak",
+      "n": 87,
+      "en": "",
+      "uk": "фанат контролю"
+    },
+    {
+      "key": "eget",
+      "form": "eget",
+      "n": 87,
+      "en": "",
+      "uk": "власний"
+    },
+    {
+      "key": "ljud",
+      "form": "ljud",
+      "n": 87,
+      "en": "",
+      "uk": "звук"
+    },
+    {
+      "key": "omöjligt",
+      "form": "omöjligt",
+      "n": 89,
+      "en": "",
+      "uk": "неможливий"
+    },
+    {
+      "key": "liten",
+      "form": "liten",
+      "n": 90,
+      "en": "",
+      "uk": "маленький"
+    },
+    {
+      "key": "mikrofon",
+      "form": "mikrofon",
+      "n": 90,
+      "en": "",
+      "uk": "мікрофон"
+    },
+    {
+      "key": "hoppas",
+      "form": "hoppas",
+      "n": 90,
+      "en": "",
+      "uk": "сподіватися"
+    },
+    {
+      "key": "bästa",
+      "form": "bästa",
+      "n": 90,
+      "en": "",
+      "uk": "кращий"
+    },
+    {
+      "key": "hänt",
+      "form": "hänt",
+      "n": 91,
+      "en": "",
+      "uk": "траплятися"
+    },
+    {
+      "key": "flera",
+      "form": "flera",
+      "n": 91,
+      "en": "",
+      "uk": "кілька"
+    },
+    {
+      "key": "gånger",
+      "form": "gånger",
+      "n": 91,
+      "en": "",
+      "uk": "раз"
+    },
+    {
+      "key": "hem",
+      "form": "hem",
+      "n": 91,
+      "en": "",
+      "uk": "додому"
+    },
+    {
+      "key": "märker",
+      "form": "märker",
+      "n": 91,
+      "en": "",
+      "uk": "помічати"
+    },
+    {
+      "key": "fattas",
+      "form": "fattas",
+      "n": 91,
+      "en": "",
+      "uk": "бракувати"
+    },
+    {
+      "key": "material",
+      "form": "material",
+      "n": 91,
+      "en": "",
+      "uk": "матеріал"
+    },
+    {
+      "key": "använda",
+      "form": "använda",
+      "n": 91,
+      "en": "",
+      "uk": "використовувати"
+    },
+    {
+      "key": "materialet",
+      "form": "materialet",
+      "n": 91,
+      "en": "",
+      "uk": "матеріал"
+    },
+    {
+      "key": "filmar",
+      "form": "filmar",
+      "n": 91,
+      "en": "",
+      "uk": "знімати"
+    },
+    {
+      "key": "fel",
+      "form": "fel",
+      "n": 91,
+      "en": "",
+      "uk": "неправильний"
+    },
+    {
+      "key": "håll",
+      "form": "håll",
+      "n": 91,
+      "en": "",
+      "uk": "бік"
+    },
+    {
+      "key": "mikrofonen",
+      "form": "mikrofonen",
+      "n": 91,
+      "en": "",
+      "uk": "мікрофон"
+    },
+    {
+      "key": "håller",
+      "form": "håller",
+      "n": 92,
+      "en": "",
+      "uk": "тримати кулаки"
+    },
+    {
+      "key": "fingers",
+      "form": "Fingers",
+      "n": 93,
+      "en": "",
+      "uk": "тримати кулаки"
+    },
+    {
+      "key": "gjorde",
+      "form": "gjorde",
+      "n": 93,
+      "en": "",
+      "uk": "робити"
+    },
+    {
+      "key": "ner",
+      "form": "ner",
+      "n": 95,
+      "en": "",
+      "uk": "вниз"
+    },
+    {
+      "key": "svänga",
+      "form": "Svänga",
+      "n": 96,
+      "en": "",
+      "uk": "повертати"
+    },
+    {
+      "key": "höger",
+      "form": "höger",
+      "n": 96,
+      "en": "",
+      "uk": "праворуч"
+    },
+    {
+      "key": "plötsligt",
+      "form": "plötsligt",
+      "n": 97,
+      "en": "",
+      "uk": "раптом"
+    },
+    {
+      "key": "svängen",
+      "form": "svängen",
+      "n": 97,
+      "en": "",
+      "uk": "поворот"
+    },
+    {
+      "key": "bromsen",
+      "form": "bromsen",
+      "n": 98,
+      "en": "",
+      "uk": "гальмо"
+    },
+    {
+      "key": "bromsa",
+      "form": "bromsa",
+      "n": 99,
+      "en": "",
+      "uk": "гальмувати"
+    },
+    {
+      "key": "vilken",
+      "form": "vilken",
+      "n": 100,
+      "en": "",
+      "uk": "який"
+    },
+    {
+      "key": "underbar",
+      "form": "underbar",
+      "n": 100,
+      "en": "",
+      "uk": "чудовий"
+    },
+    {
+      "key": "vilket",
+      "form": "Vilket",
+      "n": 101,
+      "en": "",
+      "uk": "який"
+    },
+    {
+      "key": "vårallergisk",
+      "form": "vårallergisk",
+      "n": 102,
+      "en": "",
+      "uk": "з весняною алергією"
+    },
+    {
+      "key": "hör",
+      "form": "hör",
+      "n": 102,
+      "en": "",
+      "uk": "чути"
+    },
+    {
+      "key": "värt",
+      "form": "värt",
+      "n": 103,
+      "en": "",
+      "uk": "вартий"
+    },
+    {
+      "key": "stadsdel",
+      "form": "stadsdel",
+      "n": 104,
+      "en": "",
+      "uk": "район міста"
+    },
+    {
+      "key": "jätteofta",
+      "form": "jätteofta",
+      "n": 105,
+      "en": "",
+      "uk": "дуже часто"
+    },
+    {
+      "key": "universitet",
+      "form": "Universitet",
+      "n": 105,
+      "en": "",
+      "uk": "університет"
+    },
+    {
+      "key": "ligger",
+      "form": "ligger",
+      "n": 105,
+      "en": "",
+      "uk": "розташовуватися"
+    },
+    {
+      "key": "framme",
+      "form": "framme",
+      "n": 105,
+      "en": "",
+      "uk": "попереду"
+    },
+    {
+      "key": "byggnad",
+      "form": "byggnad",
+      "n": 105,
+      "en": "",
+      "uk": "будівля"
+    },
+    {
+      "key": "innovation",
+      "form": "Innovation",
+      "n": 105,
+      "en": "",
+      "uk": "Інновейшн"
+    },
+    {
+      "key": "park",
+      "form": "Park",
+      "n": 105,
+      "en": "",
+      "uk": "Парк"
+    },
+    {
+      "key": "jobbat",
+      "form": "jobbat",
+      "n": 106,
+      "en": "",
+      "uk": "працювати"
+    },
+    {
+      "key": "olika",
+      "form": "olika",
+      "n": 106,
+      "en": "",
+      "uk": "різний"
+    },
+    {
+      "key": "projekt",
+      "form": "projekt",
+      "n": 106,
+      "en": "",
+      "uk": "проєкт"
+    },
+    {
+      "key": "företag",
+      "form": "företag",
+      "n": 106,
+      "en": "",
+      "uk": "компанія"
+    },
+    {
+      "key": "nio",
+      "form": "nio",
+      "n": 106,
+      "en": "",
+      "uk": "дев'ять"
+    },
+    {
+      "key": "åren",
+      "form": "åren",
+      "n": 106,
+      "en": "",
+      "uk": "рік"
+    },
+    {
+      "key": "utsträckning",
+      "form": "utsträckning",
+      "n": 107,
+      "en": "",
+      "uk": "міра"
+    },
+    {
+      "key": "grad",
+      "form": "grad",
+      "n": 108,
+      "en": "",
+      "uk": "ступінь"
+    },
+    {
+      "key": "rekommendera",
+      "form": "rekommendera",
+      "n": 110,
+      "en": "",
+      "uk": "рекомендувати"
+    },
+    {
+      "key": "låna",
+      "form": "låna",
+      "n": 111,
+      "en": "",
+      "uk": "позичати"
+    },
+    {
+      "key": "gratis",
+      "form": "gratis",
+      "n": 111,
+      "en": "",
+      "uk": "безкоштовно"
+    },
+    {
+      "key": "fritidsutrustning",
+      "form": "fritidsutrustning",
+      "n": 111,
+      "en": "",
+      "uk": "спорядження для дозвілля"
+    },
+    {
+      "key": "skidor",
+      "form": "Skidor",
+      "n": 114,
+      "en": "",
+      "uk": "лижі"
+    },
+    {
+      "key": "två",
+      "form": "två",
+      "n": 119,
+      "en": "",
+      "uk": "два"
+    },
+    {
+      "key": "veckor",
+      "form": "veckor",
+      "n": 119,
+      "en": "",
+      "uk": "тиждень"
+    },
+    {
+      "key": "lämnar",
+      "form": "lämnar",
+      "n": 119,
+      "en": "",
+      "uk": "повертати"
+    },
+    {
+      "key": "kostar",
+      "form": "Kostar",
+      "n": 121,
+      "en": "",
+      "uk": "коштувати"
+    },
+    {
+      "key": "ingenting",
+      "form": "ingenting",
+      "n": 121,
+      "en": "",
+      "uk": "ніщо"
+    },
+    {
+      "key": "studenter",
+      "form": "studenter",
+      "n": 124,
+      "en": "",
+      "uk": "студент"
+    },
+    {
+      "key": "börjat",
+      "form": "börjat",
+      "n": 124,
+      "en": "",
+      "uk": "починати"
+    },
+    {
+      "key": "dricka",
+      "form": "dricka",
+      "n": 124,
+      "en": "",
+      "uk": "пити"
+    },
+    {
+      "key": "öl",
+      "form": "öl",
+      "n": 124,
+      "en": "",
+      "uk": "пиво"
+    },
+    {
+      "key": "klockan",
+      "form": "Klockan",
+      "n": 125,
+      "en": "",
+      "uk": "година"
+    },
+    {
+      "key": "dagen",
+      "form": "dagen",
+      "n": 125,
+      "en": "",
+      "uk": "удень"
+    },
+    {
+      "key": "förfesta",
+      "form": "förfesta",
+      "n": 126,
+      "en": "",
+      "uk": "розігріватися перед вечіркою"
+    },
+    {
+      "key": "orkar",
+      "form": "orkar",
+      "n": 127,
+      "en": "",
+      "uk": "мати сили"
+    },
+    {
+      "key": "hela",
+      "form": "hela",
+      "n": 127,
+      "en": "",
+      "uk": "цілий"
+    },
+    {
+      "key": "kvällen",
+      "form": "kvällen",
+      "n": 127,
+      "en": "",
+      "uk": "вечір"
+    },
+    {
+      "key": "dit",
+      "form": "dit",
+      "n": 128,
+      "en": "",
+      "uk": "туди"
+    },
+    {
+      "key": "grann",
+      "form": "grann",
+      "n": 128,
+      "en": "",
+      "uk": "трішки"
+    },
+    {
+      "key": "festlighet",
+      "form": "festlighet",
+      "n": 128,
+      "en": "",
+      "uk": "святкування"
+    },
+    {
+      "key": "ikväll",
+      "form": "ikväll",
+      "n": 128,
+      "en": "",
+      "uk": "сьогодні ввечері"
+    },
+    {
+      "key": "kul",
+      "form": "Kul",
+      "n": 129,
+      "en": "",
+      "uk": "веселий"
+    },
+    {
+      "key": "tycker",
+      "form": "tycker",
+      "n": 129,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "själva",
+      "form": "själva",
+      "n": 130,
+      "en": "",
+      "uk": "сам"
+    },
+    {
+      "key": "oj",
+      "form": "Oj",
+      "n": 131,
+      "en": "",
+      "uk": "ой"
+    },
+    {
+      "key": "tidigt",
+      "form": "tidigt",
+      "n": 131,
+      "en": "",
+      "uk": "рано"
+    },
+    {
+      "key": "växlade",
+      "form": "växlade",
+      "n": 131,
+      "en": "",
+      "uk": "перемикати передачу"
+    },
+    {
+      "key": "fick",
+      "form": "fick",
+      "n": 132,
+      "en": "",
+      "uk": "отримувати"
+    },
+    {
+      "key": "motorstopp",
+      "form": "motorstopp",
+      "n": 132,
+      "en": "",
+      "uk": "зупинка двигуна"
+    },
+    {
+      "key": "pinsamt",
+      "form": "pinsamt",
+      "n": 133,
+      "en": "",
+      "uk": "соромний"
+    },
+    {
+      "key": "hund",
+      "form": "hund",
+      "n": 134,
+      "en": "",
+      "uk": "собака"
+    },
+    {
+      "key": "skrämma",
+      "form": "skrämma",
+      "n": 136,
+      "en": "",
+      "uk": "лякати"
+    },
+    {
+      "key": "barn",
+      "form": "barn",
+      "n": 137,
+      "en": "",
+      "uk": "дитина"
+    },
+    {
+      "key": "sover",
+      "form": "sover",
+      "n": 137,
+      "en": "",
+      "uk": "спати"
+    },
+    {
+      "key": "lägenhet",
+      "form": "lägenhet",
+      "n": 138,
+      "en": "",
+      "uk": "квартира"
+    },
+    {
+      "key": "annan",
+      "form": "annan",
+      "n": 139,
+      "en": "",
+      "uk": "інший"
+    },
+    {
+      "key": "tid",
+      "form": "tid",
+      "n": 139,
+      "en": "",
+      "uk": "час"
+    },
+    {
+      "key": "ser",
+      "form": "ser",
+      "n": 141,
+      "en": "",
+      "uk": "виглядати"
+    },
+    {
+      "key": "hållt",
+      "form": "hållt",
+      "n": 142,
+      "en": "",
+      "uk": "проводити"
+    },
+    {
+      "key": "många",
+      "form": "många",
+      "n": 142,
+      "en": "",
+      "uk": "багато"
+    },
+    {
+      "key": "lektioner",
+      "form": "lektioner",
+      "n": 142,
+      "en": "",
+      "uk": "заняття"
+    },
+    {
+      "key": "gått",
+      "form": "gått",
+      "n": 143,
+      "en": "",
+      "uk": "відвідувати"
+    },
+    {
+      "key": "pluggat",
+      "form": "pluggat",
+      "n": 144,
+      "en": "",
+      "uk": "вчитися"
+    },
+    {
+      "key": "föreläser",
+      "form": "föreläser",
+      "n": 144,
+      "en": "",
+      "uk": "читати лекції"
+    },
+    {
+      "key": "vem",
+      "form": "Vem",
+      "n": 145,
+      "en": "",
+      "uk": "хто"
+    },
+    {
+      "key": "undrar",
+      "form": "undrar",
+      "n": 145,
+      "en": "",
+      "uk": "цікавитися"
+    },
+    {
+      "key": "faktiskt",
+      "form": "faktiskt",
+      "n": 145,
+      "en": "",
+      "uk": "насправді"
+    },
+    {
+      "key": "glida",
+      "form": "glida",
+      "n": 149,
+      "en": "",
+      "uk": "ковзати"
+    },
+    {
+      "key": "sätta",
+      "form": "sätta",
+      "n": 150,
+      "en": "",
+      "uk": "класти"
+    },
+    {
+      "key": "foten",
+      "form": "foten",
+      "n": 150,
+      "en": "",
+      "uk": "нога"
+    },
+    {
+      "key": "luktade",
+      "form": "luktade",
+      "n": 151,
+      "en": "",
+      "uk": "пахнути"
+    },
+    {
+      "key": "cigarett",
+      "form": "cigarett",
+      "n": 151,
+      "en": "",
+      "uk": "цигарка"
+    },
+    {
+      "key": "få",
+      "form": "få",
+      "n": 152,
+      "en": "",
+      "uk": "отримувати"
+    },
+    {
+      "key": "vink",
+      "form": "vink",
+      "n": 152,
+      "en": "",
+      "uk": "помах рукою"
+    },
+    {
+      "key": "hej",
+      "form": "Hej",
+      "n": 153,
+      "en": "",
+      "uk": "привіт"
+    },
+    {
+      "key": "vinkar",
+      "form": "vinkar",
+      "n": 155,
+      "en": "",
+      "uk": "махати"
+    },
+    {
+      "key": "varandra",
+      "form": "varandra",
+      "n": 155,
+      "en": "",
+      "uk": "один одному"
+    },
+    {
+      "key": "motorcyklister",
+      "form": "motorcyklister",
+      "n": 155,
+      "en": "",
+      "uk": "мотоцикліст"
+    },
+    {
+      "key": "undantag",
+      "form": "undantag",
+      "n": 157,
+      "en": "",
+      "uk": "виняток"
+    },
+    {
+      "key": "anledning",
+      "form": "anledning",
+      "n": 158,
+      "en": "",
+      "uk": "причина"
+    },
+    {
+      "key": "typ",
+      "form": "typ",
+      "n": 159,
+      "en": "",
+      "uk": "тип"
+    },
+    {
+      "key": "lust",
+      "form": "lust",
+      "n": 159,
+      "en": "",
+      "uk": "бажання"
+    },
+    {
+      "key": "vinka",
+      "form": "vinka",
+      "n": 159,
+      "en": "",
+      "uk": "махати"
+    },
+    {
+      "key": "varför",
+      "form": "varför",
+      "n": 160,
+      "en": "",
+      "uk": "чому"
+    },
+    {
+      "key": "såhär",
+      "form": "såhär",
+      "n": 161,
+      "en": "",
+      "uk": "так"
+    },
+    {
+      "key": "barade",
+      "form": "bara...De",
+      "n": 162,
+      "en": "",
+      "uk": "просто вони"
+    },
+    {
+      "key": "kör",
+      "form": "kör",
+      "n": 162,
+      "en": "",
+      "uk": "їхати"
+    },
+    {
+      "key": "sett",
+      "form": "sett",
+      "n": 162,
+      "en": "",
+      "uk": "помічати"
+    },
+    {
+      "key": "känner",
+      "form": "känner",
+      "n": 163,
+      "en": "",
+      "uk": "відчувати"
+    },
+    {
+      "key": "andra",
+      "form": "andra",
+      "n": 164,
+      "en": "",
+      "uk": "інший"
+    },
+    {
+      "key": "riktig",
+      "form": "riktig",
+      "n": 164,
+      "en": "",
+      "uk": "справжній"
+    },
+    {
+      "key": "enligt",
+      "form": "enligt",
+      "n": 164,
+      "en": "",
+      "uk": "згідно з"
+    },
+    {
+      "key": "åt",
+      "form": "åt",
+      "n": 166,
+      "en": "",
+      "uk": "до"
+    },
+    {
+      "key": "mopeder",
+      "form": "mopeder",
+      "n": 166,
+      "en": "",
+      "uk": "мопед"
+    },
+    {
+      "key": "moped",
+      "form": "moped",
+      "n": 168,
+      "en": "",
+      "uk": "мопед"
+    },
+    {
+      "key": "förvånade",
+      "form": "förvånade",
+      "n": 170,
+      "en": "",
+      "uk": "здивований"
+    },
+    {
+      "key": "kände",
+      "form": "kände",
+      "n": 171,
+      "en": "",
+      "uk": "знати (когось)"
+    },
+    {
+      "key": "göra",
+      "form": "göra",
+      "n": 173,
+      "en": "",
+      "uk": "робити"
+    },
+    {
+      "key": "bushumör",
+      "form": "bushumör",
+      "n": 173,
+      "en": "",
+      "uk": "пустотливий настрій"
+    },
+    {
+      "key": "inkludera",
+      "form": "inkludera",
+      "n": 174,
+      "en": "",
+      "uk": "включати"
+    },
+    {
+      "key": "motorcykelfamiljen",
+      "form": "motorcykelfamiljen",
+      "n": 174,
+      "en": "",
+      "uk": "мотоциклетна родина"
+    },
+    {
+      "key": "käre",
+      "form": "käre",
+      "n": 175,
+      "en": "",
+      "uk": "дорогий"
+    },
+    {
+      "key": "vän",
+      "form": "vän",
+      "n": 175,
+      "en": "",
+      "uk": "друг"
+    },
+    {
+      "key": "tänkte",
+      "form": "tänkte",
+      "n": 178,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "nämligen",
+      "form": "nämligen",
+      "n": 178,
+      "en": "",
+      "uk": "саме"
+    },
+    {
+      "key": "in",
+      "form": "in",
+      "n": 180,
+      "en": "",
+      "uk": "всередину"
+    },
+    {
+      "key": "dumt",
+      "form": "dumt",
+      "n": 180,
+      "en": "",
+      "uk": "дурний"
+    },
+    {
+      "key": "körde",
+      "form": "körde",
+      "n": 180,
+      "en": "",
+      "uk": "обганяти"
+    },
+    {
+      "key": "gäller",
+      "form": "gäller",
+      "n": 182,
+      "en": "",
+      "uk": "йтися (про)"
+    },
+    {
+      "key": "ytterst",
+      "form": "ytterst",
+      "n": 182,
+      "en": "",
+      "uk": "надзвичайно"
+    },
+    {
+      "key": "försiktig",
+      "form": "försiktig",
+      "n": 182,
+      "en": "",
+      "uk": "обережний"
+    },
+    {
+      "key": "gasreglaget",
+      "form": "gasreglaget",
+      "n": 182,
+      "en": "",
+      "uk": "ручка газу"
+    },
+    {
+      "key": "absolut",
+      "form": "absolut",
+      "n": 184,
+      "en": "",
+      "uk": "абсолютно"
+    },
+    {
+      "key": "funderar",
+      "form": "funderar",
+      "n": 188,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "alsters",
+      "form": "Alsters",
+      "n": 190,
+      "en": "",
+      "uk": "Альстерс"
+    },
+    {
+      "key": "spelat",
+      "form": "spelat",
+      "n": 191,
+      "en": "",
+      "uk": "грати"
+    },
+    {
+      "key": "teater",
+      "form": "teater",
+      "n": 191,
+      "en": "",
+      "uk": "театр"
+    },
+    {
+      "key": "hel",
+      "form": "hel",
+      "n": 191,
+      "en": "",
+      "uk": "цілий"
+    },
+    {
+      "key": "sommar",
+      "form": "sommar",
+      "n": 191,
+      "en": "",
+      "uk": "літо"
+    },
+    {
+      "key": "spelade",
+      "form": "spelade",
+      "n": 192,
+      "en": "",
+      "uk": "грати"
+    },
+    {
+      "key": "möss",
+      "form": "Möss",
+      "n": 192,
+      "en": "",
+      "uk": "миша"
+    },
+    {
+      "key": "människor",
+      "form": "Människor",
+      "n": 192,
+      "en": "",
+      "uk": "людина"
+    },
+    {
+      "key": "va",
+      "form": "va",
+      "n": 194,
+      "en": "",
+      "uk": "так?"
+    },
+    {
+      "key": "and",
+      "form": "and",
+      "n": 195,
+      "en": "",
+      "uk": "і"
+    },
+    {
+      "key": "uppsättning",
+      "form": "uppsättning",
+      "n": 197,
+      "en": "",
+      "uk": "постановка"
+    },
+    {
+      "key": "sambo",
+      "form": "sambo",
+      "n": 198,
+      "en": "",
+      "uk": "партнер (у цивільному шлюбі)"
+    },
+    {
+      "key": "spela",
+      "form": "spela",
+      "n": 198,
+      "en": "",
+      "uk": "грати"
+    },
+    {
+      "key": "tillsammans",
+      "form": "tillsammans",
+      "n": 198,
+      "en": "",
+      "uk": "разом"
+    },
+    {
+      "key": "hade",
+      "form": "hade",
+      "n": 199,
+      "en": "",
+      "uk": "мати"
+    },
+    {
+      "key": "tvillingar",
+      "form": "tvillingar",
+      "n": 199,
+      "en": "",
+      "uk": "близнюк"
+    },
+    {
+      "key": "magen",
+      "form": "magen",
+      "n": 199,
+      "en": "",
+      "uk": "живіт"
+    },
+    {
+      "key": "speciell",
+      "form": "speciell",
+      "n": 200,
+      "en": "",
+      "uk": "особливий"
+    },
+    {
+      "key": "gilla",
+      "form": "gilla",
+      "n": 201,
+      "en": "",
+      "uk": "подобатися"
+    },
+    {
+      "key": "kallad",
+      "form": "kallad",
+      "n": 202,
+      "en": "",
+      "uk": "званий"
+    },
+    {
+      "key": "epatraktor",
+      "form": "Epa-traktor",
+      "n": 202,
+      "en": "",
+      "uk": "ЕПА-трактор"
+    },
+    {
+      "key": "bilar",
+      "form": "bilar",
+      "n": 204,
+      "en": "",
+      "uk": "автомобіль"
+    },
+    {
+      "key": "köra",
+      "form": "köra",
+      "n": 204,
+      "en": "",
+      "uk": "водити"
+    },
+    {
+      "key": "fyllt",
+      "form": "fyllt",
+      "n": 204,
+      "en": "",
+      "uk": "виповнитися (про вік)"
+    },
+    {
+      "key": "år",
+      "form": "år",
+      "n": 204,
+      "en": "",
+      "uk": "рік"
+    },
+    {
+      "key": "kmh",
+      "form": "km/h",
+      "n": 204,
+      "en": "",
+      "uk": "км/год"
+    },
+    {
+      "key": "åring",
+      "form": "15-åring",
+      "n": 205,
+      "en": "",
+      "uk": "п'ятнадцятирічний підліток"
+    },
+    {
+      "key": "sitter",
+      "form": "sitter",
+      "n": 205,
+      "en": "",
+      "uk": "сидіти"
+    },
+    {
+      "key": "bakom",
+      "form": "bakom",
+      "n": 205,
+      "en": "",
+      "uk": "позаду"
+    },
+    {
+      "key": "ratten",
+      "form": "ratten",
+      "n": 205,
+      "en": "",
+      "uk": "кермо"
+    },
+    {
+      "key": "pågående",
+      "form": "pågående",
+      "n": 206,
+      "en": "",
+      "uk": "тривалий"
+    },
+    {
+      "key": "debatt",
+      "form": "debatt",
+      "n": 206,
+      "en": "",
+      "uk": "дискусія"
+    },
+    {
+      "key": "vissa",
+      "form": "Vissa",
+      "n": 207,
+      "en": "",
+      "uk": "деякі"
+    },
+    {
+      "key": "frihet",
+      "form": "frihet",
+      "n": 210,
+      "en": "",
+      "uk": "свобода"
+    },
+    {
+      "key": "vidare",
+      "form": "vidare",
+      "n": 210,
+      "en": "",
+      "uk": "далі"
+    },
+    {
+      "key": "köpa",
+      "form": "köpa",
+      "n": 211,
+      "en": "",
+      "uk": "прийняти (аргумент)"
+    },
+    {
+      "key": "verkligen",
+      "form": "verkligen",
+      "n": 212,
+      "en": "",
+      "uk": "справді"
+    },
+    {
+      "key": "klokt",
+      "form": "klokt",
+      "n": 212,
+      "en": "",
+      "uk": "розумний"
+    },
+    {
+      "key": "åringar",
+      "form": "15-åringar",
+      "n": 212,
+      "en": "",
+      "uk": "п'ятнадцятирічний підліток"
+    },
+    {
+      "key": "bil",
+      "form": "bil",
+      "n": 212,
+      "en": "",
+      "uk": "автомобіль"
+    },
+    {
+      "key": "vägar",
+      "form": "70-vägar",
+      "n": 212,
+      "en": "",
+      "uk": "дорога з обмеженням 70 км/год"
+    },
+    {
+      "key": "irriterad",
+      "form": "irriterad",
+      "n": 214,
+      "en": "",
+      "uk": "роздратований"
+    },
+    {
+      "key": "tyvärr",
+      "form": "tyvärr",
+      "n": 214,
+      "en": "",
+      "uk": "на жаль"
+    },
+    {
+      "key": "hamnar",
+      "form": "hamnar",
+      "n": 214,
+      "en": "",
+      "uk": "опинятися"
+    },
+    {
+      "key": "sån",
+      "form": "sån",
+      "n": 214,
+      "en": "",
+      "uk": "такий"
+    },
+    {
+      "key": "lång",
+      "form": "lång",
+      "n": 214,
+      "en": "",
+      "uk": "довгий"
+    },
+    {
+      "key": "kö",
+      "form": "kö",
+      "n": 214,
+      "en": "",
+      "uk": "черга"
+    },
+    {
+      "key": "känna",
+      "form": "känna",
+      "n": 215,
+      "en": "",
+      "uk": "відчувати"
+    },
+    {
+      "key": "ute",
+      "form": "ute",
+      "n": 215,
+      "en": "",
+      "uk": "надворі"
+    },
+    {
+      "key": "förbi",
+      "form": "förbi",
+      "n": 217,
+      "en": "",
+      "uk": "повз"
+    },
+    {
+      "key": "otrolig",
+      "form": "otrolig",
+      "n": 218,
+      "en": "",
+      "uk": "неймовірний"
+    },
+    {
+      "key": "uppemot",
+      "form": "uppemot",
+      "n": 220,
+      "en": "",
+      "uk": "близько до"
+    },
+    {
+      "key": "grader",
+      "form": "grader",
+      "n": 220,
+      "en": "",
+      "uk": "градус"
+    },
+    {
+      "key": "varmt",
+      "form": "varmt",
+      "n": 220,
+      "en": "",
+      "uk": "тепло"
+    },
+    {
+      "key": "ljuvligt",
+      "form": "ljuvligt",
+      "n": 221,
+      "en": "",
+      "uk": "чудовий"
+    },
+    {
+      "key": "ångrar",
+      "form": "ångrar",
+      "n": 222,
+      "en": "",
+      "uk": "шкодувати"
+    },
+    {
+      "key": "tog",
+      "form": "tog",
+      "n": 222,
+      "en": "",
+      "uk": "взяти"
+    },
+    {
+      "key": "vintervantar",
+      "form": "vintervantar",
+      "n": 222,
+      "en": "",
+      "uk": "зимова рукавиця"
+    },
+    {
+      "key": "jättevarma",
+      "form": "jättevarma",
+      "n": 223,
+      "en": "",
+      "uk": "дуже теплий"
+    },
+    {
+      "key": "vantarna",
+      "form": "vantarna",
+      "n": 223,
+      "en": "",
+      "uk": "рукавиця"
+    },
+    {
+      "key": "visste",
+      "form": "visste",
+      "n": 225,
+      "en": "",
+      "uk": "знати"
+    },
+    {
+      "key": "trodde",
+      "form": "trodde",
+      "n": 226,
+      "en": "",
+      "uk": "вважати"
+    },
+    {
+      "key": "kallare",
+      "form": "kallare",
+      "n": 226,
+      "en": "",
+      "uk": "холодний"
+    },
+    {
+      "key": "varm",
+      "form": "varm",
+      "n": 227,
+      "en": "",
+      "uk": "гарячий"
+    },
+    {
+      "key": "ovan",
+      "form": "ovan",
+      "n": 228,
+      "en": "",
+      "uk": "незвиклий"
+    },
+    {
+      "key": "känslan",
+      "form": "känslan",
+      "n": 228,
+      "en": "",
+      "uk": "відчуття"
+    },
+    {
+      "key": "snö",
+      "form": "snö",
+      "n": 229,
+      "en": "",
+      "uk": "сніг"
+    },
+    {
+      "key": "fall",
+      "form": "fall",
+      "n": 231,
+      "en": "",
+      "uk": "у будь-якому разі"
+    },
+    {
+      "key": "fråga",
+      "form": "fråga",
+      "n": 233,
+      "en": "",
+      "uk": "питання"
+    },
+    {
+      "key": "framåt",
+      "form": "Framåt",
+      "n": 235,
+      "en": "",
+      "uk": "уперед"
+    },
+    {
+      "key": "riktningen",
+      "form": "riktningen",
+      "n": 237,
+      "en": "",
+      "uk": "напрямок"
+    },
+    {
+      "key": "någonstans",
+      "form": "Någonstans",
+      "n": 238,
+      "en": "",
+      "uk": "кудись"
+    },
+    {
+      "key": "fint",
+      "form": "fint",
+      "n": 239,
+      "en": "",
+      "uk": "гарний"
+    },
+    {
+      "key": "lunch",
+      "form": "lunch",
+      "n": 240,
+      "en": "",
+      "uk": "обід"
+    },
+    {
+      "key": "småningom",
+      "form": "småningom",
+      "n": 240,
+      "en": "",
+      "uk": "згодом"
+    },
+    {
+      "key": "hästar",
+      "form": "hästar",
+      "n": 241,
+      "en": "",
+      "uk": "кінь"
+    },
+    {
+      "key": "bänk",
+      "form": "bänk",
+      "n": 243,
+      "en": "",
+      "uk": "лавка"
+    },
+    {
+      "key": "skog",
+      "form": "skog",
+      "n": 244,
+      "en": "",
+      "uk": "ліс"
+    },
+    {
+      "key": "ens",
+      "form": "ens",
+      "n": 248,
+      "en": "",
+      "uk": "навіть"
+    },
+    {
+      "key": "gång",
+      "form": "gång",
+      "n": 248,
+      "en": "",
+      "uk": "раз"
+    },
+    {
+      "key": "väderstreck",
+      "form": "väderstreck",
+      "n": 249,
+      "en": "",
+      "uk": "сторона світу"
+    },
+    {
+      "key": "alternativ",
+      "form": "alternativ",
+      "n": 256,
+      "en": "",
+      "uk": "варіант"
+    },
+    {
+      "key": "nackdelen",
+      "form": "nackdelen",
+      "n": 257,
+      "en": "",
+      "uk": "недолік"
+    },
+    {
+      "key": "fördelen",
+      "form": "Fördelen",
+      "n": 262,
+      "en": "",
+      "uk": "перевага"
+    },
+    {
+      "key": "äventyr",
+      "form": "äventyr",
+      "n": 262,
+      "en": "",
+      "uk": "пригода"
+    },
+    {
+      "key": "hungrig",
+      "form": "hungrig",
+      "n": 264,
+      "en": "",
+      "uk": "голодний"
+    },
+    {
+      "key": "vilja",
+      "form": "vilja",
+      "n": 265,
+      "en": "",
+      "uk": "хотіти"
+    },
+    {
+      "key": "äta",
+      "form": "äta",
+      "n": 265,
+      "en": "",
+      "uk": "їсти"
+    },
+    {
+      "key": "lunchen",
+      "form": "lunchen",
+      "n": 268,
+      "en": "",
+      "uk": "обід"
+    },
+    {
+      "key": "ditåt",
+      "form": "ditåt",
+      "n": 268,
+      "en": "",
+      "uk": "у тому напрямку"
+    },
+    {
+      "key": "hallå",
+      "form": "Hallå",
+      "n": 269,
+      "en": "",
+      "uk": "алло"
+    },
+    {
+      "key": "nej",
+      "form": "Nej",
+      "n": 271,
+      "en": "",
+      "uk": "ні"
+    },
+    {
+      "key": "restaurang",
+      "form": "restaurang",
+      "n": 272,
+      "en": "",
+      "uk": "ресторан"
+    },
+    {
+      "key": "skojade",
+      "form": "skojade",
+      "n": 273,
+      "en": "",
+      "uk": "жартувати"
+    },
+    {
+      "key": "bli",
+      "form": "bli",
+      "n": 274,
+      "en": "",
+      "uk": "ставати"
+    },
+    {
+      "key": "grusväg",
+      "form": "grusväg",
+      "n": 274,
+      "en": "",
+      "uk": "ґрунтова дорога"
+    }
+  ],
+  "inserts": [
+    {
+      "word_key": "sak",
+      "n": 3,
+      "form": "sak",
+      "lemma": "sak",
+      "uk": "річ",
+      "en": "thing",
+      "sv_file": "tts/sv_sak.mp3",
+      "uk_file": "tts/uk_sak.mp3"
+    },
+    {
+      "word_key": "möjligt",
+      "n": 16,
+      "form": "möjligt",
+      "lemma": "möjlig",
+      "uk": "усе можливе, всяке",
+      "en": "all sorts of things (allt möjligt)",
+      "sv_file": "tts/sv_möjligt.mp3",
+      "uk_file": "tts/uk_möjligt.mp3"
+    },
+    {
+      "word_key": "lågt",
+      "n": 17,
+      "form": "lågt",
+      "lemma": "låg",
+      "uk": "низько",
+      "en": "low",
+      "sv_file": "tts/sv_lågt.mp3",
+      "uk_file": "tts/uk_lågt.mp3"
+    },
+    {
+      "word_key": "höll",
+      "n": 26,
+      "form": "höll",
+      "lemma": "hålla",
+      "uk": "мало не (сказав)",
+      "en": "was about to (hålla på att)",
+      "sv_file": "tts/sv_höll.mp3",
+      "uk_file": "tts/uk_höll.mp3"
+    },
+    {
+      "word_key": "omkring",
+      "n": 29,
+      "form": "omkring",
+      "lemma": "omkring",
+      "uk": "навколо, туди-сюди",
+      "en": "around, about",
+      "sv_file": "tts/sv_omkring.mp3",
+      "uk_file": "tts/uk_omkring.mp3"
+    },
+    {
+      "word_key": "trots",
+      "n": 39,
+      "form": "Trots",
+      "lemma": "trots",
+      "uk": "попри, незважаючи на",
+      "en": "despite (trots att = although)",
+      "sv_file": "tts/sv_Trots.mp3",
+      "uk_file": "tts/uk_Trots.mp3"
+    },
+    {
+      "word_key": "ändå",
+      "n": 42,
+      "form": "ändå",
+      "lemma": "ändå",
+      "uk": "все ж, усе-таки",
+      "en": "still, after all",
+      "sv_file": "tts/sv_ändå.mp3",
+      "uk_file": "tts/uk_ändå.mp3"
+    },
+    {
+      "word_key": "firar",
+      "n": 47,
+      "form": "firar",
+      "lemma": "fira",
+      "uk": "святкувати",
+      "en": "celebrate",
+      "sv_file": "tts/sv_firar.mp3",
+      "uk_file": "tts/uk_firar.mp3"
+    },
+    {
+      "word_key": "runt",
+      "n": 56,
+      "form": "runt",
+      "lemma": "runt",
+      "uk": "навколо, по",
+      "en": "around",
+      "sv_file": "tts/sv_runt.mp3",
+      "uk_file": "tts/uk_runt.mp3"
+    },
+    {
+      "word_key": "annars",
+      "n": 84,
+      "form": "annars",
+      "lemma": "annars",
+      "uk": "зазвичай, інакше",
+      "en": "usually, otherwise",
+      "sv_file": "tts/sv_annars.mp3",
+      "uk_file": "tts/uk_annars.mp3"
+    },
+    {
+      "word_key": "haft",
+      "n": 84,
+      "form": "haft",
+      "lemma": "ha",
+      "uk": "мати",
+      "en": "have, had",
+      "sv_file": "tts/sv_haft.mp3",
+      "uk_file": "tts/uk_haft.mp3"
+    },
+    {
+      "word_key": "aning",
+      "n": 85,
+      "form": "aning",
+      "lemma": "aning",
+      "uk": "уявлення",
+      "en": "idea, notion",
+      "sv_file": "tts/sv_aning.mp3",
+      "uk_file": "tts/uk_aning.mp3"
+    },
+    {
+      "word_key": "sen",
+      "n": 90,
+      "form": "sen",
+      "lemma": "sen",
+      "uk": "потім",
+      "en": "then",
+      "sv_file": "tts/sv_sen.mp3",
+      "uk_file": "tts/uk_sen.mp3"
+    },
+    {
+      "word_key": "plötsligt",
+      "n": 97,
+      "form": "plötsligt",
+      "lemma": "plötsligt",
+      "uk": "раптово",
+      "en": "suddenly",
+      "sv_file": "tts/sv_plötsligt.mp3",
+      "uk_file": "tts/uk_plötsligt.mp3"
+    },
+    {
+      "word_key": "hör",
+      "n": 102,
+      "form": "hör",
+      "lemma": "höra",
+      "uk": "чути",
+      "en": "hear",
+      "sv_file": "tts/sv_hör.mp3",
+      "uk_file": "tts/uk_hör.mp3"
+    },
+    {
+      "word_key": "ingenting",
+      "n": 121,
+      "form": "ingenting",
+      "lemma": "ingenting",
+      "uk": "нічого",
+      "en": "nothing",
+      "sv_file": "tts/sv_ingenting.mp3",
+      "uk_file": "tts/uk_ingenting.mp3"
+    },
+    {
+      "word_key": "få",
+      "n": 152,
+      "form": "få",
+      "lemma": "få",
+      "uk": "отримати",
+      "en": "get",
+      "sv_file": "tts/sv_få.mp3",
+      "uk_file": "tts/uk_få.mp3"
+    },
+    {
+      "word_key": "enligt",
+      "n": 164,
+      "form": "enligt",
+      "lemma": "enligt",
+      "uk": "на думку, згідно з",
+      "en": "according to",
+      "sv_file": "tts/sv_enligt.mp3",
+      "uk_file": "tts/uk_enligt.mp3"
+    },
+    {
+      "word_key": "körde",
+      "n": 180,
+      "form": "körde",
+      "lemma": "köra",
+      "uk": "обігнати",
+      "en": "overtook (köra om)",
+      "sv_file": "tts/sv_körde.mp3",
+      "uk_file": "tts/uk_körde.mp3"
+    },
+    {
+      "word_key": "mycket",
+      "n": 205,
+      "form": "mycket",
+      "lemma": "mycket",
+      "uk": "набагато",
+      "en": "much (with comparative)",
+      "sv_file": "tts/sv_mycket.mp3",
+      "uk_file": "tts/uk_mycket.mp3"
+    },
+    {
+      "word_key": "klokt",
+      "n": 212,
+      "form": "klokt",
+      "lemma": "klok",
+      "uk": "розумно, мудро",
+      "en": "wise, sensible",
+      "sv_file": "tts/sv_klokt.mp3",
+      "uk_file": "tts/uk_klokt.mp3"
+    },
+    {
+      "word_key": "tyvärr",
+      "n": 214,
+      "form": "tyvärr",
+      "lemma": "tyvärr",
+      "uk": "на жаль",
+      "en": "unfortunately",
+      "sv_file": "tts/sv_tyvärr.mp3",
+      "uk_file": "tts/uk_tyvärr.mp3"
+    },
+    {
+      "word_key": "förbi",
+      "n": 217,
+      "form": "förbi",
+      "lemma": "förbi",
+      "uk": "повз, мимо",
+      "en": "past (köra förbi = overtake)",
+      "sv_file": "tts/sv_förbi.mp3",
+      "uk_file": "tts/uk_förbi.mp3"
+    },
+    {
+      "word_key": "visste",
+      "n": 225,
+      "form": "visste",
+      "lemma": "veta",
+      "uk": "знати",
+      "en": "know",
+      "sv_file": "tts/sv_visste.mp3",
+      "uk_file": "tts/uk_visste.mp3"
+    }
+  ]
+}
