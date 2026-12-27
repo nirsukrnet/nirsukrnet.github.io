@@ -1,0 +1,8410 @@
+{
+  "video_id": "-sw79oBQNws",
+  "audio": "orig.mp3",
+  "sentences": [
+    {
+      "n": 1,
+      "text_sv": "Tänk dig att du beställer en taxi och du sätter dig i taxin och säger vart du vill.",
+      "text_en": "",
+      "text_uk": "Уявляти собі dig att du замовляти en таксі och du сідати dig i таксі och казати куди du vill.",
+      "bytes": [
+        0,
+        65088
+      ],
+      "uk_own": [
+        {
+          "sv": "Tänk",
+          "uk": "уявляти собі"
+        },
+        {
+          "sv": "beställer",
+          "uk": "замовляти"
+        },
+        {
+          "sv": "taxi",
+          "uk": "таксі"
+        },
+        {
+          "sv": "sätter",
+          "uk": "сідати"
+        },
+        {
+          "sv": "taxin",
+          "uk": "таксі"
+        },
+        {
+          "sv": "vart",
+          "uk": "куди"
+        }
+      ],
+      "text_uk2": "Уяви, що ти замовляєш таксі, сідаєш у таксі й кажеш, куди хочеш їхати."
+    },
+    {
+      "n": 2,
+      "text_sv": "Och taxichauffören tittar på dig och frågar “Okej, hur kommer jag dit?”",
+      "text_en": "",
+      "text_uk": "Och таксист дивитися på dig och питати “Окей, як діставатися jag туди?”",
+      "bytes": [
+        65088,
+        113472
+      ],
+      "uk_own": [
+        {
+          "sv": "taxichauffören",
+          "uk": "таксист"
+        },
+        {
+          "sv": "Okej",
+          "uk": "окей"
+        },
+        {
+          "sv": "kommer",
+          "uk": "діставатися"
+        },
+        {
+          "sv": "dit",
+          "uk": "туди"
+        }
+      ],
+      "text_uk2": "А таксист дивиться на тебе й питає: «Окей, як мені туди дістатися?»"
+    },
+    {
+      "n": 3,
+      "text_sv": "\"Kan du berätta hur man kommer dit?\"",
+      "text_en": "",
+      "text_uk": "\"Kan du розповідати як man діставатися туди?\"",
+      "bytes": [
+        113472,
+        146880
+      ],
+      "uk_own": [
+        {
+          "sv": "kommer",
+          "uk": "діставатися"
+        },
+        {
+          "sv": "dit",
+          "uk": "туди"
+        }
+      ],
+      "text_uk2": "«Можеш розповісти, як туди дістатися?»"
+    },
+    {
+      "n": 4,
+      "text_sv": "Och du tänker, va?",
+      "text_en": "",
+      "text_uk": "Och du думати, що?",
+      "bytes": [
+        146880,
+        156672
+      ],
+      "uk_own": [
+        {
+          "sv": "va",
+          "uk": "що"
+        }
+      ],
+      "text_uk2": "І ти думаєш: що?"
+    },
+    {
+      "n": 5,
+      "text_sv": "Ska jag berätta för taxichauffören hur man kommer till destinationen?",
+      "text_en": "",
+      "text_uk": "Ska jag розповідати för таксист як man діставатися till місце призначення?",
+      "bytes": [
+        156672,
+        204048
+      ],
+      "uk_own": [
+        {
+          "sv": "taxichauffören",
+          "uk": "таксист"
+        },
+        {
+          "sv": "kommer",
+          "uk": "діставатися"
+        },
+        {
+          "sv": "destinationen",
+          "uk": "місце призначення"
+        }
+      ],
+      "text_uk2": "Я маю пояснювати таксистові, як дістатися до місця призначення?"
+    },
+    {
+      "n": 6,
+      "text_sv": "Ja.",
+      "text_en": "",
+      "text_uk": "Так.",
+      "bytes": [
+        204048,
+        214848
+      ],
+      "uk_own": [],
+      "text_uk2": "Так."
+    },
+    {
+      "n": 7,
+      "text_sv": "Konstigt, men exakt det här var Ikeas affärsidé.",
+      "text_en": "",
+      "text_uk": "Дивний, men точно det här var Ikeas бізнес-ідея.",
+      "bytes": [
+        214848,
+        265248
+      ],
+      "uk_own": [
+        {
+          "sv": "affärsidé",
+          "uk": "бізнес-ідея"
+        }
+      ],
+      "text_uk2": "Дивно, але саме в цьому й полягала бізнес-ідея IKEA."
+    },
+    {
+      "n": 8,
+      "text_sv": "Alltså att kunden bygger möblerna själva.",
+      "text_en": "",
+      "text_uk": "Тобто att клієнт збирати меблі сам.",
+      "bytes": [
+        265248,
+        303840
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "bygger",
+          "uk": "збирати"
+        },
+        {
+          "sv": "möblerna",
+          "uk": "меблі"
+        }
+      ],
+      "text_uk2": "Тобто що клієнт сам збирає меблі."
+    },
+    {
+      "n": 9,
+      "text_sv": "Så ja, jättekonstigt.",
+      "text_en": "",
+      "text_uk": "Så так, дуже дивний.",
+      "bytes": [
+        303840,
+        322992
+      ],
+      "uk_own": [
+        {
+          "sv": "jättekonstigt",
+          "uk": "дуже дивний"
+        }
+      ],
+      "text_uk2": "Тож так, дуже дивно."
+    },
+    {
+      "n": 10,
+      "text_sv": "Men Ikea är lite av en framgångssaga i entreprenörskap.",
+      "text_en": "",
+      "text_uk": "Men Ikea är lite av en історія успіху i підприємництво.",
+      "bytes": [
+        322992,
+        375984
+      ],
+      "uk_own": [
+        {
+          "sv": "framgångssaga",
+          "uk": "історія успіху"
+        },
+        {
+          "sv": "entreprenörskap",
+          "uk": "підприємництво"
+        }
+      ],
+      "text_uk2": "Але IKEA — це свого роду історія успіху в підприємництві."
+    },
+    {
+      "n": 11,
+      "text_sv": "Och det här ska vi prata om.",
+      "text_en": "",
+      "text_uk": "Och det här ska vi говорити om.",
+      "bytes": [
+        375984,
+        398160
+      ],
+      "uk_own": [],
+      "text_uk2": "І саме про це ми поговоримо."
+    },
+    {
+      "n": 12,
+      "text_sv": "Och jag vill först säga att du kan få transkribering till avsnittet tillsammans med en översättning till engelska med en lista på svåra ord och uttryck.",
+      "text_en": "",
+      "text_uk": "Och jag vill спочатку казати att du kan отримувати транскрипція till випуск разом med en переклад till англійська med en список på складний слово och вираз.",
+      "bytes": [
+        398160,
+        494784
+      ],
+      "uk_own": [
+        {
+          "sv": "transkribering",
+          "uk": "транскрипція"
+        },
+        {
+          "sv": "avsnittet",
+          "uk": "випуск"
+        },
+        {
+          "sv": "översättning",
+          "uk": "переклад"
+        },
+        {
+          "sv": "engelska",
+          "uk": "англійська"
+        },
+        {
+          "sv": "lista",
+          "uk": "список"
+        },
+        {
+          "sv": "uttryck",
+          "uk": "вираз"
+        }
+      ],
+      "text_uk2": "І спершу я хочу сказати, що ти можеш отримати транскрипцію випуску разом із перекладом англійською та списком складних слів і виразів."
+    },
+    {
+      "n": 13,
+      "text_sv": "En quiz som hjälper dig att se att du har förstått avsnittet.",
+      "text_en": "",
+      "text_uk": "En тест som допомагати dig att бачити att du har розуміти випуск.",
+      "bytes": [
+        494784,
+        533520
+      ],
+      "uk_own": [
+        {
+          "sv": "quiz",
+          "uk": "тест"
+        },
+        {
+          "sv": "avsnittet",
+          "uk": "випуск"
+        }
+      ],
+      "text_uk2": "Тест, який допоможе тобі перевірити, що ти зрозумів випуск."
+    },
+    {
+      "n": 14,
+      "text_sv": "Och en community med andra som lär sig precis som du.",
+      "text_en": "",
+      "text_uk": "Och en спільнота med інший som вчитися sig точно som du.",
+      "bytes": [
+        533520,
+        564336
+      ],
+      "uk_own": [
+        {
+          "sv": "community",
+          "uk": "спільнота"
+        },
+        {
+          "sv": "lär",
+          "uk": "вчитися"
+        },
+        {
+          "sv": "precis",
+          "uk": "точно"
+        }
+      ],
+      "text_uk2": "І спільноту з іншими, хто вчиться так само, як ти."
+    },
+    {
+      "n": 15,
+      "text_sv": "Allt det här för bara 9 euro i månaden.",
+      "text_en": "",
+      "text_uk": "Allt det här för bara 9 євро i місяць.",
+      "bytes": [
+        564336,
+        587952
+      ],
+      "uk_own": [
+        {
+          "sv": "euro",
+          "uk": "євро"
+        }
+      ],
+      "text_uk2": "Усе це лише за 9 євро на місяць."
+    },
+    {
+      "n": 16,
+      "text_sv": "Det är perfekt för dig som vill träna din förståelse, speciellt hörförståelse.",
+      "text_en": "",
+      "text_uk": "Det är ідеальний för dig som vill тренувати din розуміння, особливо аудіювання.",
+      "bytes": [
+        587952,
+        645264
+      ],
+      "uk_own": [
+        {
+          "sv": "förståelse",
+          "uk": "розуміння"
+        },
+        {
+          "sv": "speciellt",
+          "uk": "особливо"
+        },
+        {
+          "sv": "hörförståelse",
+          "uk": "аудіювання"
+        }
+      ],
+      "text_uk2": "Це ідеально для тебе, якщо хочеш тренувати своє розуміння, особливо розуміння на слух."
+    },
+    {
+      "n": 17,
+      "text_sv": "Bygga ditt ordförråd och generellt träna på svenska varje vecka.",
+      "text_en": "",
+      "text_uk": "Будувати ditt словниковий запас och загалом тренувати på шведська кожен тиждень.",
+      "bytes": [
+        645264,
+        682848
+      ],
+      "uk_own": [
+        {
+          "sv": "Bygga",
+          "uk": "будувати"
+        },
+        {
+          "sv": "ordförråd",
+          "uk": "словниковий запас"
+        },
+        {
+          "sv": "generellt",
+          "uk": "загалом"
+        }
+      ],
+      "text_uk2": "Розширювати свій словниковий запас і загалом тренувати шведську щотижня."
+    },
+    {
+      "n": 18,
+      "text_sv": "För varje avsnitt blir som en hel lektion.",
+      "text_en": "",
+      "text_uk": "För кожен випуск blir som en цілий урок.",
+      "bytes": [
+        682848,
+        706752
+      ],
+      "uk_own": [
+        {
+          "sv": "avsnitt",
+          "uk": "випуск"
+        },
+        {
+          "sv": "lektion",
+          "uk": "урок"
+        }
+      ],
+      "text_uk2": "Бо кожен випуск стає як цілий урок."
+    },
+    {
+      "n": 19,
+      "text_sv": "Så jag lämnar en länk i beskrivningen för det.\\hNågra som har gjort det, som har blivit poddsupportrar är Diyar, Jason, Tereza, Laura, Joel, Eva, Deviklal och Pei-Pei,.",
+      "text_en": "",
+      "text_uk": "Så jag залишати en посилання i опис för det.\\hNågra som har робити det, som har ставати подкаст-спонсор är Diyar, Jason, Tereza, Laura, Joel, Eva, Deviklal och Pei-Pei,.",
+      "bytes": [
+        706752,
+        799056
+      ],
+      "uk_own": [
+        {
+          "sv": "lämnar",
+          "uk": "залишати"
+        },
+        {
+          "sv": "länk",
+          "uk": "посилання"
+        },
+        {
+          "sv": "beskrivningen",
+          "uk": "опис"
+        },
+        {
+          "sv": "poddsupportrar",
+          "uk": "подкаст-спонсор"
+        }
+      ],
+      "text_uk2": "Тож я залишаю посилання на це в описі. Дехто з тих, хто це зробив, хто став спонсором подкасту: Діяр, Джейсон, Тереза, Лаура, Йоель, Єва, Девіклал і Пей-Пей."
+    },
+    {
+      "n": 20,
+      "text_sv": "Så tack till er för att ni stödjer podden.",
+      "text_en": "",
+      "text_uk": "Så дякую till er för att ni підтримувати подкаст.",
+      "bytes": [
+        799056,
+        811872
+      ],
+      "uk_own": [
+        {
+          "sv": "stödjer",
+          "uk": "підтримувати"
+        },
+        {
+          "sv": "podden",
+          "uk": "подкаст"
+        }
+      ],
+      "text_uk2": "Тож дякую вам за те, що ви підтримуєте подкаст."
+    },
+    {
+      "n": 21,
+      "text_sv": "Och ja, så Ikea.",
+      "text_en": "",
+      "text_uk": "Och так, så Ikea.",
+      "bytes": [
+        811872,
+        828288
+      ],
+      "uk_own": [],
+      "text_uk2": "І так, отже, IKEA."
+    },
+    {
+      "n": 22,
+      "text_sv": "Det är ju ett av världens största möbelvaruhus.",
+      "text_en": "",
+      "text_uk": "Det är ж ett av світ найбільший меблевий універмаг.",
+      "bytes": [
+        828288,
+        872352
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "världens",
+          "uk": "світ"
+        },
+        {
+          "sv": "största",
+          "uk": "найбільший"
+        },
+        {
+          "sv": "möbelvaruhus",
+          "uk": "меблевий універмаг"
+        }
+      ],
+      "text_uk2": "Це ж один із найбільших меблевих універмагів у світі."
+    },
+    {
+      "n": 23,
+      "text_sv": "Eller en av världens största möbelkedjor.",
+      "text_en": "",
+      "text_uk": "Eller en av світ найбільший меблева мережа.",
+      "bytes": [
+        872352,
+        892224
+      ],
+      "uk_own": [
+        {
+          "sv": "världens",
+          "uk": "світ"
+        },
+        {
+          "sv": "största",
+          "uk": "найбільший"
+        },
+        {
+          "sv": "möbelkedjor",
+          "uk": "меблева мережа"
+        }
+      ],
+      "text_uk2": "Або одна з найбільших мереж меблевих магазинів у світі."
+    },
+    {
+      "n": 24,
+      "text_sv": "Och ja, de kom med lite av en revolution i möbelbranschen.",
+      "text_en": "",
+      "text_uk": "Och так, de запроваджувати med lite av en революція i меблева галузь.",
+      "bytes": [
+        892224,
+        950544
+      ],
+      "uk_own": [
+        {
+          "sv": "kom",
+          "uk": "запроваджувати"
+        },
+        {
+          "sv": "revolution",
+          "uk": "революція"
+        },
+        {
+          "sv": "möbelbranschen",
+          "uk": "меблева галузь"
+        }
+      ],
+      "text_uk2": "І так, вони здійснили свого роду революцію в меблевій галузі."
+    },
+    {
+      "n": 25,
+      "text_sv": "Ja, tack vare det här konceptet att man bygger möblerna själv.",
+      "text_en": "",
+      "text_uk": "Так, завдяки vare det här концепція att man збирати меблі сам.",
+      "bytes": [
+        950544,
+        997344
+      ],
+      "uk_own": [
+        {
+          "sv": "tack",
+          "uk": "завдяки"
+        },
+        {
+          "sv": "konceptet",
+          "uk": "концепція"
+        },
+        {
+          "sv": "bygger",
+          "uk": "збирати"
+        },
+        {
+          "sv": "möblerna",
+          "uk": "меблі"
+        }
+      ],
+      "text_uk2": "Так, завдяки цій концепції, що меблі збираєш сам."
+    },
+    {
+      "n": 26,
+      "text_sv": "Så det finns Ikea i 62 länder över hela världen.",
+      "text_en": "",
+      "text_uk": "Så det finns Ikea i 62 країна по цілий світ.",
+      "bytes": [
+        997344,
+        1043280
+      ],
+      "uk_own": [
+        {
+          "sv": "länder",
+          "uk": "країна"
+        },
+        {
+          "sv": "över",
+          "uk": "по"
+        },
+        {
+          "sv": "världen",
+          "uk": "світ"
+        }
+      ],
+      "text_uk2": "Тож IKEA є в 62 країнах по всьому світу."
+    },
+    {
+      "n": 27,
+      "text_sv": "Det finns 460 Ikea-varuhus i världen.",
+      "text_en": "",
+      "text_uk": "Det finns 460 Універмаг ІКЕА i світ.",
+      "bytes": [
+        1043280,
+        1086768
+      ],
+      "uk_own": [
+        {
+          "sv": "Ikea-varuhus",
+          "uk": "універмаг ІКЕА"
+        },
+        {
+          "sv": "världen",
+          "uk": "світ"
+        }
+      ],
+      "text_uk2": "У світі є 460 магазинів IKEA."
+    },
+    {
+      "n": 28,
+      "text_sv": "Och det största varuhuset ligger faktiskt i Sydkorea.",
+      "text_en": "",
+      "text_uk": "Och det найбільший універмаг розташовуватися насправді i Південна Корея.",
+      "bytes": [
+        1086768,
+        1118592
+      ],
+      "uk_own": [
+        {
+          "sv": "största",
+          "uk": "найбільший"
+        },
+        {
+          "sv": "varuhuset",
+          "uk": "універмаг"
+        },
+        {
+          "sv": "ligger",
+          "uk": "розташовуватися"
+        },
+        {
+          "sv": "Sydkorea",
+          "uk": "Південна Корея"
+        }
+      ],
+      "text_uk2": "А найбільший магазин насправді розташований у Південній Кореї."
+    },
+    {
+      "n": 29,
+      "text_sv": "Ett gigantiskt Ikea-varuhus.",
+      "text_en": "",
+      "text_uk": "Ett гігантський Універмаг ІКЕА.",
+      "bytes": [
+        1118592,
+        1143936
+      ],
+      "uk_own": [
+        {
+          "sv": "gigantiskt",
+          "uk": "гігантський"
+        },
+        {
+          "sv": "Ikea-varuhus",
+          "uk": "універмаг ІКЕА"
+        }
+      ],
+      "text_uk2": "Гігантський магазин IKEA."
+    },
+    {
+      "n": 30,
+      "text_sv": "Lite oväntat att det största finns i Sydkorea faktiskt.",
+      "text_en": "",
+      "text_uk": "Lite неочікуваний att det найбільший finns i Південна Корея насправді.",
+      "bytes": [
+        1143936,
+        1173024
+      ],
+      "uk_own": [
+        {
+          "sv": "oväntat",
+          "uk": "неочікуваний"
+        },
+        {
+          "sv": "största",
+          "uk": "найбільший"
+        },
+        {
+          "sv": "Sydkorea",
+          "uk": "Південна Корея"
+        }
+      ],
+      "text_uk2": "Трохи несподівано, що найбільший насправді в Південній Кореї."
+    },
+    {
+      "n": 31,
+      "text_sv": "Men så är det.",
+      "text_en": "",
+      "text_uk": "Men så är det.",
+      "bytes": [
+        1173024,
+        1184256
+      ],
+      "uk_own": [],
+      "text_uk2": "Але так воно і є."
+    },
+    {
+      "n": 32,
+      "text_sv": "Och Ikea-katalogen, alltså den här katalogen där man kan se alla möbler och så, den finns inte längre faktiskt.",
+      "text_en": "",
+      "text_uk": "Och Каталог ІКЕА, тобто den här каталог där man kan бачити alla меблі och så, den finns inte більше насправді.",
+      "bytes": [
+        1184256,
+        1255248
+      ],
+      "uk_own": [
+        {
+          "sv": "Ikea-katalogen",
+          "uk": "каталог ІКЕА"
+        },
+        {
+          "sv": "alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "katalogen",
+          "uk": "каталог"
+        },
+        {
+          "sv": "möbler",
+          "uk": "меблі"
+        },
+        {
+          "sv": "längre",
+          "uk": "більше"
+        }
+      ],
+      "text_uk2": "А каталог IKEA, тобто цей каталог, де можна побачити всі меблі тощо, його насправді більше немає."
+    },
+    {
+      "n": 33,
+      "text_sv": "De la ner katalogen för några år sen.",
+      "text_en": "",
+      "text_uk": "De закривати ner каталог för några рік sen.",
+      "bytes": [
+        1255248,
+        1287504
+      ],
+      "uk_own": [
+        {
+          "sv": "la",
+          "uk": "закривати"
+        },
+        {
+          "sv": "katalogen",
+          "uk": "каталог"
+        }
+      ],
+      "text_uk2": "Каталог закрили кілька років тому."
+    },
+    {
+      "n": 34,
+      "text_sv": "Men den katalogen har blivit tryckt i fler exemplar än bibeln.",
+      "text_en": "",
+      "text_uk": "Men den каталог har ставати друкувати i більше примірник än біблія.",
+      "bytes": [
+        1287504,
+        1332432
+      ],
+      "uk_own": [
+        {
+          "sv": "katalogen",
+          "uk": "каталог"
+        },
+        {
+          "sv": "fler",
+          "uk": "більше"
+        },
+        {
+          "sv": "exemplar",
+          "uk": "примірник"
+        },
+        {
+          "sv": "bibeln",
+          "uk": "біблія"
+        }
+      ],
+      "text_uk2": "Але цей каталог надрукували більшим накладом, ніж Біблію."
+    },
+    {
+      "n": 35,
+      "text_sv": "Okej, så då förstår man..",
+      "text_en": "",
+      "text_uk": "Окей, så då розуміти man..",
+      "bytes": [
+        1332432,
+        1345824
+      ],
+      "uk_own": [
+        {
+          "sv": "Okej",
+          "uk": "окей"
+        }
+      ],
+      "text_uk2": "Окей, тож тоді стає зрозуміло.."
+    },
+    {
+      "n": 36,
+      "text_sv": "Man säger ofta att bibeln är världens mest lästa bok.",
+      "text_en": "",
+      "text_uk": "Man казати часто att біблія är світ найбільш читаний книга.",
+      "bytes": [
+        1345824,
+        1385856
+      ],
+      "uk_own": [
+        {
+          "sv": "bibeln",
+          "uk": "біблія"
+        },
+        {
+          "sv": "världens",
+          "uk": "світ"
+        },
+        {
+          "sv": "mest",
+          "uk": "найбільш"
+        },
+        {
+          "sv": "lästa",
+          "uk": "читаний"
+        },
+        {
+          "sv": "bok",
+          "uk": "книга"
+        }
+      ],
+      "text_uk2": "Часто кажуть, що Біблія — найчитаніша книга у світі."
+    },
+    {
+      "n": 37,
+      "text_sv": "Men Ikea-katalogen är faktiskt mer läst än bibeln.",
+      "text_en": "",
+      "text_uk": "Men Каталог ІКЕА är насправді більше читаний än біблія.",
+      "bytes": [
+        1385856,
+        1426032
+      ],
+      "uk_own": [
+        {
+          "sv": "Ikea-katalogen",
+          "uk": "каталог ІКЕА"
+        },
+        {
+          "sv": "mer",
+          "uk": "більше"
+        },
+        {
+          "sv": "läst",
+          "uk": "читаний"
+        },
+        {
+          "sv": "bibeln",
+          "uk": "біблія"
+        }
+      ],
+      "text_uk2": "Але каталог IKEA насправді читають більше, ніж Біблію."
+    },
+    {
+      "n": 38,
+      "text_sv": "Eller i alla fall tryckt.",
+      "text_en": "",
+      "text_uk": "Eller i alla принаймні друкувати.",
+      "bytes": [
+        1426032,
+        1434816
+      ],
+      "uk_own": [
+        {
+          "sv": "fall",
+          "uk": "принаймні"
+        }
+      ],
+      "text_uk2": "Або принаймні друкують."
+    },
+    {
+      "n": 39,
+      "text_sv": "tryckt i fler exemplar.",
+      "text_en": "",
+      "text_uk": "друкувати i більше примірник.",
+      "bytes": [
+        1434816,
+        1457856
+      ],
+      "uk_own": [
+        {
+          "sv": "fler",
+          "uk": "більше"
+        },
+        {
+          "sv": "exemplar",
+          "uk": "примірник"
+        }
+      ],
+      "text_uk2": "Друкують більшим накладом."
+    },
+    {
+      "n": 40,
+      "text_sv": "Och vi har ju andra saker som köttbullarna.",
+      "text_en": "",
+      "text_uk": "Och vi har ж інший річ som фрикаделька.",
+      "bytes": [
+        1457856,
+        1494576
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "köttbullarna",
+          "uk": "фрикаделька"
+        }
+      ],
+      "text_uk2": "І в нас же є інші речі, як-от фрикадельки."
+    },
+    {
+      "n": 41,
+      "text_sv": "Alla vet att man kan äta köttbullar på Ikea.",
+      "text_en": "",
+      "text_uk": "Alla знати att man kan їсти фрикаделька på Ikea.",
+      "bytes": [
+        1494576,
+        1525968
+      ],
+      "uk_own": [
+        {
+          "sv": "äta",
+          "uk": "їсти"
+        },
+        {
+          "sv": "köttbullar",
+          "uk": "фрикаделька"
+        }
+      ],
+      "text_uk2": "Усі знають, що в IKEA можна поїсти фрикадельки."
+    },
+    {
+      "n": 42,
+      "text_sv": "Och det har blivit en kulturell symbol i sig.",
+      "text_en": "",
+      "text_uk": "Och det har ставати en культурний символ i sig.",
+      "bytes": [
+        1525968,
+        1556064
+      ],
+      "uk_own": [
+        {
+          "sv": "kulturell",
+          "uk": "культурний"
+        },
+        {
+          "sv": "symbol",
+          "uk": "символ"
+        }
+      ],
+      "text_uk2": "І це саме по собі стало культурним символом."
+    },
+    {
+      "n": 43,
+      "text_sv": "Men hur började allt det här?",
+      "text_en": "",
+      "text_uk": "Men як починати allt det här?",
+      "bytes": [
+        1556064,
+        1581552
+      ],
+      "uk_own": [],
+      "text_uk2": "Але як усе це почалося?"
+    },
+    {
+      "n": 44,
+      "text_sv": "Jo, det här började med en man som hette Ingvar Kamprad.",
+      "text_en": "",
+      "text_uk": "Так, det här починати med en man som називатися Ingvar Kamprad.",
+      "bytes": [
+        1581552,
+        1626624
+      ],
+      "uk_own": [
+        {
+          "sv": "Jo",
+          "uk": "так"
+        }
+      ],
+      "text_uk2": "Так от, усе почалося з чоловіка на ім’я Інгвар Кампрад."
+    },
+    {
+      "n": 45,
+      "text_sv": "Ingvar Kamprad, han föddes 1926 i Småland.",
+      "text_en": "",
+      "text_uk": "Ingvar Kamprad, han народжуватися 1926 i Смоланд.",
+      "bytes": [
+        1626624,
+        1675728
+      ],
+      "uk_own": [
+        {
+          "sv": "föddes",
+          "uk": "народжуватися"
+        },
+        {
+          "sv": "Småland",
+          "uk": "Смоланд"
+        }
+      ],
+      "text_uk2": "Інгвар Кампрад народився 1926 року в Смоланді."
+    },
+    {
+      "n": 46,
+      "text_sv": "Småland ligger i södra Sverige.",
+      "text_en": "",
+      "text_uk": "Смоланд розташовуватися i південний Швеція.",
+      "bytes": [
+        1675728,
+        1715184
+      ],
+      "uk_own": [
+        {
+          "sv": "Småland",
+          "uk": "Смоланд"
+        },
+        {
+          "sv": "ligger",
+          "uk": "розташовуватися"
+        },
+        {
+          "sv": "södra",
+          "uk": "південний"
+        }
+      ],
+      "text_uk2": "Смоланд розташований на півдні Швеції."
+    },
+    {
+      "n": 47,
+      "text_sv": "Han växte upp enkelt och fattigt.",
+      "text_en": "",
+      "text_uk": "Han виростати upp простий och бідний.",
+      "bytes": [
+        1715184,
+        1752192
+      ],
+      "uk_own": [
+        {
+          "sv": "växte",
+          "uk": "виростати"
+        },
+        {
+          "sv": "fattigt",
+          "uk": "бідний"
+        }
+      ],
+      "text_uk2": "Він виріс у простих і бідних умовах."
+    },
+    {
+      "n": 48,
+      "text_sv": "Så han var inte en rik person.",
+      "text_en": "",
+      "text_uk": "Så han var inte en багатий особа.",
+      "bytes": [
+        1752192,
+        1776384
+      ],
+      "uk_own": [
+        {
+          "sv": "rik",
+          "uk": "багатий"
+        }
+      ],
+      "text_uk2": "Тож він не був багатою людиною."
+    },
+    {
+      "n": 49,
+      "text_sv": "Och han växte upp..det var ganska fattigt.",
+      "text_en": "",
+      "text_uk": "Och han виростати upp..det var досить бідний.",
+      "bytes": [
+        1776384,
+        1796112
+      ],
+      "uk_own": [
+        {
+          "sv": "växte",
+          "uk": "виростати"
+        },
+        {
+          "sv": "ganska",
+          "uk": "досить"
+        },
+        {
+          "sv": "fattigt",
+          "uk": "бідний"
+        }
+      ],
+      "text_uk2": "І він виріс.. було досить бідно."
+    },
+    {
+      "n": 50,
+      "text_sv": "Fattigt betyder att man inte har mycket pengar.",
+      "text_en": "",
+      "text_uk": "Бідний означати att man inte har mycket гроші.",
+      "bytes": [
+        1796112,
+        1828224
+      ],
+      "uk_own": [
+        {
+          "sv": "Fattigt",
+          "uk": "бідний"
+        },
+        {
+          "sv": "pengar",
+          "uk": "гроші"
+        }
+      ],
+      "text_uk2": "«Бідно» означає, що в людини небагато грошей."
+    },
+    {
+      "n": 51,
+      "text_sv": "Så fattigt och hårt.",
+      "text_en": "",
+      "text_uk": "Så бідний och важкий.",
+      "bytes": [
+        1828224,
+        1835568
+      ],
+      "uk_own": [
+        {
+          "sv": "fattigt",
+          "uk": "бідний"
+        },
+        {
+          "sv": "hårt",
+          "uk": "важкий"
+        }
+      ],
+      "text_uk2": "Тож бідно й важко."
+    },
+    {
+      "n": 52,
+      "text_sv": "Det var ett lite hårt liv.",
+      "text_en": "",
+      "text_uk": "Det var ett lite важкий життя.",
+      "bytes": [
+        1835568,
+        1849248
+      ],
+      "uk_own": [
+        {
+          "sv": "hårt",
+          "uk": "важкий"
+        }
+      ],
+      "text_uk2": "Життя було трохи важким."
+    },
+    {
+      "n": 53,
+      "text_sv": "Men han var entreprenör redan som barn.",
+      "text_en": "",
+      "text_uk": "Men han var підприємець redan som дитина.",
+      "bytes": [
+        1849248,
+        1879920
+      ],
+      "uk_own": [
+        {
+          "sv": "entreprenör",
+          "uk": "підприємець"
+        },
+        {
+          "sv": "barn",
+          "uk": "дитина"
+        }
+      ],
+      "text_uk2": "Але він був підприємцем уже з дитинства."
+    },
+    {
+      "n": 54,
+      "text_sv": "Han började att sälja tändstickor som femåring.",
+      "text_en": "",
+      "text_uk": "Han починати att продавати сірник som п'ятирічна дитина.",
+      "bytes": [
+        1879920,
+        1922256
+      ],
+      "uk_own": [
+        {
+          "sv": "tändstickor",
+          "uk": "сірник"
+        },
+        {
+          "sv": "femåring",
+          "uk": "п'ятирічна дитина"
+        }
+      ],
+      "text_uk2": "Він почав продавати сірники, коли йому було п’ять років."
+    },
+    {
+      "n": 55,
+      "text_sv": "Tändstickor, det är de här små stickorna som man tänder med.",
+      "text_en": "",
+      "text_uk": "Сірник, det är de här малий паличка som man запалювати med.",
+      "bytes": [
+        1922256,
+        1961568
+      ],
+      "uk_own": [
+        {
+          "sv": "Tändstickor",
+          "uk": "сірник"
+        },
+        {
+          "sv": "stickorna",
+          "uk": "паличка"
+        },
+        {
+          "sv": "tänder",
+          "uk": "запалювати"
+        }
+      ],
+      "text_uk2": "Сірники — це такі маленькі палички, якими запалюють."
+    },
+    {
+      "n": 56,
+      "text_sv": "Nu för tiden använder man tändare mer men då använde man tändstickor.",
+      "text_en": "",
+      "text_uk": "Nu för нині використовувати man запальничка більше men då використовувати man сірник.",
+      "bytes": [
+        1961568,
+        2011824
+      ],
+      "uk_own": [
+        {
+          "sv": "tiden",
+          "uk": "нині"
+        },
+        {
+          "sv": "tändare",
+          "uk": "запальничка"
+        },
+        {
+          "sv": "mer",
+          "uk": "більше"
+        },
+        {
+          "sv": "tändstickor",
+          "uk": "сірник"
+        }
+      ],
+      "text_uk2": "Тепер частіше користуються запальничками, але тоді користувалися сірниками."
+    },
+    {
+      "n": 57,
+      "text_sv": "Så han sålde tändstickor redan som barn och.",
+      "text_en": "",
+      "text_uk": "Så han продавати сірник redan som дитина och.",
+      "bytes": [
+        2011824,
+        2041920
+      ],
+      "uk_own": [
+        {
+          "sv": "tändstickor",
+          "uk": "сірник"
+        },
+        {
+          "sv": "barn",
+          "uk": "дитина"
+        }
+      ],
+      "text_uk2": "Тож він продавав сірники вже в дитинстві і."
+    },
+    {
+      "n": 58,
+      "text_sv": "Han startade Ikea när han var bara 17 år.",
+      "text_en": "",
+      "text_uk": "Han засновувати Ikea när han var bara 17 рік.",
+      "bytes": [
+        2041920,
+        2080368
+      ],
+      "uk_own": [
+        {
+          "sv": "startade",
+          "uk": "засновувати"
+        }
+      ],
+      "text_uk2": "Він заснував IKEA, коли йому було лише 17 років."
+    },
+    {
+      "n": 59,
+      "text_sv": "Så där har vi en riktig entreprenör.",
+      "text_en": "",
+      "text_uk": "Så där har vi en справжній підприємець.",
+      "bytes": [
+        2080368,
+        2107296
+      ],
+      "uk_own": [
+        {
+          "sv": "entreprenör",
+          "uk": "підприємець"
+        }
+      ],
+      "text_uk2": "Тож ось вам справжній підприємець."
+    },
+    {
+      "n": 60,
+      "text_sv": "Så 1943 startade han Ikea.",
+      "text_en": "",
+      "text_uk": "Så 1943 засновувати han Ikea.",
+      "bytes": [
+        2107296,
+        2136384
+      ],
+      "uk_own": [
+        {
+          "sv": "startade",
+          "uk": "засновувати"
+        }
+      ],
+      "text_uk2": "Отже, 1943 року він заснував IKEA."
+    },
+    {
+      "n": 61,
+      "text_sv": "Och Ikea sålde inte alls möbler från början.",
+      "text_en": "",
+      "text_uk": "Och Ikea продавати inte зовсім меблі från початок.",
+      "bytes": [
+        2136384,
+        2174544
+      ],
+      "uk_own": [
+        {
+          "sv": "möbler",
+          "uk": "меблі"
+        }
+      ],
+      "text_uk2": "І спочатку IKEA зовсім не продавала меблі."
+    },
+    {
+      "n": 62,
+      "text_sv": "Utan Ingvar, han sålde massa olika saker.",
+      "text_en": "",
+      "text_uk": "Utan Ingvar, han продавати купа різний річ.",
+      "bytes": [
+        2174544,
+        2205072
+      ],
+      "uk_own": [
+        {
+          "sv": "massa",
+          "uk": "купа"
+        }
+      ],
+      "text_uk2": "Натомість Інгвар продавав купу різних речей."
+    },
+    {
+      "n": 63,
+      "text_sv": "Småsaker, typ pennor, klockor, strumpor, och han sålde dem på post.",
+      "text_en": "",
+      "text_uk": "Дрібниця, типу ручка, годинник, шкарпетка, och han продавати dem på пошта.",
+      "bytes": [
+        2205072,
+        2278368
+      ],
+      "uk_own": [
+        {
+          "sv": "Småsaker",
+          "uk": "дрібниця"
+        },
+        {
+          "sv": "typ",
+          "uk": "типу"
+        },
+        {
+          "sv": "pennor",
+          "uk": "ручка"
+        },
+        {
+          "sv": "strumpor",
+          "uk": "шкарпетка"
+        },
+        {
+          "sv": "post",
+          "uk": "пошта"
+        }
+      ],
+      "text_uk2": "Дрібниці, як-от ручки, годинники, шкарпетки, і продавав їх поштою."
+    },
+    {
+      "n": 64,
+      "text_sv": "Så folk skickade beställningar till honom.",
+      "text_en": "",
+      "text_uk": "Så люди надсилати замовлення till honom.",
+      "bytes": [
+        2278368,
+        2317104
+      ],
+      "uk_own": [
+        {
+          "sv": "folk",
+          "uk": "люди"
+        },
+        {
+          "sv": "beställningar",
+          "uk": "замовлення"
+        }
+      ],
+      "text_uk2": "Тож люди надсилали йому замовлення."
+    },
+    {
+      "n": 65,
+      "text_sv": "Och han skickade de här varorna till kunderna.",
+      "text_en": "",
+      "text_uk": "Och han надсилати de här товар till клієнт.",
+      "bytes": [
+        2317104,
+        2350656
+      ],
+      "uk_own": [
+        {
+          "sv": "varorna",
+          "uk": "товар"
+        }
+      ],
+      "text_uk2": "А він надсилав ці товари клієнтам."
+    },
+    {
+      "n": 66,
+      "text_sv": "Så det var ett företag som sålde småsaker på postorder helt enkelt.",
+      "text_en": "",
+      "text_uk": "Så det var ett компанія som продавати дрібниця på поштове замовлення просто enkelt.",
+      "bytes": [
+        2350656,
+        2401632
+      ],
+      "uk_own": [
+        {
+          "sv": "småsaker",
+          "uk": "дрібниця"
+        },
+        {
+          "sv": "postorder",
+          "uk": "поштове замовлення"
+        },
+        {
+          "sv": "helt",
+          "uk": "просто"
+        }
+      ],
+      "text_uk2": "Тож це була компанія, яка просто продавала дрібниці поштою."
+    },
+    {
+      "n": 67,
+      "text_sv": "Men ganska snart började han att sälja möbler, och några år senare, då öppnar de det här visningsrummet.",
+      "text_en": "",
+      "text_uk": "Men досить snart починати han att продавати меблі, och några рік пізніше, då відкривати de det här демонстраційна кімната.",
+      "bytes": [
+        2401632,
+        2507472
+      ],
+      "uk_own": [
+        {
+          "sv": "ganska",
+          "uk": "досить"
+        },
+        {
+          "sv": "möbler",
+          "uk": "меблі"
+        },
+        {
+          "sv": "senare",
+          "uk": "пізніше"
+        },
+        {
+          "sv": "visningsrummet",
+          "uk": "демонстраційна кімната"
+        }
+      ],
+      "text_uk2": "Але досить скоро він почав продавати меблі, і через кілька років вони відкривають цей демонстраційний зал."
+    },
+    {
+      "n": 68,
+      "text_sv": "Alltså ett rum dit man kan komma och titta på de här möblerna.",
+      "text_en": "",
+      "text_uk": "Тобто ett кімната туди man kan приходити och дивитися på de här меблі.",
+      "bytes": [
+        2507472,
+        2559744
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "dit",
+          "uk": "туди"
+        },
+        {
+          "sv": "möblerna",
+          "uk": "меблі"
+        }
+      ],
+      "text_uk2": "Тобто кімнату, куди можна прийти й подивитися на ці меблі."
+    },
+    {
+      "n": 69,
+      "text_sv": "Och det öppnade han 1953.",
+      "text_en": "",
+      "text_uk": "Och det відкривати han 1953.",
+      "bytes": [
+        2559744,
+        2583504
+      ],
+      "uk_own": [],
+      "text_uk2": "І він відкрив його 1953 року."
+    },
+    {
+      "n": 70,
+      "text_sv": "Så det var i början av 50-talet.",
+      "text_en": "",
+      "text_uk": "Så det var i початок av 50-ті роки.",
+      "bytes": [
+        2583504,
+        2606256
+      ],
+      "uk_own": [
+        {
+          "sv": "50-talet",
+          "uk": "50-ті роки"
+        }
+      ],
+      "text_uk2": "Тож це було на початку 50-х."
+    },
+    {
+      "n": 71,
+      "text_sv": "Och katalogen började tryckas också någonstans där.",
+      "text_en": "",
+      "text_uk": "Och каталог починати друкуватися också десь där.",
+      "bytes": [
+        2606256,
+        2648448
+      ],
+      "uk_own": [
+        {
+          "sv": "katalogen",
+          "uk": "каталог"
+        },
+        {
+          "sv": "tryckas",
+          "uk": "друкуватися"
+        },
+        {
+          "sv": "någonstans",
+          "uk": "десь"
+        }
+      ],
+      "text_uk2": "І каталог теж почали друкувати десь тоді."
+    },
+    {
+      "n": 72,
+      "text_sv": "1951 var det faktiskt, första Ikea-katalogen.",
+      "text_en": "",
+      "text_uk": "1951 var det насправді, перший Каталог ІКЕА.",
+      "bytes": [
+        2648448,
+        2687904
+      ],
+      "uk_own": [
+        {
+          "sv": "Ikea-katalogen",
+          "uk": "каталог ІКЕА"
+        }
+      ],
+      "text_uk2": "Насправді це був 1951 рік, перший каталог IKEA."
+    },
+    {
+      "n": 73,
+      "text_sv": "Så nu kunde folk komma till Älmhult, som byn heter.",
+      "text_en": "",
+      "text_uk": "Så nu kunde люди приходити till Älmhult, som село називатися.",
+      "bytes": [
+        2687904,
+        2733984
+      ],
+      "uk_own": [
+        {
+          "sv": "folk",
+          "uk": "люди"
+        },
+        {
+          "sv": "byn",
+          "uk": "село"
+        }
+      ],
+      "text_uk2": "Тож тепер люди могли приїхати до Ельмгульта, так називається селище."
+    },
+    {
+      "n": 74,
+      "text_sv": "Så de kunde komma dit till Älmhult och titta på möblerna också.",
+      "text_en": "",
+      "text_uk": "Så de kunde приходити туди till Älmhult och дивитися på меблі också.",
+      "bytes": [
+        2733984,
+        2764080
+      ],
+      "uk_own": [
+        {
+          "sv": "dit",
+          "uk": "туди"
+        },
+        {
+          "sv": "möblerna",
+          "uk": "меблі"
+        }
+      ],
+      "text_uk2": "Тож вони могли приїхати туди, до Ельмгульта, і також подивитися на меблі."
+    },
+    {
+      "n": 75,
+      "text_sv": "Och några år senare efter det, då kommer den här riktiga revolutionen när, ja, Ingvar börjar med den här idén att kunderna ska bygga sina egna möbler.",
+      "text_en": "",
+      "text_uk": "Och några рік пізніше після det, då приходити den här справжній революція när, так, Ingvar починати med den här ідея att клієнт ska збирати sina власний меблі.",
+      "bytes": [
+        2764080,
+        2900592
+      ],
+      "uk_own": [
+        {
+          "sv": "senare",
+          "uk": "пізніше"
+        },
+        {
+          "sv": "revolutionen",
+          "uk": "революція"
+        },
+        {
+          "sv": "idén",
+          "uk": "ідея"
+        },
+        {
+          "sv": "bygga",
+          "uk": "збирати"
+        },
+        {
+          "sv": "egna",
+          "uk": "власний"
+        },
+        {
+          "sv": "möbler",
+          "uk": "меблі"
+        }
+      ],
+      "text_uk2": "І через кілька років після цього настає ця справжня революція, коли, так, Інгвар починає з цієї ідеї, що клієнти самі збиратимуть свої меблі."
+    },
+    {
+      "n": 76,
+      "text_sv": "Men först ska jag berätta om namnet Ikea.",
+      "text_en": "",
+      "text_uk": "Men спочатку ska jag розповідати om ім'я Ikea.",
+      "bytes": [
+        2900592,
+        2930400
+      ],
+      "uk_own": [],
+      "text_uk2": "Але спочатку я розповім про назву IKEA."
+    },
+    {
+      "n": 77,
+      "text_sv": "Så varför heter det Ikea?",
+      "text_en": "",
+      "text_uk": "Så чому називатися det Ikea?",
+      "bytes": [
+        2930400,
+        2952720
+      ],
+      "uk_own": [],
+      "text_uk2": "Тож чому вона називається IKEA?"
+    },
+    {
+      "n": 78,
+      "text_sv": "Så Ikea är en så kallad akronym.",
+      "text_en": "",
+      "text_uk": "Så Ikea är en så званий акронім.",
+      "bytes": [
+        2952720,
+        2980512
+      ],
+      "uk_own": [
+        {
+          "sv": "kallad",
+          "uk": "званий"
+        },
+        {
+          "sv": "akronym",
+          "uk": "акронім"
+        }
+      ],
+      "text_uk2": "Отже, IKEA — це так званий акронім."
+    },
+    {
+      "n": 79,
+      "text_sv": "Bokstäverna I, K, E, A.",
+      "text_en": "",
+      "text_uk": "Літера I, K, E, A.",
+      "bytes": [
+        2980512,
+        3004704
+      ],
+      "uk_own": [
+        {
+          "sv": "Bokstäverna",
+          "uk": "літера"
+        }
+      ],
+      "text_uk2": "Літери I, K, E, A."
+    },
+    {
+      "n": 80,
+      "text_sv": "Det är först och främst Ingvar Kamprad, det är alltså hans initialer.",
+      "text_en": "",
+      "text_uk": "Det är насамперед och främst Ingvar Kamprad, det är тобто hans ініціал.",
+      "bytes": [
+        3004704,
+        3044304
+      ],
+      "uk_own": [
+        {
+          "sv": "först",
+          "uk": "насамперед"
+        },
+        {
+          "sv": "alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "initialer",
+          "uk": "ініціал"
+        }
+      ],
+      "text_uk2": "Це насамперед Інгвар Кампрад, тобто його ініціали."
+    },
+    {
+      "n": 81,
+      "text_sv": "IK för Ingvar Kamprad.",
+      "text_en": "",
+      "text_uk": "IK för Ingvar Kamprad.",
+      "bytes": [
+        3044304,
+        3067488
+      ],
+      "uk_own": [],
+      "text_uk2": "IK — від Інгвар Кампрад."
+    },
+    {
+      "n": 82,
+      "text_sv": "Sen E kommer från gården han växte upp på.",
+      "text_en": "",
+      "text_uk": "Sen E походити från двір han виростати upp på.",
+      "bytes": [
+        3067488,
+        3116880
+      ],
+      "uk_own": [
+        {
+          "sv": "gården",
+          "uk": "двір"
+        },
+        {
+          "sv": "växte",
+          "uk": "виростати"
+        }
+      ],
+      "text_uk2": "Далі E походить від хутора, на якому він виріс."
+    },
+    {
+      "n": 83,
+      "text_sv": "Elmtaryd.",
+      "text_en": "",
+      "text_uk": "Elmtaryd.",
+      "bytes": [
+        3116880,
+        3125088
+      ],
+      "uk_own": [],
+      "text_uk2": "Ельмтарюд."
+    },
+    {
+      "n": 84,
+      "text_sv": "Så Elmtaryd heter gården som han växte upp.",
+      "text_en": "",
+      "text_uk": "Så Elmtaryd називатися двір som han виростати upp.",
+      "bytes": [
+        3125088,
+        3140352
+      ],
+      "uk_own": [
+        {
+          "sv": "gården",
+          "uk": "двір"
+        },
+        {
+          "sv": "växte",
+          "uk": "виростати"
+        }
+      ],
+      "text_uk2": "Тож Ельмтарюд — назва хутора, на якому він виріс."
+    },
+    {
+      "n": 85,
+      "text_sv": "Och Agunnaryd, det var namnet på byn där han växte upp.",
+      "text_en": "",
+      "text_uk": "Och Agunnaryd, det var ім'я på село där han виростати upp.",
+      "bytes": [
+        3140352,
+        3179088
+      ],
+      "uk_own": [
+        {
+          "sv": "byn",
+          "uk": "село"
+        },
+        {
+          "sv": "växte",
+          "uk": "виростати"
+        }
+      ],
+      "text_uk2": "А Агуннарюд — це була назва села, де він виріс."
+    },
+    {
+      "n": 86,
+      "text_sv": "Så det är helt enkelt hans namn och platsen han växte upp på IKEA.",
+      "text_en": "",
+      "text_uk": "Så det är просто enkelt hans ім'я och місце han виростати upp på IKEA.",
+      "bytes": [
+        3179088,
+        3216816
+      ],
+      "uk_own": [
+        {
+          "sv": "helt",
+          "uk": "просто"
+        },
+        {
+          "sv": "växte",
+          "uk": "виростати"
+        }
+      ],
+      "text_uk2": "Тож це просто його ім’я і місце, де він виріс, — IKEA."
+    },
+    {
+      "n": 87,
+      "text_sv": "Så som sagt, där på 50-talet, början av 50-talet, så han startar det här visningsrummet.",
+      "text_en": "",
+      "text_uk": "Så som казати, där på 50-ті роки, початок av 50-ті роки, så han починати det här демонстраційна кімната.",
+      "bytes": [
+        3216816,
+        3277584
+      ],
+      "uk_own": [
+        {
+          "sv": "50-talet",
+          "uk": "50-ті роки"
+        },
+        {
+          "sv": "50-talet",
+          "uk": "50-ті роки"
+        },
+        {
+          "sv": "startar",
+          "uk": "починати"
+        },
+        {
+          "sv": "visningsrummet",
+          "uk": "демонстраційна кімната"
+        }
+      ],
+      "text_uk2": "Тож, як я вже казав, там, у 50-х, на початку 50-х, він відкриває цей демонстраційний зал."
+    },
+    {
+      "n": 88,
+      "text_sv": "Och han såg att folk hade problem att få in möbler i bilen.",
+      "text_en": "",
+      "text_uk": "Och han бачити att люди мати проблема att поміщати всередину in меблі i машина.",
+      "bytes": [
+        3277584,
+        3339648
+      ],
+      "uk_own": [
+        {
+          "sv": "folk",
+          "uk": "люди"
+        },
+        {
+          "sv": "få",
+          "uk": "поміщати всередину"
+        },
+        {
+          "sv": "möbler",
+          "uk": "меблі"
+        },
+        {
+          "sv": "bilen",
+          "uk": "машина"
+        }
+      ],
+      "text_uk2": "І він побачив, що в людей були проблеми з тим, щоб завантажити меблі в машину."
+    },
+    {
+      "n": 89,
+      "text_sv": "Så det var ett problem med transporten helt enkelt.",
+      "text_en": "",
+      "text_uk": "Så det var ett проблема med транспорт просто enkelt.",
+      "bytes": [
+        3339648,
+        3361392
+      ],
+      "uk_own": [
+        {
+          "sv": "transporten",
+          "uk": "транспорт"
+        },
+        {
+          "sv": "helt",
+          "uk": "просто"
+        }
+      ],
+      "text_uk2": "Тож це була просто проблема з транспортуванням."
+    },
+    {
+      "n": 90,
+      "text_sv": "Det var liksom svårt att transportera möbler.",
+      "text_en": "",
+      "text_uk": "Det var ніби важкий att перевозити меблі.",
+      "bytes": [
+        3361392,
+        3385872
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        },
+        {
+          "sv": "transportera",
+          "uk": "перевозити"
+        },
+        {
+          "sv": "möbler",
+          "uk": "меблі"
+        }
+      ],
+      "text_uk2": "Меблі було, так би мовити, важко перевозити."
+    },
+    {
+      "n": 91,
+      "text_sv": "Och han tänkte, om jag kan erbjuda platta paket?",
+      "text_en": "",
+      "text_uk": "Och han думати, om jag kan пропонувати плаский пакет?",
+      "bytes": [
+        3385872,
+        3443472
+      ],
+      "uk_own": [
+        {
+          "sv": "platta",
+          "uk": "плаский"
+        },
+        {
+          "sv": "paket",
+          "uk": "пакет"
+        }
+      ],
+      "text_uk2": "І він подумав: а якщо я можу запропонувати пласкі пакунки?"
+    },
+    {
+      "n": 92,
+      "text_sv": "Alltså platt.",
+      "text_en": "",
+      "text_uk": "Тобто плаский.",
+      "bytes": [
+        3443472,
+        3454128
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "platt",
+          "uk": "плаский"
+        }
+      ],
+      "text_uk2": "Тобто пласкі."
+    },
+    {
+      "n": 93,
+      "text_sv": "Så att det blir lätt att lasta in i bilen och transportera.",
+      "text_en": "",
+      "text_uk": "Så att det blir легкий att завантажувати in i машина och перевозити.",
+      "bytes": [
+        3454128,
+        3506400
+      ],
+      "uk_own": [
+        {
+          "sv": "lasta",
+          "uk": "завантажувати"
+        },
+        {
+          "sv": "bilen",
+          "uk": "машина"
+        },
+        {
+          "sv": "transportera",
+          "uk": "перевозити"
+        }
+      ],
+      "text_uk2": "Щоб їх було легко завантажити в машину й перевозити."
+    },
+    {
+      "n": 94,
+      "text_sv": "Så han kom med idén att vi låter kunderna montera möblerna hemma.",
+      "text_en": "",
+      "text_uk": "Så han виступати med ідея att vi дозволяти клієнт збирати меблі вдома.",
+      "bytes": [
+        3506400,
+        3558960
+      ],
+      "uk_own": [
+        {
+          "sv": "kom",
+          "uk": "виступати"
+        },
+        {
+          "sv": "idén",
+          "uk": "ідея"
+        },
+        {
+          "sv": "montera",
+          "uk": "збирати"
+        },
+        {
+          "sv": "möblerna",
+          "uk": "меблі"
+        }
+      ],
+      "text_uk2": "Тож він прийшов до ідеї: дамо клієнтам самим збирати меблі вдома."
+    },
+    {
+      "n": 95,
+      "text_sv": "Så kan vi sälja platta paket och det blir mycket billigare.",
+      "text_en": "",
+      "text_uk": "Så kan vi продавати плаский пакет och det blir mycket дешевший.",
+      "bytes": [
+        3558960,
+        3595824
+      ],
+      "uk_own": [
+        {
+          "sv": "platta",
+          "uk": "плаский"
+        },
+        {
+          "sv": "paket",
+          "uk": "пакет"
+        },
+        {
+          "sv": "billigare",
+          "uk": "дешевший"
+        }
+      ],
+      "text_uk2": "Тоді ми зможемо продавати пласкі пакунки, і це буде набагато дешевше."
+    },
+    {
+      "n": 96,
+      "text_sv": "Och det här blev ju en revolution i möbelindustrin.",
+      "text_en": "",
+      "text_uk": "Och det här blev ж en революція i меблева промисловість.",
+      "bytes": [
+        3595824,
+        3632112
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "revolution",
+          "uk": "революція"
+        },
+        {
+          "sv": "möbelindustrin",
+          "uk": "меблева промисловість"
+        }
+      ],
+      "text_uk2": "І це стало революцією в меблевій промисловості."
+    },
+    {
+      "n": 97,
+      "text_sv": "För han lyckades både lösa logistikproblemet och sälja möblerna mycket billigare.",
+      "text_en": "",
+      "text_uk": "För han вдаватися обидва розв'язувати логістична проблема och продавати меблі mycket дешевший.",
+      "bytes": [
+        3632112,
+        3692304
+      ],
+      "uk_own": [
+        {
+          "sv": "lyckades",
+          "uk": "вдаватися"
+        },
+        {
+          "sv": "logistikproblemet",
+          "uk": "логістична проблема"
+        },
+        {
+          "sv": "möblerna",
+          "uk": "меблі"
+        },
+        {
+          "sv": "billigare",
+          "uk": "дешевший"
+        }
+      ],
+      "text_uk2": "Бо йому вдалося і розв’язати логістичну проблему, і продавати меблі набагато дешевше."
+    },
+    {
+      "n": 98,
+      "text_sv": "Båda de här i samma veva.",
+      "text_en": "",
+      "text_uk": "Обидва de här i samma водночас.",
+      "bytes": [
+        3692304,
+        3715056
+      ],
+      "uk_own": [
+        {
+          "sv": "veva",
+          "uk": "водночас"
+        }
+      ],
+      "text_uk2": "І те, й інше за одним разом."
+    },
+    {
+      "n": 99,
+      "text_sv": "Så det blev billigt och praktiskt.",
+      "text_en": "",
+      "text_uk": "Så det blev дешевий och практичний.",
+      "bytes": [
+        3715056,
+        3743424
+      ],
+      "uk_own": [
+        {
+          "sv": "billigt",
+          "uk": "дешевий"
+        }
+      ],
+      "text_uk2": "Тож стало дешево й практично."
+    },
+    {
+      "n": 100,
+      "text_sv": "Och det här gjorde att möbelbranschen i Sverige, alltså de andra företagen som sålde möbler, de bojkottade Ikea.",
+      "text_en": "",
+      "text_uk": "Och det här робити att меблева галузь i Швеція, тобто de інший компанія som продавати меблі, de бойкотувати Ikea.",
+      "bytes": [
+        3743424,
+        3831840
+      ],
+      "uk_own": [
+        {
+          "sv": "möbelbranschen",
+          "uk": "меблева галузь"
+        },
+        {
+          "sv": "alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "möbler",
+          "uk": "меблі"
+        },
+        {
+          "sv": "bojkottade",
+          "uk": "бойкотувати"
+        }
+      ],
+      "text_uk2": "І через це меблева галузь у Швеції, тобто інші компанії, які продавали меблі, бойкотували IKEA."
+    },
+    {
+      "n": 101,
+      "text_sv": "För att det blev helt enkelt..",
+      "text_en": "",
+      "text_uk": "För att det blev просто enkelt..",
+      "bytes": [
+        3831840,
+        3850272
+      ],
+      "uk_own": [
+        {
+          "sv": "helt",
+          "uk": "просто"
+        }
+      ],
+      "text_uk2": "Бо це просто стало.."
+    },
+    {
+      "n": 102,
+      "text_sv": "Ikea sålde möbler för billigt helt enkelt.",
+      "text_en": "",
+      "text_uk": "Ikea продавати меблі för дешевий просто enkelt.",
+      "bytes": [
+        3850272,
+        3878208
+      ],
+      "uk_own": [
+        {
+          "sv": "möbler",
+          "uk": "меблі"
+        },
+        {
+          "sv": "billigt",
+          "uk": "дешевий"
+        },
+        {
+          "sv": "helt",
+          "uk": "просто"
+        }
+      ],
+      "text_uk2": "IKEA продавала меблі просто надто дешево."
+    },
+    {
+      "n": 103,
+      "text_sv": "Så de bara, nej vi bojkottar Ikea.",
+      "text_en": "",
+      "text_uk": "Så de bara, ні vi бойкотувати Ikea.",
+      "bytes": [
+        3878208,
+        3901104
+      ],
+      "uk_own": [
+        {
+          "sv": "nej",
+          "uk": "ні"
+        },
+        {
+          "sv": "bojkottar",
+          "uk": "бойкотувати"
+        }
+      ],
+      "text_uk2": "Тож вони просто: ні, ми бойкотуємо IKEA."
+    },
+    {
+      "n": 104,
+      "text_sv": "Ingen får sälja till Ikea.",
+      "text_en": "",
+      "text_uk": "Ingen могти продавати till Ikea.",
+      "bytes": [
+        3901104,
+        3928464
+      ],
+      "uk_own": [
+        {
+          "sv": "får",
+          "uk": "могти"
+        }
+      ],
+      "text_uk2": "Нікому не можна нічого продавати IKEA."
+    },
+    {
+      "n": 105,
+      "text_sv": "Så Ikea fick problem med leveranser för att det var bojkott.",
+      "text_en": "",
+      "text_uk": "Så Ikea отримувати проблема med поставка för att det var бойкот.",
+      "bytes": [
+        3928464,
+        3969360
+      ],
+      "uk_own": [
+        {
+          "sv": "leveranser",
+          "uk": "поставка"
+        },
+        {
+          "sv": "bojkott",
+          "uk": "бойкот"
+        }
+      ],
+      "text_uk2": "Тож в IKEA виникли проблеми з поставками, бо був бойкот."
+    },
+    {
+      "n": 106,
+      "text_sv": "Men som..ja.",
+      "text_en": "",
+      "text_uk": "Men som..ja.",
+      "bytes": [
+        3969360,
+        3977856
+      ],
+      "uk_own": [],
+      "text_uk2": "Але як.. так."
+    },
+    {
+      "n": 107,
+      "text_sv": "Ingvar, han löste det.",
+      "text_en": "",
+      "text_uk": "Ingvar, han розв'язувати det.",
+      "bytes": [
+        3977856,
+        3989808
+      ],
+      "uk_own": [],
+      "text_uk2": "Інгвар це розв’язав."
+    },
+    {
+      "n": 108,
+      "text_sv": "Han hittade leverantörer utomlands.",
+      "text_en": "",
+      "text_uk": "Han знаходити постачальник закордон.",
+      "bytes": [
+        3989808,
+        4010112
+      ],
+      "uk_own": [
+        {
+          "sv": "leverantörer",
+          "uk": "постачальник"
+        },
+        {
+          "sv": "utomlands",
+          "uk": "закордон"
+        }
+      ],
+      "text_uk2": "Він знайшов постачальників за кордоном."
+    },
+    {
+      "n": 109,
+      "text_sv": "Och i Danmark, i Polen.",
+      "text_en": "",
+      "text_uk": "Och i Данія, i Польща.",
+      "bytes": [
+        4010112,
+        4027536
+      ],
+      "uk_own": [
+        {
+          "sv": "Danmark",
+          "uk": "Данія"
+        },
+        {
+          "sv": "Polen",
+          "uk": "Польща"
+        }
+      ],
+      "text_uk2": "І в Данії, і в Польщі."
+    },
+    {
+      "n": 110,
+      "text_sv": "Och företaget fortsatte att växa.",
+      "text_en": "",
+      "text_uk": "Och компанія продовжувати att рости.",
+      "bytes": [
+        4027536,
+        4058640
+      ],
+      "uk_own": [
+        {
+          "sv": "växa",
+          "uk": "рости"
+        }
+      ],
+      "text_uk2": "І компанія продовжувала зростати."
+    },
+    {
+      "n": 111,
+      "text_sv": "Och en annan viktig del av den här framgångssagan, det var restaurangen.",
+      "text_en": "",
+      "text_uk": "Och en інший важливий частина av den här історія успіху, det var ресторан.",
+      "bytes": [
+        4058640,
+        4131504
+      ],
+      "uk_own": [
+        {
+          "sv": "framgångssagan",
+          "uk": "історія успіху"
+        },
+        {
+          "sv": "restaurangen",
+          "uk": "ресторан"
+        }
+      ],
+      "text_uk2": "А ще одна важлива частина цієї історії успіху — ресторан."
+    },
+    {
+      "n": 112,
+      "text_sv": "För Ingvar han såg att kunderna kom men sen åkte de till stan för att äta lunch.",
+      "text_en": "",
+      "text_uk": "För Ingvar han бачити att клієнт приходити men sen їхати de till місто för att їсти обід.",
+      "bytes": [
+        4131504,
+        4192416
+      ],
+      "uk_own": [
+        {
+          "sv": "åkte",
+          "uk": "їхати"
+        },
+        {
+          "sv": "stan",
+          "uk": "місто"
+        },
+        {
+          "sv": "äta",
+          "uk": "їсти"
+        },
+        {
+          "sv": "lunch",
+          "uk": "обід"
+        }
+      ],
+      "text_uk2": "Бо Інгвар побачив, що клієнти приїжджали, але потім їхали до міста, щоб пообідати."
+    },
+    {
+      "n": 113,
+      "text_sv": "Så han tänkte, hmm, om vi öppnar en restaurang i varuhuset så kommer kunderna stanna här och de har tid att köpa mer.",
+      "text_en": "",
+      "text_uk": "Så han думати, хм, om vi відкривати en ресторан i універмаг så приходити клієнт залишатися här och de har час att купувати більше.",
+      "bytes": [
+        4192416,
+        4286880
+      ],
+      "uk_own": [
+        {
+          "sv": "hmm",
+          "uk": "хм"
+        },
+        {
+          "sv": "restaurang",
+          "uk": "ресторан"
+        },
+        {
+          "sv": "varuhuset",
+          "uk": "універмаг"
+        },
+        {
+          "sv": "stanna",
+          "uk": "залишатися"
+        },
+        {
+          "sv": "köpa",
+          "uk": "купувати"
+        },
+        {
+          "sv": "mer",
+          "uk": "більше"
+        }
+      ],
+      "text_uk2": "Тож він подумав: хм, якщо ми відкриємо ресторан у магазині, то клієнти залишатимуться тут, і в них буде час купити більше."
+    },
+    {
+      "n": 114,
+      "text_sv": "De kommer vara mätta och belåtna och inte hungriga.",
+      "text_en": "",
+      "text_uk": "De приходити бути ситий och задоволений och inte голодний.",
+      "bytes": [
+        4286880,
+        4320432
+      ],
+      "uk_own": [
+        {
+          "sv": "mätta",
+          "uk": "ситий"
+        },
+        {
+          "sv": "belåtna",
+          "uk": "задоволений"
+        },
+        {
+          "sv": "hungriga",
+          "uk": "голодний"
+        }
+      ],
+      "text_uk2": "Вони будуть ситі й задоволені, а не голодні."
+    },
+    {
+      "n": 115,
+      "text_sv": "Och kanske köpa mer för att de känner sig mer nöjda och lugna.",
+      "text_en": "",
+      "text_uk": "Och можливо купувати більше för att de почуватися sig більше задоволений och спокійний.",
+      "bytes": [
+        4320432,
+        4369392
+      ],
+      "uk_own": [
+        {
+          "sv": "köpa",
+          "uk": "купувати"
+        },
+        {
+          "sv": "mer",
+          "uk": "більше"
+        },
+        {
+          "sv": "mer",
+          "uk": "більше"
+        }
+      ],
+      "text_uk2": "І, можливо, куплять більше, бо почуватимуться задоволенішими й спокійнішими."
+    },
+    {
+      "n": 116,
+      "text_sv": "Det blev också en viktig del av Ikeas framgångsrecept.",
+      "text_en": "",
+      "text_uk": "Det blev också en важливий частина av Ikeas рецепт успіху.",
+      "bytes": [
+        4369392,
+        4434048
+      ],
+      "uk_own": [
+        {
+          "sv": "framgångsrecept",
+          "uk": "рецепт успіху"
+        }
+      ],
+      "text_uk2": "Це теж стало важливою частиною рецепта успіху IKEA."
+    },
+    {
+      "n": 117,
+      "text_sv": "För nu så har ju restaurangen blivit en del av hela upplevelsen med att gå till Ikea.",
+      "text_en": "",
+      "text_uk": "För nu så har ж ресторан ставати en частина av цілий враження med att іти till Ikea.",
+      "bytes": [
+        4434048,
+        4513392
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "restaurangen",
+          "uk": "ресторан"
+        },
+        {
+          "sv": "upplevelsen",
+          "uk": "враження"
+        },
+        {
+          "sv": "gå",
+          "uk": "іти"
+        }
+      ],
+      "text_uk2": "Бо тепер ресторан став частиною усього враження від походу в IKEA."
+    },
+    {
+      "n": 118,
+      "text_sv": "För att gå till Ikea, det är ju inte bara att åka dit, köpa en möbel och åka hem.",
+      "text_en": "",
+      "text_uk": "För att іти till Ikea, det är ж inte bara att їхати туди, купувати en меблі och їхати дім.",
+      "bytes": [
+        4513392,
+        4582800
+      ],
+      "uk_own": [
+        {
+          "sv": "gå",
+          "uk": "іти"
+        },
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "åka",
+          "uk": "їхати"
+        },
+        {
+          "sv": "dit",
+          "uk": "туди"
+        },
+        {
+          "sv": "köpa",
+          "uk": "купувати"
+        },
+        {
+          "sv": "möbel",
+          "uk": "меблі"
+        },
+        {
+          "sv": "åka",
+          "uk": "їхати"
+        },
+        {
+          "sv": "hem",
+          "uk": "дім"
+        }
+      ],
+      "text_uk2": "Бо піти в IKEA — це ж не просто поїхати туди, купити меблі й поїхати додому."
+    },
+    {
+      "n": 119,
+      "text_sv": "Nej, nej, nej.",
+      "text_en": "",
+      "text_uk": "Ні, ні, ні.",
+      "bytes": [
+        4582800,
+        4592592
+      ],
+      "uk_own": [
+        {
+          "sv": "Nej",
+          "uk": "ні"
+        },
+        {
+          "sv": "nej",
+          "uk": "ні"
+        },
+        {
+          "sv": "nej",
+          "uk": "ні"
+        }
+      ],
+      "text_uk2": "Ні, ні, ні."
+    },
+    {
+      "n": 120,
+      "text_sv": "Att åka till Ikea, det är ju en hel upplevelse.",
+      "text_en": "",
+      "text_uk": "Att їхати till Ikea, det är ж en цілий враження.",
+      "bytes": [
+        4592592,
+        4621104
+      ],
+      "uk_own": [
+        {
+          "sv": "åka",
+          "uk": "їхати"
+        },
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "upplevelse",
+          "uk": "враження"
+        }
+      ],
+      "text_uk2": "Поїздка в IKEA — це ж ціле враження."
+    },
+    {
+      "n": 121,
+      "text_sv": "Du åker dit.",
+      "text_en": "",
+      "text_uk": "Du їхати туди.",
+      "bytes": [
+        4621104,
+        4633344
+      ],
+      "uk_own": [
+        {
+          "sv": "åker",
+          "uk": "їхати"
+        },
+        {
+          "sv": "dit",
+          "uk": "туди"
+        }
+      ],
+      "text_uk2": "Ти їдеш туди."
+    },
+    {
+      "n": 122,
+      "text_sv": "Du åker antagligen inte själv.",
+      "text_en": "",
+      "text_uk": "Du їхати ймовірно inte сам.",
+      "bytes": [
+        4633344,
+        4658544
+      ],
+      "uk_own": [
+        {
+          "sv": "åker",
+          "uk": "їхати"
+        },
+        {
+          "sv": "antagligen",
+          "uk": "ймовірно"
+        }
+      ],
+      "text_uk2": "Ти, мабуть, їдеш не сам."
+    },
+    {
+      "n": 123,
+      "text_sv": "Det är en familjeupplevelse eller en par..",
+      "text_en": "",
+      "text_uk": "Det är en сімейне враження eller en пара..",
+      "bytes": [
+        4658544,
+        4682016
+      ],
+      "uk_own": [
+        {
+          "sv": "familjeupplevelse",
+          "uk": "сімейне враження"
+        },
+        {
+          "sv": "par",
+          "uk": "пара"
+        }
+      ],
+      "text_uk2": "Це сімейне враження або пара.."
+    },
+    {
+      "n": 124,
+      "text_sv": "Du kan ha en Ikea-dejt.",
+      "text_en": "",
+      "text_uk": "Du kan мати en Побачення в ІКЕА.",
+      "bytes": [
+        4682016,
+        4694112
+      ],
+      "uk_own": [
+        {
+          "sv": "Ikea-dejt",
+          "uk": "побачення в ІКЕА"
+        }
+      ],
+      "text_uk2": "У тебе може бути побачення в IKEA."
+    },
+    {
+      "n": 125,
+      "text_sv": "Du åker dit med din partner.",
+      "text_en": "",
+      "text_uk": "Du їхати туди med din партнер.",
+      "bytes": [
+        4694112,
+        4709664
+      ],
+      "uk_own": [
+        {
+          "sv": "åker",
+          "uk": "їхати"
+        },
+        {
+          "sv": "dit",
+          "uk": "туди"
+        },
+        {
+          "sv": "partner",
+          "uk": "партнер"
+        }
+      ],
+      "text_uk2": "Ти їдеш туди зі своїм партнером."
+    },
+    {
+      "n": 126,
+      "text_sv": "Och ni går först på övervåningen och går igenom alla de här rummen.",
+      "text_en": "",
+      "text_uk": "Och ni іти спочатку på верхній поверх och проходити igenom alla de här кімната.",
+      "bytes": [
+        4709664,
+        4768992
+      ],
+      "uk_own": [
+        {
+          "sv": "går",
+          "uk": "іти"
+        },
+        {
+          "sv": "övervåningen",
+          "uk": "верхній поверх"
+        },
+        {
+          "sv": "går",
+          "uk": "проходити"
+        }
+      ],
+      "text_uk2": "І ви спочатку йдете на верхній поверх і проходите всі ці кімнати."
+    },
+    {
+      "n": 127,
+      "text_sv": "Och man kan gå in i rummen och uppleva olika rum och designen och följa de här pilarna på marken, på golvet.",
+      "text_en": "",
+      "text_uk": "Och man kan заходити in i кімната och переживати різний кімната och дизайн och слідувати de här стрілка på земля, på підлога.",
+      "bytes": [
+        4768992,
+        4853088
+      ],
+      "uk_own": [
+        {
+          "sv": "gå",
+          "uk": "заходити"
+        },
+        {
+          "sv": "uppleva",
+          "uk": "переживати"
+        },
+        {
+          "sv": "designen",
+          "uk": "дизайн"
+        },
+        {
+          "sv": "pilarna",
+          "uk": "стрілка"
+        },
+        {
+          "sv": "marken",
+          "uk": "земля"
+        },
+        {
+          "sv": "golvet",
+          "uk": "підлога"
+        }
+      ],
+      "text_uk2": "І можна заходити в кімнати й відчувати різні кімнати й дизайн і йти за цими стрілками на землі, на підлозі."
+    },
+    {
+      "n": 128,
+      "text_sv": "Och liksom du följer..du går runt i hela..alltså du tittar på allting.",
+      "text_en": "",
+      "text_uk": "Och ніби du слідувати іти навколо i цілий du дивитися på все.",
+      "bytes": [
+        4853088,
+        4897872
+      ],
+      "uk_own": [
+        {
+          "sv": "liksom",
+          "uk": "ніби"
+        },
+        {
+          "sv": "följer..du",
+          "uk": "слідувати"
+        },
+        {
+          "sv": "går",
+          "uk": "іти"
+        },
+        {
+          "sv": "hela..alltså",
+          "uk": "цілий"
+        },
+        {
+          "sv": "allting",
+          "uk": "все"
+        }
+      ],
+      "text_uk2": "І, так би мовити, ти йдеш.. ти обходиш усе.. тобто ти дивишся на все."
+    },
+    {
+      "n": 129,
+      "text_sv": "Och du antecknar vad du ska köpa.",
+      "text_en": "",
+      "text_uk": "Och du записувати що du ska купувати.",
+      "bytes": [
+        4897872,
+        4924656
+      ],
+      "uk_own": [
+        {
+          "sv": "antecknar",
+          "uk": "записувати"
+        },
+        {
+          "sv": "köpa",
+          "uk": "купувати"
+        }
+      ],
+      "text_uk2": "І ти записуєш, що збираєшся купити."
+    },
+    {
+      "n": 130,
+      "text_sv": "Du bestämmer vad du ska köpa och skriver ner.",
+      "text_en": "",
+      "text_uk": "Du вирішувати що du ska купувати och записувати ner.",
+      "bytes": [
+        4924656,
+        4949280
+      ],
+      "uk_own": [
+        {
+          "sv": "köpa",
+          "uk": "купувати"
+        },
+        {
+          "sv": "skriver",
+          "uk": "записувати"
+        }
+      ],
+      "text_uk2": "Ти вирішуєш, що купити, і записуєш."
+    },
+    {
+      "n": 131,
+      "text_sv": "Sen går du till restaurangen och du äter lunch.",
+      "text_en": "",
+      "text_uk": "Sen іти du till ресторан och du їсти обід.",
+      "bytes": [
+        4949280,
+        4978368
+      ],
+      "uk_own": [
+        {
+          "sv": "går",
+          "uk": "іти"
+        },
+        {
+          "sv": "restaurangen",
+          "uk": "ресторан"
+        },
+        {
+          "sv": "äter",
+          "uk": "їсти"
+        },
+        {
+          "sv": "lunch",
+          "uk": "обід"
+        }
+      ],
+      "text_uk2": "Потім ти йдеш у ресторан і обідаєш."
+    },
+    {
+      "n": 132,
+      "text_sv": "Det är.",
+      "text_en": "",
+      "text_uk": "Det är.",
+      "bytes": [
+        4978368,
+        4985424
+      ],
+      "uk_own": [],
+      "text_uk2": "Є."
+    },
+    {
+      "n": 133,
+      "text_sv": "Det finns olika maträtter att välja på.",
+      "text_en": "",
+      "text_uk": "Det finns різний страва att вибирати på.",
+      "bytes": [
+        4985424,
+        5021136
+      ],
+      "uk_own": [
+        {
+          "sv": "maträtter",
+          "uk": "страва"
+        }
+      ],
+      "text_uk2": "Є різні страви на вибір."
+    },
+    {
+      "n": 134,
+      "text_sv": "Det finns typiskt svensk mat och andra saker också.",
+      "text_en": "",
+      "text_uk": "Det finns типово шведський їжа och інший річ också.",
+      "bytes": [
+        5021136,
+        5051232
+      ],
+      "uk_own": [
+        {
+          "sv": "typiskt",
+          "uk": "типово"
+        },
+        {
+          "sv": "mat",
+          "uk": "їжа"
+        }
+      ],
+      "text_uk2": "Є типово шведська їжа та інші речі теж."
+    },
+    {
+      "n": 135,
+      "text_sv": "Och det är billigt.",
+      "text_en": "",
+      "text_uk": "Och det är дешевий.",
+      "bytes": [
+        5051232,
+        5059872
+      ],
+      "uk_own": [
+        {
+          "sv": "billigt",
+          "uk": "дешевий"
+        }
+      ],
+      "text_uk2": "І це дешево."
+    },
+    {
+      "n": 136,
+      "text_sv": "Ja, alla gillar väl att det är billigt.",
+      "text_en": "",
+      "text_uk": "Так, alla подобатися мабуть att det är дешевий.",
+      "bytes": [
+        5059872,
+        5083632
+      ],
+      "uk_own": [
+        {
+          "sv": "väl",
+          "uk": "мабуть"
+        },
+        {
+          "sv": "billigt",
+          "uk": "дешевий"
+        }
+      ],
+      "text_uk2": "Так, усім же, мабуть, подобається, що це дешево."
+    },
+    {
+      "n": 137,
+      "text_sv": "Och sen har du ätit mat, du är mätt och belåten, du har ny energi.",
+      "text_en": "",
+      "text_uk": "Och sen har du їсти їжа, du är ситий och задоволений, du har новий енергія.",
+      "bytes": [
+        5083632,
+        5119776
+      ],
+      "uk_own": [
+        {
+          "sv": "ätit",
+          "uk": "їсти"
+        },
+        {
+          "sv": "mat",
+          "uk": "їжа"
+        },
+        {
+          "sv": "mätt",
+          "uk": "ситий"
+        },
+        {
+          "sv": "belåten",
+          "uk": "задоволений"
+        },
+        {
+          "sv": "energi",
+          "uk": "енергія"
+        }
+      ],
+      "text_uk2": "А потім ти поїв, ти ситий і задоволений, у тебе нова енергія."
+    },
+    {
+      "n": 138,
+      "text_sv": "Och då går du till undervåningen.",
+      "text_en": "",
+      "text_uk": "Och då іти du till нижній поверх.",
+      "bytes": [
+        5119776,
+        5143968
+      ],
+      "uk_own": [
+        {
+          "sv": "går",
+          "uk": "іти"
+        },
+        {
+          "sv": "undervåningen",
+          "uk": "нижній поверх"
+        }
+      ],
+      "text_uk2": "І тоді ти йдеш на нижній поверх."
+    },
+    {
+      "n": 139,
+      "text_sv": "Och där går du igenom allting och du lägger saker i kundvagnen och du köper allting.",
+      "text_en": "",
+      "text_uk": "Och där проходити du igenom все och du класти річ i візок для покупок och du купувати все.",
+      "bytes": [
+        5143968,
+        5195232
+      ],
+      "uk_own": [
+        {
+          "sv": "går",
+          "uk": "проходити"
+        },
+        {
+          "sv": "allting",
+          "uk": "все"
+        },
+        {
+          "sv": "lägger",
+          "uk": "класти"
+        },
+        {
+          "sv": "kundvagnen",
+          "uk": "візок для покупок"
+        },
+        {
+          "sv": "köper",
+          "uk": "купувати"
+        },
+        {
+          "sv": "allting",
+          "uk": "все"
+        }
+      ],
+      "text_uk2": "І там ти проходиш повз усе й кладеш речі у візок і купуєш усе."
+    },
+    {
+      "n": 140,
+      "text_sv": "Och du köper mycket mer än du planerade.",
+      "text_en": "",
+      "text_uk": "Och du купувати mycket більше än du планувати.",
+      "bytes": [
+        5195232,
+        5234976
+      ],
+      "uk_own": [
+        {
+          "sv": "köper",
+          "uk": "купувати"
+        },
+        {
+          "sv": "mer",
+          "uk": "більше"
+        }
+      ],
+      "text_uk2": "І ти купуєш набагато більше, ніж планував."
+    },
+    {
+      "n": 141,
+      "text_sv": "Har du varit på Ikea och bara köpt det du planerade att köpa?",
+      "text_en": "",
+      "text_uk": "Har du varit på Ikea och bara купувати det du планувати att купувати?",
+      "bytes": [
+        5234976,
+        5274864
+      ],
+      "uk_own": [
+        {
+          "sv": "köpt",
+          "uk": "купувати"
+        },
+        {
+          "sv": "köpa",
+          "uk": "купувати"
+        }
+      ],
+      "text_uk2": "Ти був в IKEA і купив лише те, що планував купити?"
+    },
+    {
+      "n": 142,
+      "text_sv": "Det tror jag inte.",
+      "text_en": "",
+      "text_uk": "Det думати jag inte.",
+      "bytes": [
+        5274864,
+        5284656
+      ],
+      "uk_own": [
+        {
+          "sv": "tror",
+          "uk": "думати"
+        }
+      ],
+      "text_uk2": "Не думаю."
+    },
+    {
+      "n": 143,
+      "text_sv": "Jag tror att varje gång man åker till Ikea så köper man alltid mer än vad man planerade.",
+      "text_en": "",
+      "text_uk": "Jag думати att кожен раз man їхати till Ikea så купувати man завжди більше än що man планувати.",
+      "bytes": [
+        5284656,
+        5357088
+      ],
+      "uk_own": [
+        {
+          "sv": "tror",
+          "uk": "думати"
+        },
+        {
+          "sv": "åker",
+          "uk": "їхати"
+        },
+        {
+          "sv": "köper",
+          "uk": "купувати"
+        },
+        {
+          "sv": "mer",
+          "uk": "більше"
+        }
+      ],
+      "text_uk2": "Я думаю, що щоразу, коли їдеш в IKEA, завжди купуєш більше, ніж планував."
+    },
+    {
+      "n": 144,
+      "text_sv": "Så det är ju tack vare den här genialiskt designade upplevelsen.",
+      "text_en": "",
+      "text_uk": "Så det är ж завдяки vare den här геніально спроєктований враження.",
+      "bytes": [
+        5357088,
+        5403456
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "tack",
+          "uk": "завдяки"
+        },
+        {
+          "sv": "genialiskt",
+          "uk": "геніально"
+        },
+        {
+          "sv": "designade",
+          "uk": "спроєктований"
+        },
+        {
+          "sv": "upplevelsen",
+          "uk": "враження"
+        }
+      ],
+      "text_uk2": "Тож це завдяки цьому геніально продуманому враженню."
+    },
+    {
+      "n": 145,
+      "text_sv": "Att man går och tittar och upplever.",
+      "text_en": "",
+      "text_uk": "Att man іти och дивитися och переживати.",
+      "bytes": [
+        5403456,
+        5421744
+      ],
+      "uk_own": [
+        {
+          "sv": "går",
+          "uk": "іти"
+        },
+        {
+          "sv": "upplever",
+          "uk": "переживати"
+        }
+      ],
+      "text_uk2": "Що ходиш, дивишся й переживаєш."
+    },
+    {
+      "n": 146,
+      "text_sv": "Man äter mat och sen går man och köper allting.",
+      "text_en": "",
+      "text_uk": "Man їсти їжа och sen іти man och купувати все.",
+      "bytes": [
+        5421744,
+        5457312
+      ],
+      "uk_own": [
+        {
+          "sv": "äter",
+          "uk": "їсти"
+        },
+        {
+          "sv": "mat",
+          "uk": "їжа"
+        },
+        {
+          "sv": "går",
+          "uk": "іти"
+        },
+        {
+          "sv": "köper",
+          "uk": "купувати"
+        },
+        {
+          "sv": "allting",
+          "uk": "все"
+        }
+      ],
+      "text_uk2": "Їси, а потім ідеш і купуєш усе."
+    },
+    {
+      "n": 147,
+      "text_sv": "Så.",
+      "text_en": "",
+      "text_uk": "Så.",
+      "bytes": [
+        5457312,
+        5458032
+      ],
+      "uk_own": [],
+      "text_uk2": "Отак."
+    },
+    {
+      "n": 148,
+      "text_sv": "Och en annan pusselbit är ju såklart att, okej, det är en upplevelse, det är bra upplägg på allting.",
+      "text_en": "",
+      "text_uk": "Och en інший шматок пазла är ж звісно att, окей, det är en враження, det är добрий схема på все.",
+      "bytes": [
+        5458032,
+        5534784
+      ],
+      "uk_own": [
+        {
+          "sv": "pusselbit",
+          "uk": "шматок пазла"
+        },
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "såklart",
+          "uk": "звісно"
+        },
+        {
+          "sv": "okej",
+          "uk": "окей"
+        },
+        {
+          "sv": "upplevelse",
+          "uk": "враження"
+        },
+        {
+          "sv": "upplägg",
+          "uk": "схема"
+        },
+        {
+          "sv": "allting",
+          "uk": "все"
+        }
+      ],
+      "text_uk2": "А ще одна деталь пазла — це, звісно, те, що, окей, це враження, усе добре організовано."
+    },
+    {
+      "n": 149,
+      "text_sv": "Men det är ju också snygg design.",
+      "text_en": "",
+      "text_uk": "Men det är ж också гарний дизайн.",
+      "bytes": [
+        5534784,
+        5567184
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "snygg",
+          "uk": "гарний"
+        },
+        {
+          "sv": "design",
+          "uk": "дизайн"
+        }
+      ],
+      "text_uk2": "Але це ж іще й гарний дизайн."
+    },
+    {
+      "n": 150,
+      "text_sv": "Designen är ju en bra design.",
+      "text_en": "",
+      "text_uk": "Дизайн är ж en добрий дизайн.",
+      "bytes": [
+        5567184,
+        5595264
+      ],
+      "uk_own": [
+        {
+          "sv": "Designen",
+          "uk": "дизайн"
+        },
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "design",
+          "uk": "дизайн"
+        }
+      ],
+      "text_uk2": "Дизайн же хороший."
+    },
+    {
+      "n": 151,
+      "text_sv": "Så det är både billigt och snyggt och modernt.",
+      "text_en": "",
+      "text_uk": "Så det är обидва дешевий och гарний och сучасний.",
+      "bytes": [
+        5595264,
+        5634432
+      ],
+      "uk_own": [
+        {
+          "sv": "billigt",
+          "uk": "дешевий"
+        },
+        {
+          "sv": "snyggt",
+          "uk": "гарний"
+        },
+        {
+          "sv": "modernt",
+          "uk": "сучасний"
+        }
+      ],
+      "text_uk2": "Тож це і дешево, і гарно, і сучасно."
+    },
+    {
+      "n": 152,
+      "text_sv": "Och jag tror det är någonting med den här..",
+      "text_en": "",
+      "text_uk": "Och jag думати det är щось med den här..",
+      "bytes": [
+        5634432,
+        5662512
+      ],
+      "uk_own": [
+        {
+          "sv": "tror",
+          "uk": "думати"
+        },
+        {
+          "sv": "någonting",
+          "uk": "щось"
+        }
+      ],
+      "text_uk2": "І я думаю, тут є щось у цьому.."
+    },
+    {
+      "n": 153,
+      "text_sv": "Det är ju ganska typisk skandinavisk design.",
+      "text_en": "",
+      "text_uk": "Det är ж досить типовий скандинавський дизайн.",
+      "bytes": [
+        5662512,
+        5694048
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "ganska",
+          "uk": "досить"
+        },
+        {
+          "sv": "typisk",
+          "uk": "типовий"
+        },
+        {
+          "sv": "skandinavisk",
+          "uk": "скандинавський"
+        },
+        {
+          "sv": "design",
+          "uk": "дизайн"
+        }
+      ],
+      "text_uk2": "Це ж досить типовий скандинавський дизайн."
+    },
+    {
+      "n": 154,
+      "text_sv": "Det är ganska minimalistiskt, enkelt, mycket naturfärger och så.",
+      "text_en": "",
+      "text_uk": "Det är досить мінімалістичний, простий, mycket природний колір och så.",
+      "bytes": [
+        5694048,
+        5741712
+      ],
+      "uk_own": [
+        {
+          "sv": "ganska",
+          "uk": "досить"
+        },
+        {
+          "sv": "minimalistiskt",
+          "uk": "мінімалістичний"
+        },
+        {
+          "sv": "naturfärger",
+          "uk": "природний колір"
+        }
+      ],
+      "text_uk2": "Він досить мінімалістичний, простий, багато природних кольорів тощо."
+    },
+    {
+      "n": 155,
+      "text_sv": "Och jag tror att det är ett bra koncept, för att det ska vara enkelt, billigt och snyggt.",
+      "text_en": "",
+      "text_uk": "Och jag думати att det är ett добрий концепція, för att det ska бути простий, дешевий och гарний.",
+      "bytes": [
+        5741712,
+        5814576
+      ],
+      "uk_own": [
+        {
+          "sv": "tror",
+          "uk": "думати"
+        },
+        {
+          "sv": "koncept",
+          "uk": "концепція"
+        },
+        {
+          "sv": "billigt",
+          "uk": "дешевий"
+        },
+        {
+          "sv": "snyggt",
+          "uk": "гарний"
+        }
+      ],
+      "text_uk2": "І я думаю, що це хороша концепція, бо має бути просто, дешево й гарно."
+    },
+    {
+      "n": 156,
+      "text_sv": "Och dessutom, de har ju samma design som de säljer år ut och år in.",
+      "text_en": "",
+      "text_uk": "Och крім того, de har ж samma дизайн som de продавати рік ut och рік in.",
+      "bytes": [
+        5814576,
+        5860944
+      ],
+      "uk_own": [
+        {
+          "sv": "dessutom",
+          "uk": "крім того"
+        },
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "design",
+          "uk": "дизайн"
+        }
+      ],
+      "text_uk2": "І крім того, у них же той самий дизайн, який вони продають рік за роком."
+    },
+    {
+      "n": 157,
+      "text_sv": "Så varje år säljer de samma saker.",
+      "text_en": "",
+      "text_uk": "Så кожен рік продавати de samma річ.",
+      "bytes": [
+        5860944,
+        5875488
+      ],
+      "uk_own": [],
+      "text_uk2": "Тож щороку вони продають ті самі речі."
+    },
+    {
+      "n": 158,
+      "text_sv": "Det är klart, det finns alltid nya saker som.",
+      "text_en": "",
+      "text_uk": "Det är ясно, det finns завжди новий річ som.",
+      "bytes": [
+        5875488,
+        5898384
+      ],
+      "uk_own": [
+        {
+          "sv": "klart",
+          "uk": "ясно"
+        }
+      ],
+      "text_uk2": "Звісно, завжди є нові речі, які."
+    },
+    {
+      "n": 159,
+      "text_sv": "som är mycket dyrare.",
+      "text_en": "",
+      "text_uk": "som är mycket дорожчий.",
+      "bytes": [
+        5898384,
+        5920416
+      ],
+      "uk_own": [
+        {
+          "sv": "dyrare",
+          "uk": "дорожчий"
+        }
+      ],
+      "text_uk2": "які набагато дорожчі."
+    },
+    {
+      "n": 160,
+      "text_sv": "Men det finns alltid den här basic varan som ser bra ut och är billig.",
+      "text_en": "",
+      "text_uk": "Men det finns завжди den här базовий товар som виглядати добрий ut och är дешевий.",
+      "bytes": [
+        5920416,
+        5975136
+      ],
+      "uk_own": [
+        {
+          "sv": "basic",
+          "uk": "базовий"
+        },
+        {
+          "sv": "varan",
+          "uk": "товар"
+        },
+        {
+          "sv": "ser",
+          "uk": "виглядати"
+        },
+        {
+          "sv": "billig",
+          "uk": "дешевий"
+        }
+      ],
+      "text_uk2": "Але завжди є цей базовий товар, який гарно виглядає і дешевий."
+    },
+    {
+      "n": 161,
+      "text_sv": "Och det är samma design varje gång, varje år, alla olika länder.",
+      "text_en": "",
+      "text_uk": "Och det är samma дизайн кожен раз, кожен рік, alla різний країна.",
+      "bytes": [
+        5975136,
+        6013584
+      ],
+      "uk_own": [
+        {
+          "sv": "design",
+          "uk": "дизайн"
+        },
+        {
+          "sv": "länder",
+          "uk": "країна"
+        }
+      ],
+      "text_uk2": "І це той самий дизайн щоразу, щороку, в усіх різних країнах."
+    },
+    {
+      "n": 162,
+      "text_sv": "Det bästa exemplet är kanske bokhyllan som heter Billy.",
+      "text_en": "",
+      "text_uk": "Det найкращий приклад är можливо книжкова шафа som називатися Billy.",
+      "bytes": [
+        6013584,
+        6064560
+      ],
+      "uk_own": [
+        {
+          "sv": "bästa",
+          "uk": "найкращий"
+        },
+        {
+          "sv": "bokhyllan",
+          "uk": "книжкова шафа"
+        }
+      ],
+      "text_uk2": "Найкращий приклад — мабуть, книжкова шафа, яка називається Billy."
+    },
+    {
+      "n": 163,
+      "text_sv": "Så det finns en bokhylla som heter Billy.",
+      "text_en": "",
+      "text_uk": "Så det finns en книжкова шафа som називатися Billy.",
+      "bytes": [
+        6064560,
+        6083712
+      ],
+      "uk_own": [
+        {
+          "sv": "bokhylla",
+          "uk": "книжкова шафа"
+        }
+      ],
+      "text_uk2": "Тож є книжкова шафа, яка називається Billy."
+    },
+    {
+      "n": 164,
+      "text_sv": "Den kom ut 1979 och den säljer de fortfarande.",
+      "text_en": "",
+      "text_uk": "Den виходити ut 1979 och den продавати de все ще.",
+      "bytes": [
+        6083712,
+        6132384
+      ],
+      "uk_own": [
+        {
+          "sv": "kom",
+          "uk": "виходити"
+        }
+      ],
+      "text_uk2": "Вона вийшла 1979 року, і її досі продають."
+    },
+    {
+      "n": 165,
+      "text_sv": "De har sålt 40 miljoner Billy-bokhyllor.",
+      "text_en": "",
+      "text_uk": "De har продавати 40 мільйон Книжкова шафа Біллі.",
+      "bytes": [
+        6132384,
+        6168816
+      ],
+      "uk_own": [
+        {
+          "sv": "miljoner",
+          "uk": "мільйон"
+        },
+        {
+          "sv": "Billy-bokhyllor",
+          "uk": "книжкова шафа Біллі"
+        }
+      ],
+      "text_uk2": "Вони продали 40 мільйонів книжкових шаф Billy."
+    },
+    {
+      "n": 166,
+      "text_sv": "Så det är också en del av framgångsreceptet för Ikea.",
+      "text_en": "",
+      "text_uk": "Så det är också en частина av рецепт успіху för Ikea.",
+      "bytes": [
+        6168816,
+        6222528
+      ],
+      "uk_own": [
+        {
+          "sv": "framgångsreceptet",
+          "uk": "рецепт успіху"
+        }
+      ],
+      "text_uk2": "Тож це теж частина рецепта успіху IKEA."
+    },
+    {
+      "n": 167,
+      "text_sv": "Och de fortsatte att expandera till andra länder.",
+      "text_en": "",
+      "text_uk": "Och de продовжувати att розширюватися till інший країна.",
+      "bytes": [
+        6222528,
+        6263424
+      ],
+      "uk_own": [
+        {
+          "sv": "expandera",
+          "uk": "розширюватися"
+        },
+        {
+          "sv": "länder",
+          "uk": "країна"
+        }
+      ],
+      "text_uk2": "І вони продовжували розширюватися в інші країни."
+    },
+    {
+      "n": 168,
+      "text_sv": "Så den första butiken utanför Sverige, det var 1963.",
+      "text_en": "",
+      "text_uk": "Så den перший магазин поза Швеція, det var 1963.",
+      "bytes": [
+        6263424,
+        6304896
+      ],
+      "uk_own": [
+        {
+          "sv": "butiken",
+          "uk": "магазин"
+        }
+      ],
+      "text_uk2": "Тож перший магазин за межами Швеції був 1963 року."
+    },
+    {
+      "n": 169,
+      "text_sv": "Det var ju Norge, så inte så långt hemifrån.",
+      "text_en": "",
+      "text_uk": "Det var ж Норвегія, så inte så далеко з дому.",
+      "bytes": [
+        6304896,
+        6326784
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "Norge",
+          "uk": "Норвегія"
+        },
+        {
+          "sv": "långt",
+          "uk": "далеко"
+        },
+        {
+          "sv": "hemifrån",
+          "uk": "з дому"
+        }
+      ],
+      "text_uk2": "Це була Норвегія, тож не так далеко від дому."
+    },
+    {
+      "n": 170,
+      "text_sv": "Och ja, de fortsatte expandera.",
+      "text_en": "",
+      "text_uk": "Och так, de продовжувати розширюватися.",
+      "bytes": [
+        6326784,
+        6361776
+      ],
+      "uk_own": [
+        {
+          "sv": "expandera",
+          "uk": "розширюватися"
+        }
+      ],
+      "text_uk2": "І так, вони продовжували розширюватися."
+    },
+    {
+      "n": 171,
+      "text_sv": "Lite intressant också är ju personen Ingvar Kamprad.",
+      "text_en": "",
+      "text_uk": "Lite цікавий också är ж особа Ingvar Kamprad.",
+      "bytes": [
+        6361776,
+        6400800
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        }
+      ],
+      "text_uk2": "Трохи цікава також сама особа Інгвара Кампрада."
+    },
+    {
+      "n": 172,
+      "text_sv": "Så han dog för inte jättelänge sedan.",
+      "text_en": "",
+      "text_uk": "Så han помирати för inte дуже давно sedan.",
+      "bytes": [
+        6400800,
+        6425280
+      ],
+      "uk_own": [
+        {
+          "sv": "dog",
+          "uk": "помирати"
+        },
+        {
+          "sv": "jättelänge",
+          "uk": "дуже давно"
+        }
+      ],
+      "text_uk2": "Тож він помер не так давно."
+    },
+    {
+      "n": 173,
+      "text_sv": "Han dog 2018.",
+      "text_en": "",
+      "text_uk": "Han помирати 2018.",
+      "bytes": [
+        6425280,
+        6445152
+      ],
+      "uk_own": [
+        {
+          "sv": "dog",
+          "uk": "помирати"
+        }
+      ],
+      "text_uk2": "Він помер 2018 року."
+    },
+    {
+      "n": 174,
+      "text_sv": "Han blev 91 år gammal.",
+      "text_en": "",
+      "text_uk": "Han blev 91 рік старий.",
+      "bytes": [
+        6445152,
+        6466176
+      ],
+      "uk_own": [],
+      "text_uk2": "Йому був 91 рік."
+    },
+    {
+      "n": 175,
+      "text_sv": "Och han var ju såklart jättejätterik.",
+      "text_en": "",
+      "text_uk": "Och han var ж звісно дуже-дуже багатий.",
+      "bytes": [
+        6466176,
+        6493248
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "såklart",
+          "uk": "звісно"
+        },
+        {
+          "sv": "jättejätterik",
+          "uk": "дуже-дуже багатий"
+        }
+      ],
+      "text_uk2": "І він, звісно, був дуже-дуже багатий."
+    },
+    {
+      "n": 176,
+      "text_sv": "Alltså en av de rikaste personerna i världen.",
+      "text_en": "",
+      "text_uk": "Тобто en av de найбагатший особа i світ.",
+      "bytes": [
+        6493248,
+        6525792
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "rikaste",
+          "uk": "найбагатший"
+        },
+        {
+          "sv": "världen",
+          "uk": "світ"
+        }
+      ],
+      "text_uk2": "Тобто один із найбагатших людей у світі."
+    },
+    {
+      "n": 177,
+      "text_sv": "Så jättejätterik.",
+      "text_en": "",
+      "text_uk": "Så дуже-дуже багатий.",
+      "bytes": [
+        6525792,
+        6532992
+      ],
+      "uk_own": [
+        {
+          "sv": "jättejätterik",
+          "uk": "дуже-дуже багатий"
+        }
+      ],
+      "text_uk2": "Тож дуже-дуже багатий."
+    },
+    {
+      "n": 178,
+      "text_sv": "Men han var känd för att leva ganska sparsamt ändå.",
+      "text_en": "",
+      "text_uk": "Men han var відомий för att жити досить ощадливий все ж.",
+      "bytes": [
+        6532992,
+        6583824
+      ],
+      "uk_own": [
+        {
+          "sv": "känd",
+          "uk": "відомий"
+        },
+        {
+          "sv": "leva",
+          "uk": "жити"
+        },
+        {
+          "sv": "ganska",
+          "uk": "досить"
+        },
+        {
+          "sv": "sparsamt",
+          "uk": "ощадливий"
+        },
+        {
+          "sv": "ändå",
+          "uk": "все ж"
+        }
+      ],
+      "text_uk2": "Але він був відомий тим, що все одно жив досить ощадливо."
+    },
+    {
+      "n": 179,
+      "text_sv": "Han spenderade inte mycket pengar.",
+      "text_en": "",
+      "text_uk": "Han витрачати inte mycket гроші.",
+      "bytes": [
+        6583824,
+        6614784
+      ],
+      "uk_own": [
+        {
+          "sv": "spenderade",
+          "uk": "витрачати"
+        },
+        {
+          "sv": "pengar",
+          "uk": "гроші"
+        }
+      ],
+      "text_uk2": "Він не витрачав багато грошей."
+    },
+    {
+      "n": 180,
+      "text_sv": "Han åkte ekonomiklass på flyget.",
+      "text_en": "",
+      "text_uk": "Han їхати економклас på літак.",
+      "bytes": [
+        6614784,
+        6643152
+      ],
+      "uk_own": [
+        {
+          "sv": "åkte",
+          "uk": "їхати"
+        },
+        {
+          "sv": "ekonomiklass",
+          "uk": "економклас"
+        },
+        {
+          "sv": "flyget",
+          "uk": "літак"
+        }
+      ],
+      "text_uk2": "Він літав економкласом."
+    },
+    {
+      "n": 181,
+      "text_sv": "Han åt lunch på Ikea faktiskt.",
+      "text_en": "",
+      "text_uk": "Han їсти обід på Ikea насправді.",
+      "bytes": [
+        6643152,
+        6662016
+      ],
+      "uk_own": [
+        {
+          "sv": "åt",
+          "uk": "їсти"
+        },
+        {
+          "sv": "lunch",
+          "uk": "обід"
+        }
+      ],
+      "text_uk2": "Він насправді обідав в IKEA."
+    },
+    {
+      "n": 182,
+      "text_sv": "Det är också ganska typiskt svenskt.",
+      "text_en": "",
+      "text_uk": "Det är också досить типово шведський.",
+      "bytes": [
+        6662016,
+        6694704
+      ],
+      "uk_own": [
+        {
+          "sv": "ganska",
+          "uk": "досить"
+        },
+        {
+          "sv": "typiskt",
+          "uk": "типово"
+        }
+      ],
+      "text_uk2": "Це теж досить типово по-шведськи."
+    },
+    {
+      "n": 183,
+      "text_sv": "Man vill inte visa att.",
+      "text_en": "",
+      "text_uk": "Man vill inte показувати att.",
+      "bytes": [
+        6694704,
+        6718752
+      ],
+      "uk_own": [],
+      "text_uk2": "Не хочеться показувати, що."
+    },
+    {
+      "n": 184,
+      "text_sv": "Man är jätterik.",
+      "text_en": "",
+      "text_uk": "Man är дуже багатий.",
+      "bytes": [
+        6718752,
+        6731424
+      ],
+      "uk_own": [
+        {
+          "sv": "jätterik",
+          "uk": "дуже багатий"
+        }
+      ],
+      "text_uk2": "Ти дуже багатий."
+    },
+    {
+      "n": 185,
+      "text_sv": "Och det är också lite av en småländsk stereotyp.",
+      "text_en": "",
+      "text_uk": "Och det är också lite av en смоландський стереотип.",
+      "bytes": [
+        6731424,
+        6764832
+      ],
+      "uk_own": [
+        {
+          "sv": "småländsk",
+          "uk": "смоландський"
+        },
+        {
+          "sv": "stereotyp",
+          "uk": "стереотип"
+        }
+      ],
+      "text_uk2": "І це також трохи смоландський стереотип."
+    },
+    {
+      "n": 186,
+      "text_sv": "För.",
+      "text_en": "",
+      "text_uk": "För.",
+      "bytes": [
+        6764832,
+        6771600
+      ],
+      "uk_own": [],
+      "text_uk2": "Бо."
+    },
+    {
+      "n": 187,
+      "text_sv": "Det finns en stereotyp att smålänningar är snåla.",
+      "text_en": "",
+      "text_uk": "Det finns en стереотип att смоландець är скупий.",
+      "bytes": [
+        6771600,
+        6803856
+      ],
+      "uk_own": [
+        {
+          "sv": "stereotyp",
+          "uk": "стереотип"
+        },
+        {
+          "sv": "smålänningar",
+          "uk": "смоландець"
+        },
+        {
+          "sv": "snåla",
+          "uk": "скупий"
+        }
+      ],
+      "text_uk2": "Є стереотип, що смоландці скупі."
+    },
+    {
+      "n": 188,
+      "text_sv": "Att vara snål betyder att man inte vill spendera mycket pengar.",
+      "text_en": "",
+      "text_uk": "Att бути скупий означати att man inte vill витрачати mycket гроші.",
+      "bytes": [
+        6803856,
+        6833952
+      ],
+      "uk_own": [
+        {
+          "sv": "snål",
+          "uk": "скупий"
+        },
+        {
+          "sv": "spendera",
+          "uk": "витрачати"
+        },
+        {
+          "sv": "pengar",
+          "uk": "гроші"
+        }
+      ],
+      "text_uk2": "Бути скупим означає, що не хочеш витрачати багато грошей."
+    },
+    {
+      "n": 189,
+      "text_sv": "Som till exempel Joakim von Anka, han är snål.",
+      "text_en": "",
+      "text_uk": "Som till приклад Joakim von Anka, han är скупий.",
+      "bytes": [
+        6833952,
+        6858288
+      ],
+      "uk_own": [
+        {
+          "sv": "snål",
+          "uk": "скупий"
+        }
+      ],
+      "text_uk2": "Як, наприклад, Скрудж Макдак, він скупий."
+    },
+    {
+      "n": 190,
+      "text_sv": "Det är ju bara en stereotyp.",
+      "text_en": "",
+      "text_uk": "Det är ж bara en стереотип.",
+      "bytes": [
+        6858288,
+        6873696
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "stereotyp",
+          "uk": "стереотип"
+        }
+      ],
+      "text_uk2": "Це ж лише стереотип."
+    },
+    {
+      "n": 191,
+      "text_sv": "Jag skulle säga att den stämmer säkert inte.",
+      "text_en": "",
+      "text_uk": "Jag skulle казати att den відповідати напевно inte.",
+      "bytes": [
+        6873696,
+        6890112
+      ],
+      "uk_own": [
+        {
+          "sv": "stämmer",
+          "uk": "відповідати"
+        },
+        {
+          "sv": "säkert",
+          "uk": "напевно"
+        }
+      ],
+      "text_uk2": "Я б сказав, що він напевно не відповідає дійсності."
+    },
+    {
+      "n": 192,
+      "text_sv": "Men det är ändå lite roligt att han var smålänning och han var en sån person som var väldigt sparsam.",
+      "text_en": "",
+      "text_uk": "Men det är все ж lite смішний att han var смоландець och han var en такий особа som var дуже ощадливий.",
+      "bytes": [
+        6890112,
+        6936912
+      ],
+      "uk_own": [
+        {
+          "sv": "ändå",
+          "uk": "все ж"
+        },
+        {
+          "sv": "roligt",
+          "uk": "смішний"
+        },
+        {
+          "sv": "smålänning",
+          "uk": "смоландець"
+        },
+        {
+          "sv": "sån",
+          "uk": "такий"
+        },
+        {
+          "sv": "sparsam",
+          "uk": "ощадливий"
+        }
+      ],
+      "text_uk2": "Але все одно трохи кумедно, що він був смоландцем і був такою людиною, яка була дуже ощадливою."
+    },
+    {
+      "n": 193,
+      "text_sv": "Det är lite så stereotypt.",
+      "text_en": "",
+      "text_uk": "Det är lite så стереотипний.",
+      "bytes": [
+        6936912,
+        6953472
+      ],
+      "uk_own": [
+        {
+          "sv": "stereotypt",
+          "uk": "стереотипний"
+        }
+      ],
+      "text_uk2": "Це трохи такий стереотип."
+    },
+    {
+      "n": 194,
+      "text_sv": "Ja.",
+      "text_en": "",
+      "text_uk": "Так.",
+      "bytes": [
+        6953472,
+        6963552
+      ],
+      "uk_own": [],
+      "text_uk2": "Так."
+    },
+    {
+      "n": 195,
+      "text_sv": "Och en liten detalj till är ju namnen på Ikea.",
+      "text_en": "",
+      "text_uk": "Och en малий деталь till är ж ім'я på Ikea.",
+      "bytes": [
+        6963552,
+        6999696
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        }
+      ],
+      "text_uk2": "І ще одна маленька деталь — це назви в IKEA."
+    },
+    {
+      "n": 196,
+      "text_sv": "Så det är ju namn på riktiga platser och svenska ord.",
+      "text_en": "",
+      "text_uk": "Så det är ж ім'я på справжній місце och шведський слово.",
+      "bytes": [
+        6999696,
+        7040448
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        }
+      ],
+      "text_uk2": "Тож це назви справжніх місць і шведські слова."
+    },
+    {
+      "n": 197,
+      "text_sv": "Så det är såklart lite kul att gå där på Ikea som svensk.",
+      "text_en": "",
+      "text_uk": "Så det är звісно lite веселий att іти där på Ikea som швед.",
+      "bytes": [
+        7040448,
+        7083216
+      ],
+      "uk_own": [
+        {
+          "sv": "såklart",
+          "uk": "звісно"
+        },
+        {
+          "sv": "gå",
+          "uk": "іти"
+        },
+        {
+          "sv": "svensk",
+          "uk": "швед"
+        }
+      ],
+      "text_uk2": "Тож, звісно, трохи цікаво ходити там в IKEA як швед."
+    },
+    {
+      "n": 198,
+      "text_sv": "För att du ser de här svenska namnen på saker.",
+      "text_en": "",
+      "text_uk": "För att du бачити de här шведський ім'я på річ.",
+      "bytes": [
+        7083216,
+        7114896
+      ],
+      "uk_own": [],
+      "text_uk2": "Бо ти бачиш ці шведські назви на речах."
+    },
+    {
+      "n": 199,
+      "text_sv": "Och det ser såklart konstigt ut för alla andra.",
+      "text_en": "",
+      "text_uk": "Och det виглядати звісно дивний ut för alla інший.",
+      "bytes": [
+        7114896,
+        7142112
+      ],
+      "uk_own": [
+        {
+          "sv": "ser",
+          "uk": "виглядати"
+        },
+        {
+          "sv": "såklart",
+          "uk": "звісно"
+        }
+      ],
+      "text_uk2": "І для всіх інших це, звісно, виглядає дивно."
+    },
+    {
+      "n": 200,
+      "text_sv": "Men för oss ser det väldigt normalt ut.",
+      "text_en": "",
+      "text_uk": "Men för oss виглядати det дуже нормальний ut.",
+      "bytes": [
+        7142112,
+        7164864
+      ],
+      "uk_own": [
+        {
+          "sv": "ser",
+          "uk": "виглядати"
+        }
+      ],
+      "text_uk2": "Але для нас це виглядає дуже нормально."
+    },
+    {
+      "n": 201,
+      "text_sv": "Så det är lite.",
+      "text_en": "",
+      "text_uk": "Så det är lite.",
+      "bytes": [
+        7164864,
+        7182144
+      ],
+      "uk_own": [],
+      "text_uk2": "Тож це трохи."
+    },
+    {
+      "n": 202,
+      "text_sv": "Lite märklig upplevelse att gå till Ikea i utlandet.",
+      "text_en": "",
+      "text_uk": "Lite дивний враження att іти till Ikea i закордон.",
+      "bytes": [
+        7182144,
+        7230960
+      ],
+      "uk_own": [
+        {
+          "sv": "märklig",
+          "uk": "дивний"
+        },
+        {
+          "sv": "upplevelse",
+          "uk": "враження"
+        },
+        {
+          "sv": "gå",
+          "uk": "іти"
+        },
+        {
+          "sv": "utlandet",
+          "uk": "закордон"
+        }
+      ],
+      "text_uk2": "Трохи дивне враження — ходити в IKEA за кордоном."
+    },
+    {
+      "n": 203,
+      "text_sv": "Alltså utanför Sverige.",
+      "text_en": "",
+      "text_uk": "Тобто поза Швеція.",
+      "bytes": [
+        7230960,
+        7241040
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "тобто"
+        }
+      ],
+      "text_uk2": "Тобто за межами Швеції."
+    },
+    {
+      "n": 204,
+      "text_sv": "Jag kommer ihåg första gången jag var på Ikea utomlands.",
+      "text_en": "",
+      "text_uk": "Jag пам'ятати ihåg перший раз jag var på Ikea закордон.",
+      "bytes": [
+        7241040,
+        7287120
+      ],
+      "uk_own": [
+        {
+          "sv": "kommer",
+          "uk": "пам'ятати"
+        },
+        {
+          "sv": "utomlands",
+          "uk": "закордон"
+        }
+      ],
+      "text_uk2": "Я пам’ятаю, як уперше був в IKEA за кордоном."
+    },
+    {
+      "n": 205,
+      "text_sv": "Det var i Perth i Australien.",
+      "text_en": "",
+      "text_uk": "Det var i Перт i Австралія.",
+      "bytes": [
+        7287120,
+        7303104
+      ],
+      "uk_own": [
+        {
+          "sv": "Perth",
+          "uk": "Перт"
+        },
+        {
+          "sv": "Australien",
+          "uk": "Австралія"
+        }
+      ],
+      "text_uk2": "Це було в Перті в Австралії."
+    },
+    {
+      "n": 206,
+      "text_sv": "Och jag tyckte det var jättekonstigt, häftigt, för att det var en massa svenska ord.",
+      "text_en": "",
+      "text_uk": "Och jag думати det var дуже дивний, класний, för att det var en купа шведський слово.",
+      "bytes": [
+        7303104,
+        7345296
+      ],
+      "uk_own": [
+        {
+          "sv": "jättekonstigt",
+          "uk": "дуже дивний"
+        },
+        {
+          "sv": "häftigt",
+          "uk": "класний"
+        },
+        {
+          "sv": "massa",
+          "uk": "купа"
+        }
+      ],
+      "text_uk2": "І мені здалося, що це дуже дивно, класно, бо там була купа шведських слів."
+    },
+    {
+      "n": 207,
+      "text_sv": "De har ju svenska saker också.",
+      "text_en": "",
+      "text_uk": "De har ж шведський річ också.",
+      "bytes": [
+        7345296,
+        7362576
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        }
+      ],
+      "text_uk2": "У них же є і шведські товари."
+    },
+    {
+      "n": 208,
+      "text_sv": "Svenska böcker till exempel i bokhyllorna.",
+      "text_en": "",
+      "text_uk": "Шведський книга till приклад i книжкова шафа.",
+      "bytes": [
+        7362576,
+        7392528
+      ],
+      "uk_own": [
+        {
+          "sv": "böcker",
+          "uk": "книга"
+        },
+        {
+          "sv": "bokhyllorna",
+          "uk": "книжкова шафа"
+        }
+      ],
+      "text_uk2": "Шведські книжки, наприклад, на книжкових полицях."
+    },
+    {
+      "n": 209,
+      "text_sv": "Det är ju svenska böcker där.",
+      "text_en": "",
+      "text_uk": "Det är ж шведський книга där.",
+      "bytes": [
+        7392528,
+        7404480
+      ],
+      "uk_own": [
+        {
+          "sv": "ju",
+          "uk": "ж"
+        },
+        {
+          "sv": "böcker",
+          "uk": "книга"
+        }
+      ],
+      "text_uk2": "Там же шведські книжки."
+    },
+    {
+      "n": 210,
+      "text_sv": "Så du kan ta en bok och läsa och det står på svenska.",
+      "text_en": "",
+      "text_uk": "Så du kan брати en книга och читати och det написаний på шведська.",
+      "bytes": [
+        7404480,
+        7428672
+      ],
+      "uk_own": [
+        {
+          "sv": "bok",
+          "uk": "книга"
+        },
+        {
+          "sv": "står",
+          "uk": "написаний"
+        }
+      ],
+      "text_uk2": "Тож ти можеш узяти книжку й читати, і там написано шведською."
+    },
+    {
+      "n": 211,
+      "text_sv": "Så det är också lite märkligt.",
+      "text_en": "",
+      "text_uk": "Så det är också lite дивний.",
+      "bytes": [
+        7428672,
+        7451424
+      ],
+      "uk_own": [
+        {
+          "sv": "märkligt",
+          "uk": "дивний"
+        }
+      ],
+      "text_uk2": "Тож це теж трохи дивно."
+    },
+    {
+      "n": 212,
+      "text_sv": "Och sen kan du gå till den här lilla butiken där de säljer svenska matvaror.",
+      "text_en": "",
+      "text_uk": "Och sen kan du іти till den här малий магазин där de продавати шведський продукт харчування.",
+      "bytes": [
+        7451424,
+        7508016
+      ],
+      "uk_own": [
+        {
+          "sv": "gå",
+          "uk": "іти"
+        },
+        {
+          "sv": "butiken",
+          "uk": "магазин"
+        },
+        {
+          "sv": "matvaror",
+          "uk": "продукт харчування"
+        }
+      ],
+      "text_uk2": "А потім ти можеш піти в цей маленький магазин, де продають шведські продукти."
+    },
+    {
+      "n": 213,
+      "text_sv": "Och jag brukar köpa gifflar, det viktigaste.",
+      "text_en": "",
+      "text_uk": "Och jag мати звичку купувати gifflar, det найважливіший.",
+      "bytes": [
+        7508016,
+        7540560
+      ],
+      "uk_own": [
+        {
+          "sv": "brukar",
+          "uk": "мати звичку"
+        },
+        {
+          "sv": "köpa",
+          "uk": "купувати"
+        },
+        {
+          "sv": "viktigaste",
+          "uk": "найважливіший"
+        }
+      ],
+      "text_uk2": "І я зазвичай купую gifflar, це найважливіше."
+    },
+    {
+      "n": 214,
+      "text_sv": "Jag köper alltid gifflar.",
+      "text_en": "",
+      "text_uk": "Jag купувати завжди gifflar.",
+      "bytes": [
+        7540560,
+        7553376
+      ],
+      "uk_own": [
+        {
+          "sv": "köper",
+          "uk": "купувати"
+        }
+      ],
+      "text_uk2": "Я завжди купую gifflar."
+    },
+    {
+      "n": 215,
+      "text_sv": "Sen kanske jag köper daim.",
+      "text_en": "",
+      "text_uk": "Sen можливо jag купувати daim.",
+      "bytes": [
+        7553376,
+        7586928
+      ],
+      "uk_own": [
+        {
+          "sv": "köper",
+          "uk": "купувати"
+        }
+      ],
+      "text_uk2": "Потім, можливо, я куплю Daim."
+    },
+    {
+      "n": 216,
+      "text_sv": "Om det finns köper jag såklart kaviar.",
+      "text_en": "",
+      "text_uk": "Om det finns купувати jag звісно ікра.",
+      "bytes": [
+        7586928,
+        7604928
+      ],
+      "uk_own": [
+        {
+          "sv": "köper",
+          "uk": "купувати"
+        },
+        {
+          "sv": "såklart",
+          "uk": "звісно"
+        },
+        {
+          "sv": "kaviar",
+          "uk": "ікра"
+        }
+      ],
+      "text_uk2": "Якщо є, я, звісно, купую кав’яр."
+    },
+    {
+      "n": 217,
+      "text_sv": "Det finns inte här i Valencia på Ikea.",
+      "text_en": "",
+      "text_uk": "Det finns inte här i Валенсія på Ikea.",
+      "bytes": [
+        7604928,
+        7621344
+      ],
+      "uk_own": [
+        {
+          "sv": "Valencia",
+          "uk": "Валенсія"
+        }
+      ],
+      "text_uk2": "Тут, у Валенсії, в IKEA його немає."
+    },
+    {
+      "n": 218,
+      "text_sv": "Men det finns hjortronsylt.",
+      "text_en": "",
+      "text_uk": "Men det finns варення з морошки.",
+      "bytes": [
+        7621344,
+        7645680
+      ],
+      "uk_own": [
+        {
+          "sv": "hjortronsylt",
+          "uk": "варення з морошки"
+        }
+      ],
+      "text_uk2": "Але є варення з морошки."
+    },
+    {
+      "n": 219,
+      "text_sv": "Hjortronsylt är väldigt mumsigt.",
+      "text_en": "",
+      "text_uk": "Варення з морошки är дуже смачний.",
+      "bytes": [
+        7645680,
+        7672320
+      ],
+      "uk_own": [
+        {
+          "sv": "Hjortronsylt",
+          "uk": "варення з морошки"
+        },
+        {
+          "sv": "mumsigt",
+          "uk": "смачний"
+        }
+      ],
+      "text_uk2": "Варення з морошки дуже смачне."
+    },
+    {
+      "n": 220,
+      "text_sv": "Det finns också en slags senapssås.",
+      "text_en": "",
+      "text_uk": "Det finns också en вид гірчичний соус.",
+      "bytes": [
+        7672320,
+        7703712
+      ],
+      "uk_own": [
+        {
+          "sv": "slags",
+          "uk": "вид"
+        },
+        {
+          "sv": "senapssås",
+          "uk": "гірчичний соус"
+        }
+      ],
+      "text_uk2": "Є також такий гірчичний соус."
+    },
+    {
+      "n": 221,
+      "text_sv": "Som är jättegod att ha på fisk.",
+      "text_en": "",
+      "text_uk": "Som är дуже смачний att мати på риба.",
+      "bytes": [
+        7703712,
+        7724016
+      ],
+      "uk_own": [
+        {
+          "sv": "jättegod",
+          "uk": "дуже смачний"
+        },
+        {
+          "sv": "fisk",
+          "uk": "риба"
+        }
+      ],
+      "text_uk2": "Який дуже смачний до риби."
+    },
+    {
+      "n": 222,
+      "text_sv": "Så det kan jag rekommendera.",
+      "text_en": "",
+      "text_uk": "Så det kan jag рекомендувати.",
+      "bytes": [
+        7724016,
+        7732224
+      ],
+      "uk_own": [
+        {
+          "sv": "rekommendera",
+          "uk": "рекомендувати"
+        }
+      ],
+      "text_uk2": "Тож можу його порадити."
+    },
+    {
+      "n": 223,
+      "text_sv": "En sås med senap och dill och så.",
+      "text_en": "",
+      "text_uk": "En соус med гірчиця och кріп och så.",
+      "bytes": [
+        7732224,
+        7748496
+      ],
+      "uk_own": [
+        {
+          "sv": "sås",
+          "uk": "соус"
+        },
+        {
+          "sv": "senap",
+          "uk": "гірчиця"
+        },
+        {
+          "sv": "dill",
+          "uk": "кріп"
+        }
+      ],
+      "text_uk2": "Соус із гірчицею, кропом тощо."
+    },
+    {
+      "n": 224,
+      "text_sv": "Lite tips på vad man kan köpa i butiken där på Ikea.",
+      "text_en": "",
+      "text_uk": "Lite порада på що man kan купувати i магазин där på Ikea.",
+      "bytes": [
+        7748496,
+        7795872
+      ],
+      "uk_own": [
+        {
+          "sv": "tips",
+          "uk": "порада"
+        },
+        {
+          "sv": "köpa",
+          "uk": "купувати"
+        },
+        {
+          "sv": "butiken",
+          "uk": "магазин"
+        }
+      ],
+      "text_uk2": "Трохи порад, що можна купити в магазині там, в IKEA."
+    },
+    {
+      "n": 225,
+      "text_sv": "Alltså i den här svenska matbutiken.",
+      "text_en": "",
+      "text_uk": "Тобто i den här шведський продуктовий магазин.",
+      "bytes": [
+        7795872,
+        7816752
+      ],
+      "uk_own": [
+        {
+          "sv": "Alltså",
+          "uk": "тобто"
+        },
+        {
+          "sv": "matbutiken",
+          "uk": "продуктовий магазин"
+        }
+      ],
+      "text_uk2": "Тобто в цьому шведському продуктовому магазині."
+    },
+    {
+      "n": 226,
+      "text_sv": "Så, ja.",
+      "text_en": "",
+      "text_uk": "Så, так.",
+      "bytes": [
+        7816752,
+        7833456
+      ],
+      "uk_own": [],
+      "text_uk2": "Отже, так."
+    },
+    {
+      "n": 227,
+      "text_sv": "Det var historien om Ikea.",
+      "text_en": "",
+      "text_uk": "Det var історія om Ikea.",
+      "bytes": [
+        7833456,
+        7853328
+      ],
+      "uk_own": [],
+      "text_uk2": "Це була історія про IKEA."
+    },
+    {
+      "n": 228,
+      "text_sv": "Så vad tycker du om Ikea?",
+      "text_en": "",
+      "text_uk": "Så що думати du om Ikea?",
+      "bytes": [
+        7853328,
+        7880400
+      ],
+      "uk_own": [],
+      "text_uk2": "Тож що ти думаєш про IKEA?"
+    },
+    {
+      "n": 229,
+      "text_sv": "Har du något speciellt minne från Ikea?",
+      "text_en": "",
+      "text_uk": "Har du något особливий спогад från Ikea?",
+      "bytes": [
+        7880400,
+        7909056
+      ],
+      "uk_own": [
+        {
+          "sv": "speciellt",
+          "uk": "особливий"
+        },
+        {
+          "sv": "minne",
+          "uk": "спогад"
+        }
+      ],
+      "text_uk2": "У тебе є якийсь особливий спогад про IKEA?"
+    },
+    {
+      "n": 230,
+      "text_sv": "Har du några Ikea-möbler hemma hos dig?",
+      "text_en": "",
+      "text_uk": "Har du några Меблі ІКЕА вдома у dig?",
+      "bytes": [
+        7909056,
+        7933680
+      ],
+      "uk_own": [
+        {
+          "sv": "Ikea-möbler",
+          "uk": "меблі ІКЕА"
+        },
+        {
+          "sv": "hos",
+          "uk": "у"
+        }
+      ],
+      "text_uk2": "У тебе вдома є якісь меблі з IKEA?"
+    },
+    {
+      "n": 231,
+      "text_sv": "Du får gärna kommentera.",
+      "text_en": "",
+      "text_uk": "Du могти охоче коментувати.",
+      "bytes": [
+        7933680,
+        7956288
+      ],
+      "uk_own": [
+        {
+          "sv": "får",
+          "uk": "могти"
+        },
+        {
+          "sv": "kommentera",
+          "uk": "коментувати"
+        }
+      ],
+      "text_uk2": "Можеш сміливо коментувати."
+    },
+    {
+      "n": 232,
+      "text_sv": "Om du är podd-supporter kan du kommentera avsnittet där.",
+      "text_en": "",
+      "text_uk": "Om du är подкаст-спонсор kan du коментувати випуск där.",
+      "bytes": [
+        7956288,
+        7986816
+      ],
+      "uk_own": [
+        {
+          "sv": "podd-supporter",
+          "uk": "подкаст-спонсор"
+        },
+        {
+          "sv": "kommentera",
+          "uk": "коментувати"
+        },
+        {
+          "sv": "avsnittet",
+          "uk": "випуск"
+        }
+      ],
+      "text_uk2": "Якщо ти спонсор подкасту, можеш прокоментувати випуск там."
+    },
+    {
+      "n": 233,
+      "text_sv": "Och ja, diskutera med varandra.",
+      "text_en": "",
+      "text_uk": "Och так, обговорювати med один одного.",
+      "bytes": [
+        7986816,
+        8014320
+      ],
+      "uk_own": [
+        {
+          "sv": "varandra",
+          "uk": "один одного"
+        }
+      ],
+      "text_uk2": "І так, обговорюйте одне з одним."
+    },
+    {
+      "n": 234,
+      "text_sv": "Jag lämnar en länk i beskrivningen och så hoppas jag att det var ett engagemang.",
+      "text_en": "",
+      "text_uk": "Jag залишати en посилання i опис och så сподіватися jag att det var ett залученість.",
+      "bytes": [
+        8014320,
+        8050608
+      ],
+      "uk_own": [
+        {
+          "sv": "lämnar",
+          "uk": "залишати"
+        },
+        {
+          "sv": "länk",
+          "uk": "посилання"
+        },
+        {
+          "sv": "beskrivningen",
+          "uk": "опис"
+        },
+        {
+          "sv": "engagemang",
+          "uk": "залученість"
+        }
+      ],
+      "text_uk2": "Я залишаю посилання в описі й сподіваюся, що це було захопливо."
+    },
+    {
+      "n": 235,
+      "text_sv": "Intressant avsnitt.",
+      "text_en": "",
+      "text_uk": "Цікавий випуск.",
+      "bytes": [
+        8050608,
+        8062704
+      ],
+      "uk_own": [
+        {
+          "sv": "avsnitt",
+          "uk": "випуск"
+        }
+      ],
+      "text_uk2": "Цікавий випуск."
+    },
+    {
+      "n": 236,
+      "text_sv": "Tack för mig, så hörs vi snart igen.",
+      "text_en": "",
+      "text_uk": "Дякую för mig, så почуємося vi snart знову.",
+      "bytes": [
+        8062704,
+        8076960
+      ],
+      "uk_own": [
+        {
+          "sv": "hörs",
+          "uk": "почуємося"
+        }
+      ],
+      "text_uk2": "Дякую, що були зі мною, тож скоро знову почуємося."
+    }
+  ],
+  "vocabulary": [
+    {
+      "key": "tänk",
+      "form": "Tänk",
+      "n": 1,
+      "en": "",
+      "uk": "уявляти собі"
+    },
+    {
+      "key": "beställer",
+      "form": "beställer",
+      "n": 1,
+      "en": "",
+      "uk": "замовляти"
+    },
+    {
+      "key": "taxi",
+      "form": "taxi",
+      "n": 1,
+      "en": "",
+      "uk": "таксі"
+    },
+    {
+      "key": "sätter",
+      "form": "sätter",
+      "n": 1,
+      "en": "",
+      "uk": "сідати"
+    },
+    {
+      "key": "taxin",
+      "form": "taxin",
+      "n": 1,
+      "en": "",
+      "uk": "таксі"
+    },
+    {
+      "key": "säger",
+      "form": "säger",
+      "n": 1,
+      "en": "",
+      "uk": "казати"
+    },
+    {
+      "key": "vart",
+      "form": "vart",
+      "n": 1,
+      "en": "",
+      "uk": "куди"
+    },
+    {
+      "key": "taxichauffören",
+      "form": "taxichauffören",
+      "n": 2,
+      "en": "",
+      "uk": "таксист"
+    },
+    {
+      "key": "tittar",
+      "form": "tittar",
+      "n": 2,
+      "en": "",
+      "uk": "дивитися"
+    },
+    {
+      "key": "frågar",
+      "form": "frågar",
+      "n": 2,
+      "en": "",
+      "uk": "питати"
+    },
+    {
+      "key": "okej",
+      "form": "Okej",
+      "n": 2,
+      "en": "",
+      "uk": "окей"
+    },
+    {
+      "key": "hur",
+      "form": "hur",
+      "n": 2,
+      "en": "",
+      "uk": "як"
+    },
+    {
+      "key": "kommer",
+      "form": "kommer",
+      "n": 2,
+      "en": "",
+      "uk": "діставатися"
+    },
+    {
+      "key": "dit",
+      "form": "dit",
+      "n": 2,
+      "en": "",
+      "uk": "туди"
+    },
+    {
+      "key": "berätta",
+      "form": "berätta",
+      "n": 3,
+      "en": "",
+      "uk": "розповідати"
+    },
+    {
+      "key": "tänker",
+      "form": "tänker",
+      "n": 4,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "va",
+      "form": "va",
+      "n": 4,
+      "en": "",
+      "uk": "що"
+    },
+    {
+      "key": "destinationen",
+      "form": "destinationen",
+      "n": 5,
+      "en": "",
+      "uk": "місце призначення"
+    },
+    {
+      "key": "ja",
+      "form": "Ja",
+      "n": 6,
+      "en": "",
+      "uk": "так"
+    },
+    {
+      "key": "konstigt",
+      "form": "Konstigt",
+      "n": 7,
+      "en": "",
+      "uk": "дивний"
+    },
+    {
+      "key": "exakt",
+      "form": "exakt",
+      "n": 7,
+      "en": "",
+      "uk": "точно"
+    },
+    {
+      "key": "affärsidé",
+      "form": "affärsidé",
+      "n": 7,
+      "en": "",
+      "uk": "бізнес-ідея"
+    },
+    {
+      "key": "alltså",
+      "form": "Alltså",
+      "n": 8,
+      "en": "",
+      "uk": "тобто"
+    },
+    {
+      "key": "kunden",
+      "form": "kunden",
+      "n": 8,
+      "en": "",
+      "uk": "клієнт"
+    },
+    {
+      "key": "bygger",
+      "form": "bygger",
+      "n": 8,
+      "en": "",
+      "uk": "збирати"
+    },
+    {
+      "key": "möblerna",
+      "form": "möblerna",
+      "n": 8,
+      "en": "",
+      "uk": "меблі"
+    },
+    {
+      "key": "själva",
+      "form": "själva",
+      "n": 8,
+      "en": "",
+      "uk": "сам"
+    },
+    {
+      "key": "jättekonstigt",
+      "form": "jättekonstigt",
+      "n": 9,
+      "en": "",
+      "uk": "дуже дивний"
+    },
+    {
+      "key": "framgångssaga",
+      "form": "framgångssaga",
+      "n": 10,
+      "en": "",
+      "uk": "історія успіху"
+    },
+    {
+      "key": "entreprenörskap",
+      "form": "entreprenörskap",
+      "n": 10,
+      "en": "",
+      "uk": "підприємництво"
+    },
+    {
+      "key": "prata",
+      "form": "prata",
+      "n": 11,
+      "en": "",
+      "uk": "говорити"
+    },
+    {
+      "key": "först",
+      "form": "först",
+      "n": 12,
+      "en": "",
+      "uk": "спочатку"
+    },
+    {
+      "key": "säga",
+      "form": "säga",
+      "n": 12,
+      "en": "",
+      "uk": "казати"
+    },
+    {
+      "key": "få",
+      "form": "få",
+      "n": 12,
+      "en": "",
+      "uk": "отримувати"
+    },
+    {
+      "key": "transkribering",
+      "form": "transkribering",
+      "n": 12,
+      "en": "",
+      "uk": "транскрипція"
+    },
+    {
+      "key": "avsnittet",
+      "form": "avsnittet",
+      "n": 12,
+      "en": "",
+      "uk": "випуск"
+    },
+    {
+      "key": "tillsammans",
+      "form": "tillsammans",
+      "n": 12,
+      "en": "",
+      "uk": "разом"
+    },
+    {
+      "key": "översättning",
+      "form": "översättning",
+      "n": 12,
+      "en": "",
+      "uk": "переклад"
+    },
+    {
+      "key": "engelska",
+      "form": "engelska",
+      "n": 12,
+      "en": "",
+      "uk": "англійська"
+    },
+    {
+      "key": "lista",
+      "form": "lista",
+      "n": 12,
+      "en": "",
+      "uk": "список"
+    },
+    {
+      "key": "svåra",
+      "form": "svåra",
+      "n": 12,
+      "en": "",
+      "uk": "складний"
+    },
+    {
+      "key": "ord",
+      "form": "ord",
+      "n": 12,
+      "en": "",
+      "uk": "слово"
+    },
+    {
+      "key": "uttryck",
+      "form": "uttryck",
+      "n": 12,
+      "en": "",
+      "uk": "вираз"
+    },
+    {
+      "key": "quiz",
+      "form": "quiz",
+      "n": 13,
+      "en": "",
+      "uk": "тест"
+    },
+    {
+      "key": "hjälper",
+      "form": "hjälper",
+      "n": 13,
+      "en": "",
+      "uk": "допомагати"
+    },
+    {
+      "key": "se",
+      "form": "se",
+      "n": 13,
+      "en": "",
+      "uk": "бачити"
+    },
+    {
+      "key": "förstått",
+      "form": "förstått",
+      "n": 13,
+      "en": "",
+      "uk": "розуміти"
+    },
+    {
+      "key": "community",
+      "form": "community",
+      "n": 14,
+      "en": "",
+      "uk": "спільнота"
+    },
+    {
+      "key": "andra",
+      "form": "andra",
+      "n": 14,
+      "en": "",
+      "uk": "інший"
+    },
+    {
+      "key": "lär",
+      "form": "lär",
+      "n": 14,
+      "en": "",
+      "uk": "вчитися"
+    },
+    {
+      "key": "precis",
+      "form": "precis",
+      "n": 14,
+      "en": "",
+      "uk": "точно"
+    },
+    {
+      "key": "euro",
+      "form": "euro",
+      "n": 15,
+      "en": "",
+      "uk": "євро"
+    },
+    {
+      "key": "månaden",
+      "form": "månaden",
+      "n": 15,
+      "en": "",
+      "uk": "місяць"
+    },
+    {
+      "key": "perfekt",
+      "form": "perfekt",
+      "n": 16,
+      "en": "",
+      "uk": "ідеальний"
+    },
+    {
+      "key": "träna",
+      "form": "träna",
+      "n": 16,
+      "en": "",
+      "uk": "тренувати"
+    },
+    {
+      "key": "förståelse",
+      "form": "förståelse",
+      "n": 16,
+      "en": "",
+      "uk": "розуміння"
+    },
+    {
+      "key": "speciellt",
+      "form": "speciellt",
+      "n": 16,
+      "en": "",
+      "uk": "особливо"
+    },
+    {
+      "key": "hörförståelse",
+      "form": "hörförståelse",
+      "n": 16,
+      "en": "",
+      "uk": "аудіювання"
+    },
+    {
+      "key": "bygga",
+      "form": "Bygga",
+      "n": 17,
+      "en": "",
+      "uk": "будувати"
+    },
+    {
+      "key": "ordförråd",
+      "form": "ordförråd",
+      "n": 17,
+      "en": "",
+      "uk": "словниковий запас"
+    },
+    {
+      "key": "generellt",
+      "form": "generellt",
+      "n": 17,
+      "en": "",
+      "uk": "загалом"
+    },
+    {
+      "key": "svenska",
+      "form": "svenska",
+      "n": 17,
+      "en": "",
+      "uk": "шведська"
+    },
+    {
+      "key": "varje",
+      "form": "varje",
+      "n": 17,
+      "en": "",
+      "uk": "кожен"
+    },
+    {
+      "key": "vecka",
+      "form": "vecka",
+      "n": 17,
+      "en": "",
+      "uk": "тиждень"
+    },
+    {
+      "key": "avsnitt",
+      "form": "avsnitt",
+      "n": 18,
+      "en": "",
+      "uk": "випуск"
+    },
+    {
+      "key": "hel",
+      "form": "hel",
+      "n": 18,
+      "en": "",
+      "uk": "цілий"
+    },
+    {
+      "key": "lektion",
+      "form": "lektion",
+      "n": 18,
+      "en": "",
+      "uk": "урок"
+    },
+    {
+      "key": "lämnar",
+      "form": "lämnar",
+      "n": 19,
+      "en": "",
+      "uk": "залишати"
+    },
+    {
+      "key": "länk",
+      "form": "länk",
+      "n": 19,
+      "en": "",
+      "uk": "посилання"
+    },
+    {
+      "key": "beskrivningen",
+      "form": "beskrivningen",
+      "n": 19,
+      "en": "",
+      "uk": "опис"
+    },
+    {
+      "key": "gjort",
+      "form": "gjort",
+      "n": 19,
+      "en": "",
+      "uk": "робити"
+    },
+    {
+      "key": "blivit",
+      "form": "blivit",
+      "n": 19,
+      "en": "",
+      "uk": "ставати"
+    },
+    {
+      "key": "poddsupportrar",
+      "form": "poddsupportrar",
+      "n": 19,
+      "en": "",
+      "uk": "подкаст-спонсор"
+    },
+    {
+      "key": "tack",
+      "form": "tack",
+      "n": 20,
+      "en": "",
+      "uk": "дякую"
+    },
+    {
+      "key": "stödjer",
+      "form": "stödjer",
+      "n": 20,
+      "en": "",
+      "uk": "підтримувати"
+    },
+    {
+      "key": "podden",
+      "form": "podden",
+      "n": 20,
+      "en": "",
+      "uk": "подкаст"
+    },
+    {
+      "key": "ju",
+      "form": "ju",
+      "n": 22,
+      "en": "",
+      "uk": "ж"
+    },
+    {
+      "key": "världens",
+      "form": "världens",
+      "n": 22,
+      "en": "",
+      "uk": "світ"
+    },
+    {
+      "key": "största",
+      "form": "största",
+      "n": 22,
+      "en": "",
+      "uk": "найбільший"
+    },
+    {
+      "key": "möbelvaruhus",
+      "form": "möbelvaruhus",
+      "n": 22,
+      "en": "",
+      "uk": "меблевий універмаг"
+    },
+    {
+      "key": "möbelkedjor",
+      "form": "möbelkedjor",
+      "n": 23,
+      "en": "",
+      "uk": "меблева мережа"
+    },
+    {
+      "key": "kom",
+      "form": "kom",
+      "n": 24,
+      "en": "",
+      "uk": "запроваджувати"
+    },
+    {
+      "key": "revolution",
+      "form": "revolution",
+      "n": 24,
+      "en": "",
+      "uk": "революція"
+    },
+    {
+      "key": "möbelbranschen",
+      "form": "möbelbranschen",
+      "n": 24,
+      "en": "",
+      "uk": "меблева галузь"
+    },
+    {
+      "key": "konceptet",
+      "form": "konceptet",
+      "n": 25,
+      "en": "",
+      "uk": "концепція"
+    },
+    {
+      "key": "själv",
+      "form": "själv",
+      "n": 25,
+      "en": "",
+      "uk": "сам"
+    },
+    {
+      "key": "länder",
+      "form": "länder",
+      "n": 26,
+      "en": "",
+      "uk": "країна"
+    },
+    {
+      "key": "över",
+      "form": "över",
+      "n": 26,
+      "en": "",
+      "uk": "по"
+    },
+    {
+      "key": "hela",
+      "form": "hela",
+      "n": 26,
+      "en": "",
+      "uk": "цілий"
+    },
+    {
+      "key": "världen",
+      "form": "världen",
+      "n": 26,
+      "en": "",
+      "uk": "світ"
+    },
+    {
+      "key": "ikeavaruhus",
+      "form": "Ikea-varuhus",
+      "n": 27,
+      "en": "",
+      "uk": "універмаг ІКЕА"
+    },
+    {
+      "key": "varuhuset",
+      "form": "varuhuset",
+      "n": 28,
+      "en": "",
+      "uk": "універмаг"
+    },
+    {
+      "key": "ligger",
+      "form": "ligger",
+      "n": 28,
+      "en": "",
+      "uk": "розташовуватися"
+    },
+    {
+      "key": "faktiskt",
+      "form": "faktiskt",
+      "n": 28,
+      "en": "",
+      "uk": "насправді"
+    },
+    {
+      "key": "sydkorea",
+      "form": "Sydkorea",
+      "n": 28,
+      "en": "",
+      "uk": "Південна Корея"
+    },
+    {
+      "key": "gigantiskt",
+      "form": "gigantiskt",
+      "n": 29,
+      "en": "",
+      "uk": "гігантський"
+    },
+    {
+      "key": "oväntat",
+      "form": "oväntat",
+      "n": 30,
+      "en": "",
+      "uk": "неочікуваний"
+    },
+    {
+      "key": "ikeakatalogen",
+      "form": "Ikea-katalogen",
+      "n": 32,
+      "en": "",
+      "uk": "каталог ІКЕА"
+    },
+    {
+      "key": "katalogen",
+      "form": "katalogen",
+      "n": 32,
+      "en": "",
+      "uk": "каталог"
+    },
+    {
+      "key": "möbler",
+      "form": "möbler",
+      "n": 32,
+      "en": "",
+      "uk": "меблі"
+    },
+    {
+      "key": "längre",
+      "form": "längre",
+      "n": 32,
+      "en": "",
+      "uk": "більше"
+    },
+    {
+      "key": "la",
+      "form": "la",
+      "n": 33,
+      "en": "",
+      "uk": "закривати"
+    },
+    {
+      "key": "år",
+      "form": "år",
+      "n": 33,
+      "en": "",
+      "uk": "рік"
+    },
+    {
+      "key": "tryckt",
+      "form": "tryckt",
+      "n": 34,
+      "en": "",
+      "uk": "друкувати"
+    },
+    {
+      "key": "fler",
+      "form": "fler",
+      "n": 34,
+      "en": "",
+      "uk": "більше"
+    },
+    {
+      "key": "exemplar",
+      "form": "exemplar",
+      "n": 34,
+      "en": "",
+      "uk": "примірник"
+    },
+    {
+      "key": "bibeln",
+      "form": "bibeln",
+      "n": 34,
+      "en": "",
+      "uk": "біблія"
+    },
+    {
+      "key": "förstår",
+      "form": "förstår",
+      "n": 35,
+      "en": "",
+      "uk": "розуміти"
+    },
+    {
+      "key": "ofta",
+      "form": "ofta",
+      "n": 36,
+      "en": "",
+      "uk": "часто"
+    },
+    {
+      "key": "mest",
+      "form": "mest",
+      "n": 36,
+      "en": "",
+      "uk": "найбільш"
+    },
+    {
+      "key": "lästa",
+      "form": "lästa",
+      "n": 36,
+      "en": "",
+      "uk": "читаний"
+    },
+    {
+      "key": "bok",
+      "form": "bok",
+      "n": 36,
+      "en": "",
+      "uk": "книга"
+    },
+    {
+      "key": "mer",
+      "form": "mer",
+      "n": 37,
+      "en": "",
+      "uk": "більше"
+    },
+    {
+      "key": "läst",
+      "form": "läst",
+      "n": 37,
+      "en": "",
+      "uk": "читаний"
+    },
+    {
+      "key": "fall",
+      "form": "fall",
+      "n": 38,
+      "en": "",
+      "uk": "принаймні"
+    },
+    {
+      "key": "saker",
+      "form": "saker",
+      "n": 40,
+      "en": "",
+      "uk": "річ"
+    },
+    {
+      "key": "köttbullarna",
+      "form": "köttbullarna",
+      "n": 40,
+      "en": "",
+      "uk": "фрикаделька"
+    },
+    {
+      "key": "vet",
+      "form": "vet",
+      "n": 41,
+      "en": "",
+      "uk": "знати"
+    },
+    {
+      "key": "äta",
+      "form": "äta",
+      "n": 41,
+      "en": "",
+      "uk": "їсти"
+    },
+    {
+      "key": "köttbullar",
+      "form": "köttbullar",
+      "n": 41,
+      "en": "",
+      "uk": "фрикаделька"
+    },
+    {
+      "key": "kulturell",
+      "form": "kulturell",
+      "n": 42,
+      "en": "",
+      "uk": "культурний"
+    },
+    {
+      "key": "symbol",
+      "form": "symbol",
+      "n": 42,
+      "en": "",
+      "uk": "символ"
+    },
+    {
+      "key": "började",
+      "form": "började",
+      "n": 43,
+      "en": "",
+      "uk": "починати"
+    },
+    {
+      "key": "jo",
+      "form": "Jo",
+      "n": 44,
+      "en": "",
+      "uk": "так"
+    },
+    {
+      "key": "hette",
+      "form": "hette",
+      "n": 44,
+      "en": "",
+      "uk": "називатися"
+    },
+    {
+      "key": "föddes",
+      "form": "föddes",
+      "n": 45,
+      "en": "",
+      "uk": "народжуватися"
+    },
+    {
+      "key": "småland",
+      "form": "Småland",
+      "n": 45,
+      "en": "",
+      "uk": "Смоланд"
+    },
+    {
+      "key": "södra",
+      "form": "södra",
+      "n": 46,
+      "en": "",
+      "uk": "південний"
+    },
+    {
+      "key": "sverige",
+      "form": "Sverige",
+      "n": 46,
+      "en": "",
+      "uk": "Швеція"
+    },
+    {
+      "key": "växte",
+      "form": "växte",
+      "n": 47,
+      "en": "",
+      "uk": "виростати"
+    },
+    {
+      "key": "enkelt",
+      "form": "enkelt",
+      "n": 47,
+      "en": "",
+      "uk": "простий"
+    },
+    {
+      "key": "fattigt",
+      "form": "fattigt",
+      "n": 47,
+      "en": "",
+      "uk": "бідний"
+    },
+    {
+      "key": "rik",
+      "form": "rik",
+      "n": 48,
+      "en": "",
+      "uk": "багатий"
+    },
+    {
+      "key": "person",
+      "form": "person",
+      "n": 48,
+      "en": "",
+      "uk": "особа"
+    },
+    {
+      "key": "ganska",
+      "form": "ganska",
+      "n": 49,
+      "en": "",
+      "uk": "досить"
+    },
+    {
+      "key": "betyder",
+      "form": "betyder",
+      "n": 50,
+      "en": "",
+      "uk": "означати"
+    },
+    {
+      "key": "pengar",
+      "form": "pengar",
+      "n": 50,
+      "en": "",
+      "uk": "гроші"
+    },
+    {
+      "key": "hårt",
+      "form": "hårt",
+      "n": 51,
+      "en": "",
+      "uk": "важкий"
+    },
+    {
+      "key": "liv",
+      "form": "liv",
+      "n": 52,
+      "en": "",
+      "uk": "життя"
+    },
+    {
+      "key": "entreprenör",
+      "form": "entreprenör",
+      "n": 53,
+      "en": "",
+      "uk": "підприємець"
+    },
+    {
+      "key": "barn",
+      "form": "barn",
+      "n": 53,
+      "en": "",
+      "uk": "дитина"
+    },
+    {
+      "key": "sälja",
+      "form": "sälja",
+      "n": 54,
+      "en": "",
+      "uk": "продавати"
+    },
+    {
+      "key": "tändstickor",
+      "form": "tändstickor",
+      "n": 54,
+      "en": "",
+      "uk": "сірник"
+    },
+    {
+      "key": "femåring",
+      "form": "femåring",
+      "n": 54,
+      "en": "",
+      "uk": "п'ятирічна дитина"
+    },
+    {
+      "key": "små",
+      "form": "små",
+      "n": 55,
+      "en": "",
+      "uk": "малий"
+    },
+    {
+      "key": "stickorna",
+      "form": "stickorna",
+      "n": 55,
+      "en": "",
+      "uk": "паличка"
+    },
+    {
+      "key": "tänder",
+      "form": "tänder",
+      "n": 55,
+      "en": "",
+      "uk": "запалювати"
+    },
+    {
+      "key": "tiden",
+      "form": "tiden",
+      "n": 56,
+      "en": "",
+      "uk": "нині"
+    },
+    {
+      "key": "använder",
+      "form": "använder",
+      "n": 56,
+      "en": "",
+      "uk": "використовувати"
+    },
+    {
+      "key": "tändare",
+      "form": "tändare",
+      "n": 56,
+      "en": "",
+      "uk": "запальничка"
+    },
+    {
+      "key": "använde",
+      "form": "använde",
+      "n": 56,
+      "en": "",
+      "uk": "використовувати"
+    },
+    {
+      "key": "sålde",
+      "form": "sålde",
+      "n": 57,
+      "en": "",
+      "uk": "продавати"
+    },
+    {
+      "key": "startade",
+      "form": "startade",
+      "n": 58,
+      "en": "",
+      "uk": "засновувати"
+    },
+    {
+      "key": "riktig",
+      "form": "riktig",
+      "n": 59,
+      "en": "",
+      "uk": "справжній"
+    },
+    {
+      "key": "alls",
+      "form": "alls",
+      "n": 61,
+      "en": "",
+      "uk": "зовсім"
+    },
+    {
+      "key": "början",
+      "form": "början",
+      "n": 61,
+      "en": "",
+      "uk": "початок"
+    },
+    {
+      "key": "massa",
+      "form": "massa",
+      "n": 62,
+      "en": "",
+      "uk": "купа"
+    },
+    {
+      "key": "olika",
+      "form": "olika",
+      "n": 62,
+      "en": "",
+      "uk": "різний"
+    },
+    {
+      "key": "småsaker",
+      "form": "Småsaker",
+      "n": 63,
+      "en": "",
+      "uk": "дрібниця"
+    },
+    {
+      "key": "typ",
+      "form": "typ",
+      "n": 63,
+      "en": "",
+      "uk": "типу"
+    },
+    {
+      "key": "pennor",
+      "form": "pennor",
+      "n": 63,
+      "en": "",
+      "uk": "ручка"
+    },
+    {
+      "key": "klockor",
+      "form": "klockor",
+      "n": 63,
+      "en": "",
+      "uk": "годинник"
+    },
+    {
+      "key": "strumpor",
+      "form": "strumpor",
+      "n": 63,
+      "en": "",
+      "uk": "шкарпетка"
+    },
+    {
+      "key": "post",
+      "form": "post",
+      "n": 63,
+      "en": "",
+      "uk": "пошта"
+    },
+    {
+      "key": "folk",
+      "form": "folk",
+      "n": 64,
+      "en": "",
+      "uk": "люди"
+    },
+    {
+      "key": "skickade",
+      "form": "skickade",
+      "n": 64,
+      "en": "",
+      "uk": "надсилати"
+    },
+    {
+      "key": "beställningar",
+      "form": "beställningar",
+      "n": 64,
+      "en": "",
+      "uk": "замовлення"
+    },
+    {
+      "key": "varorna",
+      "form": "varorna",
+      "n": 65,
+      "en": "",
+      "uk": "товар"
+    },
+    {
+      "key": "kunderna",
+      "form": "kunderna",
+      "n": 65,
+      "en": "",
+      "uk": "клієнт"
+    },
+    {
+      "key": "företag",
+      "form": "företag",
+      "n": 66,
+      "en": "",
+      "uk": "компанія"
+    },
+    {
+      "key": "postorder",
+      "form": "postorder",
+      "n": 66,
+      "en": "",
+      "uk": "поштове замовлення"
+    },
+    {
+      "key": "helt",
+      "form": "helt",
+      "n": 66,
+      "en": "",
+      "uk": "просто"
+    },
+    {
+      "key": "senare",
+      "form": "senare",
+      "n": 67,
+      "en": "",
+      "uk": "пізніше"
+    },
+    {
+      "key": "öppnar",
+      "form": "öppnar",
+      "n": 67,
+      "en": "",
+      "uk": "відкривати"
+    },
+    {
+      "key": "visningsrummet",
+      "form": "visningsrummet",
+      "n": 67,
+      "en": "",
+      "uk": "демонстраційна кімната"
+    },
+    {
+      "key": "rum",
+      "form": "rum",
+      "n": 68,
+      "en": "",
+      "uk": "кімната"
+    },
+    {
+      "key": "komma",
+      "form": "komma",
+      "n": 68,
+      "en": "",
+      "uk": "приходити"
+    },
+    {
+      "key": "titta",
+      "form": "titta",
+      "n": 68,
+      "en": "",
+      "uk": "дивитися"
+    },
+    {
+      "key": "öppnade",
+      "form": "öppnade",
+      "n": 69,
+      "en": "",
+      "uk": "відкривати"
+    },
+    {
+      "key": "talet",
+      "form": "50-talet",
+      "n": 70,
+      "en": "",
+      "uk": "50-ті роки"
+    },
+    {
+      "key": "tryckas",
+      "form": "tryckas",
+      "n": 71,
+      "en": "",
+      "uk": "друкуватися"
+    },
+    {
+      "key": "någonstans",
+      "form": "någonstans",
+      "n": 71,
+      "en": "",
+      "uk": "десь"
+    },
+    {
+      "key": "första",
+      "form": "första",
+      "n": 72,
+      "en": "",
+      "uk": "перший"
+    },
+    {
+      "key": "byn",
+      "form": "byn",
+      "n": 73,
+      "en": "",
+      "uk": "село"
+    },
+    {
+      "key": "heter",
+      "form": "heter",
+      "n": 73,
+      "en": "",
+      "uk": "називатися"
+    },
+    {
+      "key": "efter",
+      "form": "efter",
+      "n": 75,
+      "en": "",
+      "uk": "після"
+    },
+    {
+      "key": "riktiga",
+      "form": "riktiga",
+      "n": 75,
+      "en": "",
+      "uk": "справжній"
+    },
+    {
+      "key": "revolutionen",
+      "form": "revolutionen",
+      "n": 75,
+      "en": "",
+      "uk": "революція"
+    },
+    {
+      "key": "börjar",
+      "form": "börjar",
+      "n": 75,
+      "en": "",
+      "uk": "починати"
+    },
+    {
+      "key": "idén",
+      "form": "idén",
+      "n": 75,
+      "en": "",
+      "uk": "ідея"
+    },
+    {
+      "key": "egna",
+      "form": "egna",
+      "n": 75,
+      "en": "",
+      "uk": "власний"
+    },
+    {
+      "key": "namnet",
+      "form": "namnet",
+      "n": 76,
+      "en": "",
+      "uk": "ім'я"
+    },
+    {
+      "key": "varför",
+      "form": "varför",
+      "n": 77,
+      "en": "",
+      "uk": "чому"
+    },
+    {
+      "key": "kallad",
+      "form": "kallad",
+      "n": 78,
+      "en": "",
+      "uk": "званий"
+    },
+    {
+      "key": "akronym",
+      "form": "akronym",
+      "n": 78,
+      "en": "",
+      "uk": "акронім"
+    },
+    {
+      "key": "bokstäverna",
+      "form": "Bokstäverna",
+      "n": 79,
+      "en": "",
+      "uk": "літера"
+    },
+    {
+      "key": "initialer",
+      "form": "initialer",
+      "n": 80,
+      "en": "",
+      "uk": "ініціал"
+    },
+    {
+      "key": "gården",
+      "form": "gården",
+      "n": 82,
+      "en": "",
+      "uk": "двір"
+    },
+    {
+      "key": "namn",
+      "form": "namn",
+      "n": 86,
+      "en": "",
+      "uk": "ім'я"
+    },
+    {
+      "key": "platsen",
+      "form": "platsen",
+      "n": 86,
+      "en": "",
+      "uk": "місце"
+    },
+    {
+      "key": "sagt",
+      "form": "sagt",
+      "n": 87,
+      "en": "",
+      "uk": "казати"
+    },
+    {
+      "key": "startar",
+      "form": "startar",
+      "n": 87,
+      "en": "",
+      "uk": "починати"
+    },
+    {
+      "key": "såg",
+      "form": "såg",
+      "n": 88,
+      "en": "",
+      "uk": "бачити"
+    },
+    {
+      "key": "hade",
+      "form": "hade",
+      "n": 88,
+      "en": "",
+      "uk": "мати"
+    },
+    {
+      "key": "problem",
+      "form": "problem",
+      "n": 88,
+      "en": "",
+      "uk": "проблема"
+    },
+    {
+      "key": "bilen",
+      "form": "bilen",
+      "n": 88,
+      "en": "",
+      "uk": "машина"
+    },
+    {
+      "key": "transporten",
+      "form": "transporten",
+      "n": 89,
+      "en": "",
+      "uk": "транспорт"
+    },
+    {
+      "key": "liksom",
+      "form": "liksom",
+      "n": 90,
+      "en": "",
+      "uk": "ніби"
+    },
+    {
+      "key": "svårt",
+      "form": "svårt",
+      "n": 90,
+      "en": "",
+      "uk": "важкий"
+    },
+    {
+      "key": "transportera",
+      "form": "transportera",
+      "n": 90,
+      "en": "",
+      "uk": "перевозити"
+    },
+    {
+      "key": "tänkte",
+      "form": "tänkte",
+      "n": 91,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "erbjuda",
+      "form": "erbjuda",
+      "n": 91,
+      "en": "",
+      "uk": "пропонувати"
+    },
+    {
+      "key": "platta",
+      "form": "platta",
+      "n": 91,
+      "en": "",
+      "uk": "плаский"
+    },
+    {
+      "key": "paket",
+      "form": "paket",
+      "n": 91,
+      "en": "",
+      "uk": "пакет"
+    },
+    {
+      "key": "platt",
+      "form": "platt",
+      "n": 92,
+      "en": "",
+      "uk": "плаский"
+    },
+    {
+      "key": "lätt",
+      "form": "lätt",
+      "n": 93,
+      "en": "",
+      "uk": "легкий"
+    },
+    {
+      "key": "lasta",
+      "form": "lasta",
+      "n": 93,
+      "en": "",
+      "uk": "завантажувати"
+    },
+    {
+      "key": "låter",
+      "form": "låter",
+      "n": 94,
+      "en": "",
+      "uk": "дозволяти"
+    },
+    {
+      "key": "montera",
+      "form": "montera",
+      "n": 94,
+      "en": "",
+      "uk": "збирати"
+    },
+    {
+      "key": "hemma",
+      "form": "hemma",
+      "n": 94,
+      "en": "",
+      "uk": "вдома"
+    },
+    {
+      "key": "billigare",
+      "form": "billigare",
+      "n": 95,
+      "en": "",
+      "uk": "дешевший"
+    },
+    {
+      "key": "möbelindustrin",
+      "form": "möbelindustrin",
+      "n": 96,
+      "en": "",
+      "uk": "меблева промисловість"
+    },
+    {
+      "key": "lyckades",
+      "form": "lyckades",
+      "n": 97,
+      "en": "",
+      "uk": "вдаватися"
+    },
+    {
+      "key": "både",
+      "form": "både",
+      "n": 97,
+      "en": "",
+      "uk": "обидва"
+    },
+    {
+      "key": "lösa",
+      "form": "lösa",
+      "n": 97,
+      "en": "",
+      "uk": "розв'язувати"
+    },
+    {
+      "key": "logistikproblemet",
+      "form": "logistikproblemet",
+      "n": 97,
+      "en": "",
+      "uk": "логістична проблема"
+    },
+    {
+      "key": "båda",
+      "form": "Båda",
+      "n": 98,
+      "en": "",
+      "uk": "обидва"
+    },
+    {
+      "key": "veva",
+      "form": "veva",
+      "n": 98,
+      "en": "",
+      "uk": "водночас"
+    },
+    {
+      "key": "billigt",
+      "form": "billigt",
+      "n": 99,
+      "en": "",
+      "uk": "дешевий"
+    },
+    {
+      "key": "praktiskt",
+      "form": "praktiskt",
+      "n": 99,
+      "en": "",
+      "uk": "практичний"
+    },
+    {
+      "key": "gjorde",
+      "form": "gjorde",
+      "n": 100,
+      "en": "",
+      "uk": "робити"
+    },
+    {
+      "key": "företagen",
+      "form": "företagen",
+      "n": 100,
+      "en": "",
+      "uk": "компанія"
+    },
+    {
+      "key": "bojkottade",
+      "form": "bojkottade",
+      "n": 100,
+      "en": "",
+      "uk": "бойкотувати"
+    },
+    {
+      "key": "nej",
+      "form": "nej",
+      "n": 103,
+      "en": "",
+      "uk": "ні"
+    },
+    {
+      "key": "bojkottar",
+      "form": "bojkottar",
+      "n": 103,
+      "en": "",
+      "uk": "бойкотувати"
+    },
+    {
+      "key": "får",
+      "form": "får",
+      "n": 104,
+      "en": "",
+      "uk": "могти"
+    },
+    {
+      "key": "fick",
+      "form": "fick",
+      "n": 105,
+      "en": "",
+      "uk": "отримувати"
+    },
+    {
+      "key": "leveranser",
+      "form": "leveranser",
+      "n": 105,
+      "en": "",
+      "uk": "поставка"
+    },
+    {
+      "key": "bojkott",
+      "form": "bojkott",
+      "n": 105,
+      "en": "",
+      "uk": "бойкот"
+    },
+    {
+      "key": "löste",
+      "form": "löste",
+      "n": 107,
+      "en": "",
+      "uk": "розв'язувати"
+    },
+    {
+      "key": "hittade",
+      "form": "hittade",
+      "n": 108,
+      "en": "",
+      "uk": "знаходити"
+    },
+    {
+      "key": "leverantörer",
+      "form": "leverantörer",
+      "n": 108,
+      "en": "",
+      "uk": "постачальник"
+    },
+    {
+      "key": "utomlands",
+      "form": "utomlands",
+      "n": 108,
+      "en": "",
+      "uk": "закордон"
+    },
+    {
+      "key": "danmark",
+      "form": "Danmark",
+      "n": 109,
+      "en": "",
+      "uk": "Данія"
+    },
+    {
+      "key": "polen",
+      "form": "Polen",
+      "n": 109,
+      "en": "",
+      "uk": "Польща"
+    },
+    {
+      "key": "företaget",
+      "form": "företaget",
+      "n": 110,
+      "en": "",
+      "uk": "компанія"
+    },
+    {
+      "key": "fortsatte",
+      "form": "fortsatte",
+      "n": 110,
+      "en": "",
+      "uk": "продовжувати"
+    },
+    {
+      "key": "växa",
+      "form": "växa",
+      "n": 110,
+      "en": "",
+      "uk": "рости"
+    },
+    {
+      "key": "annan",
+      "form": "annan",
+      "n": 111,
+      "en": "",
+      "uk": "інший"
+    },
+    {
+      "key": "viktig",
+      "form": "viktig",
+      "n": 111,
+      "en": "",
+      "uk": "важливий"
+    },
+    {
+      "key": "del",
+      "form": "del",
+      "n": 111,
+      "en": "",
+      "uk": "частина"
+    },
+    {
+      "key": "framgångssagan",
+      "form": "framgångssagan",
+      "n": 111,
+      "en": "",
+      "uk": "історія успіху"
+    },
+    {
+      "key": "restaurangen",
+      "form": "restaurangen",
+      "n": 111,
+      "en": "",
+      "uk": "ресторан"
+    },
+    {
+      "key": "åkte",
+      "form": "åkte",
+      "n": 112,
+      "en": "",
+      "uk": "їхати"
+    },
+    {
+      "key": "stan",
+      "form": "stan",
+      "n": 112,
+      "en": "",
+      "uk": "місто"
+    },
+    {
+      "key": "lunch",
+      "form": "lunch",
+      "n": 112,
+      "en": "",
+      "uk": "обід"
+    },
+    {
+      "key": "hmm",
+      "form": "hmm",
+      "n": 113,
+      "en": "",
+      "uk": "хм"
+    },
+    {
+      "key": "restaurang",
+      "form": "restaurang",
+      "n": 113,
+      "en": "",
+      "uk": "ресторан"
+    },
+    {
+      "key": "stanna",
+      "form": "stanna",
+      "n": 113,
+      "en": "",
+      "uk": "залишатися"
+    },
+    {
+      "key": "tid",
+      "form": "tid",
+      "n": 113,
+      "en": "",
+      "uk": "час"
+    },
+    {
+      "key": "köpa",
+      "form": "köpa",
+      "n": 113,
+      "en": "",
+      "uk": "купувати"
+    },
+    {
+      "key": "vara",
+      "form": "vara",
+      "n": 114,
+      "en": "",
+      "uk": "бути"
+    },
+    {
+      "key": "mätta",
+      "form": "mätta",
+      "n": 114,
+      "en": "",
+      "uk": "ситий"
+    },
+    {
+      "key": "belåtna",
+      "form": "belåtna",
+      "n": 114,
+      "en": "",
+      "uk": "задоволений"
+    },
+    {
+      "key": "hungriga",
+      "form": "hungriga",
+      "n": 114,
+      "en": "",
+      "uk": "голодний"
+    },
+    {
+      "key": "kanske",
+      "form": "kanske",
+      "n": 115,
+      "en": "",
+      "uk": "можливо"
+    },
+    {
+      "key": "känner",
+      "form": "känner",
+      "n": 115,
+      "en": "",
+      "uk": "почуватися"
+    },
+    {
+      "key": "nöjda",
+      "form": "nöjda",
+      "n": 115,
+      "en": "",
+      "uk": "задоволений"
+    },
+    {
+      "key": "lugna",
+      "form": "lugna",
+      "n": 115,
+      "en": "",
+      "uk": "спокійний"
+    },
+    {
+      "key": "framgångsrecept",
+      "form": "framgångsrecept",
+      "n": 116,
+      "en": "",
+      "uk": "рецепт успіху"
+    },
+    {
+      "key": "upplevelsen",
+      "form": "upplevelsen",
+      "n": 117,
+      "en": "",
+      "uk": "враження"
+    },
+    {
+      "key": "gå",
+      "form": "gå",
+      "n": 117,
+      "en": "",
+      "uk": "іти"
+    },
+    {
+      "key": "åka",
+      "form": "åka",
+      "n": 118,
+      "en": "",
+      "uk": "їхати"
+    },
+    {
+      "key": "möbel",
+      "form": "möbel",
+      "n": 118,
+      "en": "",
+      "uk": "меблі"
+    },
+    {
+      "key": "hem",
+      "form": "hem",
+      "n": 118,
+      "en": "",
+      "uk": "дім"
+    },
+    {
+      "key": "upplevelse",
+      "form": "upplevelse",
+      "n": 120,
+      "en": "",
+      "uk": "враження"
+    },
+    {
+      "key": "åker",
+      "form": "åker",
+      "n": 121,
+      "en": "",
+      "uk": "їхати"
+    },
+    {
+      "key": "antagligen",
+      "form": "antagligen",
+      "n": 122,
+      "en": "",
+      "uk": "ймовірно"
+    },
+    {
+      "key": "familjeupplevelse",
+      "form": "familjeupplevelse",
+      "n": 123,
+      "en": "",
+      "uk": "сімейне враження"
+    },
+    {
+      "key": "par",
+      "form": "par",
+      "n": 123,
+      "en": "",
+      "uk": "пара"
+    },
+    {
+      "key": "ha",
+      "form": "ha",
+      "n": 124,
+      "en": "",
+      "uk": "мати"
+    },
+    {
+      "key": "ikeadejt",
+      "form": "Ikea-dejt",
+      "n": 124,
+      "en": "",
+      "uk": "побачення в ІКЕА"
+    },
+    {
+      "key": "partner",
+      "form": "partner",
+      "n": 125,
+      "en": "",
+      "uk": "партнер"
+    },
+    {
+      "key": "går",
+      "form": "går",
+      "n": 126,
+      "en": "",
+      "uk": "іти"
+    },
+    {
+      "key": "övervåningen",
+      "form": "övervåningen",
+      "n": 126,
+      "en": "",
+      "uk": "верхній поверх"
+    },
+    {
+      "key": "rummen",
+      "form": "rummen",
+      "n": 126,
+      "en": "",
+      "uk": "кімната"
+    },
+    {
+      "key": "uppleva",
+      "form": "uppleva",
+      "n": 127,
+      "en": "",
+      "uk": "переживати"
+    },
+    {
+      "key": "designen",
+      "form": "designen",
+      "n": 127,
+      "en": "",
+      "uk": "дизайн"
+    },
+    {
+      "key": "följa",
+      "form": "följa",
+      "n": 127,
+      "en": "",
+      "uk": "слідувати"
+    },
+    {
+      "key": "pilarna",
+      "form": "pilarna",
+      "n": 127,
+      "en": "",
+      "uk": "стрілка"
+    },
+    {
+      "key": "marken",
+      "form": "marken",
+      "n": 127,
+      "en": "",
+      "uk": "земля"
+    },
+    {
+      "key": "golvet",
+      "form": "golvet",
+      "n": 127,
+      "en": "",
+      "uk": "підлога"
+    },
+    {
+      "key": "följerdu",
+      "form": "följer..du",
+      "n": 128,
+      "en": "",
+      "uk": "слідувати"
+    },
+    {
+      "key": "runt",
+      "form": "runt",
+      "n": 128,
+      "en": "",
+      "uk": "навколо"
+    },
+    {
+      "key": "helaalltså",
+      "form": "hela..alltså",
+      "n": 128,
+      "en": "",
+      "uk": "цілий"
+    },
+    {
+      "key": "allting",
+      "form": "allting",
+      "n": 128,
+      "en": "",
+      "uk": "все"
+    },
+    {
+      "key": "antecknar",
+      "form": "antecknar",
+      "n": 129,
+      "en": "",
+      "uk": "записувати"
+    },
+    {
+      "key": "vad",
+      "form": "vad",
+      "n": 129,
+      "en": "",
+      "uk": "що"
+    },
+    {
+      "key": "bestämmer",
+      "form": "bestämmer",
+      "n": 130,
+      "en": "",
+      "uk": "вирішувати"
+    },
+    {
+      "key": "skriver",
+      "form": "skriver",
+      "n": 130,
+      "en": "",
+      "uk": "записувати"
+    },
+    {
+      "key": "äter",
+      "form": "äter",
+      "n": 131,
+      "en": "",
+      "uk": "їсти"
+    },
+    {
+      "key": "maträtter",
+      "form": "maträtter",
+      "n": 133,
+      "en": "",
+      "uk": "страва"
+    },
+    {
+      "key": "välja",
+      "form": "välja",
+      "n": 133,
+      "en": "",
+      "uk": "вибирати"
+    },
+    {
+      "key": "typiskt",
+      "form": "typiskt",
+      "n": 134,
+      "en": "",
+      "uk": "типово"
+    },
+    {
+      "key": "svensk",
+      "form": "svensk",
+      "n": 134,
+      "en": "",
+      "uk": "шведський"
+    },
+    {
+      "key": "mat",
+      "form": "mat",
+      "n": 134,
+      "en": "",
+      "uk": "їжа"
+    },
+    {
+      "key": "gillar",
+      "form": "gillar",
+      "n": 136,
+      "en": "",
+      "uk": "подобатися"
+    },
+    {
+      "key": "väl",
+      "form": "väl",
+      "n": 136,
+      "en": "",
+      "uk": "мабуть"
+    },
+    {
+      "key": "ätit",
+      "form": "ätit",
+      "n": 137,
+      "en": "",
+      "uk": "їсти"
+    },
+    {
+      "key": "mätt",
+      "form": "mätt",
+      "n": 137,
+      "en": "",
+      "uk": "ситий"
+    },
+    {
+      "key": "belåten",
+      "form": "belåten",
+      "n": 137,
+      "en": "",
+      "uk": "задоволений"
+    },
+    {
+      "key": "ny",
+      "form": "ny",
+      "n": 137,
+      "en": "",
+      "uk": "новий"
+    },
+    {
+      "key": "energi",
+      "form": "energi",
+      "n": 137,
+      "en": "",
+      "uk": "енергія"
+    },
+    {
+      "key": "undervåningen",
+      "form": "undervåningen",
+      "n": 138,
+      "en": "",
+      "uk": "нижній поверх"
+    },
+    {
+      "key": "lägger",
+      "form": "lägger",
+      "n": 139,
+      "en": "",
+      "uk": "класти"
+    },
+    {
+      "key": "kundvagnen",
+      "form": "kundvagnen",
+      "n": 139,
+      "en": "",
+      "uk": "візок для покупок"
+    },
+    {
+      "key": "köper",
+      "form": "köper",
+      "n": 139,
+      "en": "",
+      "uk": "купувати"
+    },
+    {
+      "key": "planerade",
+      "form": "planerade",
+      "n": 140,
+      "en": "",
+      "uk": "планувати"
+    },
+    {
+      "key": "köpt",
+      "form": "köpt",
+      "n": 141,
+      "en": "",
+      "uk": "купувати"
+    },
+    {
+      "key": "tror",
+      "form": "tror",
+      "n": 142,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "gång",
+      "form": "gång",
+      "n": 143,
+      "en": "",
+      "uk": "раз"
+    },
+    {
+      "key": "alltid",
+      "form": "alltid",
+      "n": 143,
+      "en": "",
+      "uk": "завжди"
+    },
+    {
+      "key": "genialiskt",
+      "form": "genialiskt",
+      "n": 144,
+      "en": "",
+      "uk": "геніально"
+    },
+    {
+      "key": "designade",
+      "form": "designade",
+      "n": 144,
+      "en": "",
+      "uk": "спроєктований"
+    },
+    {
+      "key": "upplever",
+      "form": "upplever",
+      "n": 145,
+      "en": "",
+      "uk": "переживати"
+    },
+    {
+      "key": "pusselbit",
+      "form": "pusselbit",
+      "n": 148,
+      "en": "",
+      "uk": "шматок пазла"
+    },
+    {
+      "key": "såklart",
+      "form": "såklart",
+      "n": 148,
+      "en": "",
+      "uk": "звісно"
+    },
+    {
+      "key": "bra",
+      "form": "bra",
+      "n": 148,
+      "en": "",
+      "uk": "добрий"
+    },
+    {
+      "key": "upplägg",
+      "form": "upplägg",
+      "n": 148,
+      "en": "",
+      "uk": "схема"
+    },
+    {
+      "key": "snygg",
+      "form": "snygg",
+      "n": 149,
+      "en": "",
+      "uk": "гарний"
+    },
+    {
+      "key": "design",
+      "form": "design",
+      "n": 149,
+      "en": "",
+      "uk": "дизайн"
+    },
+    {
+      "key": "snyggt",
+      "form": "snyggt",
+      "n": 151,
+      "en": "",
+      "uk": "гарний"
+    },
+    {
+      "key": "modernt",
+      "form": "modernt",
+      "n": 151,
+      "en": "",
+      "uk": "сучасний"
+    },
+    {
+      "key": "någonting",
+      "form": "någonting",
+      "n": 152,
+      "en": "",
+      "uk": "щось"
+    },
+    {
+      "key": "typisk",
+      "form": "typisk",
+      "n": 153,
+      "en": "",
+      "uk": "типовий"
+    },
+    {
+      "key": "skandinavisk",
+      "form": "skandinavisk",
+      "n": 153,
+      "en": "",
+      "uk": "скандинавський"
+    },
+    {
+      "key": "minimalistiskt",
+      "form": "minimalistiskt",
+      "n": 154,
+      "en": "",
+      "uk": "мінімалістичний"
+    },
+    {
+      "key": "naturfärger",
+      "form": "naturfärger",
+      "n": 154,
+      "en": "",
+      "uk": "природний колір"
+    },
+    {
+      "key": "koncept",
+      "form": "koncept",
+      "n": 155,
+      "en": "",
+      "uk": "концепція"
+    },
+    {
+      "key": "dessutom",
+      "form": "dessutom",
+      "n": 156,
+      "en": "",
+      "uk": "крім того"
+    },
+    {
+      "key": "säljer",
+      "form": "säljer",
+      "n": 156,
+      "en": "",
+      "uk": "продавати"
+    },
+    {
+      "key": "klart",
+      "form": "klart",
+      "n": 158,
+      "en": "",
+      "uk": "ясно"
+    },
+    {
+      "key": "nya",
+      "form": "nya",
+      "n": 158,
+      "en": "",
+      "uk": "новий"
+    },
+    {
+      "key": "dyrare",
+      "form": "dyrare",
+      "n": 159,
+      "en": "",
+      "uk": "дорожчий"
+    },
+    {
+      "key": "basic",
+      "form": "basic",
+      "n": 160,
+      "en": "",
+      "uk": "базовий"
+    },
+    {
+      "key": "varan",
+      "form": "varan",
+      "n": 160,
+      "en": "",
+      "uk": "товар"
+    },
+    {
+      "key": "ser",
+      "form": "ser",
+      "n": 160,
+      "en": "",
+      "uk": "виглядати"
+    },
+    {
+      "key": "billig",
+      "form": "billig",
+      "n": 160,
+      "en": "",
+      "uk": "дешевий"
+    },
+    {
+      "key": "bästa",
+      "form": "bästa",
+      "n": 162,
+      "en": "",
+      "uk": "найкращий"
+    },
+    {
+      "key": "exemplet",
+      "form": "exemplet",
+      "n": 162,
+      "en": "",
+      "uk": "приклад"
+    },
+    {
+      "key": "bokhyllan",
+      "form": "bokhyllan",
+      "n": 162,
+      "en": "",
+      "uk": "книжкова шафа"
+    },
+    {
+      "key": "bokhylla",
+      "form": "bokhylla",
+      "n": 163,
+      "en": "",
+      "uk": "книжкова шафа"
+    },
+    {
+      "key": "fortfarande",
+      "form": "fortfarande",
+      "n": 164,
+      "en": "",
+      "uk": "все ще"
+    },
+    {
+      "key": "sålt",
+      "form": "sålt",
+      "n": 165,
+      "en": "",
+      "uk": "продавати"
+    },
+    {
+      "key": "miljoner",
+      "form": "miljoner",
+      "n": 165,
+      "en": "",
+      "uk": "мільйон"
+    },
+    {
+      "key": "billybokhyllor",
+      "form": "Billy-bokhyllor",
+      "n": 165,
+      "en": "",
+      "uk": "книжкова шафа Біллі"
+    },
+    {
+      "key": "framgångsreceptet",
+      "form": "framgångsreceptet",
+      "n": 166,
+      "en": "",
+      "uk": "рецепт успіху"
+    },
+    {
+      "key": "expandera",
+      "form": "expandera",
+      "n": 167,
+      "en": "",
+      "uk": "розширюватися"
+    },
+    {
+      "key": "butiken",
+      "form": "butiken",
+      "n": 168,
+      "en": "",
+      "uk": "магазин"
+    },
+    {
+      "key": "utanför",
+      "form": "utanför",
+      "n": 168,
+      "en": "",
+      "uk": "поза"
+    },
+    {
+      "key": "norge",
+      "form": "Norge",
+      "n": 169,
+      "en": "",
+      "uk": "Норвегія"
+    },
+    {
+      "key": "långt",
+      "form": "långt",
+      "n": 169,
+      "en": "",
+      "uk": "далеко"
+    },
+    {
+      "key": "hemifrån",
+      "form": "hemifrån",
+      "n": 169,
+      "en": "",
+      "uk": "з дому"
+    },
+    {
+      "key": "intressant",
+      "form": "intressant",
+      "n": 171,
+      "en": "",
+      "uk": "цікавий"
+    },
+    {
+      "key": "personen",
+      "form": "personen",
+      "n": 171,
+      "en": "",
+      "uk": "особа"
+    },
+    {
+      "key": "dog",
+      "form": "dog",
+      "n": 172,
+      "en": "",
+      "uk": "помирати"
+    },
+    {
+      "key": "jättelänge",
+      "form": "jättelänge",
+      "n": 172,
+      "en": "",
+      "uk": "дуже давно"
+    },
+    {
+      "key": "gammal",
+      "form": "gammal",
+      "n": 174,
+      "en": "",
+      "uk": "старий"
+    },
+    {
+      "key": "jättejätterik",
+      "form": "jättejätterik",
+      "n": 175,
+      "en": "",
+      "uk": "дуже-дуже багатий"
+    },
+    {
+      "key": "rikaste",
+      "form": "rikaste",
+      "n": 176,
+      "en": "",
+      "uk": "найбагатший"
+    },
+    {
+      "key": "personerna",
+      "form": "personerna",
+      "n": 176,
+      "en": "",
+      "uk": "особа"
+    },
+    {
+      "key": "känd",
+      "form": "känd",
+      "n": 178,
+      "en": "",
+      "uk": "відомий"
+    },
+    {
+      "key": "leva",
+      "form": "leva",
+      "n": 178,
+      "en": "",
+      "uk": "жити"
+    },
+    {
+      "key": "sparsamt",
+      "form": "sparsamt",
+      "n": 178,
+      "en": "",
+      "uk": "ощадливий"
+    },
+    {
+      "key": "ändå",
+      "form": "ändå",
+      "n": 178,
+      "en": "",
+      "uk": "все ж"
+    },
+    {
+      "key": "spenderade",
+      "form": "spenderade",
+      "n": 179,
+      "en": "",
+      "uk": "витрачати"
+    },
+    {
+      "key": "ekonomiklass",
+      "form": "ekonomiklass",
+      "n": 180,
+      "en": "",
+      "uk": "економклас"
+    },
+    {
+      "key": "flyget",
+      "form": "flyget",
+      "n": 180,
+      "en": "",
+      "uk": "літак"
+    },
+    {
+      "key": "åt",
+      "form": "åt",
+      "n": 181,
+      "en": "",
+      "uk": "їсти"
+    },
+    {
+      "key": "svenskt",
+      "form": "svenskt",
+      "n": 182,
+      "en": "",
+      "uk": "шведський"
+    },
+    {
+      "key": "visa",
+      "form": "visa",
+      "n": 183,
+      "en": "",
+      "uk": "показувати"
+    },
+    {
+      "key": "jätterik",
+      "form": "jätterik",
+      "n": 184,
+      "en": "",
+      "uk": "дуже багатий"
+    },
+    {
+      "key": "småländsk",
+      "form": "småländsk",
+      "n": 185,
+      "en": "",
+      "uk": "смоландський"
+    },
+    {
+      "key": "stereotyp",
+      "form": "stereotyp",
+      "n": 185,
+      "en": "",
+      "uk": "стереотип"
+    },
+    {
+      "key": "smålänningar",
+      "form": "smålänningar",
+      "n": 187,
+      "en": "",
+      "uk": "смоландець"
+    },
+    {
+      "key": "snåla",
+      "form": "snåla",
+      "n": 187,
+      "en": "",
+      "uk": "скупий"
+    },
+    {
+      "key": "snål",
+      "form": "snål",
+      "n": 188,
+      "en": "",
+      "uk": "скупий"
+    },
+    {
+      "key": "spendera",
+      "form": "spendera",
+      "n": 188,
+      "en": "",
+      "uk": "витрачати"
+    },
+    {
+      "key": "exempel",
+      "form": "exempel",
+      "n": 189,
+      "en": "",
+      "uk": "приклад"
+    },
+    {
+      "key": "stämmer",
+      "form": "stämmer",
+      "n": 191,
+      "en": "",
+      "uk": "відповідати"
+    },
+    {
+      "key": "säkert",
+      "form": "säkert",
+      "n": 191,
+      "en": "",
+      "uk": "напевно"
+    },
+    {
+      "key": "roligt",
+      "form": "roligt",
+      "n": 192,
+      "en": "",
+      "uk": "смішний"
+    },
+    {
+      "key": "smålänning",
+      "form": "smålänning",
+      "n": 192,
+      "en": "",
+      "uk": "смоландець"
+    },
+    {
+      "key": "sån",
+      "form": "sån",
+      "n": 192,
+      "en": "",
+      "uk": "такий"
+    },
+    {
+      "key": "väldigt",
+      "form": "väldigt",
+      "n": 192,
+      "en": "",
+      "uk": "дуже"
+    },
+    {
+      "key": "sparsam",
+      "form": "sparsam",
+      "n": 192,
+      "en": "",
+      "uk": "ощадливий"
+    },
+    {
+      "key": "stereotypt",
+      "form": "stereotypt",
+      "n": 193,
+      "en": "",
+      "uk": "стереотипний"
+    },
+    {
+      "key": "liten",
+      "form": "liten",
+      "n": 195,
+      "en": "",
+      "uk": "малий"
+    },
+    {
+      "key": "detalj",
+      "form": "detalj",
+      "n": 195,
+      "en": "",
+      "uk": "деталь"
+    },
+    {
+      "key": "namnen",
+      "form": "namnen",
+      "n": 195,
+      "en": "",
+      "uk": "ім'я"
+    },
+    {
+      "key": "platser",
+      "form": "platser",
+      "n": 196,
+      "en": "",
+      "uk": "місце"
+    },
+    {
+      "key": "kul",
+      "form": "kul",
+      "n": 197,
+      "en": "",
+      "uk": "веселий"
+    },
+    {
+      "key": "normalt",
+      "form": "normalt",
+      "n": 200,
+      "en": "",
+      "uk": "нормальний"
+    },
+    {
+      "key": "märklig",
+      "form": "märklig",
+      "n": 202,
+      "en": "",
+      "uk": "дивний"
+    },
+    {
+      "key": "utlandet",
+      "form": "utlandet",
+      "n": 202,
+      "en": "",
+      "uk": "закордон"
+    },
+    {
+      "key": "gången",
+      "form": "gången",
+      "n": 204,
+      "en": "",
+      "uk": "раз"
+    },
+    {
+      "key": "perth",
+      "form": "Perth",
+      "n": 205,
+      "en": "",
+      "uk": "Перт"
+    },
+    {
+      "key": "australien",
+      "form": "Australien",
+      "n": 205,
+      "en": "",
+      "uk": "Австралія"
+    },
+    {
+      "key": "tyckte",
+      "form": "tyckte",
+      "n": 206,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "häftigt",
+      "form": "häftigt",
+      "n": 206,
+      "en": "",
+      "uk": "класний"
+    },
+    {
+      "key": "böcker",
+      "form": "böcker",
+      "n": 208,
+      "en": "",
+      "uk": "книга"
+    },
+    {
+      "key": "bokhyllorna",
+      "form": "bokhyllorna",
+      "n": 208,
+      "en": "",
+      "uk": "книжкова шафа"
+    },
+    {
+      "key": "ta",
+      "form": "ta",
+      "n": 210,
+      "en": "",
+      "uk": "брати"
+    },
+    {
+      "key": "läsa",
+      "form": "läsa",
+      "n": 210,
+      "en": "",
+      "uk": "читати"
+    },
+    {
+      "key": "står",
+      "form": "står",
+      "n": 210,
+      "en": "",
+      "uk": "написаний"
+    },
+    {
+      "key": "märkligt",
+      "form": "märkligt",
+      "n": 211,
+      "en": "",
+      "uk": "дивний"
+    },
+    {
+      "key": "lilla",
+      "form": "lilla",
+      "n": 212,
+      "en": "",
+      "uk": "малий"
+    },
+    {
+      "key": "matvaror",
+      "form": "matvaror",
+      "n": 212,
+      "en": "",
+      "uk": "продукт харчування"
+    },
+    {
+      "key": "brukar",
+      "form": "brukar",
+      "n": 213,
+      "en": "",
+      "uk": "мати звичку"
+    },
+    {
+      "key": "viktigaste",
+      "form": "viktigaste",
+      "n": 213,
+      "en": "",
+      "uk": "найважливіший"
+    },
+    {
+      "key": "kaviar",
+      "form": "kaviar",
+      "n": 216,
+      "en": "",
+      "uk": "ікра"
+    },
+    {
+      "key": "valencia",
+      "form": "Valencia",
+      "n": 217,
+      "en": "",
+      "uk": "Валенсія"
+    },
+    {
+      "key": "hjortronsylt",
+      "form": "hjortronsylt",
+      "n": 218,
+      "en": "",
+      "uk": "варення з морошки"
+    },
+    {
+      "key": "mumsigt",
+      "form": "mumsigt",
+      "n": 219,
+      "en": "",
+      "uk": "смачний"
+    },
+    {
+      "key": "slags",
+      "form": "slags",
+      "n": 220,
+      "en": "",
+      "uk": "вид"
+    },
+    {
+      "key": "senapssås",
+      "form": "senapssås",
+      "n": 220,
+      "en": "",
+      "uk": "гірчичний соус"
+    },
+    {
+      "key": "jättegod",
+      "form": "jättegod",
+      "n": 221,
+      "en": "",
+      "uk": "дуже смачний"
+    },
+    {
+      "key": "fisk",
+      "form": "fisk",
+      "n": 221,
+      "en": "",
+      "uk": "риба"
+    },
+    {
+      "key": "rekommendera",
+      "form": "rekommendera",
+      "n": 222,
+      "en": "",
+      "uk": "рекомендувати"
+    },
+    {
+      "key": "sås",
+      "form": "sås",
+      "n": 223,
+      "en": "",
+      "uk": "соус"
+    },
+    {
+      "key": "senap",
+      "form": "senap",
+      "n": 223,
+      "en": "",
+      "uk": "гірчиця"
+    },
+    {
+      "key": "dill",
+      "form": "dill",
+      "n": 223,
+      "en": "",
+      "uk": "кріп"
+    },
+    {
+      "key": "tips",
+      "form": "tips",
+      "n": 224,
+      "en": "",
+      "uk": "порада"
+    },
+    {
+      "key": "matbutiken",
+      "form": "matbutiken",
+      "n": 225,
+      "en": "",
+      "uk": "продуктовий магазин"
+    },
+    {
+      "key": "historien",
+      "form": "historien",
+      "n": 227,
+      "en": "",
+      "uk": "історія"
+    },
+    {
+      "key": "tycker",
+      "form": "tycker",
+      "n": 228,
+      "en": "",
+      "uk": "думати"
+    },
+    {
+      "key": "minne",
+      "form": "minne",
+      "n": 229,
+      "en": "",
+      "uk": "спогад"
+    },
+    {
+      "key": "ikeamöbler",
+      "form": "Ikea-möbler",
+      "n": 230,
+      "en": "",
+      "uk": "меблі ІКЕА"
+    },
+    {
+      "key": "hos",
+      "form": "hos",
+      "n": 230,
+      "en": "",
+      "uk": "у"
+    },
+    {
+      "key": "gärna",
+      "form": "gärna",
+      "n": 231,
+      "en": "",
+      "uk": "охоче"
+    },
+    {
+      "key": "kommentera",
+      "form": "kommentera",
+      "n": 231,
+      "en": "",
+      "uk": "коментувати"
+    },
+    {
+      "key": "poddsupporter",
+      "form": "podd-supporter",
+      "n": 232,
+      "en": "",
+      "uk": "подкаст-спонсор"
+    },
+    {
+      "key": "diskutera",
+      "form": "diskutera",
+      "n": 233,
+      "en": "",
+      "uk": "обговорювати"
+    },
+    {
+      "key": "varandra",
+      "form": "varandra",
+      "n": 233,
+      "en": "",
+      "uk": "один одного"
+    },
+    {
+      "key": "hoppas",
+      "form": "hoppas",
+      "n": 234,
+      "en": "",
+      "uk": "сподіватися"
+    },
+    {
+      "key": "engagemang",
+      "form": "engagemang",
+      "n": 234,
+      "en": "",
+      "uk": "залученість"
+    },
+    {
+      "key": "hörs",
+      "form": "hörs",
+      "n": 236,
+      "en": "",
+      "uk": "почуємося"
+    },
+    {
+      "key": "igen",
+      "form": "igen",
+      "n": 236,
+      "en": "",
+      "uk": "знову"
+    }
+  ],
+  "inserts": [
+    {
+      "word_key": "få",
+      "n": 12,
+      "form": "få",
+      "lemma": "få",
+      "uk": "отримати",
+      "en": "get",
+      "sv_file": "tts/sv_få.mp3",
+      "uk_file": "tts/uk_få.mp3"
+    },
+    {
+      "word_key": "oväntat",
+      "n": 30,
+      "form": "oväntat",
+      "lemma": "oväntad",
+      "uk": "несподіваний",
+      "en": "unexpected",
+      "sv_file": "tts/sv_oväntat.mp3",
+      "uk_file": "tts/uk_oväntat.mp3"
+    },
+    {
+      "word_key": "sen",
+      "n": 33,
+      "form": "sen",
+      "lemma": "sedan",
+      "uk": "тому",
+      "en": "ago",
+      "sv_file": "tts/sv_sen.mp3",
+      "uk_file": "tts/uk_sen.mp3"
+    },
+    {
+      "word_key": "mycket",
+      "n": 50,
+      "form": "mycket",
+      "lemma": "mycket",
+      "uk": "багато",
+      "en": "much",
+      "sv_file": "tts/sv_mycket.mp3",
+      "uk_file": "tts/uk_mycket.mp3"
+    },
+    {
+      "word_key": "hårt",
+      "n": 51,
+      "form": "hårt",
+      "lemma": "hård",
+      "uk": "важкий",
+      "en": "hard",
+      "sv_file": "tts/sv_hårt.mp3",
+      "uk_file": "tts/uk_hårt.mp3"
+    },
+    {
+      "word_key": "tänder",
+      "n": 55,
+      "form": "tänder",
+      "lemma": "tända",
+      "uk": "запалювати",
+      "en": "light",
+      "sv_file": "tts/sv_tänder.mp3",
+      "uk_file": "tts/uk_tänder.mp3"
+    },
+    {
+      "word_key": "lösa",
+      "n": 97,
+      "form": "lösa",
+      "lemma": "lösa",
+      "uk": "розв'язати",
+      "en": "solve",
+      "sv_file": "tts/sv_lösa.mp3",
+      "uk_file": "tts/uk_lösa.mp3"
+    },
+    {
+      "word_key": "båda",
+      "n": 98,
+      "form": "Båda",
+      "lemma": "båda",
+      "uk": "обидва",
+      "en": "both",
+      "sv_file": "tts/sv_Båda.mp3",
+      "uk_file": "tts/uk_Båda.mp3"
+    },
+    {
+      "word_key": "marken",
+      "n": 127,
+      "form": "marken",
+      "lemma": "mark",
+      "uk": "земля",
+      "en": "ground",
+      "sv_file": "tts/sv_marken.mp3",
+      "uk_file": "tts/uk_marken.mp3"
+    },
+    {
+      "word_key": "runt",
+      "n": 128,
+      "form": "runt",
+      "lemma": "runt",
+      "uk": "навколо",
+      "en": "around",
+      "sv_file": "tts/sv_runt.mp3",
+      "uk_file": "tts/uk_runt.mp3"
+    },
+    {
+      "word_key": "dessutom",
+      "n": 156,
+      "form": "dessutom",
+      "lemma": "dessutom",
+      "uk": "крім того",
+      "en": "besides",
+      "sv_file": "tts/sv_dessutom.mp3",
+      "uk_file": "tts/uk_dessutom.mp3"
+    },
+    {
+      "word_key": "ändå",
+      "n": 178,
+      "form": "ändå",
+      "lemma": "ändå",
+      "uk": "все ж",
+      "en": "still",
+      "sv_file": "tts/sv_ändå.mp3",
+      "uk_file": "tts/uk_ändå.mp3"
+    }
+  ]
+}
