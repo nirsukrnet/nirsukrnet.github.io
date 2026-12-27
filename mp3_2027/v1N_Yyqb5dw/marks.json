@@ -3313,7 +3313,7 @@
       "n": 180,
       "text_sv": "Om du skulle in där så hade det varit dumt om jag körde om dig.",
       "text_en": "",
-      "text_uk": "Om du skulle всередину där så hade det varit дурний om jag обганяти om dig.",
+      "text_uk": "Om du skulle всередину där så hade det varit нерозумно om jag обганяти om dig.",
       "bytes": [
         4366224,
         4391712
@@ -3321,7 +3321,7 @@
       "uk_own": [
         {
           "sv": "dumt",
-          "uk": "дурний"
+          "uk": "нерозумно"
         }
       ],
       "text_uk2": "Якби ти повертав туди, було б нерозумно, якби я тебе обігнав."
@@ -7171,7 +7171,7 @@
       "form": "dumt",
       "n": 180,
       "en": "",
-      "uk": "дурний"
+      "uk": "нерозумно"
     },
     {
       "key": "körde",
@@ -7925,6 +7925,16 @@
       "en": "low",
       "sv_file": "tts/sv_lågt.mp3",
       "uk_file": "tts/uk_lågt.mp3"
+    },
+    {
+      "word_key": "allting",
+      "n": 19,
+      "form": "Allting",
+      "lemma": "allting",
+      "uk": "усе",
+      "en": "everything",
+      "sv_file": "tts/sv_Allting.mp3",
+      "uk_file": "tts/uk_Allting.mp3"
     },
     {
       "word_key": "höll",
