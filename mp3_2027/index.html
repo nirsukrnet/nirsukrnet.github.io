@@ -151,7 +151,11 @@ html[data-theme$="-big"] #inFilter,html[data-theme$="-big"] #lessonList li{font-
 </style>
 <style id="mp3_2027">
 /* mp3_2027: підказки до шведських слів у перекладі */
-.gw{text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.gw{text-decoration-line:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer}
+/* фраза (plan 1_1_20): той самий колір тексту, блакитний пунктир */
+.gw.gp{text-decoration-color:#0b7fd1;text-decoration-thickness:2px}.wordHint.is-phrase{border-color:#0b7fd1}
+html[data-theme^=dark] .gw.gp{text-decoration-color:#4db8ff}html[data-theme^=dark] .wordHint.is-phrase{border-color:#4db8ff}
+@media (prefers-color-scheme:dark){html:not([data-theme]) .gw.gp{text-decoration-color:#4db8ff}html:not([data-theme]) .wordHint.is-phrase{border-color:#4db8ff}}
 .line.say .kept{color:#8a6d1f}.tr-uk .gw{color:#9a3f10}.tr-en .kept{color:#1d4ed8}
 html[data-theme^=dark] .line.say .kept{color:#ffd98a}html[data-theme^=dark] .tr-uk .gw{color:#ff9a4d}html[data-theme^=dark] .tr-en .kept{color:#8fb4ff}html[data-theme^=dark] .tr-uk2{color:#6fcf97}
 @media (prefers-color-scheme:dark){html:not([data-theme]) .line.say .kept{color:#ffd98a}html:not([data-theme]) .tr-uk .gw{color:#ff9a4d}html:not([data-theme]) .tr-en .kept{color:#8fb4ff}html:not([data-theme]) .tr-uk2{color:#6fcf97}}
@@ -167,7 +171,7 @@ html[data-theme^=dark] .line.say .kept{color:#ffd98a}html[data-theme^=dark] .tr-
 .w[data-st=unknown]{background:#ffd9a8;color:#5a2d00}
 html[data-theme^=dark] .w[data-st=unknown]{background:#6b3a0a;color:#ffe2bf}
 @media (prefers-color-scheme:dark){html:not([data-theme]) .w[data-st=unknown]{background:#6b3a0a;color:#ffe2bf}}
-html.markup .w{cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--mut) 70%,transparent);text-underline-offset:3px}
+html.markup .w{cursor:pointer;text-decoration-line:underline;text-decoration-style:dotted;text-decoration-color:color-mix(in srgb,var(--mut) 70%,transparent);text-underline-offset:3px}
 /* перша (тимчасова) помітка: клік ще не збережено, другий клік по цьому слову підтверджує */
 html.markup .w.sel{background:#bcd7ff;color:#07306b;text-decoration:none;outline:2px solid #3b82f6;outline-offset:1px}
 html[data-theme^=dark].markup .w.sel{background:#1d3a6b;color:#dbe8ff;outline-color:#60a5fa}
@@ -311,6 +315,7 @@ ul.only-unknown li:not(.empty)::before{content:attr(data-pos)}
 </dialog>
 <script src="../yout_pl2/yu2_global_var.js"></script>
 <script src="insert-plan.js"></script>
+<script src="uk-line.js"></script>
 <script>
 'use strict';
 
@@ -572,19 +577,17 @@ function translationHtml(item) {
   return parts.join('');
 }
 
-// Переклад: слова, що лишилися шведськими (латиниця і є в реченні), можна тапнути.
-// Слова поза словником (marks: uk_own) — український переклад моделі з тим самим пунктиром; тап — підказка шведського слова.
+// Пунктир — лише за позиціями з marks.json: блакитний під фразою, звичайний під словом з ref_words_know.
 function ukHintHtml(item) {
-  const own = (item.ukOwn || []).filter((o) => o && o.uk && o.sv);
-  if (!own.length) return ukLatinHintHtml(item, item.uk);
-  const bySv = new Map(own.map((o) => [o.uk.toLowerCase(), wordKey(o.sv)]));
-  const alts = [...bySv.keys()].sort((a, b) => b.length - a.length).map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
-  const re = new RegExp(`(?<![\\p{L}])(${alts.join('|')})(?![\\p{L}])`, 'giu');
-  return item.uk.split(re).map((part, i) => (i % 2
-    ? `<span class="gw" data-key="${esc(bySv.get(part.toLowerCase()) || '')}">${esc(part)}</span>`
-    : ukLatinHintHtml(item, part))).join('');
+  if (!UkLine.hasMarks(item)) return ukLatinHintHtml(item, item.uk);
+  return UkLine.ukParts(item).map((p) => {
+    if (!p.core) return esc(p.text);
+    const attrs = p.phrase >= 0 ? `class="gw gp" data-phrase="${p.phrase}"` : `class="gw" data-key="${esc(wordKey(p.core))}"`;
+    return `${esc(p.pre)}<span ${attrs}>${esc(p.core)}</span>${esc(p.post)}`;
+  }).join('');
 }
 
+// Уроки старого експорту без позицій: слова, що лишилися шведськими (латиниця і є в реченні), можна тапнути.
 function ukLatinHintHtml(item, text) {
   const svKeys = new Set(itemWordKeys(item));
   return text.split(/(\s+)/).map((tok) => {
@@ -630,7 +633,12 @@ function phraseHtml(phrase, key) {
 }
 
 // Є картка слова — показуємо приклад з неї; немає — переклад із словника уроку.
-function hintHtml(span, n) {
+function hintHtml(span, li) {
+  if (span.dataset.phrase) {
+    const phrase = playList()[Number(li.dataset.index)].phrases[Number(span.dataset.phrase)];
+    return `<b class="word">фраза: ${esc(phrase.text)}</b><span>${esc(phrase.uk)}</span>`;
+  }
+  const n = Number(li.dataset.n);
   const key = span.dataset.key;
   const word = `<b class="word">${esc(span.textContent)}</b>`;
   const card = Object.hasOwn(wordCards, key) ? wordCards[key] : null;
@@ -663,10 +671,10 @@ function hintRow(key, n) {
 function showHint(span) {
   closeHint();
   const li = span.closest('li');
-  const html = hintHtml(span, Number(li.dataset.n));
+  const html = hintHtml(span, li);
   if (!html) return;
   hintBox = document.createElement('div');
-  hintBox.className = 'wordHint';
+  hintBox.className = span.dataset.phrase ? 'wordHint is-phrase' : 'wordHint';
   hintBox.setAttribute('role', 'status');
   hintBox.innerHTML = html;
   li.appendChild(hintBox);
@@ -688,14 +696,17 @@ document.addEventListener('keydown', (e) => {
 
 // Шведське речення: кожне слово в span (як у coll_words.html), статус слова — в data-st.
 function svHtml(item) {
-  const kept = state.hints ? keptKeys(item) : new Set();
+  const marks = state.hints && UkLine.hasMarks(item) ? UkLine.keptWords(item) : null;
+  const kept = state.hints && !marks ? keptKeys(item) : new Set();
+  let word = -1;
   return item.text.split(/(\s+)/).map((tok) => {
     if (!tok || /^\s+$/.test(tok)) return esc(tok);
+    word += 1;
     const m = tok.match(/^([^\p{L}\p{M}]*)(.*?[\p{L}\p{M}])([^\p{L}\p{M}]*)$/u);
     if (!m) return esc(tok);
     const key = wordKey(m[2].replace(/[^\p{L}\p{M}]/gu, ''));
     const st = words[key] ? words[key].status : '';
-    return `${esc(m[1])}<span class="w${kept.has(key) ? ' kept' : ''}" data-key="${esc(key)}"${st ? ` data-st="${st}"` : ''}>${esc(m[2])}</span>${esc(m[3])}`;
+    return `${esc(m[1])}<span class="w${(marks ? marks.has(word) : kept.has(key)) ? ' kept' : ''}" data-key="${esc(key)}"${st ? ` data-st="${st}"` : ''}>${esc(m[2])}</span>${esc(m[3])}`;
   }).join('');
 }
 
