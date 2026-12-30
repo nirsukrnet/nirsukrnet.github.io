@@ -568,7 +568,8 @@ function translationHtml(item) {
   if (state.showEn && item.en && item.en !== item.text) {
     parts.push(`<div class="tr tr-en">${state.hints ? enKeptHtml(item) : esc(item.en)}</div>`);
   }
-  if (state.showUk && item.uk && item.uk !== item.text) {
+  // Рядок лише з фрази збігається зі шведським, але потрібен: під його словами картка з перекладом.
+  if (state.showUk && item.uk && (item.uk !== item.text || (state.hints && item.phrases?.length))) {
     parts.push(`<div class="tr tr-uk">${state.hints ? ukHintHtml(item) : esc(item.uk)}</div>`);
   }
   if (state.showUk2 && item.uk2) {
