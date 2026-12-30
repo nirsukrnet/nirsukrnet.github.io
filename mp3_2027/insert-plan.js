@@ -1,5 +1,6 @@
 'use strict';
 // Повтор перекладу слів: переклад звучить на появах 1, R+1, 2R+1 ... слова (за word_key).
+// Вставка з `ns` (фраза або слово з перекладом свого речення) звучить лише в цих реченнях; без `ns` (старі уроки) — за word_key.
 // Одне речення = одна поява, навіть якщо слово в ньому двічі. Ключ — як Dict_Kelly/video/mp3_words.py:word_key.
 (function (root) {
   const LETTERS = /\p{L}+/gu;
@@ -31,7 +32,7 @@
     }
     const plan = new Map();
     for (const ins of inserts) {
-      const occ = byKey.get(wordKey(ins.word_key)) || [];
+      const occ = Array.isArray(ins.ns) ? ins.ns : byKey.get(wordKey(ins.word_key)) || [];
       for (let i = 0; i < occ.length; i += step) {
         if (!plan.has(occ[i])) plan.set(occ[i], []);
         plan.get(occ[i]).push(ins);
@@ -40,7 +41,12 @@
     return plan;
   }
 
-  const api = { wordKey, insertPlan };
+  // Позначити можна будь-яке слово фрази.
+  function insertKeys(ins) {
+    return (ins.word_keys || [ins.word_key]).map(wordKey);
+  }
+
+  const api = { wordKey, insertKeys, insertPlan };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.InsertPlan = api;
 })(typeof window !== 'undefined' ? window : globalThis);

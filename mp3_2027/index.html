@@ -664,7 +664,7 @@ function closeHint() {
 function hintRow(key, n) {
   const rows = [
     ...(state.marks.vocabulary || []),
-    ...(state.marks.inserts || []).map((ins) => ({ ...ins, key: ins.word_key })),
+    ...(state.marks.inserts || []).filter((ins) => !ins.phrase).map((ins) => ({ ...ins, key: ins.word_key })),
   ].filter((row) => row.key === key);
   return rows.find((row) => row.n === n) || rows[0];
 }
@@ -913,8 +913,7 @@ async function syncWordsFromDb() {
 // ЯВНЕ ПРАВИЛО ДЛЯ ТЕСТОВИХ ДАНИХ: поки позначок немає зовсім (words порожній), звучать усі вставки з marks.json.
 function insertEligible(ins) {
   if (Object.keys(words).length === 0) return true;
-  const row = words[wordKey(ins.word_key)];
-  return !!row && row.status === 'unknown';
+  return InsertPlan.insertKeys(ins).some((key) => words[key]?.status === 'unknown');
 }
 
 // ---- звук: шматки оригіналу за байтами через HTTP Range (з voicetrain/beta: clipBuffer/prefetchClips) ----
