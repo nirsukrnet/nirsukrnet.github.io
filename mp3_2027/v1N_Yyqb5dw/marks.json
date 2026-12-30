@@ -10048,42 +10048,42 @@
       "form": "ta",
       "n": 9,
       "en": "",
-      "uk": "брати з собою"
+      "uk": "брати"
     },
     {
       "key": "bestämt",
       "form": "bestämt",
       "n": 15,
       "en": "",
-      "uk": "вирішити на користь"
+      "uk": "вирішувати"
     },
     {
       "key": "tar",
       "form": "tar",
       "n": 30,
       "en": "",
-      "uk": "подітися"
+      "uk": "брати"
     },
     {
       "key": "gå",
       "form": "Gå",
       "n": 49,
       "en": "",
-      "uk": "виходити"
+      "uk": "іти"
     },
     {
       "key": "exempel",
       "form": "exempel",
       "n": 79,
       "en": "",
-      "uk": "наприклад"
+      "uk": "приклад"
     },
     {
       "key": "lämnar",
       "form": "lämnar",
       "n": 119,
       "en": "",
-      "uk": "повертати"
+      "uk": "залишати"
     },
     {
       "key": "grann",
@@ -10097,28 +10097,28 @@
       "form": "ser",
       "n": 141,
       "en": "",
-      "uk": "виглядати"
+      "uk": "бачити"
     },
     {
       "key": "gått",
       "form": "gått",
       "n": 143,
       "en": "",
-      "uk": "відвідувати"
+      "uk": "іти"
     },
     {
       "key": "körde",
       "form": "körde",
       "n": 180,
       "en": "",
-      "uk": "обганяти"
+      "uk": "їхати"
     },
     {
       "key": "fall",
       "form": "fall",
       "n": 231,
       "en": "",
-      "uk": "у будь-якому разі"
+      "uk": "випадок"
     },
     {
       "key": "småningom",
@@ -10141,8 +10141,8 @@
       "n": 3,
       "form": "innebär",
       "lemma": "",
-      "uk": "означати",
       "en": "",
+      "uk": "означати",
       "sv_file": "tts/sv_1af03326aefdc4bb21527c34.mp3",
       "uk_file": "tts/uk_505fc9c08a3f5efba1075a85.mp3"
     },
@@ -10151,8 +10151,8 @@
       "n": 3,
       "form": "sak",
       "lemma": "sak",
-      "uk": "річ",
       "en": "",
+      "uk": "річ",
       "sv_file": "tts/sv_440142f4f18eef82bb809243.mp3",
       "uk_file": "tts/uk_8a16a6f5b4575f4b5b1da0f4.mp3"
     },
@@ -10161,8 +10161,8 @@
       "n": 8,
       "form": "Framförallt",
       "lemma": "",
-      "uk": "передусім",
       "en": "",
+      "uk": "передусім",
       "sv_file": "tts/sv_72002d69414480278443444d.mp3",
       "uk_file": "tts/uk_380b75df85c4907d2daeb9f9.mp3"
     },
@@ -10171,8 +10171,8 @@
       "n": 16,
       "form": "möjligt",
       "lemma": "möjlig",
-      "uk": "можливий",
       "en": "",
+      "uk": "можливий",
       "sv_file": "tts/sv_7f53adb4a414cfb7b9ae67a0.mp3",
       "uk_file": "tts/uk_730138d653ea2dfed2abddf5.mp3"
     },
@@ -10181,8 +10181,8 @@
       "n": 17,
       "form": "lågt",
       "lemma": "låg",
-      "uk": "низько",
       "en": "",
+      "uk": "низько",
       "sv_file": "tts/sv_967ecf05cc12239363c11690.mp3",
       "uk_file": "tts/uk_210573236e90b5bf11bbd0cb.mp3"
     },
@@ -10191,8 +10191,8 @@
       "n": 19,
       "form": "Allting",
       "lemma": "allting",
-      "uk": "все",
       "en": "",
+      "uk": "все",
       "sv_file": "tts/sv_c8e955f2d25827cf4aee51af.mp3",
       "uk_file": "tts/uk_646996a0450271c23f992454.mp3"
     },
@@ -10201,8 +10201,8 @@
       "n": 21,
       "form": "förra",
       "lemma": "",
-      "uk": "попередній",
       "en": "",
+      "uk": "попередній",
       "sv_file": "tts/sv_75ad7b3a8b04804c3ea78e71.mp3",
       "uk_file": "tts/uk_c9458b6a097fb4e0fb6fbf8c.mp3"
     },
@@ -10211,8 +10211,8 @@
       "n": 26,
       "form": "heller",
       "lemma": "",
-      "uk": "теж",
       "en": "",
+      "uk": "теж",
       "sv_file": "tts/sv_ecdb1015d61e1e3a38bff319.mp3",
       "uk_file": "tts/uk_ea7d6bcb57a79237942e7198.mp3"
     },
@@ -10221,8 +10221,8 @@
       "n": 26,
       "form": "höll",
       "lemma": "hålla",
-      "uk": "мало не",
       "en": "",
+      "uk": "мало не",
       "sv_file": "tts/sv_fb8c37e0d5c4a784dec44cdc.mp3",
       "uk_file": "tts/uk_738763252b59540a7549fdab.mp3"
     },
@@ -10231,8 +10231,8 @@
       "n": 29,
       "form": "omkring",
       "lemma": "omkring",
-      "uk": "навколо",
       "en": "",
+      "uk": "навколо",
       "sv_file": "tts/sv_da2c3022f7334f9d31df4227.mp3",
       "uk_file": "tts/uk_fdfe78bbf4483db353e31f14.mp3"
     },
@@ -10241,8 +10241,8 @@
       "n": 37,
       "form": "liksom",
       "lemma": "",
-      "uk": "ніби",
       "en": "",
+      "uk": "ніби",
       "sv_file": "tts/sv_f82139652dd9e962cff79435.mp3",
       "uk_file": "tts/uk_986ac00c83c6d15e1cb64d09.mp3"
     },
@@ -10251,8 +10251,8 @@
       "n": 39,
       "form": "egentligen",
       "lemma": "",
-      "uk": "власне",
       "en": "",
+      "uk": "власне",
       "sv_file": "tts/sv_102e4b4b5438681678791721.mp3",
       "uk_file": "tts/uk_a7318a763d0822fb260644d4.mp3"
     },
@@ -10261,8 +10261,8 @@
       "n": 39,
       "form": "Trots",
       "lemma": "trots",
-      "uk": "незважаючи на",
       "en": "",
+      "uk": "незважаючи на",
       "sv_file": "tts/sv_d06d130895489adf8d993c73.mp3",
       "uk_file": "tts/uk_834868dc9f4d322bc536a1bb.mp3"
     },
@@ -10271,8 +10271,8 @@
       "n": 42,
       "form": "ändå",
       "lemma": "ändå",
-      "uk": "все-таки",
       "en": "",
+      "uk": "все-таки",
       "sv_file": "tts/sv_9b53405ccd06a714e110ac11.mp3",
       "uk_file": "tts/uk_cc2f763dd599ab5711cc427b.mp3"
     },
@@ -10281,8 +10281,8 @@
       "n": 47,
       "form": "firar",
       "lemma": "fira",
-      "uk": "святкувати",
       "en": "",
+      "uk": "святкувати",
       "sv_file": "tts/sv_9d14b842fb16c81f2bde1a7c.mp3",
       "uk_file": "tts/uk_7860b822e229ca26ff9f15e9.mp3"
     },
@@ -10291,8 +10291,8 @@
       "n": 51,
       "form": "härligt",
       "lemma": "",
-      "uk": "чудовий",
       "en": "",
+      "uk": "чудовий",
       "sv_file": "tts/sv_f85b9acf72ef97f8a5d22d22.mp3",
       "uk_file": "tts/uk_cf26d54f0100dbb4cda4629e.mp3"
     },
@@ -10301,8 +10301,8 @@
       "n": 56,
       "form": "runt",
       "lemma": "runt",
-      "uk": "навколо",
       "en": "",
+      "uk": "навколо",
       "sv_file": "tts/sv_bde5e261ab4fa7d456baf98b.mp3",
       "uk_file": "tts/uk_fdfe78bbf4483db353e31f14.mp3"
     },
@@ -10311,8 +10311,8 @@
       "n": 84,
       "form": "annars",
       "lemma": "annars",
-      "uk": "зазвичай",
       "en": "",
+      "uk": "зазвичай",
       "sv_file": "tts/sv_660f2322ec9d352547cf1b90.mp3",
       "uk_file": "tts/uk_24329bdecdfd21007cd60fd8.mp3"
     },
@@ -10321,8 +10321,8 @@
       "n": 84,
       "form": "haft",
       "lemma": "ha",
-      "uk": "мати",
       "en": "",
+      "uk": "мати",
       "sv_file": "tts/sv_7a3a4221aab307247e7d864c.mp3",
       "uk_file": "tts/uk_8e1b34b4107aefe91d311868.mp3"
     },
@@ -10331,8 +10331,8 @@
       "n": 85,
       "form": "aning",
       "lemma": "aning",
-      "uk": "уявлення",
       "en": "",
+      "uk": "уявлення",
       "sv_file": "tts/sv_4b979b8ae310a927c9341ecb.mp3",
       "uk_file": "tts/uk_2743af4448d8bdb978c4b3ae.mp3"
     },
@@ -10341,8 +10341,8 @@
       "n": 87,
       "form": "ljud",
       "lemma": "",
-      "uk": "звук",
       "en": "",
+      "uk": "звук",
       "sv_file": "tts/sv_00a4e7774da3de935a2e3573.mp3",
       "uk_file": "tts/uk_21d7883c1d80858e9e8ca1b7.mp3"
     },
@@ -10361,8 +10361,8 @@
       "n": 91,
       "form": "håll",
       "lemma": "",
-      "uk": "бік",
       "en": "",
+      "uk": "бік",
       "sv_file": "tts/sv_cb04d087f0b5835ecb4bfd2f.mp3",
       "uk_file": "tts/uk_dcd2eac3d3046108992616b6.mp3"
     },
@@ -10371,8 +10371,8 @@
       "n": 92,
       "form": "håller",
       "lemma": "",
-      "uk": "тримати кулаки",
       "en": "",
+      "uk": "тримати кулаки",
       "sv_file": "tts/sv_de9224fc6bf28c5c54cbd710.mp3",
       "uk_file": "tts/uk_adb881f7081c44dc5a7415a4.mp3"
     },
@@ -10381,8 +10381,8 @@
       "n": 97,
       "form": "plötsligt",
       "lemma": "plötsligt",
-      "uk": "раптом",
       "en": "",
+      "uk": "раптом",
       "sv_file": "tts/sv_f422f3a3b0cb4ffba57357d5.mp3",
       "uk_file": "tts/uk_185496a1632e3f972c3a1351.mp3"
     },
@@ -10391,8 +10391,8 @@
       "n": 98,
       "form": "bromsen",
       "lemma": "",
-      "uk": "гальмо",
       "en": "",
+      "uk": "гальмо",
       "sv_file": "tts/sv_19507f3e032e89fff51f49a5.mp3",
       "uk_file": "tts/uk_9a904e62bdad98f8da93fdf5.mp3"
     },
@@ -10401,8 +10401,8 @@
       "n": 102,
       "form": "hör",
       "lemma": "höra",
-      "uk": "чути",
       "en": "",
+      "uk": "чути",
       "sv_file": "tts/sv_cf10f51374afd5bcfa54201f.mp3",
       "uk_file": "tts/uk_4cfda1f33f12cd0c468d0b50.mp3"
     },
@@ -10411,8 +10411,8 @@
       "n": 121,
       "form": "ingenting",
       "lemma": "ingenting",
-      "uk": "ніщо",
       "en": "",
+      "uk": "ніщо",
       "sv_file": "tts/sv_d67b5abd313431b92bf29bef.mp3",
       "uk_file": "tts/uk_9eb57f14bb42a59f22307f5f.mp3"
     },
@@ -10421,8 +10421,8 @@
       "n": 128,
       "form": "grann",
       "lemma": "",
-      "uk": "трішки",
       "en": "",
+      "uk": "трішки",
       "sv_file": "tts/sv_d71b52c802c3289108377f8f.mp3",
       "uk_file": "tts/uk_ebdcca1ae8ef8453f7a63211.mp3"
     },
@@ -10431,8 +10431,8 @@
       "n": 145,
       "form": "undrar",
       "lemma": "",
-      "uk": "цікавитися",
       "en": "",
+      "uk": "цікавитися",
       "sv_file": "tts/sv_708748e87e9d85f675dffa76.mp3",
       "uk_file": "tts/uk_1277803f3304ecd50b07e1fb.mp3"
     },
@@ -10441,8 +10441,8 @@
       "n": 150,
       "form": "foten",
       "lemma": "",
-      "uk": "нога",
       "en": "",
+      "uk": "нога",
       "sv_file": "tts/sv_c2064c4b8ffbcb195e16fd15.mp3",
       "uk_file": "tts/uk_e7bc11036a0210c94ee90cd7.mp3"
     },
@@ -10451,8 +10451,8 @@
       "n": 152,
       "form": "få",
       "lemma": "få",
-      "uk": "отримувати",
       "en": "",
+      "uk": "отримувати",
       "sv_file": "tts/sv_e6f6d6c119880aa7ce8c4cc9.mp3",
       "uk_file": "tts/uk_ee201332ac5b120421127d24.mp3"
     },
@@ -10461,8 +10461,8 @@
       "n": 164,
       "form": "enligt",
       "lemma": "enligt",
-      "uk": "згідно з",
       "en": "",
+      "uk": "згідно з",
       "sv_file": "tts/sv_fb6b4b9915cc9b7e56811d7f.mp3",
       "uk_file": "tts/uk_7fd29483f976132aed33692a.mp3"
     },
@@ -10471,8 +10471,8 @@
       "n": 180,
       "form": "dumt",
       "lemma": "",
-      "uk": "нерозумно",
       "en": "",
+      "uk": "нерозумно",
       "sv_file": "tts/sv_e120a71975ad4801a395fd83.mp3",
       "uk_file": "tts/uk_534e65ce9d03a3c21f817380.mp3"
     },
@@ -10481,10 +10481,10 @@
       "n": 180,
       "form": "körde",
       "lemma": "köra",
-      "uk": "обганяти",
       "en": "",
+      "uk": "їхати",
       "sv_file": "tts/sv_a13fa8dda0b1ca723b05d5cf.mp3",
-      "uk_file": "tts/uk_d24aeb946d0dfa15f1e85cf7.mp3"
+      "uk_file": "tts/uk_55b768068d68246d0fc73e0c.mp3"
     },
     {
       "word_key": "mycket",
@@ -10501,8 +10501,8 @@
       "n": 205,
       "form": "sitter",
       "lemma": "",
-      "uk": "сидіти",
       "en": "",
+      "uk": "сидіти",
       "sv_file": "tts/sv_8e121a9e20f091a7ecbf6fa9.mp3",
       "uk_file": "tts/uk_bf95a3f86c9512e508376b3e.mp3"
     },
@@ -10511,8 +10511,8 @@
       "n": 212,
       "form": "klokt",
       "lemma": "klok",
-      "uk": "розумний",
       "en": "",
+      "uk": "розумний",
       "sv_file": "tts/sv_3ad31ed5314a9e7b147a7bbd.mp3",
       "uk_file": "tts/uk_696acd3b3f5b9a12f4fa12b7.mp3"
     },
@@ -10521,8 +10521,8 @@
       "n": 214,
       "form": "tyvärr",
       "lemma": "tyvärr",
-      "uk": "на жаль",
       "en": "",
+      "uk": "на жаль",
       "sv_file": "tts/sv_31dcefbdd76b085e4c0c33db.mp3",
       "uk_file": "tts/uk_2492cf037d77c164a88a3700.mp3"
     },
@@ -10531,8 +10531,8 @@
       "n": 217,
       "form": "förbi",
       "lemma": "förbi",
-      "uk": "повз",
       "en": "",
+      "uk": "повз",
       "sv_file": "tts/sv_b96d36f2879ae966b1513332.mp3",
       "uk_file": "tts/uk_10a8c27cffc706d22236c7f2.mp3"
     },
@@ -10541,8 +10541,8 @@
       "n": 222,
       "form": "ångrar",
       "lemma": "",
-      "uk": "шкодувати",
       "en": "",
+      "uk": "шкодувати",
       "sv_file": "tts/sv_c8c7955ee7d4988a9558ffa9.mp3",
       "uk_file": "tts/uk_42468be98227f1ee8eb22618.mp3"
     },
@@ -10551,8 +10551,8 @@
       "n": 225,
       "form": "visste",
       "lemma": "veta",
-      "uk": "знати",
       "en": "",
+      "uk": "знати",
       "sv_file": "tts/sv_96501bc45a0682d2fab537e2.mp3",
       "uk_file": "tts/uk_341b25113285e0ab8eafd60b.mp3"
     },
@@ -10561,10 +10561,10 @@
       "n": 231,
       "form": "fall",
       "lemma": "",
-      "uk": "у будь-якому разі",
       "en": "",
+      "uk": "випадок",
       "sv_file": "tts/sv_ab1125708be726ae7dd6ae75.mp3",
-      "uk_file": "tts/uk_3140405f58db5e6b219b4379.mp3"
+      "uk_file": "tts/uk_0bef71887f6d6e3f6a6bf9b6.mp3"
     }
   ]
 }
