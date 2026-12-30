@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
-const { insertPlan, wordKey } = createRequire(import.meta.url)('./insert-plan.js');
+const { insertKeys, insertPlan, wordKey } = createRequire(import.meta.url)('./insert-plan.js');
 const load = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
 const after = load('./test-fixtures/8VuKrXu49pc.marks.json'); // після B5: 130 слів
 const live = load('./8VuKrXu49pc/marks.json'); // файл уроку після B5 (крок «Вставки», 2026-12-21)
@@ -48,4 +48,16 @@ test('wordKey matches mp3_words.word_key', () => {
   assert.equal(wordKey('e-post'), 'epost');
   assert.equal(wordKey('"Hej!"'), 'hej');
   assert.equal(wordKey('123'), '');
+});
+test('insert with ns sounds only in its sentences, repeats are counted over them', () => {
+  const said = S('Einstein sitter där.', 'Den sitter fast.', 'Jag sitter.', 'Han sitter.');
+  const word = { word_key: 'sitter', word_keys: ['sitter'], form: 'sitter', uk: 'сидіти', ns: [1, 3, 4] };
+  const phrase = { word_key: 'sitter', word_keys: ['sitter', 'fast'], phrase: true, form: 'sitta fast', uk: 'застрягти', ns: [2] };
+  assert.deepEqual([...insertPlan(said, [word, phrase], 1)].map(([n, l]) => [n, l.map((i) => i.uk)]).sort(),
+    [[1, ['сидіти']], [2, ['застрягти']], [3, ['сидіти']], [4, ['сидіти']]]);
+  assert.deepEqual([...insertPlan(said, [word, phrase], 2).keys()].sort(), [1, 2, 4]);
+});
+test('any word of a phrase may be the marked one; an old insert has one key', () => {
+  assert.deepEqual(insertKeys({ word_key: 'beror', word_keys: ['beror', 'på'] }), ['beror', 'på']);
+  assert.deepEqual(insertKeys({ word_key: 'Buss,' }), ['buss']);
 });

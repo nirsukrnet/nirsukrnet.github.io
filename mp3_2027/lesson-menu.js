@@ -61,7 +61,7 @@ function lessonVocabulary(marks) {
   const rows = new Map((marks.vocabulary || []).map(row => [row.key, row]));
   // Older exports carry translations only for words with audio inserts.
   for (const insert of marks.inserts || []) {
-    if (!rows.has(insert.word_key)) rows.set(insert.word_key, { ...insert, key: insert.word_key });
+    if (!insert.phrase && !rows.has(insert.word_key)) rows.set(insert.word_key, { ...insert, key: insert.word_key });
   }
   if (!marks.vocabulary?.length) {
     for (const sentence of marks.sentences) {
