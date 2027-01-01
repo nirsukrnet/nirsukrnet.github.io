@@ -11737,6 +11737,24 @@
       "uk_file": "tts/uk_cc2f763dd599ab5711cc427b.mp3"
     },
     {
+      "word_key": "hinner",
+      "n": 33,
+      "ns": [
+        33
+      ],
+      "lemma": "",
+      "word_keys": [
+        "hinner",
+        "med"
+      ],
+      "phrase": true,
+      "form": "hinna med",
+      "uk": "встигати",
+      "en": "",
+      "sv_file": "tts/sv_c9088e2bed894df63676d68e.mp3",
+      "uk_file": "tts/uk_765bf406fb05c6e8ed411839.mp3"
+    },
+    {
       "word_key": "få",
       "n": 33,
       "ns": [
@@ -12599,6 +12617,24 @@
       "uk_file": "tts/uk_bidra.mp3"
     },
     {
+      "word_key": "få",
+      "n": 114,
+      "ns": [
+        114
+      ],
+      "lemma": "",
+      "word_keys": [
+        "få",
+        "fram"
+      ],
+      "phrase": true,
+      "form": "få fram",
+      "uk": "видобути",
+      "en": "",
+      "sv_file": "tts/sv_c30b698df9d092b79bfa9560.mp3",
+      "uk_file": "tts/uk_b10bd5143250f7475557c811.mp3"
+    },
+    {
       "word_key": "oavsett",
       "n": 117,
       "ns": [
@@ -12982,6 +13018,25 @@
       "uk_file": "tts/uk_317923c7f4e5fce4c823b0c4.mp3"
     },
     {
+      "word_key": "sätt",
+      "n": 151,
+      "ns": [
+        151
+      ],
+      "lemma": "",
+      "word_keys": [
+        "på",
+        "något",
+        "sätt"
+      ],
+      "phrase": true,
+      "form": "på något sätt",
+      "uk": "якимось чином",
+      "en": "",
+      "sv_file": "tts/sv_112666affdc10907d0f9fc8a.mp3",
+      "uk_file": "tts/uk_941ff1fe996ae20c48b7f11c.mp3"
+    },
+    {
       "word_key": "ställa",
       "n": 151,
       "ns": [
@@ -13137,6 +13192,24 @@
       "en": "",
       "sv_file": "tts/sv_7c91588d40112367eada88cf.mp3",
       "uk_file": "tts/uk_ef5098bbb600cd3092523717.mp3"
+    },
+    {
+      "word_key": "grann",
+      "n": 161,
+      "ns": [
+        161
+      ],
+      "lemma": "",
+      "word_keys": [
+        "lite",
+        "grann"
+      ],
+      "phrase": true,
+      "form": "lite grann",
+      "uk": "трохи",
+      "en": "",
+      "sv_file": "tts/sv_7430b71573b710bc6a2144b0.mp3",
+      "uk_file": "tts/uk_65effcbc1ed2ecefd6489b5b.mp3"
     },
     {
       "word_key": "bromsarna",
