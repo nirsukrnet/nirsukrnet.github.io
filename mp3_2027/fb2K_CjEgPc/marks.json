@@ -149,7 +149,11 @@
             3
           ],
           "text": "sig själv",
-          "uk": "себе"
+          "uk": "себе",
+          "here": {
+            "sv": "om dig själv",
+            "uk": "про себе"
+          }
         }
       ],
       "known": {
@@ -602,7 +606,11 @@
             6
           ],
           "text": "komma fram",
-          "uk": "прибути"
+          "uk": "прибути",
+          "here": {
+            "sv": "kommer en kvinna fram",
+            "uk": "підходить жінка"
+          }
         }
       ],
       "known": {
@@ -704,7 +712,11 @@
             9
           ],
           "text": "se ut",
-          "uk": "виглядати"
+          "uk": "виглядати",
+          "here": {
+            "sv": "ser mindre formell ut",
+            "uk": "виглядає менш офіційно"
+          }
         }
       ],
       "known": {
@@ -1032,7 +1044,11 @@
             2
           ],
           "text": "sätta sig",
-          "uk": "сісти"
+          "uk": "сісти",
+          "here": {
+            "sv": "de sätter sig",
+            "uk": "вони сідають"
+          }
         }
       ],
       "known": {
@@ -1437,7 +1453,11 @@
             4
           ],
           "text": "sig själv",
-          "uk": "себе"
+          "uk": "себе",
+          "here": {
+            "sv": "om dig själv",
+            "uk": "про себе"
+          }
         }
       ],
       "known": {
@@ -1538,7 +1558,11 @@
             26
           ],
           "text": "lära sig",
-          "uk": "вчитися"
+          "uk": "вчитися",
+          "here": {
+            "sv": "hon har lärt sig",
+            "uk": "вона вивчила"
+          }
         }
       ],
       "known": {
@@ -1647,7 +1671,11 @@
             1
           ],
           "text": "lära sig",
-          "uk": "вчитися"
+          "uk": "вчитися",
+          "here": {
+            "sv": "lär dig",
+            "uk": "вивчай"
+          }
         }
       ],
       "known": {
@@ -1876,7 +1904,11 @@
             4
           ],
           "text": "bestämma sig för",
-          "uk": "вирішити на користь"
+          "uk": "вирішити на користь",
+          "here": {
+            "sv": "hon bestämmer sig för",
+            "uk": "вона вирішує"
+          }
         }
       ],
       "known": {
@@ -1913,7 +1945,11 @@
             22
           ],
           "text": "tycka om",
-          "uk": "подобатися"
+          "uk": "подобатися",
+          "here": {
+            "sv": "hon tycker om",
+            "uk": "їй подобаються"
+          }
         }
       ],
       "known": {
@@ -2261,7 +2297,11 @@
             2
           ],
           "text": "känna igen",
-          "uk": "впізнати"
+          "uk": "впізнати",
+          "here": {
+            "sv": "Nora känner igen",
+            "uk": "Нора впізнає"
+          }
         }
       ],
       "known": {
@@ -2572,7 +2612,11 @@
             17
           ],
           "text": "höra av sig",
-          "uk": "зв'язуватися"
+          "uk": "зв'язуватися",
+          "here": {
+            "sv": "hon hade hört av sig",
+            "uk": "вона дала про себе знати"
+          }
         }
       ],
       "known": {
@@ -2905,7 +2949,11 @@
             5
           ],
           "text": "lära sig",
-          "uk": "вчитися"
+          "uk": "вчитися",
+          "here": {
+            "sv": "vad lärde du dig",
+            "uk": "чого ти навчилася"
+          }
         }
       ],
       "known": {
@@ -3011,7 +3059,11 @@
             7
           ],
           "text": "handla om",
-          "uk": "йтися про"
+          "uk": "йтися про",
+          "here": {
+            "sv": "frågan inte handlade om",
+            "uk": "питання було не про"
+          }
         }
       ],
       "known": {
@@ -3054,7 +3106,11 @@
             2
           ],
           "text": "handla om",
-          "uk": "йтися про"
+          "uk": "йтися про",
+          "here": {
+            "sv": "den handlade om",
+            "uk": "воно було про"
+          }
         }
       ],
       "known": {
@@ -3483,7 +3539,11 @@
             3
           ],
           "text": "känna sig",
-          "uk": "почуватися"
+          "uk": "почуватися",
+          "here": {
+            "sv": "hur känner du dig",
+            "uk": "як ти почуваєшся"
+          }
         }
       ],
       "known": {
@@ -3818,7 +3878,11 @@
             5
           ],
           "text": "tycka om",
-          "uk": "подобатися"
+          "uk": "подобатися",
+          "here": {
+            "sv": "hur Nora tycker om",
+            "uk": "як Норі подобається"
+          }
         }
       ],
       "known": {
@@ -3903,7 +3967,11 @@
             5
           ],
           "text": "tycka om",
-          "uk": "подобатися"
+          "uk": "подобатися",
+          "here": {
+            "sv": "hon tycker om",
+            "uk": "їй подобається"
+          }
         }
       ],
       "known": {
@@ -4387,7 +4455,11 @@
             8
           ],
           "text": "se ut",
-          "uk": "виглядати"
+          "uk": "виглядати",
+          "here": {
+            "sv": "hur en arbetsdag ser ut",
+            "uk": "як виглядає робочий день"
+          }
         }
       ],
       "known": {
@@ -4480,7 +4552,11 @@
             21
           ],
           "text": "hjälpa till",
-          "uk": "допомагати"
+          "uk": "допомагати",
+          "here": {
+            "sv": "som hjälper till",
+            "uk": "який допомагає"
+          }
         }
       ],
       "known": {
@@ -4689,7 +4765,11 @@
             6
           ],
           "text": "hinna med",
-          "uk": "встигати"
+          "uk": "встигати",
+          "here": {
+            "sv": "vi har hunnit med",
+            "uk": "ми встигли"
+          }
         }
       ],
       "known": {
@@ -4962,7 +5042,11 @@
             4
           ],
           "text": "komma på",
-          "uk": "згадувати"
+          "uk": "згадувати",
+          "here": {
+            "sv": "om du kommer på",
+            "uk": "якщо ти згадаєш"
+          }
         }
       ],
       "known": {
@@ -5253,7 +5337,11 @@
             6
           ],
           "text": "spela upp",
-          "uk": "програвати"
+          "uk": "програвати",
+          "here": {
+            "sv": "hon spelar upp",
+            "uk": "вона прокручує"
+          }
         }
       ],
       "known": {
@@ -5374,7 +5462,11 @@
             4
           ],
           "text": "sig själv",
-          "uk": "себе"
+          "uk": "себе",
+          "here": {
+            "sv": "av mig själv",
+            "uk": "себе самої"
+          }
         }
       ],
       "known": {
@@ -5449,7 +5541,11 @@
             6
           ],
           "text": "tycka om",
-          "uk": "подобатися"
+          "uk": "подобатися",
+          "here": {
+            "sv": "hon tyckte om",
+            "uk": "їй сподобалася"
+          }
         }
       ],
       "known": {
@@ -5520,7 +5616,11 @@
             4
           ],
           "text": "handla om",
-          "uk": "йтися про"
+          "uk": "йтися про",
+          "here": {
+            "sv": "handlar också om",
+            "uk": "стосується також"
+          }
         }
       ],
       "known": {
@@ -5561,7 +5661,11 @@
             6
           ],
           "text": "bestämma sig för",
-          "uk": "вирішити на користь"
+          "uk": "вирішити на користь",
+          "here": {
+            "sv": "bestämmer hon sig för",
+            "uk": "вона вирішує"
+          }
         }
       ],
       "known": {
@@ -5836,7 +5940,11 @@
             11
           ],
           "text": "känna igen",
-          "uk": "впізнати"
+          "uk": "впізнати",
+          "here": {
+            "sv": "hon inte känner igen",
+            "uk": "вона не впізнає"
+          }
         }
       ],
       "known": {
@@ -6076,7 +6184,11 @@
             5
           ],
           "text": "gå till",
-          "uk": "йти до"
+          "uk": "йти до",
+          "here": {
+            "sv": "går Nora till",
+            "uk": "Нора йде на"
+          }
         }
       ],
       "known": {
@@ -6151,7 +6263,11 @@
             7
           ],
           "text": "sätta sig",
-          "uk": "сісти"
+          "uk": "сісти",
+          "here": {
+            "sv": "hon sätter sig",
+            "uk": "вона сідає"
+          }
         },
         {
           "words": [
@@ -6163,7 +6279,11 @@
             2
           ],
           "text": "hälsa på",
-          "uk": "вітатися"
+          "uk": "вітатися",
+          "here": {
+            "sv": "hon hälsar på",
+            "uk": "вона вітається з"
+          }
         }
       ],
       "known": {
@@ -6198,7 +6318,11 @@
             5
           ],
           "text": "handla om",
-          "uk": "йтися про"
+          "uk": "йтися про",
+          "here": {
+            "sv": "handlar mindre om",
+            "uk": "менше стосується"
+          }
         },
         {
           "words": [
@@ -6547,7 +6671,11 @@
             12
           ],
           "text": "tänka igenom",
-          "uk": "обміркувати"
+          "uk": "обміркувати",
+          "here": {
+            "sv": "hon har tänkt igenom",
+            "uk": "вона обдумала"
+          }
         }
       ],
       "known": {
@@ -6628,7 +6756,11 @@
             3
           ],
           "text": "se ut",
-          "uk": "виглядати"
+          "uk": "виглядати",
+          "here": {
+            "sv": "ingen ser chockad ut",
+            "uk": "ніхто не виглядає шокованим"
+          }
         }
       ],
       "known": {
@@ -7363,7 +7495,11 @@
             4
           ],
           "text": "lära sig",
-          "uk": "вчитися"
+          "uk": "вчитися",
+          "here": {
+            "sv": "hon hade lärt sig",
+            "uk": "вона зрозуміла"
+          }
         }
       ],
       "known": {
@@ -7464,7 +7600,11 @@
             3
           ],
           "text": "lära sig",
-          "uk": "вчитися"
+          "uk": "вчитися",
+          "here": {
+            "sv": "hon hade lärt sig",
+            "uk": "вона зрозуміла"
+          }
         }
       ],
       "known": {
@@ -7885,7 +8025,11 @@
             14
           ],
           "text": "sig själv",
-          "uk": "себе"
+          "uk": "себе",
+          "here": {
+            "sv": "av dig själv",
+            "uk": "себе самого"
+          }
         }
       ],
       "known": {
@@ -12295,490 +12439,825 @@
     {
       "word_key": "hjärta",
       "n": 3,
-      "form": "hjärta",
+      "ns": [
+        3,
+        201
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "hjärta"
+      ],
+      "phrase": false,
+      "form": "hjärta",
       "uk": "серце",
+      "en": "",
       "sv_file": "tts/sv_005ab23cb75774d19ed08ee8.mp3",
       "uk_file": "tts/uk_44851006c7a10c051d91a5c9.mp3"
     },
     {
-      "word_key": "sen",
-      "n": 3,
-      "form": "sen",
-      "lemma": "sen",
-      "uk": "запізнілий",
-      "en": "late",
-      "sv_file": "tts/sv_sen.mp3",
-      "uk_file": "tts/uk_sen.mp3"
-    },
-    {
-      "word_key": "plötsligt",
-      "n": 9,
-      "form": "plötsligt",
-      "lemma": "plötsligt",
-      "en": "",
-      "uk": "раптом",
-      "sv_file": "tts/sv_f422f3a3b0cb4ffba57357d5.mp3",
-      "uk_file": "tts/uk_185496a1632e3f972c3a1351.mp3"
-    },
-    {
       "word_key": "ändå",
       "n": 9,
+      "ns": [
+        9,
+        144
+      ],
+      "lemma": "",
+      "word_keys": [
+        "ändå"
+      ],
+      "phrase": false,
       "form": "Ändå",
-      "lemma": "ändå",
-      "en": "",
       "uk": "все-таки",
+      "en": "",
       "sv_file": "tts/sv_28e4eb34bb70b28f25c50cf0.mp3",
       "uk_file": "tts/uk_cc2f763dd599ab5711cc427b.mp3"
     },
     {
+      "word_key": "plötsligt",
+      "n": 9,
+      "ns": [
+        9
+      ],
+      "lemma": "",
+      "word_keys": [
+        "plötsligt"
+      ],
+      "phrase": false,
+      "form": "plötsligt",
+      "uk": "раптом",
+      "en": "",
+      "sv_file": "tts/sv_f422f3a3b0cb4ffba57357d5.mp3",
+      "uk_file": "tts/uk_185496a1632e3f972c3a1351.mp3"
+    },
+    {
       "word_key": "fasta",
       "n": 10,
+      "ns": [
+        10
+      ],
+      "lemma": "",
+      "word_keys": [
+        "fasta"
+      ],
+      "phrase": false,
       "form": "fasta",
-      "lemma": "fast",
-      "en": "",
       "uk": "постійний",
+      "en": "",
       "sv_file": "tts/sv_be6d1b20eb39ed0e7bf92349.mp3",
       "uk_file": "tts/uk_7cbad440a1e0d4077ae07a41.mp3"
     },
     {
       "word_key": "tidigare",
       "n": 11,
+      "ns": [
+        11,
+        80,
+        205
+      ],
+      "lemma": "",
+      "word_keys": [
+        "tidigare"
+      ],
+      "phrase": false,
       "form": "tidigare",
-      "lemma": "tidigare",
-      "en": "",
       "uk": "раніше",
+      "en": "",
       "sv_file": "tts/sv_d0628ad87c5abe1513b87736.mp3",
       "uk_file": "tts/uk_ba3a0bcc83d46afe9f038ef3.mp3"
     },
     {
-      "word_key": "mycket",
-      "n": 13,
-      "form": "mycket",
-      "lemma": "mycket",
-      "uk": "дуже",
-      "en": "very",
-      "sv_file": "tts/sv_mycket.mp3",
-      "uk_file": "tts/uk_mycket.mp3"
-    },
-    {
       "word_key": "största",
       "n": 17,
-      "form": "största",
+      "ns": [
+        17
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "största"
+      ],
+      "phrase": false,
+      "form": "största",
       "uk": "великий",
+      "en": "",
       "sv_file": "tts/sv_fc6f3f540f01d5542a0f0d7b.mp3",
       "uk_file": "tts/uk_6cda9907777fdf714f175c46.mp3"
     },
     {
       "word_key": "tillräckligt",
       "n": 18,
+      "ns": [
+        18,
+        272
+      ],
+      "lemma": "",
+      "word_keys": [
+        "tillräckligt"
+      ],
+      "phrase": false,
       "form": "tillräckligt",
-      "lemma": "tillräckligt",
-      "en": "",
       "uk": "достатньо",
+      "en": "",
       "sv_file": "tts/sv_9e0dd251663c086eccca0045.mp3",
       "uk_file": "tts/uk_3541f0aaa9751031ac6da1ea.mp3"
     },
     {
       "word_key": "djupt",
       "n": 19,
-      "form": "djupt",
+      "ns": [
+        19
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "djupt"
+      ],
+      "phrase": false,
+      "form": "djupt",
       "uk": "глибокий",
+      "en": "",
       "sv_file": "tts/sv_98be6334961876d1ccca93f9.mp3",
       "uk_file": "tts/uk_885e8d93ebcc6a3a81cd4e28.mp3"
     },
     {
       "word_key": "sträcker",
       "n": 24,
+      "ns": [
+        24
+      ],
+      "lemma": "",
+      "word_keys": [
+        "sträcker"
+      ],
+      "phrase": false,
       "form": "sträcker",
-      "lemma": "sträcka",
-      "en": "",
       "uk": "простягати",
+      "en": "",
       "sv_file": "tts/sv_8a64823f3f080d5162b010b9.mp3",
       "uk_file": "tts/uk_82dbf52d5078b5cc7a02b2b2.mp3"
     },
     {
       "word_key": "förvånad",
       "n": 31,
+      "ns": [
+        31,
+        135
+      ],
+      "lemma": "",
+      "word_keys": [
+        "förvånad"
+      ],
+      "phrase": false,
       "form": "förvånad",
-      "lemma": "förvånad",
-      "en": "",
       "uk": "здивований",
+      "en": "",
       "sv_file": "tts/sv_b762824959c7857aecfc458a.mp3",
       "uk_file": "tts/uk_253b0c9be8bcc39574a187ea.mp3"
     },
     {
       "word_key": "sitter",
       "n": 33,
-      "form": "sitter",
+      "ns": [
+        33,
+        259
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "sitter"
+      ],
+      "phrase": false,
+      "form": "sitter",
       "uk": "сидіти",
+      "en": "",
       "sv_file": "tts/sv_8e121a9e20f091a7ecbf6fa9.mp3",
       "uk_file": "tts/uk_bf95a3f86c9512e508376b3e.mp3"
     },
     {
       "word_key": "runt",
       "n": 36,
+      "ns": [
+        36
+      ],
+      "lemma": "",
+      "word_keys": [
+        "runt"
+      ],
+      "phrase": false,
       "form": "runt",
-      "lemma": "runt",
-      "en": "",
       "uk": "навколо",
+      "en": "",
       "sv_file": "tts/sv_bde5e261ab4fa7d456baf98b.mp3",
       "uk_file": "tts/uk_fdfe78bbf4483db353e31f14.mp3"
     },
     {
       "word_key": "axlarna",
       "n": 38,
+      "ns": [
+        38
+      ],
+      "lemma": "",
+      "word_keys": [
+        "axlarna"
+      ],
+      "phrase": false,
       "form": "axlarna",
-      "lemma": "axel",
-      "en": "",
       "uk": "плече",
+      "en": "",
       "sv_file": "tts/sv_83b4053f1e77ee6420832b82.mp3",
       "uk_file": "tts/uk_822d4a4649993c4ba32d93e2.mp3"
     },
     {
       "word_key": "haft",
       "n": 44,
+      "ns": [
+        44
+      ],
+      "lemma": "",
+      "word_keys": [
+        "haft"
+      ],
+      "phrase": false,
       "form": "haft",
-      "lemma": "ha",
-      "en": "",
       "uk": "мати",
+      "en": "",
       "sv_file": "tts/sv_7a3a4221aab307247e7d864c.mp3",
       "uk_file": "tts/uk_8e1b34b4107aefe91d311868.mp3"
     },
     {
       "word_key": "fara",
       "n": 49,
-      "form": "fara",
+      "ns": [
+        49
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "fara"
+      ],
+      "phrase": false,
+      "form": "fara",
       "uk": "небезпека",
+      "en": "",
       "sv_file": "tts/sv_c68f1b20690cf0a4f89abf56.mp3",
       "uk_file": "tts/uk_01f5a0ce7c429c7dbebebf11.mp3"
     },
     {
-      "word_key": "mest",
-      "n": 49,
-      "form": "mest",
-      "lemma": "mest",
-      "uk": "здебільшого, переважно",
-      "en": "mostly, mainly",
-      "sv_file": "tts/sv_mest.mp3",
-      "uk_file": "tts/uk_mest.mp3"
-    },
-    {
       "word_key": "få",
       "n": 52,
+      "ns": [
+        52,
+        129,
+        151
+      ],
+      "lemma": "",
+      "word_keys": [
+        "få"
+      ],
+      "phrase": false,
       "form": "få",
-      "lemma": "få",
-      "en": "",
       "uk": "отримувати",
+      "en": "",
       "sv_file": "tts/sv_e6f6d6c119880aa7ce8c4cc9.mp3",
       "uk_file": "tts/uk_ee201332ac5b120421127d24.mp3"
     },
     {
       "word_key": "lösa",
       "n": 54,
+      "ns": [
+        54,
+        100
+      ],
+      "lemma": "",
+      "word_keys": [
+        "lösa"
+      ],
+      "phrase": false,
       "form": "lösa",
-      "lemma": "lösa",
-      "en": "",
       "uk": "розв'язувати",
+      "en": "",
       "sv_file": "tts/sv_8590150506bf550f6290140a.mp3",
       "uk_file": "tts/uk_676d55b3bc6d7023c23a7814.mp3"
     },
     {
       "word_key": "verkar",
       "n": 65,
+      "ns": [
+        65,
+        102
+      ],
+      "lemma": "",
+      "word_keys": [
+        "verkar"
+      ],
+      "phrase": false,
       "form": "verkar",
-      "lemma": "verka",
-      "en": "",
       "uk": "здаватися",
+      "en": "",
       "sv_file": "tts/sv_dc252d565b02187dc22d9f32.mp3",
       "uk_file": "tts/uk_d84fc4d2b1b78e625ff78c25.mp3"
     },
     {
       "word_key": "särskilt",
       "n": 68,
+      "ns": [
+        68,
+        244,
+        253
+      ],
+      "lemma": "",
+      "word_keys": [
+        "särskilt"
+      ],
+      "phrase": false,
       "form": "särskilt",
-      "lemma": "särskilt",
-      "en": "",
       "uk": "особливо",
+      "en": "",
       "sv_file": "tts/sv_a63d137b7e7218739476ac77.mp3",
       "uk_file": "tts/uk_3041dd652c0442628b842fbc.mp3"
     },
     {
       "word_key": "stund",
       "n": 76,
+      "ns": [
+        76,
+        265
+      ],
+      "lemma": "",
+      "word_keys": [
+        "stund"
+      ],
+      "phrase": false,
       "form": "stund",
-      "lemma": "stund",
-      "en": "",
       "uk": "мить",
+      "en": "",
       "sv_file": "tts/sv_da287b241ea957139b2b47e1.mp3",
       "uk_file": "tts/uk_a12ed11c68c05b9c67b20d89.mp3"
     },
     {
       "word_key": "hoppats",
       "n": 78,
+      "ns": [
+        78,
+        164
+      ],
+      "lemma": "",
+      "word_keys": [
+        "hoppats"
+      ],
+      "phrase": false,
       "form": "hoppats",
-      "lemma": "hoppas",
-      "en": "",
       "uk": "сподіватися",
+      "en": "",
       "sv_file": "tts/sv_50a090338af7f9ab81d76bef.mp3",
       "uk_file": "tts/uk_1574775c92c9b490bd1d8cc7.mp3"
     },
     {
       "word_key": "upptäckte",
       "n": 85,
+      "ns": [
+        85
+      ],
+      "lemma": "",
+      "word_keys": [
+        "upptäckte"
+      ],
+      "phrase": false,
       "form": "upptäckte",
-      "lemma": "upptäcka",
-      "en": "",
       "uk": "відкривати",
+      "en": "",
       "sv_file": "tts/sv_3b37ddcdaae734652220d614.mp3",
       "uk_file": "tts/uk_df63d3e538e6f7aa852fce57.mp3"
     },
     {
       "word_key": "konstigt",
       "n": 95,
-      "form": "konstigt",
+      "ns": [
+        95
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "konstigt"
+      ],
+      "phrase": false,
+      "form": "konstigt",
       "uk": "дивний",
+      "en": "",
       "sv_file": "tts/sv_a769b7e82fd09660ec2b391e.mp3",
       "uk_file": "tts/uk_5e3aa783f976f74c142fe167.mp3"
     },
     {
       "word_key": "tydligare",
       "n": 98,
+      "ns": [
+        98,
+        115
+      ],
+      "lemma": "",
+      "word_keys": [
+        "tydligare"
+      ],
+      "phrase": false,
       "form": "tydligare",
-      "lemma": "tydlig",
-      "en": "",
       "uk": "чіткий",
+      "en": "",
       "sv_file": "tts/sv_4786ea7e5bf0990a5532cd47.mp3",
       "uk_file": "tts/uk_e2a84ddb7a4f6c406ae67c65.mp3"
     },
     {
       "word_key": "sant",
       "n": 119,
+      "ns": [
+        119
+      ],
+      "lemma": "",
+      "word_keys": [
+        "sant"
+      ],
+      "phrase": false,
       "form": "sant",
-      "lemma": "sann",
-      "en": "",
       "uk": "правдивий",
+      "en": "",
       "sv_file": "tts/sv_7c67772fd10b130ff036536f.mp3",
       "uk_file": "tts/uk_939430b0b2084971add82cb7.mp3"
     },
     {
       "word_key": "heller",
       "n": 120,
-      "form": "heller",
+      "ns": [
+        120
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "heller"
+      ],
+      "phrase": false,
+      "form": "heller",
       "uk": "теж",
+      "en": "",
       "sv_file": "tts/sv_ecdb1015d61e1e3a38bff319.mp3",
       "uk_file": "tts/uk_ea7d6bcb57a79237942e7198.mp3"
     },
     {
       "word_key": "osäker",
       "n": 120,
+      "ns": [
+        120
+      ],
+      "lemma": "",
+      "word_keys": [
+        "osäker"
+      ],
+      "phrase": false,
       "form": "osäker",
-      "lemma": "osäker",
-      "en": "",
       "uk": "невпевнений",
+      "en": "",
       "sv_file": "tts/sv_8ae13fbe8b398ea53fb63414.mp3",
       "uk_file": "tts/uk_dafeda4ec1c5ae9d35ae02ae.mp3"
     },
     {
       "word_key": "mesta",
       "n": 121,
+      "ns": [
+        121,
+        158
+      ],
+      "lemma": "",
+      "word_keys": [
+        "mesta"
+      ],
+      "phrase": false,
       "form": "mesta",
-      "lemma": "mest",
-      "en": "",
       "uk": "більшість",
+      "en": "",
       "sv_file": "tts/sv_98ad5983fee1d456449c6d72.mp3",
       "uk_file": "tts/uk_dc47f4c8383254bd6381788b.mp3"
     },
     {
       "word_key": "båda",
       "n": 125,
+      "ns": [
+        125,
+        212
+      ],
+      "lemma": "",
+      "word_keys": [
+        "båda"
+      ],
+      "phrase": false,
       "form": "båda",
-      "lemma": "båda",
-      "en": "",
       "uk": "обидва",
+      "en": "",
       "sv_file": "tts/sv_8823e0a6795f552fc1b5bac4.mp3",
       "uk_file": "tts/uk_d5aba1301cc64cf8f3048526.mp3"
     },
     {
       "word_key": "lättnad",
       "n": 126,
+      "ns": [
+        126,
+        173
+      ],
+      "lemma": "",
+      "word_keys": [
+        "lättnad"
+      ],
+      "phrase": false,
       "form": "lättnad",
-      "lemma": "lättnad",
-      "en": "",
       "uk": "полегшення",
+      "en": "",
       "sv_file": "tts/sv_78ddb4817ee6dd25fde4ed91.mp3",
       "uk_file": "tts/uk_61d97836153c234b7a57c514.mp3"
     },
     {
       "word_key": "ungefär",
       "n": 140,
+      "ns": [
+        140,
+        157,
+        206
+      ],
+      "lemma": "",
+      "word_keys": [
+        "ungefär"
+      ],
+      "phrase": false,
       "form": "ungefär",
-      "lemma": "ungefär",
-      "en": "",
       "uk": "приблизно",
+      "en": "",
       "sv_file": "tts/sv_ac51814b12f6c0f58bc603e1.mp3",
       "uk_file": "tts/uk_4443fb68f2e11f7982f8403e.mp3"
     },
     {
       "word_key": "sätt",
       "n": 141,
+      "ns": [
+        141,
+        144
+      ],
+      "lemma": "",
+      "word_keys": [
+        "sätt"
+      ],
+      "phrase": false,
       "form": "sätt",
-      "lemma": "sätt",
-      "en": "",
       "uk": "спосіб",
+      "en": "",
       "sv_file": "tts/sv_8268e299b1b374b5a954eeb4.mp3",
       "uk_file": "tts/uk_349f75859f344beaea2612ce.mp3"
     },
     {
       "word_key": "vanlig",
       "n": 148,
+      "ns": [
+        148
+      ],
+      "lemma": "",
+      "word_keys": [
+        "vanlig"
+      ],
+      "phrase": false,
       "form": "vanlig",
-      "lemma": "vanlig",
-      "en": "",
       "uk": "звичайний",
+      "en": "",
       "sv_file": "tts/sv_817f4e6cbb48e2889a6be4cc.mp3",
       "uk_file": "tts/uk_882f604d50767ee8e08502ea.mp3"
     },
     {
       "word_key": "däremot",
       "n": 154,
-      "form": "däremot",
+      "ns": [
+        154
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "däremot"
+      ],
+      "phrase": false,
+      "form": "däremot",
       "uk": "натомість",
+      "en": "",
       "sv_file": "tts/sv_f9926b97f2cb699eb9462c02.mp3",
       "uk_file": "tts/uk_331a5c6eb095f75af42b96e4.mp3"
     },
     {
       "word_key": "ställa",
       "n": 154,
-      "form": "ställa",
+      "ns": [
+        154,
+        213
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "ställa"
+      ],
+      "phrase": false,
+      "form": "ställa",
       "uk": "ставити",
+      "en": "",
       "sv_file": "tts/sv_6b2a219e7818fb03afc5a324.mp3",
       "uk_file": "tts/uk_3f035c006756a138a41b2bc9.mp3"
     },
     {
       "word_key": "hunnit",
       "n": 158,
-      "form": "hunnit",
-      "lemma": "hinna",
-      "en": "",
+      "ns": [
+        158
+      ],
+      "lemma": "",
+      "word_keys": [
+        "hunnit",
+        "med"
+      ],
+      "phrase": true,
+      "form": "hinna med",
       "uk": "встигати",
-      "sv_file": "tts/sv_075d3db4eb2356460fd3f178.mp3",
+      "en": "",
+      "sv_file": "tts/sv_c9088e2bed894df63676d68e.mp3",
       "uk_file": "tts/uk_765bf406fb05c6e8ed411839.mp3"
     },
     {
       "word_key": "slå",
       "n": 201,
+      "ns": [
+        201
+      ],
+      "lemma": "",
+      "word_keys": [
+        "slå"
+      ],
+      "phrase": false,
       "form": "slå",
-      "lemma": "slå",
-      "en": "",
       "uk": "бити",
+      "en": "",
       "sv_file": "tts/sv_bd4b3ddf11bcd2e50b8bc462.mp3",
       "uk_file": "tts/uk_7c14ead15291de392f7d417c.mp3"
     },
     {
       "word_key": "ytterligare",
       "n": 203,
-      "form": "ytterligare",
+      "ns": [
+        203
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "ytterligare"
+      ],
+      "phrase": false,
+      "form": "ytterligare",
       "uk": "ще",
+      "en": "",
       "sv_file": "tts/sv_e7710238155783c362ec7cce.mp3",
       "uk_file": "tts/uk_254490e1b26eda361039dc94.mp3"
     },
     {
       "word_key": "akut",
       "n": 212,
+      "ns": [
+        212
+      ],
+      "lemma": "",
+      "word_keys": [
+        "akut"
+      ],
+      "phrase": false,
       "form": "akut",
-      "lemma": "akut",
-      "en": "",
       "uk": "гострий",
+      "en": "",
       "sv_file": "tts/sv_d711ed6ba163c6519cc4326a.mp3",
       "uk_file": "tts/uk_1466bb18e954e92442dbdf79.mp3"
     },
     {
+      "word_key": "igenom",
+      "n": 221,
+      "ns": [
+        221
+      ],
+      "lemma": "",
+      "word_keys": [
+        "tänkt",
+        "igenom"
+      ],
+      "phrase": true,
+      "form": "tänka igenom",
+      "uk": "обміркувати",
+      "en": "",
+      "sv_file": "tts/sv_d0f3c73ec756eab93bc327f9.mp3",
+      "uk_file": "tts/uk_ebafc102468ea2c3f594dcbe.mp3"
+    },
+    {
       "word_key": "utifrån",
       "n": 222,
-      "form": "utifrån",
+      "ns": [
+        222
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "utifrån"
+      ],
+      "phrase": false,
+      "form": "utifrån",
       "uk": "на основі",
+      "en": "",
       "sv_file": "tts/sv_467071e3a58654a598d39315.mp3",
       "uk_file": "tts/uk_b4fae25a19d2671492a8ee2e.mp3"
     },
     {
       "word_key": "sak",
       "n": 225,
+      "ns": [
+        225
+      ],
+      "lemma": "",
+      "word_keys": [
+        "sak"
+      ],
+      "phrase": false,
       "form": "sak",
-      "lemma": "sak",
-      "en": "",
       "uk": "річ",
+      "en": "",
       "sv_file": "tts/sv_440142f4f18eef82bb809243.mp3",
       "uk_file": "tts/uk_8a16a6f5b4575f4b5b1da0f4.mp3"
     },
     {
       "word_key": "skärmen",
       "n": 228,
+      "ns": [
+        228
+      ],
+      "lemma": "",
+      "word_keys": [
+        "skärmen"
+      ],
+      "phrase": false,
       "form": "skärmen",
-      "lemma": "skärm",
-      "en": "",
       "uk": "екран",
+      "en": "",
       "sv_file": "tts/sv_ca18c5b472c0c19c5b931d50.mp3",
       "uk_file": "tts/uk_0b3ea5a55c7060acf3ec7555.mp3"
     },
     {
       "word_key": "igenom",
       "n": 241,
-      "form": "igenom",
+      "ns": [
+        241
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "igenom"
+      ],
+      "phrase": false,
+      "form": "igenom",
       "uk": "крізь",
+      "en": "",
       "sv_file": "tts/sv_b93e8d4423fdf6b1bd5ad86f.mp3",
       "uk_file": "tts/uk_6946f048cec5b7d5108b6041.mp3"
     },
     {
-      "word_key": "förbi",
-      "n": 243,
-      "form": "förbi",
-      "lemma": "förbi",
-      "en": "",
-      "uk": "повз",
-      "sv_file": "tts/sv_b96d36f2879ae966b1513332.mp3",
-      "uk_file": "tts/uk_10a8c27cffc706d22236c7f2.mp3"
-    },
-    {
       "word_key": "äldre",
       "n": 243,
+      "ns": [
+        243
+      ],
+      "lemma": "",
+      "word_keys": [
+        "äldre"
+      ],
+      "phrase": false,
       "form": "äldre",
-      "lemma": "äldre",
-      "en": "",
       "uk": "старший",
+      "en": "",
       "sv_file": "tts/sv_9ca0b44973b74ddb5a3a7574.mp3",
       "uk_file": "tts/uk_3ee0460035e992ff5d58e6d7.mp3"
     },
     {
+      "word_key": "förbi",
+      "n": 243,
+      "ns": [
+        243,
+        260
+      ],
+      "lemma": "",
+      "word_keys": [
+        "förbi"
+      ],
+      "phrase": false,
+      "form": "förbi",
+      "uk": "повз",
+      "en": "",
+      "sv_file": "tts/sv_b96d36f2879ae966b1513332.mp3",
+      "uk_file": "tts/uk_10a8c27cffc706d22236c7f2.mp3"
+    },
+    {
       "word_key": "möjligt",
       "n": 275,
+      "ns": [
+        275
+      ],
+      "lemma": "",
+      "word_keys": [
+        "möjligt"
+      ],
+      "phrase": false,
       "form": "möjligt",
-      "lemma": "möjlig",
-      "en": "",
       "uk": "можливий",
+      "en": "",
       "sv_file": "tts/sv_7f53adb4a414cfb7b9ae67a0.mp3",
       "uk_file": "tts/uk_730138d653ea2dfed2abddf5.mp3"
     }

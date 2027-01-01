@@ -384,7 +384,11 @@
             7
           ],
           "text": "lära sig",
-          "uk": "вчитися"
+          "uk": "вчитися",
+          "here": {
+            "sv": "som lär sig",
+            "uk": "які вчаться"
+          }
         }
       ],
       "known": {
@@ -944,7 +948,11 @@
             2
           ],
           "text": "lägga ner",
-          "uk": "закривати"
+          "uk": "закривати",
+          "here": {
+            "sv": "de la ner",
+            "uk": "вони закрили"
+          }
         }
       ],
       "known": {
@@ -1320,7 +1328,11 @@
             2
           ],
           "text": "växa upp",
-          "uk": "виростати"
+          "uk": "виростати",
+          "here": {
+            "sv": "han växte upp",
+            "uk": "він виріс"
+          }
         }
       ],
       "known": {
@@ -2310,7 +2322,11 @@
             7
           ],
           "text": "växa upp",
-          "uk": "виростати"
+          "uk": "виростати",
+          "here": {
+            "sv": "han växte upp",
+            "uk": "він виріс"
+          }
         }
       ],
       "known": {
@@ -2365,7 +2381,11 @@
             7
           ],
           "text": "växa upp",
-          "uk": "виростати"
+          "uk": "виростати",
+          "here": {
+            "sv": "han växte upp",
+            "uk": "він виріс"
+          }
         }
       ],
       "known": {
@@ -2402,7 +2422,11 @@
             10
           ],
           "text": "växa upp",
-          "uk": "виростати"
+          "uk": "виростати",
+          "here": {
+            "sv": "han växte upp",
+            "uk": "він виріс"
+          }
         }
       ],
       "known": {
@@ -2457,7 +2481,11 @@
             11
           ],
           "text": "växa upp",
-          "uk": "виростати"
+          "uk": "виростати",
+          "here": {
+            "sv": "han växte upp",
+            "uk": "він виріс"
+          }
         }
       ],
       "known": {
@@ -3303,7 +3331,11 @@
             8
           ],
           "text": "känna sig",
-          "uk": "почуватися"
+          "uk": "почуватися",
+          "here": {
+            "sv": "de känner sig",
+            "uk": "вони почуваються"
+          }
         }
       ],
       "known": {
@@ -4600,7 +4632,11 @@
             11
           ],
           "text": "se ut",
-          "uk": "виглядати"
+          "uk": "виглядати",
+          "here": {
+            "sv": "som ser bra ut",
+            "uk": "який гарно виглядає"
+          }
         }
       ],
       "known": {
@@ -5648,7 +5684,11 @@
             5
           ],
           "text": "se ut",
-          "uk": "виглядати"
+          "uk": "виглядати",
+          "here": {
+            "sv": "det ser konstigt ut",
+            "uk": "це виглядає дивно"
+          }
         }
       ],
       "known": {
@@ -5687,7 +5727,11 @@
             7
           ],
           "text": "se ut",
-          "uk": "виглядати"
+          "uk": "виглядати",
+          "here": {
+            "sv": "ser det normalt ut",
+            "uk": "це виглядає нормально"
+          }
         }
       ],
       "known": {
@@ -5794,7 +5838,11 @@
             2
           ],
           "text": "komma ihåg",
-          "uk": "пам'ятати"
+          "uk": "пам'ятати",
+          "here": {
+            "sv": "jag kommer ihåg",
+            "uk": "я пам'ятаю"
+          }
         }
       ],
       "known": {
@@ -9799,620 +9847,1048 @@
     {
       "word_key": "konstigt",
       "n": 7,
-      "form": "Konstigt",
+      "ns": [
+        7,
+        199
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "konstigt"
+      ],
+      "phrase": false,
+      "form": "Konstigt",
       "uk": "дивний",
+      "en": "",
       "sv_file": "tts/sv_a5b8ed49b7be4caf247ea5af.mp3",
       "uk_file": "tts/uk_5e3aa783f976f74c142fe167.mp3"
     },
     {
-      "word_key": "entreprenörskap",
-      "n": 10,
-      "form": "entreprenörskap",
-      "lemma": "",
-      "en": "",
-      "uk": "підприємництво",
-      "sv_file": "tts/sv_entreprenörskap.mp3",
-      "uk_file": "tts/uk_entreprenörskap.mp3"
-    },
-    {
       "word_key": "framgångssaga",
       "n": 10,
-      "form": "framgångssaga",
+      "ns": [
+        10
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "framgångssaga"
+      ],
+      "phrase": false,
+      "form": "framgångssaga",
       "uk": "історія успіху",
+      "en": "",
       "sv_file": "tts/sv_fbcd4e31eda4d82e098446de.mp3",
       "uk_file": "tts/uk_209b50d1637053615fe0f6ea.mp3"
     },
     {
+      "word_key": "entreprenörskap",
+      "n": 10,
+      "ns": [
+        10
+      ],
+      "lemma": "",
+      "word_keys": [
+        "entreprenörskap"
+      ],
+      "phrase": false,
+      "form": "entreprenörskap",
+      "uk": "підприємництво",
+      "en": "",
+      "sv_file": "tts/sv_entreprenörskap.mp3",
+      "uk_file": "tts/uk_entreprenörskap.mp3"
+    },
+    {
       "word_key": "få",
       "n": 12,
+      "ns": [
+        12
+      ],
+      "lemma": "",
+      "word_keys": [
+        "få"
+      ],
+      "phrase": false,
       "form": "få",
-      "lemma": "få",
-      "en": "",
       "uk": "отримувати",
+      "en": "",
       "sv_file": "tts/sv_e6f6d6c119880aa7ce8c4cc9.mp3",
       "uk_file": "tts/uk_ee201332ac5b120421127d24.mp3"
     },
     {
       "word_key": "transkribering",
       "n": 12,
-      "form": "transkribering",
+      "ns": [
+        12
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "transkribering"
+      ],
+      "phrase": false,
+      "form": "transkribering",
       "uk": "транскрипція",
+      "en": "",
       "sv_file": "tts/sv_transkribering.mp3",
       "uk_file": "tts/uk_transkribering.mp3"
     },
     {
       "word_key": "översättning",
       "n": 12,
-      "form": "översättning",
+      "ns": [
+        12
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "översättning"
+      ],
+      "phrase": false,
+      "form": "översättning",
       "uk": "переклад",
+      "en": "",
       "sv_file": "tts/sv_översättning.mp3",
       "uk_file": "tts/uk_översättning.mp3"
     },
     {
       "word_key": "ordförråd",
       "n": 17,
-      "form": "ordförråd",
+      "ns": [
+        17
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "ordförråd"
+      ],
+      "phrase": false,
+      "form": "ordförråd",
       "uk": "словниковий запас",
+      "en": "",
       "sv_file": "tts/sv_a54a17d5f82683cf4a80ebb3.mp3",
       "uk_file": "tts/uk_5aeda68d30f9c835edee16da.mp3"
     },
     {
-      "word_key": "största",
-      "n": 22,
-      "form": "största",
-      "lemma": "",
-      "en": "",
-      "uk": "найбільший",
-      "sv_file": "tts/sv_fc6f3f540f01d5542a0f0d7b.mp3",
-      "uk_file": "tts/uk_ffd247949ae4a5c15e613844.mp3"
-    },
-    {
       "word_key": "världens",
       "n": 22,
-      "form": "världens",
+      "ns": [
+        22,
+        23,
+        36
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "världens"
+      ],
+      "phrase": false,
+      "form": "världens",
       "uk": "світ",
+      "en": "",
       "sv_file": "tts/sv_dbe8ecd7a5df0b79f410424f.mp3",
       "uk_file": "tts/uk_22c8449e775d1ea6f9eb7e75.mp3"
     },
     {
+      "word_key": "största",
+      "n": 22,
+      "ns": [
+        22,
+        23,
+        28,
+        30
+      ],
+      "lemma": "",
+      "word_keys": [
+        "största"
+      ],
+      "phrase": false,
+      "form": "största",
+      "uk": "найбільший",
+      "en": "",
+      "sv_file": "tts/sv_fc6f3f540f01d5542a0f0d7b.mp3",
+      "uk_file": "tts/uk_ffd247949ae4a5c15e613844.mp3"
+    },
+    {
       "word_key": "vare",
       "n": 25,
-      "form": "vare",
-      "lemma": "tack vare",
+      "ns": [
+        25,
+        144
+      ],
+      "lemma": "",
+      "word_keys": [
+        "tack",
+        "vare"
+      ],
+      "phrase": true,
+      "form": "tack vare",
       "uk": "завдяки",
-      "en": "thanks to",
-      "sv_file": "tts/sv_vare.mp3",
+      "en": "",
+      "sv_file": "tts/sv_4c04f149fceb58ca7ae24aff.mp3",
       "uk_file": "tts/uk_vare.mp3"
     },
     {
       "word_key": "världen",
       "n": 26,
-      "form": "världen",
+      "ns": [
+        26,
+        27,
+        176
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "världen"
+      ],
+      "phrase": false,
+      "form": "världen",
       "uk": "світ",
+      "en": "",
       "sv_file": "tts/sv_3e9a15ef7aec17f4185036f3.mp3",
       "uk_file": "tts/uk_22c8449e775d1ea6f9eb7e75.mp3"
     },
     {
       "word_key": "varuhuset",
       "n": 28,
-      "form": "varuhuset",
+      "ns": [
+        28,
+        113
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "varuhuset"
+      ],
+      "phrase": false,
+      "form": "varuhuset",
       "uk": "універмаг",
+      "en": "",
       "sv_file": "tts/sv_ba3a8c8ef852cbe2ca0c0857.mp3",
       "uk_file": "tts/uk_3b9bea46a0bbab7640121e0a.mp3"
     },
     {
       "word_key": "oväntat",
       "n": 30,
+      "ns": [
+        30
+      ],
+      "lemma": "",
+      "word_keys": [
+        "oväntat"
+      ],
+      "phrase": false,
       "form": "oväntat",
-      "lemma": "oväntad",
-      "en": "",
       "uk": "неочікуваний",
+      "en": "",
       "sv_file": "tts/sv_43289a9d5c712db66916d4c7.mp3",
       "uk_file": "tts/uk_e0b38c8f85cbb451156b493f.mp3"
     },
     {
-      "word_key": "sen",
-      "n": 33,
-      "form": "sen",
-      "lemma": "sedan",
-      "uk": "тому",
-      "en": "ago",
-      "sv_file": "tts/sv_sen.mp3",
-      "uk_file": "tts/uk_sen.mp3"
-    },
-    {
       "word_key": "tryckt",
       "n": 34,
-      "form": "tryckt",
+      "ns": [
+        34,
+        38,
+        39
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "tryckt"
+      ],
+      "phrase": false,
+      "form": "tryckt",
       "uk": "друкувати",
+      "en": "",
       "sv_file": "tts/sv_tryckt.mp3",
       "uk_file": "tts/uk_tryckt.mp3"
     },
     {
       "word_key": "mest",
       "n": 36,
-      "form": "mest",
+      "ns": [
+        36
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "mest"
+      ],
+      "phrase": false,
+      "form": "mest",
       "uk": "найбільш",
+      "en": "",
       "sv_file": "tts/sv_b979ba846c8479c8fbcafe76.mp3",
       "uk_file": "tts/uk_d638a63f875093416c474dda.mp3"
     },
     {
       "word_key": "fall",
       "n": 38,
-      "form": "fall",
+      "ns": [
+        38
+      ],
       "lemma": "",
+      "word_keys": [
+        "i",
+        "alla",
+        "fall"
+      ],
+      "phrase": true,
+      "form": "i alla fall",
+      "uk": "принаймні",
       "en": "",
-      "uk": "випадок",
-      "sv_file": "tts/sv_ab1125708be726ae7dd6ae75.mp3",
-      "uk_file": "tts/uk_0bef71887f6d6e3f6a6bf9b6.mp3"
-    },
-    {
-      "word_key": "mycket",
-      "n": 50,
-      "form": "mycket",
-      "lemma": "mycket",
-      "uk": "багато",
-      "en": "much",
-      "sv_file": "tts/sv_mycket.mp3",
-      "uk_file": "tts/uk_mycket.mp3"
+      "sv_file": "tts/sv_b77cf06edfccde8198d96437.mp3",
+      "uk_file": "tts/uk_15011e96a1fb43ea5f25cdab.mp3"
     },
     {
       "word_key": "hårt",
       "n": 51,
+      "ns": [
+        51,
+        52
+      ],
+      "lemma": "",
+      "word_keys": [
+        "hårt"
+      ],
+      "phrase": false,
       "form": "hårt",
-      "lemma": "hård",
-      "en": "",
       "uk": "важкий",
+      "en": "",
       "sv_file": "tts/sv_18260627adbbc47da39de93a.mp3",
       "uk_file": "tts/uk_f1b697c77367cfadc9f17da4.mp3"
     },
     {
       "word_key": "tänder",
       "n": 55,
+      "ns": [
+        55
+      ],
+      "lemma": "",
+      "word_keys": [
+        "tänder"
+      ],
+      "phrase": false,
       "form": "tänder",
-      "lemma": "tända",
-      "en": "",
       "uk": "запалювати",
+      "en": "",
       "sv_file": "tts/sv_674d0cc783aef8f6c1513a0d.mp3",
       "uk_file": "tts/uk_327a5ea40d38f06f6b4b26fb.mp3"
     },
     {
       "word_key": "egna",
       "n": 75,
-      "form": "egna",
+      "ns": [
+        75
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "egna"
+      ],
+      "phrase": false,
+      "form": "egna",
       "uk": "власний",
+      "en": "",
       "sv_file": "tts/sv_684b41ddbfd0fa18e7c54206.mp3",
       "uk_file": "tts/uk_e7fb23f02679388534fae9f7.mp3"
     },
     {
       "word_key": "bokstäverna",
       "n": 79,
-      "form": "Bokstäverna",
+      "ns": [
+        79
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "bokstäverna"
+      ],
+      "phrase": false,
+      "form": "Bokstäverna",
       "uk": "літера",
+      "en": "",
       "sv_file": "tts/sv_29f36664d61b51cb4f4c0fc0.mp3",
       "uk_file": "tts/uk_5de7315722ec89345c7cd72e.mp3"
     },
     {
+      "word_key": "få",
+      "n": 88,
+      "ns": [
+        88
+      ],
+      "lemma": "",
+      "word_keys": [
+        "få"
+      ],
+      "phrase": false,
+      "form": "få",
+      "uk": "поміщати всередину",
+      "en": "",
+      "sv_file": "tts/sv_e6f6d6c119880aa7ce8c4cc9.mp3",
+      "uk_file": "tts/uk_5cd7e01a8cca2e5c28df9f3e.mp3"
+    },
+    {
       "word_key": "liksom",
       "n": 90,
-      "form": "liksom",
+      "ns": [
+        90,
+        128
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "liksom"
+      ],
+      "phrase": false,
+      "form": "liksom",
       "uk": "ніби",
+      "en": "",
       "sv_file": "tts/sv_liksom.mp3",
       "uk_file": "tts/uk_liksom.mp3"
     },
     {
       "word_key": "lösa",
       "n": 97,
+      "ns": [
+        97
+      ],
+      "lemma": "",
+      "word_keys": [
+        "lösa"
+      ],
+      "phrase": false,
       "form": "lösa",
-      "lemma": "lösa",
-      "en": "",
       "uk": "розв'язувати",
+      "en": "",
       "sv_file": "tts/sv_8590150506bf550f6290140a.mp3",
       "uk_file": "tts/uk_676d55b3bc6d7023c23a7814.mp3"
     },
     {
       "word_key": "båda",
       "n": 98,
+      "ns": [
+        98
+      ],
+      "lemma": "",
+      "word_keys": [
+        "båda"
+      ],
+      "phrase": false,
       "form": "Båda",
-      "lemma": "båda",
-      "en": "",
       "uk": "обидва",
+      "en": "",
       "sv_file": "tts/sv_84cb701e42b35aa5fda05ea5.mp3",
       "uk_file": "tts/uk_d5aba1301cc64cf8f3048526.mp3"
     },
     {
       "word_key": "veva",
       "n": 98,
-      "form": "veva",
+      "ns": [
+        98
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "veva"
+      ],
+      "phrase": false,
+      "form": "veva",
       "uk": "водночас",
+      "en": "",
       "sv_file": "tts/sv_feea6de7eedf62d22b9504e7.mp3",
       "uk_file": "tts/uk_22f18b983e513b570b74bec3.mp3"
     },
     {
       "word_key": "bojkottade",
       "n": 100,
-      "form": "bojkottade",
+      "ns": [
+        100
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "bojkottade"
+      ],
+      "phrase": false,
+      "form": "bojkottade",
       "uk": "бойкотувати",
+      "en": "",
       "sv_file": "tts/sv_270efb49f6bf7301b3c16965.mp3",
       "uk_file": "tts/uk_b5a6de9742b1dc4ea8124c0c.mp3"
     },
     {
       "word_key": "växa",
       "n": 110,
-      "form": "växa",
+      "ns": [
+        110
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "växa"
+      ],
+      "phrase": false,
+      "form": "växa",
       "uk": "рости",
+      "en": "",
       "sv_file": "tts/sv_d76b6d58456c59482a3a55b4.mp3",
       "uk_file": "tts/uk_71dc908c16af29474a961a95.mp3"
     },
     {
       "word_key": "framgångssagan",
       "n": 111,
-      "form": "framgångssagan",
+      "ns": [
+        111
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "framgångssagan"
+      ],
+      "phrase": false,
+      "form": "framgångssagan",
       "uk": "історія успіху",
+      "en": "",
       "sv_file": "tts/sv_cfcc0e1bfe5303ef349beb38.mp3",
       "uk_file": "tts/uk_209b50d1637053615fe0f6ea.mp3"
     },
     {
-      "word_key": "belåtna",
-      "n": 114,
-      "form": "belåtna",
-      "lemma": "",
-      "en": "",
-      "uk": "задоволений",
-      "sv_file": "tts/sv_649c810d28e54c10277d496a.mp3",
-      "uk_file": "tts/uk_e82040e84d6bd89d020b7981.mp3"
-    },
-    {
       "word_key": "mätta",
       "n": 114,
-      "form": "mätta",
+      "ns": [
+        114
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "mätta"
+      ],
+      "phrase": false,
+      "form": "mätta",
       "uk": "ситий",
+      "en": "",
       "sv_file": "tts/sv_0a3be3bd332fb12fe08265ea.mp3",
       "uk_file": "tts/uk_ae92c7e581cffb8f4facce5c.mp3"
     },
     {
+      "word_key": "belåtna",
+      "n": 114,
+      "ns": [
+        114
+      ],
+      "lemma": "",
+      "word_keys": [
+        "belåtna"
+      ],
+      "phrase": false,
+      "form": "belåtna",
+      "uk": "задоволений",
+      "en": "",
+      "sv_file": "tts/sv_649c810d28e54c10277d496a.mp3",
+      "uk_file": "tts/uk_nöjda.mp3"
+    },
+    {
       "word_key": "nöjda",
       "n": 115,
-      "form": "nöjda",
+      "ns": [
+        115
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "nöjda"
+      ],
+      "phrase": false,
+      "form": "nöjda",
       "uk": "задоволений",
+      "en": "",
       "sv_file": "tts/sv_nöjda.mp3",
       "uk_file": "tts/uk_nöjda.mp3"
     },
     {
       "word_key": "upplevelsen",
       "n": 117,
-      "form": "upplevelsen",
+      "ns": [
+        117,
+        144
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "upplevelsen"
+      ],
+      "phrase": false,
+      "form": "upplevelsen",
       "uk": "враження",
+      "en": "",
       "sv_file": "tts/sv_14b6ef533cb68fdc38969547.mp3",
       "uk_file": "tts/uk_821235b036dda3052a1d20ce.mp3"
     },
     {
       "word_key": "upplevelse",
       "n": 120,
-      "form": "upplevelse",
+      "ns": [
+        120,
+        148,
+        202
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "upplevelse"
+      ],
+      "phrase": false,
+      "form": "upplevelse",
       "uk": "враження",
+      "en": "",
       "sv_file": "tts/sv_abfe809cdfa76930b4a6eb0e.mp3",
       "uk_file": "tts/uk_821235b036dda3052a1d20ce.mp3"
     },
     {
       "word_key": "antagligen",
       "n": 122,
-      "form": "antagligen",
+      "ns": [
+        122
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "antagligen"
+      ],
+      "phrase": false,
+      "form": "antagligen",
       "uk": "ймовірно",
+      "en": "",
       "sv_file": "tts/sv_5a6b6f2b06c01e7f86c9b9aa.mp3",
       "uk_file": "tts/uk_b33968ccd9998e87a7710aca.mp3"
     },
     {
       "word_key": "par",
       "n": 123,
-      "form": "par",
+      "ns": [
+        123
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "par"
+      ],
+      "phrase": false,
+      "form": "par",
       "uk": "пара",
+      "en": "",
       "sv_file": "tts/sv_par.mp3",
       "uk_file": "tts/uk_par.mp3"
     },
     {
       "word_key": "ikeadejt",
       "n": 124,
-      "form": "Ikea-dejt",
+      "ns": [
+        124
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "ikeadejt"
+      ],
+      "phrase": false,
+      "form": "Ikea-dejt",
       "uk": "побачення в ІКЕА",
+      "en": "",
       "sv_file": "tts/sv_Ikea-dejt.mp3",
       "uk_file": "tts/uk_Ikea-dejt.mp3"
     },
     {
-      "word_key": "igenom",
-      "n": 126,
-      "form": "igenom",
-      "lemma": "igenom",
-      "uk": "крізь, через",
-      "en": "through",
-      "sv_file": "tts/sv_igenom.mp3",
-      "uk_file": "tts/uk_igenom.mp3"
-    },
-    {
       "word_key": "övervåningen",
       "n": 126,
-      "form": "övervåningen",
+      "ns": [
+        126
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "övervåningen"
+      ],
+      "phrase": false,
+      "form": "övervåningen",
       "uk": "верхній поверх",
+      "en": "",
       "sv_file": "tts/sv_övervåningen.mp3",
       "uk_file": "tts/uk_övervåningen.mp3"
     },
     {
-      "word_key": "marken",
-      "n": 127,
-      "form": "marken",
-      "lemma": "mark",
-      "en": "",
-      "uk": "земля",
-      "sv_file": "tts/sv_695060dee2f8116673afce14.mp3",
-      "uk_file": "tts/uk_abdbf8528277c0b8f7d9e9c1.mp3"
-    },
-    {
-      "word_key": "pilarna",
-      "n": 127,
-      "form": "pilarna",
-      "lemma": "",
-      "en": "",
-      "uk": "стрілка",
-      "sv_file": "tts/sv_eb4976d0957c6a0fd4473645.mp3",
-      "uk_file": "tts/uk_bf5c15f2031940aa69fea5d5.mp3"
-    },
-    {
       "word_key": "uppleva",
       "n": 127,
-      "form": "uppleva",
+      "ns": [
+        127
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "uppleva"
+      ],
+      "phrase": false,
+      "form": "uppleva",
       "uk": "переживати",
+      "en": "",
       "sv_file": "tts/sv_3a43e8b904812770b7750143.mp3",
       "uk_file": "tts/uk_af2b27a28f96f9c496f3e61f.mp3"
     },
     {
-      "word_key": "allting",
-      "n": 128,
-      "form": "allting",
+      "word_key": "pilarna",
+      "n": 127,
+      "ns": [
+        127
+      ],
       "lemma": "",
+      "word_keys": [
+        "pilarna"
+      ],
+      "phrase": false,
+      "form": "pilarna",
+      "uk": "стрілка",
       "en": "",
-      "uk": "все",
-      "sv_file": "tts/sv_9dc9e70646201cfd60858aff.mp3",
-      "uk_file": "tts/uk_646996a0450271c23f992454.mp3"
+      "sv_file": "tts/sv_eb4976d0957c6a0fd4473645.mp3",
+      "uk_file": "tts/uk_bf5c15f2031940aa69fea5d5.mp3"
+    },
+    {
+      "word_key": "marken",
+      "n": 127,
+      "ns": [
+        127
+      ],
+      "lemma": "",
+      "word_keys": [
+        "marken"
+      ],
+      "phrase": false,
+      "form": "marken",
+      "uk": "земля",
+      "en": "",
+      "sv_file": "tts/sv_695060dee2f8116673afce14.mp3",
+      "uk_file": "tts/uk_abdbf8528277c0b8f7d9e9c1.mp3"
     },
     {
       "word_key": "runt",
       "n": 128,
+      "ns": [
+        128
+      ],
+      "lemma": "",
+      "word_keys": [
+        "runt"
+      ],
+      "phrase": false,
       "form": "runt",
-      "lemma": "runt",
-      "en": "",
       "uk": "навколо",
+      "en": "",
       "sv_file": "tts/sv_bde5e261ab4fa7d456baf98b.mp3",
       "uk_file": "tts/uk_fdfe78bbf4483db353e31f14.mp3"
     },
     {
+      "word_key": "allting",
+      "n": 128,
+      "ns": [
+        128,
+        139,
+        146,
+        148
+      ],
+      "lemma": "",
+      "word_keys": [
+        "allting"
+      ],
+      "phrase": false,
+      "form": "allting",
+      "uk": "все",
+      "en": "",
+      "sv_file": "tts/sv_9dc9e70646201cfd60858aff.mp3",
+      "uk_file": "tts/uk_646996a0450271c23f992454.mp3"
+    },
+    {
       "word_key": "maträtter",
       "n": 133,
-      "form": "maträtter",
+      "ns": [
+        133
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "maträtter"
+      ],
+      "phrase": false,
+      "form": "maträtter",
       "uk": "страва",
+      "en": "",
       "sv_file": "tts/sv_cde9881d97c1752c2b267ae3.mp3",
       "uk_file": "tts/uk_afc37ca82bf392925102c7f2.mp3"
     },
     {
-      "word_key": "belåten",
-      "n": 137,
-      "form": "belåten",
-      "lemma": "",
-      "en": "",
-      "uk": "задоволений",
-      "sv_file": "tts/sv_ebc75fd88434e4063d2df4ea.mp3",
-      "uk_file": "tts/uk_e82040e84d6bd89d020b7981.mp3"
-    },
-    {
       "word_key": "ätit",
       "n": 137,
-      "form": "ätit",
+      "ns": [
+        137
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "ätit"
+      ],
+      "phrase": false,
+      "form": "ätit",
       "uk": "їсти",
+      "en": "",
       "sv_file": "tts/sv_601b371f0cd4e1becb6dac18.mp3",
       "uk_file": "tts/uk_aaa3af6b2b706818b0ca0005.mp3"
     },
     {
+      "word_key": "belåten",
+      "n": 137,
+      "ns": [
+        137
+      ],
+      "lemma": "",
+      "word_keys": [
+        "belåten"
+      ],
+      "phrase": false,
+      "form": "belåten",
+      "uk": "задоволений",
+      "en": "",
+      "sv_file": "tts/sv_ebc75fd88434e4063d2df4ea.mp3",
+      "uk_file": "tts/uk_nöjda.mp3"
+    },
+    {
       "word_key": "undervåningen",
       "n": 138,
-      "form": "undervåningen",
+      "ns": [
+        138
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "undervåningen"
+      ],
+      "phrase": false,
+      "form": "undervåningen",
       "uk": "нижній поверх",
+      "en": "",
       "sv_file": "tts/sv_7fba833c1ba3af2e715b6d45.mp3",
       "uk_file": "tts/uk_393c1648012caab971bac821.mp3"
     },
     {
       "word_key": "såklart",
       "n": 148,
-      "form": "såklart",
+      "ns": [
+        148,
+        175,
+        197,
+        199,
+        216
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "såklart"
+      ],
+      "phrase": false,
+      "form": "såklart",
       "uk": "звісно",
+      "en": "",
       "sv_file": "tts/sv_5519073c47ae9f5e6a6a710d.mp3",
       "uk_file": "tts/uk_43bbe7c751dc982ba712995a.mp3"
     },
     {
       "word_key": "upplägg",
       "n": 148,
-      "form": "upplägg",
+      "ns": [
+        148
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "upplägg"
+      ],
+      "phrase": false,
+      "form": "upplägg",
       "uk": "схема",
+      "en": "",
       "sv_file": "tts/sv_13f61ed4a2e5f76389f58fcb.mp3",
       "uk_file": "tts/uk_216ddba88df98a43b4e04f14.mp3"
     },
     {
       "word_key": "snygg",
       "n": 149,
-      "form": "snygg",
+      "ns": [
+        149
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "snygg"
+      ],
+      "phrase": false,
+      "form": "snygg",
       "uk": "гарний",
+      "en": "",
       "sv_file": "tts/sv_495e301d649152b0d155c620.mp3",
       "uk_file": "tts/uk_9688d212ce836c89ca61ec37.mp3"
     },
     {
       "word_key": "dessutom",
       "n": 156,
+      "ns": [
+        156
+      ],
+      "lemma": "",
+      "word_keys": [
+        "dessutom"
+      ],
+      "phrase": false,
       "form": "dessutom",
-      "lemma": "dessutom",
-      "en": "",
       "uk": "крім того",
+      "en": "",
       "sv_file": "tts/sv_a039b4c633603e2b48a91414.mp3",
       "uk_file": "tts/uk_1ee60a1edb82f29e420720f4.mp3"
     },
     {
       "word_key": "varan",
       "n": 160,
-      "form": "varan",
+      "ns": [
+        160
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "varan"
+      ],
+      "phrase": false,
+      "form": "varan",
       "uk": "товар",
+      "en": "",
       "sv_file": "tts/sv_d85a090ab1685441c0f9ca36.mp3",
       "uk_file": "tts/uk_5594edb96dc52e7a2ccca78b.mp3"
     },
     {
       "word_key": "bokhyllan",
       "n": 162,
-      "form": "bokhyllan",
+      "ns": [
+        162
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "bokhyllan"
+      ],
+      "phrase": false,
+      "form": "bokhyllan",
       "uk": "книжкова шафа",
+      "en": "",
       "sv_file": "tts/sv_92432dbfd9f1c077c723c5b7.mp3",
       "uk_file": "tts/uk_8adb94b2f3cf7f0effeebd3e.mp3"
     },
     {
       "word_key": "framgångsreceptet",
       "n": 166,
-      "form": "framgångsreceptet",
+      "ns": [
+        166
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "framgångsreceptet"
+      ],
+      "phrase": false,
+      "form": "framgångsreceptet",
       "uk": "рецепт успіху",
+      "en": "",
       "sv_file": "tts/sv_af5d0819000118112afa525a.mp3",
       "uk_file": "tts/uk_bcaa7e1937cf4cc7d594852b.mp3"
     },
     {
       "word_key": "jättelänge",
       "n": 172,
-      "form": "jättelänge",
+      "ns": [
+        172
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "jättelänge"
+      ],
+      "phrase": false,
+      "form": "jättelänge",
       "uk": "дуже давно",
+      "en": "",
       "sv_file": "tts/sv_jättelänge.mp3",
       "uk_file": "tts/uk_jättelänge.mp3"
     },
     {
       "word_key": "känd",
       "n": 178,
-      "form": "känd",
+      "ns": [
+        178
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "känd"
+      ],
+      "phrase": false,
+      "form": "känd",
       "uk": "відомий",
+      "en": "",
       "sv_file": "tts/sv_ca3dbf70c098d7a5b9669bda.mp3",
       "uk_file": "tts/uk_4980270ae46b5699c712a353.mp3"
     },
     {
       "word_key": "sparsamt",
       "n": 178,
-      "form": "sparsamt",
+      "ns": [
+        178
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "sparsamt"
+      ],
+      "phrase": false,
+      "form": "sparsamt",
       "uk": "ощадливий",
+      "en": "",
       "sv_file": "tts/sv_sparsamt.mp3",
       "uk_file": "tts/uk_sparsamt.mp3"
     },
     {
       "word_key": "ändå",
       "n": 178,
+      "ns": [
+        178,
+        192
+      ],
+      "lemma": "",
+      "word_keys": [
+        "ändå"
+      ],
+      "phrase": false,
       "form": "ändå",
-      "lemma": "ändå",
-      "en": "",
       "uk": "все ж",
+      "en": "",
       "sv_file": "tts/sv_9b53405ccd06a714e110ac11.mp3",
       "uk_file": "tts/uk_e1785682e3872eaf42b4cc54.mp3"
     },
     {
       "word_key": "snåla",
       "n": 187,
-      "form": "snåla",
+      "ns": [
+        187
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "snåla"
+      ],
+      "phrase": false,
+      "form": "snåla",
       "uk": "скупий",
+      "en": "",
       "sv_file": "tts/sv_e373978075a1fda483007be9.mp3",
       "uk_file": "tts/uk_0df94bf158d2e9ede14ac437.mp3"
     },
     {
       "word_key": "säkert",
       "n": 191,
-      "form": "säkert",
+      "ns": [
+        191
+      ],
       "lemma": "",
-      "en": "",
+      "word_keys": [
+        "säkert"
+      ],
+      "phrase": false,
+      "form": "säkert",
       "uk": "напевно",
+      "en": "",
       "sv_file": "tts/sv_b7e00a448de199aa72af1386.mp3",
       "uk_file": "tts/uk_0505aeee96433753b67a8ee9.mp3"
     },
     {
       "word_key": "märkligt",
       "n": 211,
+      "ns": [
+        211
+      ],
+      "lemma": "",
+      "word_keys": [
+        "märkligt"
+      ],
+      "phrase": false,
       "form": "märkligt",
-      "lemma": "märklig",
-      "en": "",
       "uk": "дивний",
+      "en": "",
       "sv_file": "tts/sv_c5ecb9c7fd2af670e3ac2ffb.mp3",
       "uk_file": "tts/uk_5e3aa783f976f74c142fe167.mp3"
     }
