@@ -165,6 +165,7 @@ html[data-theme^=dark] .line.say .kept{color:#ffd98a}html[data-theme^=dark] .tr-
 .wordHint .phrase{color:var(--acc2);font-weight:700}
 .wordHint .phrase mark{background:none}
 .wordHint .en{color:var(--mut);font-size:12px}
+.wordHint .here{margin-top:4px;padding-top:4px;border-top:1px solid var(--mut)}
 /* mp3_2027: word markup, settings dialog */
 .w{border-radius:4px}
 /* незнайоме слово в оригіналі підсвічується завжди, незалежно від розмітки */
@@ -637,7 +638,10 @@ function phraseHtml(phrase, key) {
 function hintHtml(span, li) {
   if (span.dataset.phrase) {
     const phrase = playList()[Number(li.dataset.index)].phrases[Number(span.dataset.phrase)];
-    return `<b class="word">фраза: ${esc(phrase.text)}</b><span>${esc(phrase.uk)}</span>`;
+    // `here` є лише там, де фраза стоїть у реченні не в словниковій формі.
+    const here = phrase.here
+      ? `<div class="here"><b class="phrase">тут: ${esc(phrase.here.sv)}</b><span>${esc(phrase.here.uk)}</span></div>` : '';
+    return `<b class="word">фраза: ${esc(phrase.text)}</b><span>${esc(phrase.uk)}</span>${here}`;
   }
   const n = Number(li.dataset.n);
   const key = span.dataset.key;
